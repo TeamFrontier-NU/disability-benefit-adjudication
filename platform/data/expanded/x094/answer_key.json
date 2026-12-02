@@ -1,0 +1,35 @@
+{
+ "case_id": "x094",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The MRI alone only suggests a high-grade glioma, but the neuropathology report obtained by DDS from the hospital states glioblastoma, IDH-wildtype, CNS WHO grade 4. Condition and source are met and glioblastoma has no duration requirement, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right temporal, confirmed by neuropathology of the resection specimen (05/12/2026, reported 05/18/2026); treated with resection and chemoradiation.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical neuropathology report SP26-07731 diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4, with microvascular proliferation and palisading necrosis; the oncologist's note repeats the diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Neuropathology (1F) came directly from Lone Pine Regional Medical Center by Health IT, and the oncology note (2F) came by Electronic Records Express, both in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period under rule card v2 once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card requires neuropathology from a biopsy or surgical specimen showing glioblastoma (WHO grade 4, IDH-wildtype). Exhibit 1F, page 2, is a surgical neuropathology report on the 05/12/2026 craniotomy specimen. It gives the final diagnosis of glioblastoma, IDH-wildtype, CNS WHO grade 4, and the molecular findings support it. The report was obtained by DDS request through Health IT, so it is agency-obtained evidence and not claimant-submitted material. The agency-obtained oncology record (2F) agrees with this diagnosis. Glioblastoma has no duration requirement. The unanswered request to the family physician is not needed for the key finding. The CAL flag was not relied on."
+ }
+}

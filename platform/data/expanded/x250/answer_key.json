@@ -1,0 +1,35 @@
+{
+ "case_id": "x250",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The neuromuscular neurologist's note in agency-obtained records diagnoses clinically definite ALS with upper and lower motor neuron findings, and the EMG/NCS shows widespread active and chronic denervation. These agency-obtained records satisfy the condition and source checks on their own, and ALS has no waiting period. The claimant's printout is only reference material and does not change the answer.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Amyotrophic lateral sclerosis, diagnosed by a neuromuscular neurologist with upper and lower motor neuron findings and EMG/NCS showing widespread active and chronic denervation",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neurologist's note diagnoses clinically definite ALS (revised El Escorial and Gold Coast) with UMN and LMN signs, and the EMG/NCS of 12/09/2025 shows widespread active and chronic denervation in four regions consistent with ALS, with mimics excluded (MRI spondylosis without cord compression, negative labs)."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neurology note and EMG report were obtained by DDS from Heartland Regional Medical Center through Electronic Records Express (exhibit 2F). The claimant's portal printout (3F) is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "ALS has no waiting period under rule card v2 once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The ALS diagnosis is made by a neuromuscular neurologist (Dr. Venkataraman, Exhibit 2F). His exam documents upper and lower motor neuron findings consistent with ALS: tongue atrophy and fasciculations, split hand, hyperreflexia, Hoffmann sign and a Babinski sign. The EMG/NCS of 12/09/2025 supports it, showing widespread denervation in bulbar, cervical, thoracic and lumbosacral regions with normal sensory responses. The workup for mimics was negative. These records came from Heartland through Electronic Records Express in answer to a DDS request, so they are agency-obtained. The unanswered imaging request is not needed, because the neurologist's note already reviews the MRI as showing no cord compression. The claimant-submitted portal summary (3F) and the sister's note are reference only and were not relied on. ALS has no waiting period."
+ }
+}

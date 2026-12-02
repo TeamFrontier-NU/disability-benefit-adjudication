@@ -1,0 +1,35 @@
+{
+ "case_id": "x260",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The VATS pleural biopsy pathology, obtained directly from the hospital, diagnoses epithelioid malignant pleural mesothelioma in technical shorthand (MPM, ICD-O 9052/3, mesothelial IHC panel, BAP1/MTAP loss), and the oncologist's note repeats it as C45.0, stage IB. The earlier CT and cytology only suggested it. Under rule card v2 pathology-confirmed mesothelioma from an agency-obtained source needs no waiting period, so the claim goes to fast-track.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Malignant pleural mesothelioma, right, epithelioid subtype, established by VATS parietal pleural biopsy pathology with immunohistochemistry (calretinin, WT1, D2-40, CK5/6 positive; BAP1 and MTAP loss), stage IB, on chemotherapy.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pleural biopsy pathology with IHC reports an epithelioid malignant pleural neoplasm of mesothelial lineage, 'c/w MPM, epithelioid subtype ... (ICD-O 9052/3)'; the oncologist restates MPM (C45.0), cT2N0M0 stage IB. The word mesothelioma is never spelled out; the reader must interpret MPM, ICD-O 9052/3 and C45.0."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and oncology records were obtained by DDS directly from Cedar Fork Regional (Health IT) and Blue Ridge Cancer Institute (ERE). The claimant portal printout is reference only and not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for mesothelioma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen returned no match because the claimant described the condition in lay terms. The screen result does not decide the case. The 12/15/2025 VATS pleural biopsy pathology report confirms malignant pleural mesothelioma. It shows epithelioid subtype, BAP1/MTAP loss and chest wall invasion. Exhibit 2F was obtained by DDS from Cedar Fork Regional Medical Center via Health IT, so the source rule is met. The earlier pleural fluid cytology was non-diagnostic, which alone would not confirm the condition. The tissue biopsy is diagnostic, and the oncology note (3F, also agency-obtained) corroborates it. The claimant-submitted portal printout is reference only and was not relied on. The unanswered Eastmont Pulmonary request is not needed. Mesothelioma has no waiting period under rule card v2."
+ }
+}

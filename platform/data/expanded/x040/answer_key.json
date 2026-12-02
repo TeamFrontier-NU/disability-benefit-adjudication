@@ -1,0 +1,36 @@
+{
+ "case_id": "x040",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The EGD and CT alone only suggest cancer and spread, and the claimant's forms never say cancer. The agency-obtained gastric pathology shows adenocarcinoma, and the surgical oncologist's consult documents biopsy-proven liver metastases and states the tumor is unresectable, confirmed again by the medical oncologist. Condition and source are met and stomach cancer with metastases has no duration requirement, so this goes to fast-track review.",
+ "key_pages": [
+  4,
+  7,
+  9
+ ],
+ "profile": "Poorly differentiated gastric adenocarcinoma (signet ring features) of the antrum/lesser curvature on biopsy, with biopsy-proven hepatic metastases and peritoneal disease (stage IV, M1); surgical oncologist states it is unresectable.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Gastric biopsy pathology 08/11/2026 shows invasive adenocarcinoma, and the surgeon's consult documents biopsy-proven liver metastases and unresectable disease (distant metastases and unresectable); the oncologist confirms stage IV with liver and peritoneal metastases."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, CT, surgical oncology and medical oncology records were all obtained by the DDS from the providers (Health IT and Electronic Records Express); nothing depends on claimant-submitted material or the unanswered PCP request."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to stomach cancer with distant metastases or inoperable disease once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The agency obtained OVMC surgical pathology (Exhibit 1F, Health IT) showing invasive poorly differentiated adenocarcinoma of the stomach, a primary gastric adenocarcinoma. The surgical oncology consult (Exhibit 2F, Electronic Records Express) documents a liver core biopsy showing metastatic adenocarcinoma consistent with the gastric primary. The surgeon also states the cancer is unresectable. Distant metastases plus a surgeon's unresectable statement satisfy the rule card's condition 12. Both records came to the agency directly from providers in answer to DDS requests. No waiting period applies. The CAL screen showed 'No match', but that flag is not a finding. The unanswered request to the PCP is not needed."
+ }
+}

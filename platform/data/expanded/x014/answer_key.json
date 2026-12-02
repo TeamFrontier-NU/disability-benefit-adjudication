@@ -1,0 +1,36 @@
+{
+ "case_id": "x014",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "A claimant-submitted portal printout reports biopsy-proven breast cancer with bone metastases, but rule card v2 allows such material for reference only. The records the agency obtained show only a BI-RADS 5 mass without tissue diagnosis and an indeterminate bone scan, and the requests to the treating oncology and surgical sources are unanswered. The source check fails, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  3,
+  4
+ ],
+ "profile": "Agency-obtained records show only a left breast mass read as BI-RADS 5 (highly suggestive of malignancy, no tissue diagnosis) and an indeterminate bone scan (T9 and right iliac foci). Biopsy-proven invasive ductal carcinoma and PET/CT-defined bone metastases appear only in the claimant's own portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Neither agency-obtained record establishes biopsy-confirmed breast cancer or distant metastasis: the mammogram says no tissue diagnosis is available, and the bone scan is 'indeterminate' with benign differentials."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The decisive findings (pathology and PET/CT 'consistent with osseous metastatic disease') are in a claimant-submitted printout (3F). The requests to the cancer center, surgeon and PCP are unanswered, so nothing from the agency's own sources confirms them."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to breast cancer with distant metastases, and the condition is not yet confirmed anyway."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 13 needs biopsy-confirmed breast cancer plus distant metastases, recurrence or inoperable disease. The agency-obtained records do not show this. Exhibit 1F (ERE, DDS request) shows a BI-RADS 5 mass and states no tissue diagnosis is available. Exhibit 2F (HIT bone scan) calls the T9 and iliac foci indeterminate, with a differential that includes benign bone islands. The biopsy showing invasive ductal carcinoma and the PET/CT showing osseous metastases appear only in the claimant-submitted portal printout (3F), which is reference only. Requests to the Ozark Valley Cancer Center and to Brightwater Surgical Associates have not been answered. The CAL flag reflects the claimant's own allegation and is not a finding. The claim goes to regular review."
+ }
+}

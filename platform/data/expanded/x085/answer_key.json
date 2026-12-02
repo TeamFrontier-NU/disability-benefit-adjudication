@@ -1,0 +1,34 @@
+{
+ "case_id": "x085",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The hospital pathology report, obtained by the DDS through Health IT, diagnoses small cell carcinoma on EBUS-FNA of mediastinal nodes and ties it to the right upper lobe lung primary. That meets the condition and source requirements, and small cell lung cancer has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Small cell lung cancer, limited stage, confirmed by EBUS-FNA pathology of mediastinal lymph nodes with immunohistochemistry (TTF-1+, synaptophysin+, INSM1+, Ki-67 ~85%) consistent with lung primary; on concurrent chemoradiation.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology report (EBUS-FNA, stations 7 and 4R) diagnoses small cell carcinoma and states it is consistent with small cell lung cancer; the oncologist confirms biopsy-proven SCLC."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report came directly from the hospital's HIM via Health IT in answer to the DDS request (exhibit 1F), and the oncology note via Electronic Records Express (2F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Small cell lung cancer has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Exhibit 1F is a cytopathology report on EBUS-FNA specimens from stations 7 and 4R. It shows small cell carcinoma, and the immunoprofile (TTF-1 positive, p40 negative) supports a pulmonary primary in the setting of the RUL mass. This meets the rule card's pathology requirement for small-cell lung cancer. The agency obtained the report directly from the hospital via Health IT at the DDS's request, and Exhibit 2F (oncology note via ERE) corroborates it. Limited stage does not matter: any pathology-confirmed SCLC qualifies, and no duration is required. The unanswered request to the family physician is not needed. The CAL flag played no part in the decision."
+ }
+}

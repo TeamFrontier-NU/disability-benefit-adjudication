@@ -1,0 +1,107 @@
+{
+ "case_id": "x064",
+ "title": "Young-onset Alzheimer's disease: early records only suspect it; cognitive neurology note (age 50, CSF biomarkers, neuropsychology) confirms it",
+ "claim_type": "concurrent",
+ "filing_date": "2026-07-19",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Brookside Family Practice",
+  "Ridgeport University Health - Memory Clinic",
+  "Eastgate Behavioral Health"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_brookside_family_practice_records",
+   "title": "Brookside Family Practice records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Brookside Family Practice",
+   "doc_date": "",
+   "file": "docs/D02_brookside_family_practice_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_harlan_falls_regional_imaging_records",
+   "title": "Harlan Falls Regional Imaging records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "HARLAN FALLS REGIONAL IMAGING",
+   "doc_date": "",
+   "file": "docs/D03_harlan_falls_regional_imaging_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_ridgeport_university_neuropsychology_rec",
+   "title": "Ridgeport University Neuropsychology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "RIDGEPORT UNIVERSITY HEALTH",
+   "doc_date": "",
+   "file": "docs/D04_ridgeport_university_neuropsychology_rec.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_ridgeport_university_memory_neurology_re",
+   "title": "Ridgeport University Memory Neurology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Ridgeport University Health",
+   "doc_date": "",
+   "file": "docs/D05_ridgeport_university_memory_neurology_re.md",
+   "page_numbers": [
+    6,
+    7,
+    8
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/19/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

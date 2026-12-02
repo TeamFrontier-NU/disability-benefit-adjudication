@@ -1,0 +1,34 @@
+{
+ "case_id": "x137",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The early records only raise suspicion of an esophageal neoplasm, but the DDS later obtained the EGD biopsy pathology directly from the hospital showing invasive adenocarcinoma. Pathology from esophagoscopy is the confirming evidence for esophageal cancer, it came from an agency-obtained source, and no waiting period applies. The claim goes to fast-track review.",
+ "key_pages": [
+  7
+ ],
+ "profile": "Esophageal adenocarcinoma (moderately differentiated, arising in Barrett's esophagus) confirmed by EGD biopsy pathology 01/22/2026, reported 01/27/2026.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology SP26-02291 on endoscopic biopsies of the distal esophageal mass diagnoses invasive adenocarcinoma. Earlier barium esophagram, CT and GI consult only suggested neoplasm (stricture vs neoplasm, 'concerning for', diagnosis not established)."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The EGD report and pathology report came directly from Laurel Gap Regional Medical Center through Health IT in answer to a DDS follow-up request (exhibit 4F, rec'd 05/05/2026). No claimant-submitted evidence is relied on."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Esophageal cancer has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card requires pathology from an esophagoscopy biopsy showing esophageal carcinoma. The surgical pathology report (SP26-02291, Exhibit 4F) is from the 01/22/2026 EGD biopsies of the distal esophageal mass. It shows invasive adenocarcinoma, 'diagnostic of invasive adenocarcinoma,' confirmed at departmental consensus. This is more than Barrett's or a stricture, so the condition is confirmed. The report came to DDS by Health IT in answer to a DDS follow-up request, so it is agency-obtained evidence. Esophageal cancer has no waiting period. The unanswered oncology request is not needed for the key finding. The CAL flag was not relied on."
+ }
+}

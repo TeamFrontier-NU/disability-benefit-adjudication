@@ -1,0 +1,35 @@
+{
+ "case_id": "x207",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The screen missed this claim because 'breast cancer came back' matched nothing on the CAL list, but the agency-obtained pathology shows metastatic carcinoma in the iliac bone consistent with the known breast primary, and the oncologist documents recurrent stage IV disease. Source is agency-obtained and no waiting period applies, so the claim belongs in fast-track review.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Recurrent, metastatic (stage IV) ER-positive breast carcinoma: biopsy of a right iliac bone lesion shows metastatic carcinoma from the known breast primary (IDC, 2023), with additional bone lesions on CT; oncologist confirms recurrence and bone metastases.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Biopsy-confirmed breast cancer (2023 lumpectomy pathology) plus biopsy-proven distant (bone) metastasis and documented recurrence."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, imaging and oncology notes were all obtained by the DDS from the hospital (Health IT) and the cancer center (ERE); nothing decisive depends on claimant material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Breast cancer with distant metastases or recurrence has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition 13 needs biopsy-confirmed breast cancer plus distant metastases, inoperable disease or recurrence. Exhibit 1F page 1 is the 2023 lumpectomy pathology showing invasive ductal carcinoma. Exhibit 1F page 3 is the 07/29/2026 CT-guided core biopsy of the right iliac wing. It shows metastatic carcinoma consistent with the known breast primary: GATA3+ and CK7+, with morphology matched to the 2023 specimen. Bone is a distant metastatic site. The oncologist's note (Exhibit 2F) agrees, describing recurrent stage IV breast cancer with biopsy-proven bone metastases and treatment that is not curative in intent. Both exhibits are agency-obtained records (Health IT and Electronic Records Express, each answering a DDS request), so the source requirement is met. The unanswered requests to the imaging center and the family doctor are not needed. There is no waiting period for this condition. The screen's 'No match' CAL result reflects only the claimant's wording and is not a finding."
+ }
+}

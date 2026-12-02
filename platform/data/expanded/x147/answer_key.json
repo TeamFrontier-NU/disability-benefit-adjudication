@@ -1,0 +1,36 @@
+{
+ "case_id": "x147",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "Everything points to probable breast cancer, but the only biopsy was nondiagnostic and the second biopsy has not happened, so nothing agency-obtained confirms breast carcinoma. The bone scan is indeterminate and the MRI favors a benign hemangioma, so distant spread is not shown either. Under rule card v2 the condition check fails and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Suspected left breast carcinoma (BI-RADS 5 on mammogram, ultrasound and MRI) with indeterminate bone scan foci; first core biopsy nondiagnostic, repeat biopsy scheduled 06/04/2026. No pathology-confirmed breast cancer and no confirmed distant metastasis in agency-obtained records.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No biopsy-confirmed carcinoma: the 02/10/2026 core biopsy is NONDIAGNOSTIC with no carcinoma identified, the treating surgeon states no tissue diagnosis has been established, and the repeat biopsy is only scheduled. Bone scan foci are indeterminate (MRI favors hemangioma), so metastasis is not shown either."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained by DDS (ERE, Health IT), but they do not confirm the condition. The claim of cancer spread to bone comes only from the claimant's own forms and statements."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for breast cancer, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Condition 13 requires biopsy-confirmed breast cancer plus distant metastases, inoperable disease or recurrence. The agency-obtained records do not show this. The 02/10/2026 core biopsy (2F) was nondiagnostic, with no carcinoma identified. The bone scan foci are indeterminate, and the later lumbar MRI favors a hemangioma. The breast surgeon's 05/12/2026 note (3F) states that no tissue diagnosis of malignancy has been established and that metastasis is not established. A repeat biopsy is only scheduled for 06/04/2026. All records were obtained by the agency, so the source requirement is satisfied, but they do not confirm the condition. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

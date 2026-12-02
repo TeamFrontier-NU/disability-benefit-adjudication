@@ -1,0 +1,35 @@
+{
+ "case_id": "x069",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The claimant had a serious T11 spinal cord injury and was classified AIS A while in spinal shock, but the agency's own records show the injury is incomplete: AIS C at rehab discharge and AIS D at the 09/30/2026 clinic visit, with voluntary movement in all key muscles of both legs and walking with a walker and braces. Rule card v2 requires complete loss of function in both legs, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Traumatic T11 burst-fracture spinal cord injury that was AIS A only during early spinal shock and converted to AIS B, C (05/06/2026, LEMS 21/50) and AIS D (09/30/2026, LEMS 36/50); an incomplete injury with voluntary movement in every leg muscle group and walker ambulation with AFOs.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The latest agency-obtained exams (rehab discharge 05/06/2026 and SCI clinic 09/30/2026) show motor-incomplete injury, AIS C then D, with voluntary movement in all key muscle groups of both legs. Complete loss of function in both legs (AIS A, LEMS 0/50) is documented only on the early exam of 03/16/2026, which was superseded."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All the medical findings come from records the DDS obtained directly from the hospitals (HIT and ERE). The only claimant-submitted item is the daughter's statement, which is reference only and is also contradicted by the agency records."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Time since injury is more than 6 months, but the 3-month rule applies to complete loss of function in both legs, which the latest records do not show."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card requires complete loss of function in both legs (e.g. AIS A) lasting at least 3 continuous months. The agency-obtained trauma records (1F) show AIS A only on 03/16/2026, during spinal shock. The injury converted to AIS B by 03/23 and to AIS C by 03/26, with leg movement present, about 12 days after onset. The rehab discharge (2F) shows AIS C with movement in all key leg muscles. The latest agency-obtained record, the SCI clinic note of 09/30/2026 (3F), shows AIS D, motor incomplete, LEMS 36/50, and walking 150 ft with a walker. The injury is incomplete, which the card lists under regular review, and complete loss never lasted 3 months. The daughter's statement that the injury was 'complete' is claimant-submitted and reference only. The CAL flag reflects the claimant's own allegation and is not a finding. The claim goes to regular review."
+ }
+}

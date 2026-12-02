@@ -1,0 +1,36 @@
+{
+ "case_id": "x079",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The agency-obtained records show a suspicious lung mass and a completed EBUS biopsy, but the treating pulmonologist states the final pathology is not yet available and the cell type is undetermined. The words 'small cell carcinoma' appear only in a portal copy the claimant submitted, and the DDS request for the actual pathology report is unanswered, so the source requirement fails and the claim goes to regular review until the report arrives.",
+ "key_pages": [
+  2,
+  3,
+  4
+ ],
+ "profile": "Right upper lobe lung mass with mediastinal adenopathy, highly suspicious for malignancy on CT; EBUS-TBNA performed 09/22/2026 but no pathology report obtained by the agency. Small cell carcinoma is stated only on the claimant's portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only a lung mass 'highly suspicious for malignancy' and a pulmonologist note stating the cell type is not determined; pathology confirming small cell carcinoma is not in the agency-obtained evidence."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only report naming small cell carcinoma is a patient portal printout submitted by the claimant (reference only, not a certified record); the DDS request to the hospital pathology department is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for small cell lung cancer, but the condition is not yet confirmed by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Small-cell lung cancer needs pathology showing small cell carcinoma of lung origin. The agency-obtained records do not provide it. The CT (1F) shows only a mass 'highly suspicious for malignancy', and the pulmonary note (2F) says the cell type has not been determined. The only pathology diagnosing small cell carcinoma is the claimant-submitted portal printout (3F), which is reference only. The DDS request to Lone Pine pathology/cytology is still unanswered. The CAL flag rests on the claimant's allegation and is not a finding. No waiting period would apply, but the condition is not confirmed by an agency-obtained source, so the claim goes to regular review."
+ }
+}

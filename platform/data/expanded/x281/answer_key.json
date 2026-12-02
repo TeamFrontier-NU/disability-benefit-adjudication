@@ -1,0 +1,36 @@
+{
+ "case_id": "x281",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "Memory complaints and a low MoCA do not establish Alzheimer's disease. The treating neurologist and a board-certified neuropsychologist, both in records the DDS obtained, found a depression-related retrieval and attention pattern with normal MRI and no dementia, and the screening score recovered to 27/30 with treatment. The family letter's claim is reference only, so the claim goes to regular review.",
+ "key_pages": [
+  5,
+  6,
+  8
+ ],
+ "profile": "Major depressive disorder, recurrent, severe, with depression-related cognitive inefficiency (pseudodementia); neurology and neuropsychology find no Alzheimer's disease or other dementia",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No clinician diagnoses Alzheimer's disease. The neurologist states it is not diagnosed and the neuropsychologist finds no neurocognitive disorder. MoCA 21 and the PCP's 'early dementia vs depression' are only screening and a differential."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The agency-obtained records (ERE) contradict the allegation. The Alzheimer's claim appears only in the sister's claimant-submitted letter, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established. No Alzheimer's diagnosis exists, so no onset-before-65 or progression question arises; cognition recovered to MoCA 27/30 by 07/08/2026."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation. The agency-obtained neurology records (3F) state that Alzheimer's disease is not diagnosed. They attribute the cognitive symptoms to depression, and MoCA improved from 21-22 to 27/30. Neuropsychology (4F, valid effort) found a retrieval pattern typical of depression and states the findings do not support a neurocognitive disorder due to Alzheimer's or any other cause. The only mention of 'early Alzheimer's' is in the sister's claimant-submitted letter, which is reference only. Depression is not on the fast-track list, so the claim goes to regular review."
+ }
+}

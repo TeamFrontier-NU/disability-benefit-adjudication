@@ -1,0 +1,35 @@
+{
+ "case_id": "x060",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "Early records only suspected HCC (US-3, LR-4, AFP barely elevated), but the segment 6 core biopsy obtained by the DDS from Aspen Ridge diagnoses hepatocellular carcinoma, and the oncologist confirms it as biopsy-proven. Pathology from an agency-obtained source meets the condition and source checks, and there is no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Biopsy-proven hepatocellular carcinoma (liver core biopsy 04/14/2026, segment 6, moderately differentiated) in HCV cirrhosis, s/p microwave ablation, with a new suspicious segment 8 lesion",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the segment 6 liver biopsy diagnoses hepatocellular carcinoma (doc 04); the oncologist's note repeats 'biopsy-proven' HCC (doc 05). The earlier ultrasound (US-3), hepatology note ('concerning for HCC; r/o HCC') and MRI (LR-4, not LR-5) only suspected it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report came directly from Aspen Ridge Medical Center via Health IT, and the oncology note via Electronic Records Express. Nothing key relies on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for hepatocellular carcinoma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The Aspen Ridge surgical pathology report (Exhibit 3F) from the 04/14/2026 segment 6 liver core biopsy gives a final diagnosis of hepatocellular carcinoma. Immunohistochemistry supports it and rules out cholangiocarcinoma and metastasis. Pathology alone meets the HCC rule, so the borderline AFP and the LR-4 MRI do not matter. The agency obtained this report directly via Health IT on a DDS request, so the source requirement is met. HCC has no waiting period. The unanswered radiology request is not needed. The later oncology note (4F) confirms biopsy-proven HCC with suspected recurrence."
+ }
+}

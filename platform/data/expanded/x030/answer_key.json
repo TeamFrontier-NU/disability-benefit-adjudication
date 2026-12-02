@@ -1,0 +1,35 @@
+{
+ "case_id": "x030",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The early records (CT, fluid cytology, pulmonary consult) only suspect mesothelioma. The later VATS pleural biopsy pathology, obtained by the DDS from the hospital, diagnoses epithelioid malignant mesothelioma and the oncologist cites it. Condition and source are met, and no waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  6,
+  7
+ ],
+ "profile": "Epithelioid malignant pleural mesothelioma (right), confirmed on thoracoscopic parietal pleural biopsy with immunohistochemistry (calretinin/WT1/D2-40/CK5/6 positive, BAP1 and MTAP loss, CDKN2A homozygous deletion), clinical stage IB, on first-line chemo-immunotherapy.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology SP26-00731 (01/16/2026) diagnoses malignant mesothelioma, epithelioid type, with invasion and a supporting immunoprofile; oncology confirms the biopsy-proven diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology and operative report came from Gulf Pines Medical Center via Health IT (3F) and the oncology note via ERE (4F), all in response to DDS requests; nothing decisive depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to mesothelioma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The 12/08/2025 pleural fluid cytology was nondiagnostic (atypical mesothelial cells), and the CT only raised concern for mesothelioma. Neither confirms the condition on its own. The 01/16/2026 surgical pathology report from the VATS pleural biopsies gives a definitive diagnosis of malignant mesothelioma, epithelioid type, with stromal invasion, BAP1/MTAP loss and CDKN2A deletion. This is biopsy-confirmed malignant mesothelioma, which meets the CAL condition. Gulf Pines sent the report through Health IT in answer to a DDS request (Exhibit 3F), so it is an agency-obtained source. Oncology records (4F) confirm the diagnosis. No waiting period applies to mesothelioma. The unanswered PCP and PET/CT requests are not needed."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x054",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The loss of all leg function is confirmed by agency-obtained rehab and SCI clinic exams, which state AIS A, LEMS 0/50 and no voluntary lower extremity muscle contraction. The injury began 02/14/2026 and the unchanged complete exam on 09/22/2026 is 7 months later, so the 3-month duration rule is met. Abnormal labs, spasms, and wheelchair independence do not change this.",
+ "key_pages": [
+  6,
+  8
+ ],
+ "profile": "Complete (AIS A) traumatic T8 spinal cord injury from a fall on 02/14/2026, with no motor or sensory function below T8 and LEMS 0/50, documented on repeated ISNCSCI exams through 09/22/2026.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Rehab discharge (05/11/2026 exam) and SCI clinic (09/22/2026 exam) document AIS A, neurological level T8, LEMS 0/50, no voluntary contraction in any lower extremity key muscle group."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All key findings are in records the DDS obtained from Lakeview Rehabilitation Institute and Mohawk Crossing Medical Center through Health IT (exhibits 1F, 2F, 3F)."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Injury on 02/14/2026; the latest agency-obtained exam on 09/22/2026 shows the complete loss unchanged, about 7 months, more than 3 continuous months."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition: The latest agency-obtained record is Exhibit 3F, the SCI clinic visit of 09/22/2026 by a PM&R physician. It documents an ISNCSCI exam showing AIS A complete injury with LEMS 0/50 and no voluntary motor function in any lower-extremity muscle group. The spasms are described as involuntary reflex activity. Source: Exhibits 1F and 2F came by Health IT in answer to DDS requests, and Exhibit 3F by Health IT as a DDS update request, so none depends on claimant-submitted material. The two unanswered requests (home health and an MRI) are not needed for the key finding. Duration: Complete loss of function in both legs was documented continuously from 02/14/2026. It appears on ISNCSCI exams of 02/17, 03/02, 05/11 and 09/22/2026, all AIS A, about 7 months, which exceeds the 3-month requirement. The rehab gait entry (KAFO stepping with maximum assistance, for exercise only) does not show voluntary leg function. Diabetes and back pain do not affect the result."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": "x013",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "Young-onset Alzheimer's disease is a fast-track condition with no waiting period, but the agency's own records must confirm it. Here the DDS-obtained PCP notes and MRI show memory complaints and nonspecific findings only, and the neurologist's diagnosis, testing and biomarkers exist only in a copy the claimant submitted while the DDS request is unanswered. The claim goes to regular review until the neurology records arrive, which does not deny benefits.",
+ "key_pages": [
+  2,
+  3,
+  5
+ ],
+ "profile": "Agency-obtained records show progressive memory complaints, MoCA 21/30, normal reversible-cause labs and nonspecific mild volume loss on MRI, with referral to neurology; no agency-obtained record diagnoses Alzheimer's disease. The diagnosis of young-onset Alzheimer's disease appears only in a copy of a neurology note the claimant submitted.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In the agency-obtained records the PCP gives only 'mild cognitive impairment vs early dementia, etiology undetermined' and the MRI is nonspecific; no neurologist's diagnosis or neuropsychological testing was obtained by the agency."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The Alzheimer's diagnosis, neuropsychological results and CSF biomarkers appear only in the claimant-submitted copy of the neurology note (1F). The DDS request to the neurology clinic is unanswered, and the PCP states no neurology records are on file."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established from agency-obtained records; no waiting period applies to Alzheimer's in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only record that diagnoses young-onset Alzheimer's disease is the Central Texas Memory & Neurology consult (Exhibit 1F), with neuropsychological testing and CSF biomarkers. The claimant mailed that copy to the field office, so it is reference only. DDS requested records directly from Dr. Raman twice, and that request was still unanswered as of 07/11/2026. The agency-obtained records do not confirm Alzheimer's. The PCP notes (2F) say 'mild cognitive impairment vs early dementia, etiology undetermined' and defer the diagnosis to neurology records the PCP office does not have. The MRI (3F) shows nonspecific volume loss only. The key finding rests solely on claimant-submitted material and a pending request, so the condition is not confirmed by usable evidence. No duration period applies to this condition. The claim goes to regular review."
+ }
+}

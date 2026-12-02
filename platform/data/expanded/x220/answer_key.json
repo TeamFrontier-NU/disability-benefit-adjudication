@@ -1,0 +1,35 @@
+{
+ "case_id": "x220",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The agency-obtained records strongly suggest pancreatic cancer, but none contains a pathology diagnosis; the treating gastroenterologist states the EUS-FNA report has not been received, and the DDS request to the endoscopy center is unanswered. The only mention of adenocarcinoma is a claimant-submitted patient-portal summary, which is reference only. Send to regular review until the pathology arrives.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Pancreatic head mass with biliary obstruction, clinically suspected ductal adenocarcinoma; no agency-obtained pathology. Brushing cytology was nondiagnostic.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show a 3.1 cm pancreatic head mass, double duct sign, CA 19-9 1,840 and 'clinically suspected' adenocarcinoma, but no pathology confirming it. Imaging and a raised CA 19-9 alone do not confirm."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The word 'adenocarcinoma' as a pathology result appears only on the claimant-submitted portal printout (reference only, patient-facing summary, not the official report). The EUS-FNA procedure note and pathology were requested from Bluegrass Digestive & Endoscopy Center on 02/24/2026 and 03/12/2026 follow-up; no response."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for pancreatic cancer, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Pancreatic cancer requires pathology showing adenocarcinoma. The agency-obtained records support suspicion but do not confirm it. The CT reads the mass as 'highly suspicious'. A raised CA 19-9 alone does not confirm. ERCP brushings were nondiagnostic. The GI note states that tissue diagnosis is not yet documented. The only pathology showing ductal adenocarcinoma is the claimant-submitted portal printout (3F), which is reference only. The DDS request to BDEC for the EUS note and pathology is still unanswered. Because the key finding appears only in claimant-submitted material, the claim goes to regular review. No duration requirement applies to this condition."
+ }
+}

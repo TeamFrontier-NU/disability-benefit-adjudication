@@ -1,0 +1,92 @@
+{
+ "case_id": "x020",
+ "title": "Motor neuron disease, ALS phenotype (G12.21): confirmed only in technical terms (El Escorial / Gold Coast, EMG denervation); neuromuscular neurology and EMG obtained by DDS",
+ "claim_type": "concurrent",
+ "filing_date": "2026-01-15",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Red Mesa Family Medicine",
+  "Summit Valley Neuroscience Institute",
+  "Mountain West Sleep and Pulmonary Clinic"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_red_mesa_family_medicine_records",
+   "title": "Red Mesa Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Red Mesa Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_red_mesa_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_cottonwood_regional_medical_center_recor",
+   "title": "Cottonwood Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cottonwood Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_cottonwood_regional_medical_center_recor.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_summit_valley_neuroscience_institute_rec",
+   "title": "Summit Valley Neuroscience Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Summit Valley Neuroscience Institute",
+   "doc_date": "",
+   "file": "docs/D04_summit_valley_neuroscience_institute_rec.md",
+   "page_numbers": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "01/15/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

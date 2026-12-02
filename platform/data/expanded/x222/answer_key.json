@@ -1,0 +1,35 @@
+{
+ "case_id": "x222",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The only statement of a complete injury is a claimant-submitted letter. The records DDS obtained itself, including those from the letter-writer's own practice, show an incomplete T10 injury (AIS C then D) with leg strength recovering to LEMS 35/50 and walking with a walker. A claimant-supplied letter is reference only, and it does not confirm complete loss of function in both legs, so the claim goes to regular review.",
+ "key_pages": [
+  2,
+  7
+ ],
+ "profile": "Traumatic T10 spinal cord injury that is neurologically incomplete (AIS C at 10/24/2025 and 11/03/2025, AIS D at 12/12/2025 and 03/02/2026) with voluntary leg movement (LEMS 35/50) and walking with a rolling walker. Complete loss of function in both legs is not documented in any agency-obtained record.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained exams show AIS C improving to AIS D with LEMS rising from 8/50 to 35/50 and household walking with a walker. This is an incomplete injury with leg movement, so there is no complete loss of function in both legs. Imaging (cord contusion with hemorrhage) only suggests injury severity, and the early 'no voluntary movement' on the trauma primary survey was before the formal ISNCSCI exam."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The statement of a complete injury (ASIA A, no voluntary movement in either leg) appears only in the claimant-submitted letter dated 03/10/2026. The same practice's own records, obtained by DDS by fax, document AIS D with LEMS 35/50 eight days earlier, and the hospital and rehab records obtained via Health IT also contradict the letter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Not reached: the condition is not established in agency-obtained records. Moreover the latest agency record (03/02/2026) shows improvement, not continuous complete loss."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only statement of a complete injury (ASIA A, no voluntary leg movement) is Dr. Valdez's 03/10/2026 letter (1F). The claimant submitted it, so it is reference only. The agency-obtained records contradict it. The TRMC discharge summary documents an AIS C incomplete injury with sacral sparing and lower-extremity motor function (LEMS 8 then 14/50). The rehab discharge shows AIS D with LEMS 27/50. Dr. Valdez's own 03/02/2026 note, obtained by DDS fax, shows AIS D, LEMS 35/50, and walking 150 ft with a walker. Complete loss of function in both legs is not confirmed by agency-obtained records, so the 3-month duration of complete loss cannot be met either. Back fusion and depression are not listed conditions. The CAL flag reflects the claimant's allegation only. The claim goes to regular review."
+ }
+}

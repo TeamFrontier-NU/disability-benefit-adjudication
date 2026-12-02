@@ -1,0 +1,34 @@
+{
+ "case_id": "x070",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The records show a strongly suspicious lung mass with avid mediastinal nodes, but the rule requires pathology of non-small cell lung cancer plus inoperable or nodal disease. The EBUS cytology was nondiagnostic and the confirming core biopsy has not yet happened, so nothing confirms the cancer type or the diagnosis. The claim goes to regular review, which does not deny benefits; it can be revisited once pathology arrives.",
+ "key_pages": [
+  4
+ ],
+ "profile": "FDG-avid 4.1 cm right upper lobe mass with FDG-avid ipsilateral hilar and mediastinal nodes, clinically suspicious for lung cancer; EBUS-TBNA cytology nondiagnostic and CT-guided core biopsy only scheduled. No pathology of non-small cell lung cancer and no oncologist or surgeon staging note.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records only suspect lung cancer (PET/CT, symptoms). EBUS cytology was nondiagnostic and tissue diagnosis has not been established, so NSCLC is not confirmed by pathology; nodal spread cannot count without a confirmed NSCLC."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained by the DDS, but they do not contain the confirming pathology. The hospital cytopathology/IR request is unanswered."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "NSCLC has no waiting period, but the condition itself is not confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "NSCLC is confirmed only by pathology showing NSCLC plus advanced or unresectable disease. The agency-obtained records show a right upper lobe mass and FDG-avid hilar and mediastinal nodes on PET/CT. These are read only as 'highly suspicious' and 'suspicious'. EBUS-TBNA cytology was nondiagnostic with no malignant cells identified. The core biopsy is scheduled for 08/21/2026. The DDS request to Brookdale Regional Hospital cytopathology/IR is unanswered. Imaging alone does not confirm the condition, and the CAL flag reflects only the claimant's allegation. Emphysema/COPD is not on the list. The claim goes to regular review."
+ }
+}

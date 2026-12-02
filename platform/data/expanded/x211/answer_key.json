@@ -1,0 +1,35 @@
+{
+ "case_id": "x211",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The only LR-5 MRI report came from the claimant's portal printout, and the DDS request to the imaging center has not been answered. Agency-obtained records show cirrhosis, a suspicious ultrasound lesion and elevated AFP but no diagnostic imaging or pathology. The claim goes to regular review until the MRI report or a biopsy is obtained directly.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Agency-obtained records establish HCV cirrhosis (Child-Pugh B7) with a new 2.4 cm segment 6 liver lesion on surveillance ultrasound (US-3) and elevated AFP, with characterization still pending. No biopsy and no agency-obtained diagnostic multiphase MRI/CT report.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In agency-obtained records the lesion is only suspicious on ultrasound; the MRI that characterizes it is not in them. AFP is elevated, but the rule needs diagnostic imaging (LR-5) or pathology as well."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The LR-5 MRI report appears only in a claimant-submitted portal printout; the DDS request to Lakeshore Imaging is unanswered and the treating hepatologist has not received the report."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Hepatocellular carcinoma has no waiting period, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "For HCC, the rule card requires either pathology or CT/MRI read as diagnostic of HCC together with an elevated AFP. The agency-obtained records (1F, 2F) show an elevated and rising AFP (94.6 to 212.4). However, the only agency-obtained imaging is a surveillance ultrasound graded US-3, which is indeterminate. No biopsy has been done. The hepatologist states the lesion's characterization is pending and the outside MRI report has not been received. The LR-5 'definitely HCC' MRI appears only in the claimant-submitted portal printout (3F), which is reference only. The DDS request to Lakeshore Imaging for the MRI is unanswered. Because the key diagnostic imaging finding is not in agency-obtained evidence, the claim goes to regular review. The CAL flag reflects the claimant's allegation only. Cirrhosis and diabetes are not fast-track conditions."
+ }
+}

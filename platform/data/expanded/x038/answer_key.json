@@ -1,0 +1,35 @@
+{
+ "case_id": "x038",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The imaging and labs in the agency's records point toward pancreatic cancer, but the rule card requires pathology (EUS-FNA or surgical) showing adenocarcinoma from a source the DDS obtained. That pathology was requested from Heartland Digestive Institute and has not been answered, so the claim goes to regular review for now. Regular review does not deny the claim.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Pancreatic head mass with biliary obstruction and elevated CA 19-9, highly suspicious for pancreatic adenocarcinoma on CT. No pathology diagnosis is in the agency-obtained records.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency records show only a CT mass with double duct sign, biliary stent and CA 19-9 1,482; no EUS-FNA or surgical pathology is in file. Imaging 'highly suspicious' and a raised CA 19-9 do not confirm pancreatic adenocarcinoma under rule card v2."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The confirming record (EUS-FNA pathology from Heartland Digestive Institute) was requested 11/04/2026, followed up 11/18/2026, and has not arrived (screen: 'No response'). The only mention of cancer comes from the claimant and husband's statements and the SSA-3368 remarks, which are reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to pancreatic cancer, but the condition is not established yet."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Pancreatic cancer requires pathology showing non-islet cell adenocarcinoma of the pancreas. The agency-obtained records do not include it. The 09/27 CT is only 'highly suspicious for pancreatic adenocarcinoma; tissue sampling recommended.' The discharge summary says 'Tissue diagnosis pending.' The PCP note of 10/26 says the tissue diagnosis is not available. The elevated CA 19-9 alone does not confirm the condition. The only statement that 'it is cancer' is the claimant's and her husband's report in the PCP note, which is reference only. The EUS-FNA pathology from Heartland Digestive Institute and the Buckeye Valley Oncology records were requested but have not been answered, so there is nothing to use yet. The CAL flag reflects the claimant's allegation and is not a finding. Because the condition is not confirmed, duration is not reached. The claim goes to regular review."
+ }
+}

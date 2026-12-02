@@ -1,0 +1,35 @@
+{
+ "case_id": "x121",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The early CT and pulmonology notes only suspect lung cancer, but the later hospital pathology report, obtained directly by DDS, diagnoses small cell carcinoma of lung origin on EBUS-FNA, and the oncologist confirms extensive-stage SCLC. Small cell lung cancer has no waiting period, so the claim qualifies for fast-track review.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Small cell carcinoma of lung origin, confirmed by EBUS-guided FNA/cell block pathology (station 7 node, 09/18/2026), extensive stage, on chemo-immunotherapy.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology from Mohawk Crossing Regional Hospital diagnoses small cell carcinoma with immunoprofile supporting pulmonary origin; oncology note confirms extensive-stage SCLC. The earlier CT ('highly suspicious for malignancy') and pulmonology note ('concerning for', 'rule out') are superseded."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and CT were obtained directly from the hospital by Health IT; pulmonology and oncology notes came via Electronic Records Express in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for small cell lung cancer once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The hospital pathology report (Exhibit 1F, case SC26-07218, 09/18/2026) is cytopathology of the subcarinal node from EBUS-FNA. It diagnoses small cell carcinoma, and the immunoprofile (TTF-1, synaptophysin, CD56 and INSM1 positive) supports lung origin. This meets the rule card's requirement of pathology showing small cell carcinoma of lung origin. The report came to DDS through Health IT in answer to a DDS request, so it is an agency-obtained record. The oncology note (3F, also agency-obtained) supports the diagnosis of extensive-stage SCLC. The listed conditions other than spinal cord injury have no waiting period. The unanswered requests to the PCP and urgent care are not needed for the key finding. The CAL flag played no part in this decision."
+ }
+}

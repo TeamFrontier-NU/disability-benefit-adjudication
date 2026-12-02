@@ -1,0 +1,36 @@
+{
+ "case_id": "x105",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The only statement that AML was confirmed by marrow biopsy is a letter the claimant submitted. The agency-obtained hospital records show suspected leukemia with circulating blasts but no marrow or diagnostic flow, the hematology clinic states no pathology diagnosis exists, and the practice named on the letter returned 'No records found'. Because the key finding rests on claimant-submitted material alone, the source check fails and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  6,
+  7
+ ],
+ "profile": "Agency-obtained records show only leukocytosis with circulating blasts (38-42%) and pancytopenia, 'concerning for acute leukemia', with flow cytometry nondiagnostic and no bone marrow biopsy performed; no pathology diagnosis of AML or ALL is in any agency-obtained record.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained records do not contain a bone marrow or blood pathology diagnosis of AML/ALL; the ED and hematology notes call it suspected/rule out, and the flow cytometry was inadequate."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The statement that AML was confirmed by marrow biopsy appears only in the claimant-submitted letter. The practice named as the source answered the DDS request with 'No records found', and the hospital's hematology clinic documents that no marrow was done and no outside records were received."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Acute leukemia has no waiting period; the question is not reached because the diagnosis is not confirmed by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card asks for bone marrow or blood pathology diagnosing AML or ALL. The agency-obtained Tamarack Valley records show leukocytosis with blasts and an assessment of 'rule out acute leukemia.' Both flow cytometry specimens were nondiagnostic, and the patient did not show for the marrow biopsy, so the type of leukemia was never established. The only statement of a marrow-confirmed AML diagnosis is the 1F letter, which the claimant submitted and which counts as reference only. When DDS requested records from Northshore directly, the office answered 'No records found,' so the claimed diagnosis is not corroborated. An abnormal blood count alone does not confirm the condition, and the CAL flag rests only on the claimant's allegation. The claim goes to regular review."
+ }
+}

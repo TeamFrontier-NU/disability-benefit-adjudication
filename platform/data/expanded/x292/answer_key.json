@@ -1,0 +1,35 @@
+{
+ "case_id": "x292",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The early trauma records (ED, CT, MRI, acute discharge summary) only suggested a severe cord injury and left the classification provisional. The rehabilitation and SCI clinic ISNCSCI exams, obtained directly from the facility, document a complete T10 injury, AIS A with LEMS 0/50. The rehab discharge is under 3 months from injury, but the 11/12/2026 clinic exam shows the complete loss unchanged at 6 months, so condition, source and duration are all met.",
+ "key_pages": [
+  6,
+  8
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T10, ASIA Impairment Scale A, with no voluntary motor function in any lower-extremity muscle group (LEMS 0/50) and no sensory function below T10 including S4-5, from a fall on 05/09/2026.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Rehab admission, rehab discharge and SCI clinic ISNCSCI exams all document T10 AIS A with LEMS 0/50 and no sacral sparing. The earlier trauma CT, MRI and acute discharge summary only suspected or left unclassified the injury."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All confirming records came directly from the treating facilities at DDS request (Health IT and Electronic Records Express). No key finding depends on a claimant-submitted document."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Loss of function began 05/09/2026. The latest agency-obtained exam, 11/12/2026, shows it unchanged (LEMS 0/50) about 6 months later, more than 3 continuous months. The rehab discharge on 07/14/2026 alone is only about 2 months, so the clinic note is needed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition: The acute hospital classification was provisional (AIS A vs B), but the rehab admission ISNCSCI exam on 05/26/2026, done after spinal shock resolved, documented AIS A with LEMS 0/50 and no sacral sparing. Repeat exams on 06/16 and 07/13/2026 were unchanged. The 11/12/2026 SCI clinic exam again shows AIS A, with no voluntary motor function in any lower-extremity muscle group. Leg spasms are noted as involuntary. Source: All of these are agency-obtained records (Health IT and Electronic Records Express in answer to DDS requests). The family statements and the CAL flag were not relied on. The unanswered Dr. Okafor request is not needed. Duration: Complete loss of leg function is documented from 05/26/2026 at the latest (no voluntary leg movement at any exam since the 05/09/2026 injury) through 11/12/2026. That is more than 5 continuous months, which exceeds the 3-month requirement. All three checks are met, so the claim goes to fast-track review."
+ }
+}

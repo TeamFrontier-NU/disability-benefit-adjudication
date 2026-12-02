@@ -1,0 +1,35 @@
+{
+ "case_id": "x150",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The esophageal narrowing is real and has caused weight loss and dysphagia, but the esophagoscopy biopsies show a peptic stricture with no carcinoma, and a second set of biopsies agreed. Imaging that raised a question of cancer and the family's belief do not confirm it. Because the condition is not established, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5,
+  7
+ ],
+ "profile": "Benign peptic stricture of the distal esophagus with severe reflux esophagitis (LA grade C). EGD biopsies of 02/26/2026 and repeat biopsies of 05/20/2026 were negative for dysplasia and malignancy; no esophageal cancer is established.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Esophagoscopy biopsy pathology (S26-03318) shows peptic stricture with no carcinoma; barium swallow and CT only show a stricture/wall thickening, which do not confirm esophageal cancer. Repeat biopsies are also benign."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The benign pathology and EGD came directly from Oak Ridge Regional Medical Center (Health IT) and Riverside Digestive Health (ERE); only the family letter saying 'cancer' is claimant-submitted. Source is met but cannot rescue the failed condition check."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; esophageal cancer has no waiting period in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes only from the claimant's allegation. Agency-obtained Health IT records (Exhibit 1F) include pathology from esophagoscopy biopsies of the distal stricture, and they are negative for malignancy and consistent with peptic stricture. Repeat biopsies on 05/20/2026, summarized in Exhibit 2F, were also benign, and the GI specialist states there is no evidence of malignancy. The imaging was only nonspecific. The daughter's statement suggesting cancer was submitted by the claimant, so it is reference only, and in any case it is contradicted by the records. Esophageal cancer is not confirmed. A stricture is listed as non-confirming. The remaining conditions (GERD, diabetes) are not on the list. The claim goes to regular review."
+ }
+}

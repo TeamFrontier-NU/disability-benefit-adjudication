@@ -1,0 +1,35 @@
+{
+ "case_id": "x181",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "Early records only suspect mesothelioma: CT shows pleural thickening and effusion, and cytology shows atypical mesothelial cells. The DDS-obtained VATS pleural biopsy of 03/05/2026 with immunohistochemistry diagnoses epithelioid malignant mesothelioma, and the oncologist confirms it. Condition and source are met and mesothelioma has no waiting period, so the claim goes to fast-track.",
+ "key_pages": [
+  6,
+  7
+ ],
+ "profile": "Epithelioid malignant pleural mesothelioma (right), confirmed by VATS pleural biopsy pathology with immunohistochemistry (calretinin, WT1, D2-40, CK5/6 positive; BAP1 loss; TTF-1, napsin A, Claudin-4 negative); treated with carboplatin/pemetrexed/pembrolizumab",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "The 03/09/2026 surgical pathology report diagnoses malignant mesothelioma, epithelioid type, with IHC, and the oncologist's 07/21/2026 note cites it as biopsy-proven."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology obtained by the DDS from Puget Bay Regional Medical Center via Health IT (3F); oncology note via ERE (4F). No claimant-submitted evidence is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for mesothelioma under rule card v2 once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition is confirmed by biopsy pathology. The surgical pathology report from the 03/05/2026 VATS pleural biopsy diagnoses malignant epithelioid mesothelioma of pleural origin, supported by immunohistochemistry (BAP1 loss; negative for lung adenocarcinoma markers). This meets rule card condition #11. The source requirement is met because Exhibit 3F came from Puget Bay Regional Medical Center by Health IT in answer to a DDS request; the oncology note in Exhibit 4F, received by Electronic Records Express, is consistent with it. The earlier fluid cytology was nondiagnostic and the CT was only 'concerning', but the tissue biopsy settles the diagnosis. The unanswered PET/CT request is not needed. Mesothelioma has no waiting period."
+ }
+}

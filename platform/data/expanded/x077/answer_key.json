@@ -1,0 +1,35 @@
+{
+ "case_id": "x077",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The claimant described ALS in lay words, so the automated screen missed it, but the neuromuscular neurologist's records, obtained directly by the DDS, diagnose ALS with upper and lower motor neuron signs and EMG/NCS shows widespread denervation. Source and condition are met and no duration is required, so the claim goes to fast-track review despite No match / Not selected.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Amyotrophic lateral sclerosis diagnosed by a neuromuscular neurologist (08/11/2026) with upper and lower motor neuron findings in bulbar, cervical and lumbosacral regions, supported by EMG/NCS showing widespread active and chronic denervation with normal sensory studies.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neurologist's diagnosis of ALS (Gold Coast criteria) with consistent UMN/LMN findings, supported by EMG/NCS showing diffuse denervation; alternatives excluded."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Neurology consultation and EMG report were obtained directly from Tri-County Neurosciences via Health IT (2F); PCP note via ERE (1F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "ALS has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition requirement is met. Neurologist Dr. Oyelaran diagnoses ALS, and his exam documents upper and lower motor neuron signs across the bulbar, cervical and lumbosacral regions. The EMG/NCS shows widespread active and chronic denervation with normal sensory studies, and he states the C5-6 spondylosis does not explain the findings. The source requirement is met because Exhibit 2F was received via Health IT in answer to a DDS request. The unanswered Lakeshore MRI request is not needed for the key finding. ALS has no duration requirement. The CAL screen showed 'No match', but the screen reflects only the claimant's words and does not control the result."
+ }
+}

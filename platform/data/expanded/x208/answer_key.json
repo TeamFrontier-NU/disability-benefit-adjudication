@@ -1,0 +1,34 @@
+{
+ "case_id": "x208",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The imaging, ED and EGD reports only suggest a distal esophageal tumor. The Suncoast Pathology report, which DDS obtained directly, states on its second page that the esophageal biopsies show invasive adenocarcinoma. That meets the esophageal cancer rule with agency-obtained pathology and no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  10
+ ],
+ "profile": "Esophageal adenocarcinoma (distal/GEJ, moderately differentiated, invasive), diagnosed by endoscopic biopsy pathology on 03/10/2026 (reported 03/13/2026); cT3N1M0, treated with neoadjuvant chemoradiation.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Suncoast Pathology report SP26-04417, final diagnosis section on page 2, gives invasive adenocarcinoma of the distal esophagus from EGD forceps biopsies (esophagoscopy pathology). Oncology note repeats the diagnosis as biopsy-proven."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report and EGD report were obtained by DDS directly from Suncoast Pathology Associates and Suncoast Digestive Health by fax (3F, 4F); oncology notes came through ERE. No claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Esophageal cancer has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card asks for pathology from an esophagoscopy biopsy showing esophageal carcinoma. Exhibit 3F documents the 03/10/2026 EGD with forceps biopsies of the distal esophageal mass. Exhibit 4F is the surgical pathology report from those biopsies. Its final diagnosis is invasive adenocarcinoma of the distal esophagus, confirmed by immunohistochemistry. Both exhibits were faxed in answer to a DDS request, so the key finding comes from an agency-obtained source. The Barrett's segment with low-grade dysplasia does not change this, because invasive carcinoma is separately confirmed in the mass. No waiting period applies to Esophageal Cancer. The pending nephrology request concerns kidney disease and is not needed for the decision. The CAL flag was not relied on."
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "case_id": "x021",
+ "title": "Stomach cancer: EGD and CT only suspicious; later pathology shows metastatic gastric adenocarcinoma with liver metastases (stage IV, unresectable)",
+ "claim_type": "ssdi",
+ "filing_date": "2026-03-28",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Birchwood Family Medicine",
+  "Twin Harbor Urgent Care",
+  "Lakeview Digestive Health Center",
+  "Northern Regional Cancer Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_birchwood_family_medicine_records",
+   "title": "Birchwood Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Birchwood Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_birchwood_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_lakeview_digestive_health_records",
+   "title": "Lakeview Digestive Health records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "LAKEVIEW DIGESTIVE HEALTH CENTER",
+   "doc_date": "",
+   "file": "docs/D03_lakeview_digestive_health_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_northern_regional_medical_center_records",
+   "title": "Northern Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northern Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D04_northern_regional_medical_center_records.md",
+   "page_numbers": [
+    5,
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_northern_regional_cancer_center_records",
+   "title": "Northern Regional Cancer Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northern Regional Cancer Center",
+   "doc_date": "",
+   "file": "docs/D05_northern_regional_cancer_center_records.md",
+   "page_numbers": [
+    7,
+    8
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/28/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

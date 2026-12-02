@@ -1,0 +1,36 @@
+{
+ "case_id": "x186",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The images and operative course point to a high-grade glioma, but the rule card needs neuropathology obtained by the agency. The discharge summary says the final pathology was pending, and the report the DDS requested has not been received. The word glioblastoma appears only in a claimant-submitted printout, which is reference only, so the claim goes to regular review while the records are pursued.",
+ "key_pages": [
+  2,
+  3,
+  5
+ ],
+ "profile": "Right frontal ring-enhancing mass (high-grade glioma suspected on MRI), resected 06/26/2026; the agency-obtained records give no pathology diagnosis. The surgical pathology is still pending.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only an MRI read as 'most consistent with high-grade glioma' with metastasis in the differential, and a discharge summary stating final neuropathology was pending. No neuropathology report diagnosing glioblastoma is in the file."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The term 'Glioblastoma, IDH-wildtype, CNS WHO grade 4' appears only on a claimant-submitted portal printout (reference only). The pathology report and the neuro-oncology office records were requested by the DDS on 09/08/2026, followed up 09/22/2026, and are listed as not received."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for glioblastoma, but the condition is not established by agency-obtained evidence."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Glioblastoma requires neuropathology of a biopsy or surgical specimen. The agency-obtained records (Exhibit 1F, Health IT) contain two items. The MRI is read only as 'most consistent with high-grade glioma' with metastasis in the differential. The discharge summary gives the frozen section as a 'high-grade glial neoplasm, deferred to permanent sections' and says the final pathology is pending. The only document naming 'Glioblastoma, IDH-wildtype, CNS WHO grade 4' is the claimant-submitted portal printout (Exhibit 2F), which is reference only. The DDS request for the surgical pathology report is still unanswered. The CAL flag reflects only the claimant's allegation. Because the condition is not confirmed by an acceptable source, the claim goes to regular review. Duration is not required for this condition."
+ }
+}

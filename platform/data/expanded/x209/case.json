@@ -1,0 +1,90 @@
+{
+ "case_id": "x209",
+ "title": "NSCLC (adenocarcinoma, N2) shown only in a claimant-submitted pathology copy; agency records show PET-avid mediastinal nodes with no tissue diagnosis",
+ "claim_type": "ssdi",
+ "filing_date": "2026-07-18",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Cardinal Ridge Regional Medical Center",
+  "Bellmont Pulmonary & Sleep Associates",
+  "Bluegrass Regional Cancer Institute",
+  "Harlow Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_cardinal_ridge_regional_medical_center_r",
+   "title": "Cardinal Ridge Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cardinal Ridge Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_cardinal_ridge_regional_medical_center_r.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_bellmont_pulmonary_and_sleep_associates_",
+   "title": "Bellmont Pulmonary and Sleep Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bellmont Pulmonary & Sleep Associates",
+   "doc_date": "",
+   "file": "docs/D03_bellmont_pulmonary_and_sleep_associates_.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D04_bluegrass_regional_cancer_institute_clai",
+   "title": "Bluegrass Regional Cancer Institute claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "BLUEGRASS REGIONAL CANCER INSTITUTE - DEPARTMENT OF PATHOLOGY",
+   "doc_date": "",
+   "file": "docs/D04_bluegrass_regional_cancer_institute_clai.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/18/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

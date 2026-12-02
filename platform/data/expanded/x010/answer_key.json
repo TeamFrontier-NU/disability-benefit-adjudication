@@ -1,0 +1,35 @@
+{
+ "case_id": "x010",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The biopsy pathology obtained directly from the hospital diagnoses invasive adenocarcinoma of the distal esophagus, written as ICD-O 8140/3 at topography C15.5, grade 2, and the oncologist's stage cT3 N1 M0 confirms it. Esophageal cancer has no waiting period, so all three checks are met. The barium study and the missing plain-language wording should not lead a reviewer to regular review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Invasive adenocarcinoma of the distal esophagus (ICD-O-3 8140/3, C15.5, G2), proven on EGD biopsy pathology; clinical stage cT3 N1 M0, stage III, in trimodality treatment.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "EGD biopsy pathology (SP26-07218) reads 'ADENOCARCINOMA, MODERATELY DIFFERENTIATED (G2), INVASIVE; ICD-O-3 8140/3, C15.5' from the 35-40 cm esophageal mass. The oncology note repeats this in staging shorthand. The words 'esophageal cancer' are never used; the reader must interpret the morphology/topography codes and the grade."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report and EGD report came to DDS directly from the hospital HIM via Health IT (Exhibit 1F). The oncology note came via ERE. The claimant-submitted barium printout is reference only and shows only a stricture."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Esophageal cancer has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Under rule 9, esophageal cancer is confirmed by pathology from an esophagoscopy biopsy. The 03/18/2026 EGD biopsies were read as invasive esophageal adenocarcinoma on the 03/23/2026 surgical pathology report. That report is Exhibit 1F, obtained by DDS through Health IT, so it counts as agency-obtained evidence. The oncology note (2F, Electronic Records Express) agrees with the diagnosis. The claimant-submitted barium swallow showing only a stricture is reference only and is not needed. No duration requirement applies. The CAL screen showed 'No match' because of how the claimant worded the allegation, but that flag is not a finding. The claim qualifies for fast-track review."
+ }
+}

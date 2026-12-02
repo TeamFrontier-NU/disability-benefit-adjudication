@@ -1,0 +1,35 @@
+{
+ "case_id": "x267",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The first two records only raise the possibility of motor neuron disease, which would not confirm it. The EMG report and the neuromuscular specialist's note, both obtained by DDS from the clinic, show widespread denervation and combined upper and lower motor neuron signs and state the diagnosis of ALS. ALS has no waiting period, so the claim qualifies for fast-track review.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Amyotrophic lateral sclerosis, limb onset with bulbar involvement, diagnosed by a neuromuscular neurologist with combined upper and lower motor neuron findings and EMG/NCS showing widespread active and chronic denervation",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuromuscular neurologist (Dr. Okafor, 09/22/2026) diagnoses ALS with UMN and LMN signs in bulbar, cervical and lumbosacral regions; EMG/NCS 08/11/2026 shows widespread active and chronic denervation in four regions with normal sensory studies. Earlier primary care and first neurology notes only suspected motor neuron disease."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The EMG report and the neuromuscular clinic note came from the clinic itself by Electronic Records Express in answer to a DDS request (3F); the earlier records were also agency-obtained. Nothing decisive depends on claimant material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to ALS once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card requires a neurologist's diagnosis of ALS, with consistent neurological findings, supported by EMG/NCS. The 09/22/2026 neuromuscular clinic note (Dr. Okafor, Neuromuscular Medicine) makes a definite ALS diagnosis. It documents combined upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions and states that Gold Coast criteria are met. The 08/11/2026 EMG/NCS supports the diagnosis: widespread active and chronic denervation in four regions with normal sensory studies, read as diagnostic of a motor neuron disease process consistent with ALS. Mimics such as cervical myelopathy and multifocal motor neuropathy were excluded by MRI, NCS and labs. The earlier PCP and neurology notes said 'no diagnosis made', but the later records supersede them. Exhibit 3F was obtained by DDS request through Electronic Records Express, so it is agency-obtained. The unanswered requests (PT; radiology MRI report and swallow study) are not needed to confirm the diagnosis. ALS has no waiting period. The CAL flag was not relied on."
+ }
+}

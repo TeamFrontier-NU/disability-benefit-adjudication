@@ -1,0 +1,34 @@
+{
+ "case_id": "x083",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The claimant's own words ('leg injury, torn ligaments, can't stand or walk') sound severe, and QDD flagged the claim, but the agency-obtained records show only a right ankle sprain with a partial ATFL tear. He has 5/5 strength, a normal gait and no surgical indication, and he is expected back to full duty by 04/13/2026. An ankle sprain is not on the fast-track list, so the claim goes to regular review.",
+ "key_pages": [
+  3
+ ],
+ "profile": "Right ankle grade II sprain with partial ATFL tear, improving, with normal gait and 5/5 strength; no spinal cord injury or other fast-track condition",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained records show a lateral ankle ligament sprain with a partial ATFL tear, normal strength and gait, and no surgical indication. This is not a spinal cord injury and not on the fast-track list, despite the claimant's wording 'leg injury, torn ligaments, can't stand or walk'."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "ED and orthopedic records were obtained by the DDS (Health IT and ERE), but they do not confirm a listed condition."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No qualifying condition is established, and the record anticipates full duty by 04/13/2026, in any case under 3 months."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (ED note 1F and orthopedic note 2F) document a right ankle sprain with a partial ATFL tear. The sprain is improving, there is no surgical indication, and return to work is anticipated. A sprain is explicitly not on the fast-track condition list. The QDD flag is based on the claimant's allegation only and is not a finding. There is no spinal cord injury or CAL condition, so the source and duration checks do not apply. The claim goes to regular review."
+ }
+}

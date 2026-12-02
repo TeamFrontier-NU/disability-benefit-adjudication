@@ -1,0 +1,36 @@
+{
+ "case_id": "x042",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The key finding for ALS is a neurologist's diagnosis with EMG evidence of widespread denervation. Here the neuromuscular specialist examined her, ran the EMG and concluded ALS was not supported, and the surgeon confirmed cervical spondylotic myelopathy on MRI. The condition on the fast-track list is not established, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Cervical spondylotic myelopathy with severe C5-6 stenosis and bilateral C7-C8 radiculopathy; neurologist considered and did not diagnose ALS, and EMG/NCS showed denervation limited to C7-C8 myotomes",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The neuromuscular neurologist's note and EMG/NCS show a cervical myelopathy/radiculopathy picture with no widespread denervation and state that ALS is not supported and Gold Coast criteria are not met; the spine surgeon confirms cervical spondylotic myelopathy on MRI. No agency-obtained record diagnoses ALS."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The neurology, EMG and spine records were obtained by DDS (ERE, fax) but they refute ALS; the only 'ALS' wording is a PCP differential (not a diagnosis), a nurse portal message and the daughter's handwritten note, both claimant-submitted."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to ALS, and the condition itself is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL match rests only on the claimant's allegation of ALS. The neurologist's consultation (2F, obtained by DDS through Electronic Records Express) states that ALS is not supported by the exam or by EMG/NCS. The EMG shows changes limited to C7-C8 radiculopathy without widespread denervation. The spine surgeon (3F) diagnoses cervical spondylotic myelopathy, confirmed on MRI, and schedules ACDF. Cervical myelopathy is expressly listed as not confirming ALS. The only source saying ALS is the daughter's handwritten note on a claimant-submitted portal printout (4F), which is reference only and is contradicted by the agency-obtained records. The unanswered hospital request concerns the neck surgery and would not establish ALS. No fast-track condition is confirmed, so the claim goes to regular review."
+ }
+}

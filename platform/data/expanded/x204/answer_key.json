@@ -1,0 +1,35 @@
+{
+ "case_id": "x204",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "Everything in the agency-obtained records points toward lung cancer, but nothing confirms small cell carcinoma: the CT only suggests malignancy and the EBUS cytology was nondiagnostic, with a repeat biopsy still ahead. Rule card v2 requires pathology diagnosing small cell carcinoma, so the claim goes to regular review (which does not deny benefits) until the core biopsy result arrives.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Right hilar mass with mediastinal adenopathy that is suspected to be lung cancer (possibly small cell); the only tissue sampling so far (EBUS-FNA, 11/10/2026) was nondiagnostic and a repeat core biopsy is pending. No pathology diagnosing small cell carcinoma exists.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology or cytology diagnosing small cell carcinoma. CT says 'highly suspicious for malignancy' without a type, EBUS-FNA cytology is NONDIAGNOSTIC, and the pulmonologist states small cell lung cancer is not established pending a CT-guided core biopsy on 12/03/2026."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All three records were obtained by the DDS (HIT and ERE), so the source would be acceptable, but none of them confirms the condition. The 'may be small cell' wording on the forms is the claimant's own account."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Small cell lung cancer has no waiting period, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests on the claimant's own words. The records the agency obtained do not confirm the condition. The CT (1F) shows a hilar mass that is only 'highly suspicious' for malignancy, and it says histologic type cannot be determined by imaging. The EBUS-FNA cytology (2F) is nondiagnostic at both stations. The pulmonologist (3F) explicitly states that small cell lung cancer is not established and that there is no tissue diagnosis; a core biopsy is still pending on 12/03/2026. Since there is no pathology of any lung cancer type, neither the SCLC nor the NSCLC criteria are met. The sources themselves are acceptable, because all records were obtained by the agency. Duration does not apply because the condition is not confirmed. The claim goes to regular review."
+ }
+}

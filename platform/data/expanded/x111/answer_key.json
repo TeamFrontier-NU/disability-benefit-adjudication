@@ -1,0 +1,35 @@
+{
+ "case_id": "x111",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The cancer is real and was treated seriously, but the agency-obtained records show stage IIA disease completely resected with negative margins and negative nodes, with a staging CT and the oncologist's note finding no distant metastasis or recurrence. The worrisome terms (BI-RADS 5, 'indeterminate' bone scan) were pre-diagnostic and were resolved by later records. Rule card v2 requires metastasis, inoperable disease or recurrence, so the claim goes to regular review.",
+ "key_pages": [
+  5,
+  8
+ ],
+ "profile": "Biopsy-proven right breast invasive ductal carcinoma, stage IIA (pT2 pN0(sn) cM0), ER+/PR+/HER2-, treated with curative intent (lumpectomy with negative margins, 0/3 sentinel nodes, adjuvant radiation, letrozole). Staging CT showed no metastasis; the indeterminate rib uptake on bone scan was a healed rib fracture. No distant metastasis, no inoperable disease, no recurrence.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Breast cancer is biopsy-confirmed, but it is early-stage disease treated with curative intent: no distant metastases (CT 03/30/2026 and oncologist 10/08/2026), not inoperable (completely resected, margins negative), and no recurrence."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All records were obtained by DDS from the hospital (HIT), radiation oncology (ERE) and the oncology practice (fax); the failure is on the condition, not the source."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to breast cancer, but the condition is not established, so duration is moot."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The records the agency obtained (1F, 2F, 3F) confirm biopsy-proven breast cancer, so the source requirement is met. The CAL category also requires distant metastases, inoperable disease or recurrence, and none is shown. The bone scan rib uptake was indeterminate. The staging CT then showed it was a healed rib fracture from a fall, with no osseous or visceral metastases. The lumpectomy had negative margins and 0/3 sentinel nodes, and treatment was curative (radiation plus letrozole). The 10/08/2026 oncology note documents no metastasis or recurrence. The stage 4 allegation and CAL flag come only from the claimant's words, and the husband's misreading of the bone scan was corrected by the oncologist. This is early-stage breast cancer treated with curative intent, so the claim goes to regular review. No duration rule applies to this condition."
+ }
+}

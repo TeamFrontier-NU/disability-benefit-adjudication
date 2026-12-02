@@ -1,0 +1,35 @@
+{
+ "case_id": "x043",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The ultrasound and the first clinic note only suspected HCC, but the MRI of 04/02/2026 was read as LR-5, definitely HCC, and the AFP was elevated in the agency-obtained hepatology records. That meets the imaging-plus-AFP route for hepatocellular carcinoma from agency-obtained sources, and no waiting period applies. Later ablation and an indeterminate LR-3 spot do not undo the diagnosis.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Hepatocellular carcinoma, 2.4 cm segment 6 tumor in compensated HCV cirrhosis, diagnosed by multiphase MRI read as LI-RADS LR-5 together with an elevated AFP (46.2, then 58.9 ng/mL); treated with microwave ablation 05/12/2026.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Multiphase MRI 04/02/2026 read as LR-5, definitely HCC, and AFP elevated at 46.2 and 58.9 ng/mL (ref < 8.1); the treating hepatologist diagnoses HCC with no biopsy required."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "MRI report obtained from Mesa Ridge Imaging via Health IT and hepatology notes via Electronic Records Express, both DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for hepatocellular carcinoma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 4,
+  "rationale": "Rule 10 accepts CT/MRI read as diagnostic of HCC together with an elevated AFP. The 04/02/2026 multiphase MRI is read as LR-5, 'definitely hepatocellular carcinoma.' AFP was 46.2 ng/mL on 03/26/2026 and 58.9 on 04/16/2026 (reference < 8.1). The MRI came from Mesa Ridge Imaging via Health IT on a DDS request (2F). The AFP and the hepatologist's HCC diagnosis came from Copper Basin via Electronic Records Express on a DDS request (1F). Both sources are agency-obtained. The new LR-3 segment 8 observation is indeterminate, but the confirmed LR-5 segment 6 tumor is a separate finding and stands on its own. Ablation does not undo the confirmed diagnosis. The unanswered IR and PCP requests are not needed. No waiting period applies to HCC. The CAL flag played no part in the decision."
+ }
+}

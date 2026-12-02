@@ -1,0 +1,91 @@
+{
+ "case_id": "x098",
+ "title": "Pancreatic head mass: adenocarcinoma asserted only in claimant-submitted letter; agency-obtained EUS biopsy negative, named oncology practice has no records",
+ "claim_type": "ssdi",
+ "filing_date": "2026-07-06",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Bayshore Regional Medical Center",
+  "Peninsula Hepatobiliary & Oncology Associates",
+  "Hallett Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_peninsula_hepatobiliary_oncology_letter_",
+   "title": "Peninsula Hepatobiliary Oncology letter claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "PENINSULA HEPATOBILIARY & ONCOLOGY ASSOCIATES",
+   "doc_date": "",
+   "file": "docs/D02_peninsula_hepatobiliary_oncology_letter_.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D03_bayshore_regional_medical_center_records",
+   "title": "Bayshore Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bayshore Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_bayshore_regional_medical_center_records.md",
+   "page_numbers": [
+    3,
+    4,
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_peninsula_hepatobiliary_oncology_records",
+   "title": "Peninsula Hepatobiliary Oncology records response",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "PENINSULA HEPATOBILIARY & ONCOLOGY ASSOCIATES",
+   "doc_date": "",
+   "file": "docs/D04_peninsula_hepatobiliary_oncology_records.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/06/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

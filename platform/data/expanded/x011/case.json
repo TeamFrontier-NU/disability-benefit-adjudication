@@ -1,0 +1,89 @@
+{
+ "case_id": "x011",
+ "title": "Bilateral knee and hip osteoarthritis; real condition but not on the fast-track list",
+ "claim_type": "concurrent",
+ "filing_date": "2026-02-09",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Harbor Family Medicine",
+  "Valle Verde Orthopedic & Sports Medicine",
+  "Desert Sun Physical Therapy"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_valle_verde_orthopedic_records",
+   "title": "Valle Verde Orthopedic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Valle Verde Orthopedic & Sports Medicine",
+   "doc_date": "",
+   "file": "docs/D02_valle_verde_orthopedic_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_coastline_imaging_records",
+   "title": "Coastline Imaging records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "COASTLINE IMAGING CENTER",
+   "doc_date": "",
+   "file": "docs/D03_coastline_imaging_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_harbor_family_medicine_records",
+   "title": "Harbor Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Harbor Family Medicine",
+   "doc_date": "",
+   "file": "docs/D04_harbor_family_medicine_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/09/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

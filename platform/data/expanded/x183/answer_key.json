@@ -1,0 +1,36 @@
+{
+ "case_id": "x183",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The only statement of small cell lung cancer is a letter the claimant brought in, and the named oncology office has no record of her. The pathology the DDS obtained from the hospital shows necrotizing granulomas with Blastomyces, negative for malignancy, and the culture and follow-up note confirm a fungal infection that is improving on treatment. Nothing agency-obtained confirms small cell carcinoma, so the claim goes to regular review.",
+ "key_pages": [
+  4,
+  5,
+  6
+ ],
+ "profile": "Pulmonary blastomycosis (RUL mass with mediastinal node involvement) proven by pathology and fungal culture; biopsies negative for malignancy; small cell lung cancer not established by agency-obtained records.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology of small cell carcinoma exists in agency records. CT only says 'highly suspicious for malignancy', and the EBUS/transbronchial pathology shows necrotizing granulomas with yeast, negative for malignancy; culture grew Blastomyces."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "'Small cell lung cancer' appears only in the claimant-submitted oncologist letter (dated before any biopsy result). The named oncology office answered 'No records found', and the hospital and pulmonology records obtained by DDS contradict it."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to small cell lung cancer in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes from the claimant's own allegation. The only statement of small cell lung cancer is the 02/06/2026 letter in exhibit 1F. The claimant submitted that letter, so it is reference only. Northern Lakes Oncology then answered the DDS request with 'No records found' for this patient. St. Brendan obtained the pathology through Health IT (exhibit 2F). It shows necrotizing granulomas with Blastomyces in the right upper lobe biopsy, both lymph nodes negative for malignancy, and negative neuroendocrine markers. The pulmonologist's record, obtained through Electronic Records Express, gives the final diagnosis as pulmonary blastomycosis responding to itraconazole, with no evidence of malignancy. The Small-Cell Lung Cancer criterion is therefore not met by any agency-obtained evidence, and the claim goes to regular review."
+ }
+}

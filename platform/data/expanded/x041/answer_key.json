@@ -1,0 +1,35 @@
+{
+ "case_id": "x041",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The neuromuscular neurologist's EMG and clinical findings establish multifocal motor neuropathy with conduction block, a treatable look-alike, and explicitly state they do not support ALS. The PCP's 'cannot be excluded' wording was only a reason to refer. With no ALS diagnosis in the agency-obtained records, the claim goes to regular review.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Multifocal motor neuropathy with motor conduction block (anti-GM1 IgM positive), a treatable immune-mediated neuropathy, not ALS; no upper motor neuron signs, no bulbar involvement, no widespread denervation on EMG, partial response to IVIG.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The treating neuromuscular neurologist diagnoses MMN and states findings do not support ALS; EMG/NCS shows conduction block with denervation confined to the right hand, not the widespread active and chronic denervation needed to support ALS. The PCP only listed ALS as a possibility."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All records were obtained by DDS (ERE, Health IT), but they do not confirm ALS, so the source requirement does not rescue the claim."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to ALS, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag for ALS rests only on the claimant's allegation. The agency-obtained neuromuscular records (Exhibit 2F, Health IT) record a different diagnosis: multifocal motor neuropathy with conduction block. Supporting findings include positive anti-GM1 antibodies and a response to IVIG. There are no upper motor neuron signs, no bulbar involvement and no widespread denervation on EMG. The neurologist explicitly states that ALS is not supported. MMN is not on the fast-track list, so the claim goes to regular review. The unanswered cervical MRI request would not change this."
+ }
+}

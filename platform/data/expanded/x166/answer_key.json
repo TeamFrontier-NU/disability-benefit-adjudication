@@ -1,0 +1,34 @@
+{
+ "case_id": "x166",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The agency-obtained records confirm real but mild to moderate knee and hip osteoarthritis with normal gait and full strength. Osteoarthritis is not on the fast-track list, so the claim goes to regular review regardless of the QDD flag. Regular review does not deny benefits.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Mild to moderate osteoarthritis of both knees and mild osteoarthritis of both hips with normal gait, full strength and no assistive device; no listed fast-track condition.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained orthopedic and PCP records show degenerative joint disease of knees and hips only; osteoarthritis is not on the rule card v2 list and no listed condition appears anywhere in the records."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were obtained by the DDS (ERE, fax), but the condition fails, so the source does not matter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition is not a listed condition; the 3-month rule applies only to spinal cord injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F via ERE, 2F via fax) document mild-to-moderate osteoarthritis of the knees and hips, obesity, hypertension and prediabetes. None of these is one of the thirteen fast-track conditions, and the rule card names osteoarthritis as going to regular review. The QDD selection is based only on the claimant's allegation and is not a finding. Because the condition is not on the list, the source and duration checks do not apply. The claim goes to regular review."
+ }
+}

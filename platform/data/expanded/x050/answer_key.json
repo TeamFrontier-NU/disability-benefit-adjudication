@@ -1,0 +1,35 @@
+{
+ "case_id": "x050",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The claimant's lay wording 'brain tumor' did not match the CAL list, so the screen missed it, but the agency-obtained neuropathology states glioblastoma, IDH-wildtype, CNS WHO grade 4. Source is met and no waiting period applies, so the claim should be fast-tracked despite the screen.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right parietal, confirmed by neuropathology of the 01/27/2026 resection; treated with resection, radiation and temozolomide.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "The neuropathology report (BN26-00412) states glioblastoma, IDH-wildtype, CNS WHO grade 4 on a surgical specimen; the neuro-oncology note repeats it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology and MRI came from Brightwater Regional Medical Center by Health IT on a DDS request, and the oncology note by Electronic Records Express; nothing decisive depends on claimant material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for glioblastoma under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The neuropathology report from the craniotomy resection specimen (Exhibit 1F) diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4. Molecular findings support it: TERT promoter mutation, +7/-10 and EGFR amplification. This meets condition 7, which requires neuropathology and not MRI alone. DDS obtained the report directly from Brightwater Regional Medical Center through Health IT in answer to its own request, so the source requirement is met. The neuro-oncology note (Exhibit 2F, Electronic Records Express) corroborates the diagnosis. Glioblastoma has no waiting period. The automated CAL 'No match' result is not a finding and does not change the outcome. The unanswered request to the family physician is not needed."
+ }
+}

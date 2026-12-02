@@ -1,0 +1,35 @@
+{
+ "case_id": "x016",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The early PCP and general neurology records only suspect a motor neuron process, but the later neuromuscular specialist records, obtained by the agency, diagnose ALS with UMN and LMN findings and EMG/NCS showing widespread denervation. Condition and source are met, and ALS has no waiting period, so this is fast-track review. The reviewer has to read through to Exhibit 3F instead of stopping at the first record.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Amyotrophic lateral sclerosis, spinal onset, diagnosed by a neuromuscular neurologist with upper and lower motor neuron signs and EMG/NCS showing widespread active and chronic denervation.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Dr. Raghavan (neuromuscular medicine) diagnoses ALS on 06/23/2026 with UMN and LMN signs and meets Gold Coast criteria, supported by the 06/09/2026 EMG/NCS showing active and chronic denervation in four regions with normal sensory studies; reaffirmed 10/14/2026."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The EMG report and both neuromuscular clinic notes were obtained directly from Southern Plains Neuromuscular Center via Health IT (Exhibit 3F, received 10/28/2026)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "ALS has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition is met. On 06/23/2026 the neuromuscular specialist Dr. Raghavan made a definite diagnosis of ALS. The exam showed upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions, and Gold Coast criteria were met. The diagnosis is supported by the 06/09/2026 EMG/NCS, which was diagnostic of a diffuse active and chronic motor neuron disorder with sensory responses preserved and no conduction block. The 10/14/2026 follow-up confirms the diagnosis is unchanged and progressing. The earlier PCP and general neurology notes said 'suspect' or 'not established', but the later diagnosis supersedes them. Source is met: Exhibit 3F was obtained by DDS request via Health IT. Duration is not required for ALS. The unanswered urgent care chest X-ray request is not needed. The CAL flag was not relied upon."
+ }
+}

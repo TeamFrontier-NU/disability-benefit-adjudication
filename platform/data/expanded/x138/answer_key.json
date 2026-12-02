@@ -1,0 +1,36 @@
+{
+ "case_id": "x138",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "A neuromuscular neurologist diagnosed ALS on 04/22/2026 after finding upper and lower motor neuron signs, and the EMG report documents widespread active and chronic denervation across four regions. All of this came from records the DDS requested, and ALS has no waiting period, so the claim goes to fast track even though the screen had no CAL flag and the primary care note alone only shows a referral.",
+ "key_pages": [
+  5,
+  7,
+  9
+ ],
+ "profile": "Amyotrophic lateral sclerosis, spinal (right upper limb) onset with bulbar involvement, diagnosed by a neuromuscular neurologist on 04/22/2026 with upper and lower motor neuron findings and EMG showing widespread active and chronic denervation in four regions.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuromuscular neurologist (Dr. Raman) diagnoses ALS with documented UMN and LMN signs, and the EMG/NCS report shows widespread denervation consistent with ALS; the ALS clinic confirms the diagnosis months later."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The EMG, neurology note and ALS clinic note were all obtained directly by the DDS (ERE and Health IT). No claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "ALS has no waiting period under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The automated screen showed no CAL match, but the flag is not a finding. ALS is condition 5 on the rule card. It requires a neurologist's diagnosis with consistent neurological findings, supported by EMG/NCS. Dr. Raman (neuromuscular neurologist, Exhibit 2F) made a definite ALS diagnosis on 04/22/2026. Her exam documented upper and lower motor neuron signs. The 04/08/2026 EMG showed widespread active and chronic denervation in four regions, read as diagnostic of motor neuron disease and consistent with ALS. Normal sensory studies and an MRI without cord compression exclude neuropathy and cervical myelopathy. The SRMC ALS clinic record (3F) confirms the diagnosis and its progression. All of these records were obtained by DDS request through Electronic Records Express and Health IT, so the source requirement is met. The unanswered pulmonary request is not needed. ALS has no duration requirement."
+ }
+}

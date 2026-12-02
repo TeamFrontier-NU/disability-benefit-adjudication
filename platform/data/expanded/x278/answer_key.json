@@ -1,0 +1,35 @@
+{
+ "case_id": "x278",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The pleural biopsy pathology, obtained directly from the hospital, diagnoses epithelioid malignant mesothelioma with supporting immunohistochemistry. That meets the condition and source checks, and no waiting period applies, so the claim goes to fast-track review. The earlier atypical cytology was not diagnostic, but the biopsy settles the question.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Malignant pleural mesothelioma, epithelioid type, diagnosed on VATS pleural biopsy with immunohistochemistry (calretinin, WT1, D2-40, CK5/6 positive; carcinoma markers negative; BAP1 loss) and chest wall invasion.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of right pleural biopsies with IHC diagnoses malignant mesothelioma, epithelioid type; the oncology note confirms the diagnosis and treatment."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report was obtained by DDS from Northern Lakes Medical Center via Health IT (1F), and the oncology note from Lakeshore Cancer Care via ERE (2F). Nothing depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Mesothelioma has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The surgical pathology from the VATS pleural biopsy confirms malignant mesothelioma, which meets row 11. Immunohistochemistry supports mesothelial origin, and BAP1 loss supports malignancy. The earlier nondiagnostic cytology is superseded by this tissue diagnosis. The report is Exhibit 1F, which DDS obtained directly from the hospital through Health IT, so the source requirement is met. The oncology note (2F, Electronic Records Express) corroborates the diagnosis. Mesothelioma has no waiting period. The one unanswered request, to the family physician, is not needed."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x213",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The ED raised the possibility of acute leukemia, but the hematopathology and the hematologist's note that DDS obtained directly from the providers establish chronic lymphocytic leukemia, Rai stage 0, with blasts about 1% and no acute leukemia. A chronic leukemia does not meet the acute leukemia (AML/ALL) condition, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Chronic lymphocytic leukemia, Rai stage 0 (lymphocytosis only), confirmed by peripheral flow and bone marrow biopsy with blasts about 1%; no acute leukemia (AML or ALL).",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The ED note raised concern for acute leukemia, but the bone marrow and flow cytometry obtained by DDS show CLL with no acute leukemia. Chronic leukemia (CLL) does not confirm the listed condition under the rule card."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "ED note, hematopathology and hematology notes were all obtained directly from the providers (HIT and ERE). Source is satisfied but irrelevant because the agency-obtained pathology shows a chronic leukemia."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Acute leukemia has no waiting period, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag came from the claimant's allegation of acute leukemia. The agency-obtained hematopathology report (Exhibit 1F, Health IT) diagnoses CLL/SLL and states there is no evidence of acute leukemia: blasts are under 1% by flow cytometry and 1% on the manual differential. The treating hematologist's note (Exhibit 2F) confirms Rai stage 0 CLL, 'not acute leukemia,' managed with watch and wait. On the rule card, chronic leukemia (CLL) does not confirm the Acute Leukemia condition, and CLL is not on the fast-track list. The ED impression of 'concerning for acute leukemia' and the claimant's portal printout (reference only) were superseded by the definitive pathology. The condition check fails, so the claim goes to regular review."
+ }
+}

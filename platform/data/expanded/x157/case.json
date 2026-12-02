@@ -1,0 +1,104 @@
+{
+ "case_id": "x157",
+ "title": "Cauda equina syndrome from L2 burst fracture with partial recovery (AIS D, LEMS 36/50); not a complete spinal cord injury",
+ "claim_type": "ssdi",
+ "filing_date": "2026-01-26",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Coquina Regional Medical Center",
+  "Suncoast Rehabilitation Hospital",
+  "Coquina Spine & Physiatry"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_coquina_regional_medical_center_records",
+   "title": "Coquina Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "COQUINA REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_coquina_regional_medical_center_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_suncoast_rehabilitation_hospital_records",
+   "title": "Suncoast Rehabilitation Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Suncoast Rehabilitation Hospital",
+   "doc_date": "",
+   "file": "docs/D03_suncoast_rehabilitation_hospital_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_coquina_spine_and_physiatry_records",
+   "title": "Coquina Spine and Physiatry records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Coquina Spine & Physiatry",
+   "doc_date": "",
+   "file": "docs/D04_coquina_spine_and_physiatry_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_patient_portal_mri_printout_claimant",
+   "title": "Patient portal MRI printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "MyCoquinaChart Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_patient_portal_mri_printout_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "01/26/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

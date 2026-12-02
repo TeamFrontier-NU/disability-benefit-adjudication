@@ -1,0 +1,35 @@
+{
+ "case_id": "x022",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "Agency-obtained pathology shows lung adenocarcinoma with biopsy-proven mediastinal (N2) nodes, and the oncology note records that thoracic surgery and tumor board found it unresectable. That meets the NSCLC rule with no waiting period. The claimant's own PET printout adds nothing the agency records do not already prove and does not undermine them.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Non-small cell lung cancer (adenocarcinoma of the RUL), stage IIIB cT3 N2 M0, with pathology-proven mediastinal nodal metastases (stations 7, 4R, 11R) and declared unresectable by thoracic surgery and tumor board",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology shows lung adenocarcinoma (NSCLC) with metastatic nodes at stations 7, 4R and 11R (N2, beyond the hilar nodes), and the oncologist documents the disease as unresectable."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology came from Ozark Valley via Health IT and the oncology note from Heartland Cancer Care via ERE, both on DDS request. The claimant PET printout is extra and not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to NSCLC once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Exhibit 1F is the Ozark Valley surgical pathology report, received by Health IT at DDS request. It shows invasive adenocarcinoma (non-small cell carcinoma) of lung origin in the right upper lobe. It also shows metastatic adenocarcinoma in the station 7 (subcarinal) node and metastatic carcinoma in the 4R (mediastinal) node, which is spread beyond the hilar nodes. Exhibit 2F, the oncology note received by Electronic Records Express at DDS request, separately documents that thoracic surgery and the tumor board found the cancer unresectable ('Unresectable: multistation N2 disease, not a surgical candidate'). Both NSCLC criteria (pathology plus nodal spread or unresectability) are confirmed by agency-obtained records. The claimant's portal printout and margin note (3F) were not relied on. The unanswered requests for the PCP records and brain MRI are not needed for the key finding. NSCLC has no duration requirement."
+ }
+}

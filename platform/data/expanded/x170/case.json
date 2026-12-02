@@ -1,0 +1,88 @@
+{
+ "case_id": "x170",
+ "title": "Suspected ALS: PCP note of hand weakness and fasciculations with neurology referral; neuromuscular records requested and not received; ALS diagnosis appears only on a claimant-submitted portal printout",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-23",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Aspen Ridge Family Medicine",
+  "Front Range Neuromuscular Clinic"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_aspen_ridge_family_medicine_records",
+   "title": "Aspen Ridge Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Aspen Ridge Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_aspen_ridge_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_foothills_imaging_center_records",
+   "title": "Foothills Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "FOOTHILLS IMAGING CENTER",
+   "doc_date": "",
+   "file": "docs/D03_foothills_imaging_center_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_front_range_neuromuscular_portal_claiman",
+   "title": "Front Range Neuromuscular portal claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Front Range Health Patient Portal",
+   "doc_date": "",
+   "file": "docs/D04_front_range_neuromuscular_portal_claiman.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/23/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

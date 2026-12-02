@@ -1,0 +1,36 @@
+{
+ "case_id": "x039",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The agency-obtained records show a highly suspicious PET-avid lung mass with mediastinal nodes, but the only tissue sampling (EBUS) was nondiagnostic and the pulmonologist states plainly that no tissue diagnosis exists. Without pathology of NSCLC, nodal spread on imaging cannot be used to meet the condition requirement, so the claim goes to regular review, which does not deny benefits. A fresh biopsy result would change the answer.",
+ "key_pages": [
+  2,
+  3,
+  4
+ ],
+ "profile": "Suspected lung cancer only: PET-avid 4.1 cm RUL mass with FDG-avid hilar and mediastinal nodes (clinical N2 on imaging); EBUS-TBNA nondiagnostic, repeat CT-guided core biopsy scheduled 12/03/2026 and not yet done. No pathology of NSCLC, no oncologist or surgeon statement of inoperability.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology confirming non-small cell lung cancer exists in agency-obtained records. The EBUS cytology is nondiagnostic, the pulmonologist states no tissue diagnosis has been obtained and histologic type is unknown, and operability has not been assessed. The nodal uptake on PET is imaging only."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records came directly from the imaging center, hospital and pulmonology practice (fax, HIT, ERE), but they do not contain the confirming finding, so source cannot rescue the claim. The oncology request is still unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for NSCLC; condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 3 (NSCLC) requires pathology showing NSCLC. The agency-obtained records do not provide it. The PET/CT (1F) is imaging only and reads the mass as 'highly suspicious.' The EBUS-TBNA cytology (2F) is nondiagnostic, with no malignant cells identified. The pulmonologist's 11/12/2026 note (3F) states that no tissue diagnosis exists and the histologic type is unknown. The core biopsy is scheduled for 12/03/2026, and the Rocky Pass Oncology request is unanswered, so nothing is available from either yet. The imaging-based nodal spread cannot substitute for pathology. COPD is not a listed condition. The CAL flag reflects the claimant's allegation only. Decision: regular review."
+ }
+}

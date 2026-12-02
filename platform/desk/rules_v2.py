@@ -7,7 +7,7 @@ Division of labour, as in the locked v1 pipeline:
   the AI   finds the passages that meet a named part of a condition's rule (e.g. "sclc.pathology") and copies
            them word for word with the page; it also copies look-alikes and contradicting findings;
   the code checks every quote on its page (fasttrack.pipeline.verify), keeps only parts found in records the
-           DDS obtained from a listed provider (source rule), checks the 3-month duration for spinal cord injury,
+           DDS obtained by its own request (source rule; an unlisted provider is only flagged), checks the 3-month duration for spinal cord injury,
            and decides fast track only when every part of one condition is met. The code has no denial path.
 """
 from __future__ import annotations
@@ -223,7 +223,7 @@ def run_case(case: Case, reader) -> RunResult:
         read = reader.read(case)
     except Exception as e:
         read = ReadResult([], [], [], [f"Reader failed: {e}"], reader=getattr(reader, "name", "reader"))
-    items = verify(case, read, True)
+    items = verify(case, read, True, require_listed=False)  # v2 source rule: agency-obtained
     for i in items:   # a quote must be long enough to mean something on its page
         if i.verified and len(i.quote.strip()) < 8:
             i.verified, i.counts_for_rules, i.drop_reason = False, False, "quote too short to check"

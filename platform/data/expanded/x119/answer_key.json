@@ -1,0 +1,34 @@
+{
+ "case_id": "x119",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The agency's own records strongly suggest pancreatic cancer, but none contains a pathology diagnosis of adenocarcinoma: the ERCP brushings and the EUS-FNA were both nondiagnostic and the gastroenterologist states tissue diagnosis has not been established. Under rule card v2 pancreatic cancer needs pathology, so the condition check fails and the claim goes to regular review, which does not deny benefits. If the repeat biopsy shows adenocarcinoma, the claim could be reconsidered for fast-track.",
+ "key_pages": [
+  6
+ ],
+ "profile": "Pancreatic head mass with distal bile duct obstruction and raised CA 19-9, suspicious for adenocarcinoma but with no tissue diagnosis; ERCP brushings and EUS-FNA both nondiagnostic, repeat EUS-FNB scheduled.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained records show only imaging (CT 'concerning for pancreatic adenocarcinoma'), a raised CA 19-9 and symptoms. Both tissue attempts were nondiagnostic and the GI states that a tissue diagnosis of malignancy has not been established. No pathology showing adenocarcinoma exists."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained directly by DDS (Health IT, fax, ERE), but none confirms pancreatic adenocarcinoma, so the source rule is moot. The only pending request (EUS cytology report) cannot be used."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to pancreatic cancer, and the condition is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card requires pathology showing non-islet cell adenocarcinoma of the pancreas. The agency-obtained records (Health IT, fax, ERE) show only a 3.1 cm pancreatic head mass on CT 'concerning for' adenocarcinoma and an elevated CA 19-9. Both tissue samplings were nondiagnostic: ERCP brush cytology showed atypical cells, and EUS-FNA showed scant cellularity. A repeat EUS-FNB is scheduled for 07/14/2026, and the formal cytology request to Foothills is unanswered. Imaging and CA 19-9 alone do not confirm the condition. The CAL flag rests only on the claimant's allegation, so the claim goes to regular review."
+ }
+}

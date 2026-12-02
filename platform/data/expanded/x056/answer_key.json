@@ -1,0 +1,36 @@
+{
+ "case_id": "x056",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The only place gastric adenocarcinoma and stage IV disease are stated is the printout the claimant submitted, which is reference only. The records DDS obtained show a suspicious ulcerated gastric mass, say the pathology has not been received and describe the liver lesions as indeterminate, so the condition is not confirmed from an agency source. Send it to regular review; the pending oncology records could change the picture.",
+ "key_pages": [
+  2,
+  3,
+  4
+ ],
+ "profile": "Agency-obtained GI records show an ulcerated gastric antral mass with circumferential wall thickening, perigastric nodes and indeterminate liver hypodensities; malignancy is suspected but no pathology, metastasis or unresectability is documented in them.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained records establish only a suspicious gastric mass; no pathology of gastric cancer and no confirmed distant metastases, positive margins, recurrence or surgeon's unresectability statement appear in them."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The gastric adenocarcinoma pathology and stage IV statement appear only in the claimant-submitted portal printout (2F). The oncology records request is unanswered and the GI clinic's own record says the pathology has not been received."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to stomach cancer, but the condition is not established by agency-obtained evidence."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 12 requires two things: pathology of gastric cancer, and either distant metastases, inoperability, positive margins or recurrence. The agency-obtained records (Exhibit 1F, ERE) show neither. They document only a mass 'suspicious for malignancy', with pathology not received. The CT reports 'indeterminate' liver hypodensities. The gastric adenocarcinoma pathology, the PET showing liver and peritoneal lesions, and Dr. Nair's stage IV / not-curative-surgery message appear only in the claimant-submitted portal printout (2F), which is reference only. The DDS requests to Northern Tier and Marlowe Radiology are unanswered. The CAL flag rests on the claimant's own allegation and is not a finding. The claim goes to regular review."
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "case_id": "x121",
+ "title": "Small cell lung cancer: CT and pulmonology notes only suspicious, later EBUS-FNA pathology (agency-obtained) confirms",
+ "claim_type": "ssdi",
+ "filing_date": "2026-10-28",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Mohawk Crossing Regional Hospital",
+  "Northern Chest and Sleep Associates",
+  "Upstate Cancer Care",
+  "Fairview Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_mohawk_crossing_regional_hospital_record",
+   "title": "Mohawk Crossing Regional Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Mohawk Crossing Regional Hospital",
+   "doc_date": "",
+   "file": "docs/D02_mohawk_crossing_regional_hospital_record.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_northern_chest_and_sleep_associates_reco",
+   "title": "Northern Chest and Sleep Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northern Chest and Sleep Associates",
+   "doc_date": "",
+   "file": "docs/D03_northern_chest_and_sleep_associates_reco.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D04_upstate_cancer_care_records",
+   "title": "Upstate Cancer Care records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Upstate Cancer Care",
+   "doc_date": "",
+   "file": "docs/D04_upstate_cancer_care_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "10/28/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x225",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The agency-obtained pathology from Harmon Valley Medical Center diagnoses high-grade neuroendocrine carcinoma, small cell type (ICD-O-3 8041/3) on a right upper lobe lung biopsy, with TTF-1 positive and Ki-67 90%. That is small cell carcinoma of the lung, and the oncology note restates it as ES-SCLC, cT3 N3 M1c. Source is met and no duration requirement applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  6
+ ],
+ "profile": "Small cell carcinoma of the lung (extensive stage, cT3 N3 M1c, stage IVB) proven by pathology: RUL endobronchial biopsy and EBUS nodal samples show high-grade neuroendocrine carcinoma, small cell type (ICD-O-3 8041/3), TTF-1 and INSM1 positive, Ki-67 90%.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology report HS26-05127 diagnoses high-grade neuroendocrine carcinoma, small cell type (ICD-O-3 8041/3) on a right upper lobe endobronchial biopsy, with TTF-1 positivity, so the cancer is small cell carcinoma of lung origin. The oncologist records C34.11 and ES-SCLC."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and CT were obtained by DDS directly from Harmon Valley Medical Center via Health IT, and oncology records via ERE."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to small cell lung cancer once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The HVMC surgical pathology report (Exhibit 1F) was obtained by DDS through Health IT. It shows small cell carcinoma on the right upper lobe endobronchial biopsy, with positive mediastinal nodes. The report states the cells are TTF-1 positive and that the morphology and immunophenotype are those of the pulmonary primary type, so lung origin is established. The oncology records (4F) confirm extensive-stage SCLC. Because the key finding comes from agency-obtained pathology, the source requirement is met. Small-cell lung cancer has no waiting period. The automated CAL flag was not relied on."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "x004",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The tumor is real and serious, but the only tissue diagnosis in the agency-obtained records is a well-differentiated pancreatic neuroendocrine (islet cell) tumor, which rule card v2 does not accept as pancreatic adenocarcinoma. Imaging, CA 19-9, the ED differential and the claimant's own 'pancreatic cancer' wording do not substitute for pathology. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Well-differentiated pancreatic neuroendocrine (islet cell) tumor, WHO grade 2 (Ki-67 8%), with probable hepatic metastases; pathology states no ductal adenocarcinoma",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "EUS-guided biopsy pathology (agency-obtained) shows a well-differentiated pancreatic neuroendocrine tumor, not (non-islet cell) adenocarcinoma. Rule card v2 excludes pancreatic neuroendocrine (islet cell) tumors, however serious."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, EUS, ED and oncology records were obtained by DDS through Health IT and Electronic Records Express; the contrary label 'pancreatic cancer' appears only in the claimant-submitted portal printout, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to pancreatic cancer in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag came from the claimant's allegation of pancreatic cancer. The rule card confirms Pancreatic Cancer only when pathology shows non-islet cell adenocarcinoma of the pancreas, and it lists pancreatic neuroendocrine (islet cell) tumor as not confirming. The agency-obtained surgical pathology (Exhibit 1F, obtained by Health IT at DDS request) diagnoses a well-differentiated pancreatic neuroendocrine tumor (islet cell tumor) and states that no ductal adenocarcinoma is identified. The oncologist's note (Exhibit 2F) agrees: 'This is not pancreatic ductal adenocarcinoma.' The claimant-submitted portal printout coding C25.9, together with her handwritten note, is reference only and was written while the biopsy was still pending. Probable liver metastases of a PanNET do not fit any other listed condition, since the HCC criteria exclude metastases from another cancer. The condition is not met, so the claim goes to regular review."
+ }
+}

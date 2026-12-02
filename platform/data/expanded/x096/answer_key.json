@@ -1,0 +1,35 @@
+{
+ "case_id": "x096",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The agency's own records show a new liver lesion on ultrasound (US-3) and a rising AFP, which point toward HCC but are not diagnostic. The MRI read as LR-5 appears only on a printout the claimant supplied, and the MRI facility and hepatologist have not answered the DDS requests, so no usable source confirms the condition. The claim goes to regular review; it can be revisited if the requested records arrive.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Cirrhosis with HBV and a new 3.2 cm US-3 liver lesion with rising AFP (96 to 214) in agency-obtained records: suspicious for HCC but not diagnostic. No pathology; the LI-RADS 5 MRI appears only in a claimant-submitted portal printout, and the actual MRI report and hepatology records were requested and not answered.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only a US-3 (positive, indeterminate) lesion and an elevated AFP; no diagnostic multiphase imaging report and no biopsy. The treating PCP states no tissue diagnosis and that the MRI report has not been received."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only LR-5 finding is on a claimant-submitted portal printout (reference only). The DDS requests to Illini Valley Imaging Center and Heartland Digestive & Liver Associates are unanswered, so nothing from those sources can be used yet."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to HCC, but the condition is not confirmed by usable evidence."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Under rule 10, HCC is confirmed by pathology, or by CT/MRI read as diagnostic of HCC together with an elevated AFP. The agency-obtained records show an elevated AFP (96, then 214 ng/mL) in 2F. However, the only agency-obtained imaging is the 10/22/2025 ultrasound (1F). It was read as US LI-RADS US-3 and called not diagnostic, which is an indeterminate lesion. The PCP notes say there is no tissue diagnosis and decline to record confirmed HCC. The diagnostic MRI (LR-5, 'definitely HCC') appears only in the claimant-submitted portal printout (3F), which is reference only. The DDS requests to Illini Valley Imaging and Heartland Digestive & Liver are unanswered. The key finding is therefore not confirmed by an acceptable source. The CAL flag rests on the claimant's allegation and is not a finding. The claim goes to regular review. No waiting period would apply to HCC."
+ }
+}

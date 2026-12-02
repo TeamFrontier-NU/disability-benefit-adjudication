@@ -1,0 +1,121 @@
+{
+ "case_id": "x090",
+ "title": "Breast cancer with bone metastases asserted only in a claimant-submitted oncologist letter; agency-obtained records show BI-RADS 5 and an indeterminate bone scan, no pathology, and the oncology office has no records",
+ "claim_type": "ssdi",
+ "filing_date": "2026-02-09",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Lakeshore Oncology Partners",
+  "Northgate Breast Imaging Center",
+  "Maplewood Regional Hospital",
+  "Ridgeview Surgical Associates",
+  "Harlan Falls Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_lakeshore_oncology_letter_claimant",
+   "title": "Lakeshore Oncology letter claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "LAKESHORE ONCOLOGY PARTNERS",
+   "doc_date": "",
+   "file": "docs/D02_lakeshore_oncology_letter_claimant.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D03_northgate_breast_imaging_records",
+   "title": "Northgate Breast Imaging records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northgate Breast Imaging Center",
+   "doc_date": "",
+   "file": "docs/D03_northgate_breast_imaging_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_maplewood_regional_hospital_records",
+   "title": "Maplewood Regional Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Maplewood Regional Hospital",
+   "doc_date": "",
+   "file": "docs/D04_maplewood_regional_hospital_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_ridgeview_surgical_associates_records",
+   "title": "Ridgeview Surgical Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Ridgeview Surgical Associates",
+   "doc_date": "",
+   "file": "docs/D05_ridgeview_surgical_associates_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D06_lakeshore_oncology_records_response",
+   "title": "Lakeshore Oncology records response",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "LAKESHORE ONCOLOGY PARTNERS",
+   "doc_date": "",
+   "file": "docs/D06_lakeshore_oncology_records_response.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/09/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

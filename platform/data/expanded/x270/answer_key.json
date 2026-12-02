@@ -1,0 +1,35 @@
+{
+ "case_id": "x270",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The decisive finding is the EUS-FNA cytology, obtained directly by the DDS from the hospital, showing pancreatic ductal adenocarcinoma, backed by the oncologist's note. The claimant's CT printout only suggests a neoplasm, but it does not weaken the claim because agency-obtained records independently confirm the diagnosis. Pancreatic cancer has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma of the head, diagnosed by EUS-FNA cytology (08/10/2026) in hospital records obtained directly by the DDS and confirmed by the treating oncologist; borderline resectable, on neoadjuvant mFOLFIRINOX.",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "EUS-FNA cytopathology shows adenocarcinoma, ductal type, with IHC negative for neuroendocrine and acinar markers, so this is not an islet cell tumor."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The cytology report came from Northern Lakes Medical Center via Health IT and the oncology note from Harmon Cancer Care via ERE, both on DDS request. The claimant's portal printout (CT only, 'suspicious') is reference only and not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Pancreatic cancer has no waiting period under rule card v2."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition is confirmed. The cytopathology report (Exhibit 1F) shows pancreatic ductal adenocarcinoma from a pancreatic head mass. Immunohistochemistry was negative for synaptophysin, chromogranin and CD56, so this is not a neuroendocrine (islet cell) tumor. That meets the rule card's requirement of pathology showing non-islet cell adenocarcinoma of the pancreas. The source requirement is met because the report came to DDS by Health IT in answer to a DDS request. The oncology note (Exhibit 2F, Electronic Records Express) independently supports the diagnosis. The claimant-submitted portal CT printout and the wife's note are reference only and were not relied on. The unanswered Birchwood Family Medicine request is not needed. No duration requirement applies to pancreatic cancer. All three checks are met, so the claim goes to fast-track review."
+ }
+}

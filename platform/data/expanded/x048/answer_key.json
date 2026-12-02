@@ -1,0 +1,36 @@
+{
+ "case_id": "x048",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The records are real, complete and came directly from the providers, but they show relapsing-remitting multiple sclerosis that is stable, with full strength and a normal gait. MS is not on the fast-track list and the cord lesions are demyelination, not a complete spinal cord injury, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  4,
+  5
+ ],
+ "profile": "Relapsing-remitting multiple sclerosis (mild sensory relapse 03/2026, stable, EDSS 2.0, strength 5/5, normal gait). Multiple sclerosis is not a fast-track condition and there is no complete spinal cord injury.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show relapsing-remitting MS with enhancing brain and cervical cord demyelinating lesions, 5/5 strength in all extremities and independent normal gait. MS is not on the fast-track list, and the cord lesions are demyelination, not a complete spinal cord injury with loss of leg function."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The ED note, MRI report and neurology note were all obtained directly by DDS through Health IT and Electronic Records Express, but the condition they establish is not on the list."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established as a fast-track condition; the 3-month rule applies only to complete spinal cord injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Agency-obtained records (1F Health IT, 2F ERE) confirm relapsing-remitting MS with an enhancing C3 cord lesion. MS is explicitly not on the fast-track list. This is not a complete spinal cord injury: strength is 5/5 in all extremities, gait is normal, and the timed 25-foot walk is 4.6 sec. The CAL screen found no match, and the QDD flag is based on the allegation only and is not a finding. The unanswered PCP request does not change the outcome. Regular review."
+ }
+}

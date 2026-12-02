@@ -1,0 +1,36 @@
+{
+ "case_id": "x057",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The claimant's only evidence of esophageal carcinoma is a letter she submitted herself. The records DDS obtained from the hospital show a benign peptic stricture and Barrett's esophagus without dysplasia or cancer on biopsy, and the letter's author has no records of her. Without agency-obtained pathology showing carcinoma, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  5,
+  6
+ ],
+ "profile": "Agency-obtained records show a benign peptic stricture of the distal esophagus with reflux esophagitis and nondysplastic Barrett's esophagus; endoscopic biopsies are negative for dysplasia and carcinoma. No agency-obtained record diagnoses esophageal carcinoma.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "EGD biopsy pathology (Tri-Rivers, 05/27/2026) shows no dysplasia or carcinoma; the esophagram only shows a stricture and says neoplasm cannot be excluded. Barrett's esophagus and a stricture do not confirm esophageal cancer."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The statement of biopsy-proven adenocarcinoma appears only in the claimant-submitted letter. The agency-obtained pathology contradicts it, and the letter's author (Cumberland Digestive Health) answered the DDS request with no records found."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to esophageal cancer in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes only from the claimant's allegation. The Tri-Rivers records were obtained by the DDS through Health IT. Their EGD pathology from 05/21/2026 shows reflux esophagitis and nondysplastic Barrett's esophagus. It is negative for dysplasia and malignancy. Barrett's esophagus and stricture are listed as not confirming esophageal cancer. The only claim of biopsy-proven adenocarcinoma is Dr. Ellison's letter, which the claimant submitted, so it is reference only. Cumberland Digestive Health's reply to the DDS request found no records for this patient. The condition is not confirmed by an acceptable source, so the claim goes to regular review."
+ }
+}

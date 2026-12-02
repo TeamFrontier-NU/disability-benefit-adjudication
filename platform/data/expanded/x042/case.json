@@ -1,0 +1,106 @@
+{
+ "case_id": "x042",
+ "title": "Alleged ALS; agency records show cervical spondylotic myelopathy with C7-C8 radiculopathy, ALS not supported on neurology exam or EMG/NCS",
+ "claim_type": "ssdi",
+ "filing_date": "2026-09-25",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Harmon Creek Family Medicine",
+  "Piedmont Neuroscience Associates",
+  "Alder Falls Spine & Orthopedic Center",
+  "Alder Falls Regional Medical Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_harmon_creek_family_medicine_records",
+   "title": "Harmon Creek Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Harmon Creek Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_harmon_creek_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_piedmont_neuroscience_associates_records",
+   "title": "Piedmont Neuroscience Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Piedmont Neuroscience Associates",
+   "doc_date": "",
+   "file": "docs/D03_piedmont_neuroscience_associates_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_alder_falls_spine_and_orthopedic_records",
+   "title": "Alder Falls Spine and Orthopedic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Falls Spine & Orthopedic Center",
+   "doc_date": "",
+   "file": "docs/D04_alder_falls_spine_and_orthopedic_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D05_patient_portal_message_claimant",
+   "title": "Patient portal message claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "MyHarmonCreekHealth Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_patient_portal_message_claimant.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "09/25/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

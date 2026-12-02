@@ -1,0 +1,36 @@
+{
+ "case_id": "x098",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The only statement of pancreatic adenocarcinoma is a letter the claimant handed in, and the oncology practice named in it has no records of him. The hospital pathology the DDS obtained shows the EUS biopsy was negative for malignancy and consistent with IgG4-related pancreatitis, so the mass and raised CA 19-9 do not confirm cancer. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  5,
+  6
+ ],
+ "profile": "Pancreatic head mass with distal bile duct stricture; EUS-guided biopsy negative for malignancy and showing IgG4-related (type 1 autoimmune) pancreatitis with serum IgG4 486. No pancreatic ductal adenocarcinoma is documented in any agency-obtained record.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained pathology (EUS-FNB 06/24/2026) is negative for malignancy and shows IgG4-related pancreatitis. CT mass, biliary dilation and CA 19-9 of 418 only suggest cancer and do not confirm it."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "Pancreatic adenocarcinoma appears only in the claimant-submitted letter (reference only). The practice named in the letter answered the DDS request with 'No records found', and the hospital pathology the DDS obtained contradicts the letter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to pancreatic cancer, but the condition is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes only from the claimant's allegation. The rule needs agency-obtained pathology showing pancreatic adenocarcinoma. The EUS-guided biopsy of 06/24/2026 (Exhibit 3F, obtained by DDS through Health IT) was negative for malignancy and consistent with IgG4-related autoimmune pancreatitis. Serum IgG4 of 486 supports that diagnosis, and the pathologist states the negative result is not due to sampling error. Pancreatitis is listed as not confirming the condition. The CT mass and the CA 19-9 of 418 are also listed as insufficient on their own. The only source stating adenocarcinoma is the claimant-submitted letter (1F), which is reference only. The oncology practice that supposedly wrote it reported no records for this patient (4F). Condition and source are not met, so the claim goes to regular review."
+ }
+}

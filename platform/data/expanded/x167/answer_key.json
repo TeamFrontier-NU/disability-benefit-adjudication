@@ -1,0 +1,35 @@
+{
+ "case_id": "x167",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "Everything in the file points toward gastric cancer, but nothing agency-obtained confirms it: the biopsy pathology and the oncology records were requested and have not arrived. The portal printout and the claimant's note are reference only. The claim goes to regular review until the pathology and staging records are received.",
+ "key_pages": [
+  2,
+  5
+ ],
+ "profile": "Ulcerated gastric mass seen on EGD, suspicious for malignancy, with iron deficiency anemia and weight loss; no pathology report, no staging and no oncology or surgical assessment in the agency-obtained records.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency records show only an ulcerated gastric mass 'suspicious for malignancy' with indeterminate nodes and a too-small-to-characterize liver hypodensity. There is no pathology showing gastric adenocarcinoma and no documented distant metastases, unresectability, positive margins or recurrence."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The pathology (Finger Lakes Pathology Associates) and oncology (Lakeshore Cancer Institute) requests are unanswered, listed under pending on the screen sheet. The only statements that cancer was diagnosed come from the claimant's own note and forms (reference only)."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to stomach cancer, but the condition has not been confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 12 needs two things: pathology confirming gastric cancer, and distant metastases, inoperability, positive margins or recurrence. The agency-obtained records do not show either. The hospital discharge summary and EGD report (1F) describe a gastric mass 'suspicious for malignancy' with histology pending. Staging was not done, and the 7 mm liver hypodensity was too small to characterize. The PCP note (2F) states that no tissue diagnosis is available. The pathology lab and Lakeshore oncology have not answered DDS requests. The only mention of 'stomach cancer' is the claimant's handwritten note on a portal printout he submitted himself, which is reference only. The CAL flag reflects his allegation and is not a finding. Because the condition is not confirmed, the duration check does not apply. The claim goes to regular review."
+ }
+}

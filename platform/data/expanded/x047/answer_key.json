@@ -1,0 +1,35 @@
+{
+ "case_id": "x047",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The only agency-obtained pathology is lobectomy tissue showing invasive adenocarcinoma with no small cell component, so the small cell lung cancer requirement is not met. It is a non-small cell cancer that was completely resected (negative margins, 0/14 nodes) and shows no recurrence, so the NSCLC route is not met either. The CAL flag reflects the husband's wording on the form, not the records, so the claim goes to regular review.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Stage IB (pT2a pN0) lung adenocarcinoma, a non-small cell type, completely resected with negative margins and 0/14 nodes; no small cell carcinoma on pathology, now on adjuvant osimertinib with no evidence of disease.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Rule 1 for small cell lung cancer requires pathology showing small cell carcinoma. The surgical pathology shows adenocarcinoma with no small cell component. Under row 3 (NSCLC) the cancer would also need to be inoperable, unresectable, recurrent or spread to or beyond hilar nodes; this one was resected with negative margins, N0, and shows no recurrence."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The CT, pathology, discharge summary and oncology note were all obtained by DDS via Health IT and Electronic Records Express, but they contradict the claimant's 'small cell' allegation."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to the listed cancers in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag for small-cell lung cancer comes from the claimant's own allegation. The pathology the agency obtained (Exhibit 1F, via Health IT) shows invasive adenocarcinoma, a non-small cell type, and states 'No small cell carcinoma component identified'. So condition 2 is not confirmed. Condition 3 (NSCLC) requires the cancer to be inoperable, unresectable, recurrent, or spread to or beyond the hilar nodes. Here the tumor was resected with negative margins (R0), all 14 nodes were negative (pN0), and the 03/05/2026 surveillance CT showed no recurrence or metastasis. The rule card lists resected NSCLC with negative margins and no nodal spread as regular review. Emphysema is not on the list. The unanswered pulmonary request would not change this outcome. The claim goes to regular review."
+ }
+}

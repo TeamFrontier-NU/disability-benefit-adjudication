@@ -1,0 +1,34 @@
+{
+ "case_id": "x063",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The hospital records show a serious cord injury, but the exam that would establish a complete injury (AIS A, no leg function) was deferred to the rehab hospital, whose records have been requested and not received. With the confirming evidence missing, and the latest record only two weeks after the injury, the claim goes to regular review; regular review does not deny benefits.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Acute-hospital records (03/14-03/27/2026) document a T8 fracture-dislocation with severe hemorrhagic cord injury on MRI and bilateral leg weakness (0-1/5 on a limited bedside screen), but no ISNCSCI/AIS classification and no exam documenting complete loss of function in both legs. The records that would classify the injury (rehab hospital / SCI clinic) were requested and have not arrived.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show a severe cord injury on imaging and a limited bedside screen of 0-1/5 leg strength, but the formal neurologic exam (AIS grade) was not done and is deferred to the rehab facility; complete loss of function is not documented."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The records that would confirm the condition (Cumberland Valley Rehabilitation Hospital inpatient and SCI clinic exams) were requested 07/06/2026, followed up 07/27/2026, and are listed as not answered. The claimant's statement of being paralyzed from the waist down is his own allegation."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition is not established, so the three-month duration cannot be assessed; the latest agency-obtained record is 03/27/2026, only 13 days after the injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only agency-obtained records (Exhibit 1F, Dunmore Regional, Health IT) show a severe T8 cord injury. They do not confirm complete loss of function in both legs. The discharge lower-extremity motor screen was 0-1/5, inconsistent, and confounded by spinal shock, and no AIS grade was assigned. Classification was deferred to the rehabilitation facility, but the Cumberland Valley rehab request has not been answered, so the key finding depends on missing evidence. The latest agency-obtained record is dated 03/27/2026, only 13 days after the 03/14/2026 injury, which falls short of the 3-month requirement. The CAL/QDD flag reflects the claimant's allegation only. The claim goes to regular review."
+ }
+}

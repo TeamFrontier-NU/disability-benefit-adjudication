@@ -1,0 +1,36 @@
+{
+ "case_id": "x217",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The claimant probably does have glioblastoma, but the rule card requires the neuropathology to come from records the agency obtained. The agency-obtained hospital records end with the pathology still pending and only a frozen-section 'high-grade glial neoplasm'; the glioblastoma, IDH-wildtype, grade 4 diagnosis appears only in the copy the claimant submitted. Regular review is not a denial, and the claim can be re-screened once the pathology department or the oncologist answers the DDS request.",
+ "key_pages": [
+  2,
+  4,
+  5
+ ],
+ "profile": "Right parietal high-grade brain tumor, resected 05/21/2026; agency-obtained records show only a high-grade glial neoplasm on frozen section with final pathology pending. Glioblastoma, IDH-wildtype, grade 4 appears only in a claimant-submitted portal copy of the neuropathology report.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In agency-obtained records the diagnosis is MRI 'most consistent with high-grade glioma' and an intraoperative frozen section 'high-grade glial neoplasm', with final neuropathology pending. No agency-obtained neuropathology report states glioblastoma."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document naming glioblastoma, IDH-wildtype, CNS WHO grade 4 is a patient portal copy that the claimant submitted (3F). The DDS request to the hospital pathology department is unanswered and the neuro-oncology records have not arrived."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to glioblastoma, and the condition is not confirmed by agency-obtained evidence in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Glioblastoma must be confirmed by neuropathology of a biopsy or surgical specimen. The agency-obtained records (1F hospital discharge via Health IT; 2F neurosurgery clinic via ERE) show only an MRI 'most consistent with high-grade glioma' and a frozen section reading 'high-grade glial neoplasm', with the final diagnosis deferred. Imaging alone does not confirm glioblastoma, and neither does a non-specific frozen section. The only report stating 'GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4' is Exhibit 3F, a patient-portal printout the claimant submitted. Under the source rule that is reference only. The DDS request to CVMC Pathology (08/04/2026) has not been answered. The key finding therefore depends on an unanswered request, so the claim goes to regular review. No duration requirement applies to this condition, and the CAL flag is not a finding."
+ }
+}

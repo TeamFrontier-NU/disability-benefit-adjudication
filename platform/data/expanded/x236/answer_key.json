@@ -1,0 +1,37 @@
+{
+ "case_id": "x236",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The only ALS diagnosis sits in a letter the claimant brought in, and the practice named on it answers the DDS request with no records. The neurologist and EMG the agency obtained show a right ulnar neuropathy and mild C8 radiculopathy and say ALS criteria are not met. Under rule card v2 the claim goes to regular review.",
+ "key_pages": [
+  2,
+  6,
+  7,
+  8
+ ],
+ "profile": "No ALS in the agency-obtained records: neuromuscular neurologist and EMG show right ulnar neuropathy at the elbow with mild C8 radiculopathy; ALS explicitly not supported. The only ALS diagnosis is in a claimant-submitted letter from a practice that has no record of the patient.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained neurology consult and EMG (5F) show ulnar neuropathy and C8 radiculopathy with no upper motor neuron signs, no bulbar signs and no diffuse denervation; the neurologist states ALS criteria are not met. PCP (2F) records only hand weakness and fasciculations with a neurology referral."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The ALS diagnosis and 'confirmed by EMG' appear only in the claimant-submitted letter (1F). The named practice, Gateway Neurology, answered the DDS request with 'No records found', and the treating neurologist at Ozark Neurology found no prior neurology records."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; ALS has no waiting period under rule card v2 but is not confirmed by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only ALS diagnosis in the file is the Gateway Neurology letter (1F). The claimant submitted it, so it is reference only. Gateway Neurology's reply to the DDS records request (4F) says no chart, appointment or EMG exists for this patient. The agency-obtained neurology consult and EMG/NCS from Ozark Neurology (5F, 03/10/2026) diagnose severe right ulnar neuropathy at the elbow and a possible mild C8 radiculopathy. That report finds no electrodiagnostic evidence of motor neuron disease and states that ALS criteria are not met. The PCP records and the C-spine MRI do not confirm ALS either. The condition is not confirmed by an agency-obtained source, and the CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

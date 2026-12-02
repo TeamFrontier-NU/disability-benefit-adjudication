@@ -1,0 +1,35 @@
+{
+ "case_id": "x034",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The agency obtained the liver biopsy report and the oncologist's note directly from the providers, and together they confirm breast carcinoma with biopsy-proven distant metastasis to the liver. The claimant's portal printout only suggests cancer (BI-RADS 5, indeterminate bone scan) but does not harm the claim because the agency-obtained records stand on their own. No waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Biopsy-proven invasive ductal carcinoma of the right breast (ER+/PR+/HER2-) with biopsy-proven metastasis to the liver, stage IV.",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Agency-obtained liver core biopsy shows metastatic carcinoma consistent with breast primary, concordant with the right breast IDC biopsy; oncologist documents stage IV with biopsy-proven liver metastases."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology came from Cumberland Ridge Medical Center via Health IT and the oncology note from Cumberland Hematology & Oncology via ERE, both in answer to DDS requests. The claimant portal printout is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to breast cancer with distant metastases once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card requires biopsy-confirmed breast cancer plus distant metastases. The CRMC surgical pathology report (Exhibit 1F) was obtained by DDS through Health IT. It documents a liver core biopsy showing metastatic carcinoma of breast origin (GATA3+, mammaglobin+, ER+), concordant with the right breast invasive ductal carcinoma diagnosed by core biopsy on 04/16/2026. The liver is a listed distant site. The oncology note (Exhibit 2F, received via ERE at DDS request) confirms stage IV de novo metastatic disease with biopsy-proven liver metastases and states the disease is incurable. Both records are agency-obtained, so the source requirement is met; the claimant's portal printout was not relied on. No waiting period applies to this CAL condition. The unanswered family practice request is not needed for the decision."
+ }
+}

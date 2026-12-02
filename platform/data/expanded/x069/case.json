@@ -1,0 +1,91 @@
+{
+ "case_id": "x069",
+ "title": "Spinal cord injury from 03/14/2026 that converted from AIS A to AIS C and then D; legs have voluntary movement, so not a complete injury",
+ "claim_type": "ssdi",
+ "filing_date": "2026-09-17",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Gulf Harbor Regional Medical Center",
+  "Cypress Landing Rehabilitation Hospital",
+  "Harbor Family Medicine",
+  "Port Calloway Home Health"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_gulf_harbor_regional_medical_center_reco",
+   "title": "Gulf Harbor Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "GULF HARBOR REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_gulf_harbor_regional_medical_center_reco.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_cypress_landing_rehabilitation_hospital_",
+   "title": "Cypress Landing Rehabilitation Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "CYPRESS LANDING REHABILITATION HOSPITAL",
+   "doc_date": "",
+   "file": "docs/D03_cypress_landing_rehabilitation_hospital_.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_statement_from_daughter_claimant",
+   "title": "Statement from daughter claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "STATEMENT OF MAYA QUINN",
+   "doc_date": "",
+   "file": "docs/D04_statement_from_daughter_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "09/17/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

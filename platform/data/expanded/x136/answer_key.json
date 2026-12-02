@@ -1,0 +1,35 @@
+{
+ "case_id": "x136",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The pathology report confirms adenocarcinoma of the lung in the primary and in two mediastinal nodes, and the oncologist stages it cT3 N2 M0, stage IIIB. N2 disease is spread beyond the hilar nodes, which meets the NSCLC rule, and both sources were obtained directly by the agency. The jargon never says 'inoperable', but the staging and treatment plan make the answer fast-track.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Non-small cell lung cancer (adenocarcinoma, right upper lobe), biopsy-proven, with EBUS-proven mediastinal nodal spread (stations 4R and 7; cT3 N2 M0, stage IIIB), spread beyond the hilar nodes",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology shows adenocarcinoma (an NSCLC type) in the RUL biopsy and in station 7 and 4R nodes; oncologist stages it cT3 N2 M0, stage IIIB, i.e. nodal spread beyond the hilar nodes. Stated only in staging and pathology terms."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and PET/CT came from Hartwell Regional via Health IT; oncology notes came from Marlow Cancer Institute via Electronic Records Express."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for NSCLC once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule card condition 3 (NSCLC) needs NSCLC pathology plus cancer that is inoperable, unresectable, recurrent, or spread to or beyond the hilar nodes. Hartwell Regional pathology SP26-02871 shows invasive adenocarcinoma of the right upper lobe (TTF-1 and napsin A positive, p40 negative). It also shows adenocarcinoma in the EBUS samples from the subcarinal (station 7) and right lower paratracheal (station 4R) nodes. These are mediastinal N2 nodes, which lie beyond the hilar nodes. The oncology records from Marlow Cancer Institute (exhibits 2F and 3F) confirm stage IIIB cT3 N2 M0 disease treated with chemoradiation rather than surgery. The pathology came to DDS through Health IT on a DDS request (exhibit 1F), and the oncology records came through Electronic Records Express, so the source is agency-obtained. The unanswered requests to Hartwell Family Medicine and Hartwell Imaging Associates are not needed. NSCLC has no waiting period. The CAL flag was not relied on; the agency-obtained records independently confirm the condition."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x112",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The imaging and fluid cytology raised the possibility of mesothelioma, but the thoracoscopic pleural biopsy with immunohistochemistry and FISH, obtained by DDS, was negative for malignancy and the lung biopsy showed asbestosis. Asbestosis is a serious look-alike but is not on the fast-track list, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Asbestosis (biopsy-confirmed) with benign asbestos-related pleural effusion and pleural plaques; right pleural biopsy negative for malignancy, so malignant mesothelioma is not established.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained pleural biopsy with IHC and FISH (SP26-07422) shows fibrous pleuritis and reactive mesothelial hyperplasia, negative for malignancy; the lung wedge shows asbestosis. CT and fluid cytology only raised the question of mesothelioma and neither diagnoses it. Asbestosis is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The pathology and pulmonology records were obtained by DDS (Health IT, ERE) and are usable, but they refute the condition. The only statement of 'mesothelioma' is the claimant-submitted law firm letter, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to mesothelioma, and the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The claim asserts mesothelioma, and the CAL flag rests only on that allegation. The DDS obtained hospital records through Health IT. In those records, the 08/25 pleural fluid cytology was atypical, favor reactive, and nondiagnostic. The 09/24 thoracoscopic pleural biopsy was negative for malignancy: BAP1 and MTAP were retained and CDKN2A FISH showed no deletion, with the report stating 'No histologic evidence of malignant mesothelioma.' The wedge biopsy confirmed asbestosis. The pulmonologist's 11/12 note confirms the diagnosis is asbestosis with a benign effusion. Asbestosis and pleural plaques are expressly listed as not confirming mesothelioma, and asbestosis is not on the fast-track list. The only statement of mesothelioma comes from a law firm letter the claimant submitted, which is reference only, so the source requirement is also not met. Duration is not applicable. The claim goes to regular review."
+ }
+}

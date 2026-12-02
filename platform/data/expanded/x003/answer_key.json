@@ -1,0 +1,36 @@
+{
+ "case_id": "x003",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "Everything in the file points toward breast cancer with bone spread, but the biopsy report and the oncologist's records, the only things that could confirm it, were requested by the DDS and have not arrived. The mammogram (BI-RADS 5) and the indeterminate bone scan do not confirm carcinoma or metastasis, and the claimant's account of a 'positive' biopsy is claimant-reported. Under the source rule there is nothing to use yet, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Suspected left breast carcinoma (BI-RADS 5, core biopsy done 04/21/2026) with abnormal axillary nodes and indeterminate bone scan foci; no pathology report and no oncology records in the agency file, so neither carcinoma nor distant metastasis is established.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only BI-RADS 5 imaging, a biopsy procedure note with pathology pending, and an indeterminate bone scan. No biopsy-confirmed breast carcinoma and no metastasis confirmed."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The records that would confirm the diagnosis (Cascade Pathology Associates report and Umpqua Valley Cancer Care oncology records) were requested 08/12/2026, followed up 09/09/2026, and have not been received. The claimant's statement that the biopsy was 'positive' and spread to bone is claimant-reported only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; breast cancer has no waiting period once confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Condition 13 needs biopsy-confirmed breast cancer plus distant metastases, inoperable disease, or recurrence. The agency-obtained records do not meet either part. Exhibit 1F (Cascade Breast Imaging) shows a BI-RADS 5 mass and a core biopsy, but it states that pathology was pending. The Cascade Pathology report and the Umpqua Valley oncology records were requested and are unanswered as of 10/01/2026. The PCP note (2F) says final pathology is not available and declines to state a diagnosis. The 'positive' biopsy is only the claimant's report of a phone call. The bone scan (3F) reads the L2 and right 7th rib foci as indeterminate, with degenerative or post-traumatic change also possible, so distant metastases are not established. The key finding depends on unanswered requests, so the claim goes to regular review. The CAL/QDD flag reflects only the allegation."
+ }
+}

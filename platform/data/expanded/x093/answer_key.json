@@ -1,0 +1,35 @@
+{
+ "case_id": "x093",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The pathology shows a real gastric adenocarcinoma, but it was removed completely: R0 margins, 0 of 22 nodes, negative washings, stage IB. The surveillance CT shows no recurrence and no metastases, so none of the rule card's stomach-cancer qualifiers (distant spread, unresectable, positive margin, recurrence) is present. The 'spread' language comes from a pre-operative CT report the claimant submitted, which later agency-obtained records resolved. Regular review is the right track; it does not deny benefits.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Gastric adenocarcinoma, stage IB (pT2 pN0), completely resected by distal gastrectomy with negative margins (R0), 0/22 nodes, negative peritoneal washings; no metastases, no unresectability, and no recurrence on CT 04/16/2026. Observation only.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Pathology does confirm gastric adenocarcinoma, but the rule card's stomach category needs distant metastases, an inoperable/unresectable tumor, positive margins, or recurrence. This is early gastric cancer completely removed with negative margins and negative nodes, which the card sends to regular review. The pre-operative CT and EGD only suggested spread or an ulcerated mass; the later MRI, pathology and surveillance CT disproved it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, discharge summary, EGD, oncology and PCP records were all obtained directly by DDS (Health IT, ERE, fax). The only record that claims spread is the claimant-submitted CT printout, a reference-only source."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to stomach cancer in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The DDS obtained the BVMC pathology through Health IT. It confirms gastric adenocarcinoma, so the source requirement is met. However, the cancer was removed completely: R0 margins, 0/22 lymph nodes, negative peritoneal washings, stage IB. The 11/2025 liver lesion was shown on MRI to be a hemangioma. The 04/16/2026 surveillance CT, as recorded in the oncology note of 04/22/2026, shows no recurrence or metastasis. No surgeon called the cancer inoperable or unresectable. Under the rule card, early gastric cancer completely removed with negative margins goes to regular review. The 'spread to nodes and liver, stage 4' claim appears only in the claimant-submitted portal printout and the husband's handwritten note, which are reference only, and the CT findings it cites were later ruled out. The unanswered PET request does not change this, because the agency-obtained records already settle the condition. The CAL flag rests on the claimant's own allegation and is not a finding. Duration does not apply to this condition, and the condition is not met in any case. Regular review does not deny benefits."
+ }
+}

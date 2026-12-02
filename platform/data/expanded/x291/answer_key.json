@@ -1,0 +1,35 @@
+{
+ "case_id": "x291",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "Although the claimant described only 'memory loss' and the automated screen found no match, the records the DDS obtained show a cognitive neurologist diagnosing young-onset Alzheimer's disease at age 64, backed by neuropsychological testing, MRI and CSF biomarkers and documented progression. Diagnosis before 65 is met and no waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Young-onset Alzheimer's disease: progressive amnestic dementia with onset about age 62-63, diagnosed by cognitive neurology at age 64 (12/16/2025), supported by neuropsychological testing, MRI hippocampal atrophy and positive CSF amyloid/tau biomarkers.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Cognitive neurologist diagnoses Alzheimer's disease with documented progressive decline, neuropsychology showing major neurocognitive disorder due to Alzheimer's disease, MoCA/MMSE declining, MRI and CSF biomarkers."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All confirming records (neuropsychology by fax, neurology by Health IT, PCP by ERE) were obtained directly by the DDS from the providers."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for Alzheimer's disease once the diagnosis is confirmed by agency-obtained records; diagnosis and onset occurred before age 65 (DOB 03/17/1961, diagnosed 12/16/2025)."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "On 12/16/2025 the Westbank Memory & Cognitive Neurology Center neurologist (Dr. Voss) diagnosed Alzheimer's disease. The claimant (DOB 03/17/1961) was 64 then, so the diagnosis came before age 65, with symptom onset at about 62-63. The diagnosis rests on a documented progressive amnestic dementia, cognitive test results (MoCA 17/30, MMSE 21/30, neuropsychology CDR 1.0) and positive CSF amyloid and tau biomarkers, and other dementia types and depression were ruled out. Follow-up on 04/28/2026 shows further decline (MoCA 15, MMSE 18). These records came to DDS through Health IT in answer to a DDS request, and the neuropsychology report was faxed on DDS request, so the source rule is met. No waiting period applies. The automated CAL 'No match' screen reflects the claimant's own words and does not prevent qualification. The unanswered sleep center request is not needed for the key finding."
+ }
+}

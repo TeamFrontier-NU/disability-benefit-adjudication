@@ -1,0 +1,35 @@
+{
+ "case_id": "x185",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The EUS-guided biopsy from the agency-obtained hospital pathology report shows pancreatic ductal adenocarcinoma, written as PDAC with ICD-O-3 8500/3 and C25.0. The oncologist's note repeats it with AJCC staging. That meets condition and source, and pancreatic cancer has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma (PDAC), moderately differentiated, confirmed by EUS-guided fine needle biopsy of the pancreatic head mass; cT3 cN1 cM0 borderline resectable, on neoadjuvant mFOLFIRINOX.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology SP26-04417 reads adenocarcinoma, PDAC type, ICD-O-3 8500/3, C25.0, grade 2, with IHC (CK7/CK19/MUC1 positive, neuroendocrine markers negative) excluding islet cell/NET."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and CT were obtained by DDS from the hospital via Health IT; the oncology note came via Electronic Records Express and the PCP note by fax in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for pancreatic cancer once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The surgical pathology report from Brandywine Valley Medical Center (Exhibit 1F) confirms pancreatic adenocarcinoma, PDAC type. Immunohistochemistry was negative for synaptophysin, chromogranin and INSM1, which argues against a neuroendocrine (islet cell) tumor. That matches the rule card's confirming evidence for Pancreatic Cancer. DDS obtained the report directly through Health IT on its own request, so the source requirement is met. The oncology note (Exhibit 2F, also agency-obtained) supports the diagnosis. The unanswered request to Valley Imaging is not needed. No waiting period applies to this condition. Borderline-resectable status does not matter, because the pancreatic cancer criterion requires only pathology. The CAL flag was not relied on."
+ }
+}

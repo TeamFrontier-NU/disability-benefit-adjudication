@@ -1,0 +1,34 @@
+{
+ "case_id": "x007",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The EGD and biopsy establish gastric adenocarcinoma, but the decisive point is further in: the hospital course on page 2 of the discharge summary reports a liver core biopsy showing metastatic adenocarcinoma consistent with gastric primary and a surgical oncology finding of unresectable stage IV disease, confirmed by the oncology notes. All of this was obtained directly by the DDS, and stomach cancer with distant metastases has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  7
+ ],
+ "profile": "Poorly differentiated gastric adenocarcinoma (biopsy 06/02/2026) with biopsy-proven liver metastases (segment 6 core biopsy 06/16/2026), stage IV and unresectable per surgical oncology; on palliative FOLFOX plus nivolumab",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Gastric biopsy pathology shows invasive adenocarcinoma (doc 03, record 03), and the discharge summary hospital course reports liver biopsy showing metastatic adenocarcinoma consistent with gastric primary and a surgical oncology finding of unresectable stage IV disease (doc 03, record 04, page 2); the oncology notes confirm stage IV."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Gastric pathology, the discharge summary and the oncology notes were all obtained by the DDS directly from Cedar Bluff Regional (Health IT) and Heartland Cancer Center (ERE). Nothing in the file depends on claimant-submitted material or an unanswered request."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Stomach cancer with distant metastases has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The gastric pathology report S26-08812 (sic: S26-07115, 06/05/2026, Exhibit 2F p.2) shows invasive adenocarcinoma of the stomach body. Distant metastasis is biopsy-proven. The liver core biopsy shows metastatic adenocarcinoma consistent with gastric primary. Surgical oncology documented unresectable stage IV disease. The tumor board and the oncology notes (Exhibit 3F) confirm stage IV with liver metastases. All of these records were obtained by DDS directly: Health IT and Electronic Records Express, both in answer to DDS requests. The unanswered Northgate Urgent Care request is not needed. No duration requirement applies to stomach cancer."
+ }
+}

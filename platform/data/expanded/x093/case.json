@@ -1,0 +1,107 @@
+{
+ "case_id": "x093",
+ "title": "Gastric adenocarcinoma stage IB (pT2 pN0), R0 distal gastrectomy 12/09/2025, no metastases or recurrence on latest CT",
+ "claim_type": "ssdi",
+ "filing_date": "2026-03-28",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Brandywine Valley Medical Center",
+  "Keystone Cancer Institute",
+  "Laurel Run Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_brandywine_valley_medical_center_records",
+   "title": "Brandywine Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Brandywine Valley Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_brandywine_valley_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_keystone_cancer_institute_records",
+   "title": "Keystone Cancer Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Keystone Cancer Institute",
+   "doc_date": "",
+   "file": "docs/D03_keystone_cancer_institute_records.md",
+   "page_numbers": [
+    5,
+    6
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_laurel_run_family_medicine_records",
+   "title": "Laurel Run Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Laurel Run Family Medicine",
+   "doc_date": "",
+   "file": "docs/D04_laurel_run_family_medicine_records.md",
+   "page_numbers": [
+    7
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D05_ct_report_portal_printout_claimant",
+   "title": "CT report portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "MyBrandywineChart Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_ct_report_portal_printout_claimant.md",
+   "page_numbers": [
+    8
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/28/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "case_id": "x208",
+ "title": "Esophageal adenocarcinoma: EGD biopsy pathology (agency-obtained) buried on page 2 of a multi-specimen pathology report; imaging and EGD impression alone only suspicious",
+ "claim_type": "ssdi",
+ "filing_date": "2026-05-02",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Gulf Coast Primary Care",
+  "Suncoast Digestive Health",
+  "Emerald Coast Cancer Center",
+  "Bayview Regional Medical Center",
+  "Gulf Coast Nephrology Group"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_gulf_coast_primary_care_records",
+   "title": "Gulf Coast Primary Care records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Gulf Coast Primary Care",
+   "doc_date": "",
+   "file": "docs/D02_gulf_coast_primary_care_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_bayview_regional_medical_center_records",
+   "title": "Bayview Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bayview Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_bayview_regional_medical_center_records.md",
+   "page_numbers": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_suncoast_digestive_health_records",
+   "title": "Suncoast Digestive Health records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SUNCOAST DIGESTIVE HEALTH",
+   "doc_date": "",
+   "file": "docs/D04_suncoast_digestive_health_records.md",
+   "page_numbers": [
+    8
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D05_suncoast_pathology_associates_records",
+   "title": "Suncoast Pathology Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SUNCOAST PATHOLOGY ASSOCIATES",
+   "doc_date": "",
+   "file": "docs/D05_suncoast_pathology_associates_records.md",
+   "page_numbers": [
+    9,
+    10
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D06_emerald_coast_cancer_center_records",
+   "title": "Emerald Coast Cancer Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Emerald Coast Cancer Center",
+   "doc_date": "",
+   "file": "docs/D06_emerald_coast_cancer_center_records.md",
+   "page_numbers": [
+    11,
+    12
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/02/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    13
+   ]
+  }
+ ]
+}

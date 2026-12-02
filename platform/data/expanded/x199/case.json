@@ -1,0 +1,106 @@
+{
+ "case_id": "x199",
+ "title": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 on neuropathology (technical wording only); agency-obtained records",
+ "claim_type": "ssdi",
+ "filing_date": "2026-08-22",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Sierra Vista Regional Medical Center",
+  "Bayview Cancer Center",
+  "Pinecrest Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_sierra_vista_regional_medical_center_rec",
+   "title": "Sierra Vista Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Sierra Vista Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_sierra_vista_regional_medical_center_rec.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_sierra_vista_regional_medical_center_pat",
+   "title": "Sierra Vista Regional Medical Center pathology",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SIERRA VISTA REGIONAL MEDICAL CENTER - DEPARTMENT OF PATHOLOGY",
+   "doc_date": "",
+   "file": "docs/D03_sierra_vista_regional_medical_center_pat.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_bayview_cancer_center_records",
+   "title": "Bayview Cancer Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bayview Cancer Center",
+   "doc_date": "",
+   "file": "docs/D04_bayview_cancer_center_records.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_patient_portal_printout_claimant",
+   "title": "Patient portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "SierraVistaMyChart Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_patient_portal_printout_claimant.md",
+   "page_numbers": [
+    7
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "08/22/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

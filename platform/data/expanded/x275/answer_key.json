@@ -1,0 +1,36 @@
+{
+ "case_id": "x275",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The agency's own records show a highly suspicious right breast mass and an indeterminate bone scan, but nothing that confirms breast cancer or metastasis. The biopsy pathology and oncology records the DDS requested have not arrived, and the claimant's report of being told it is cancer is only reference material. The claim goes to regular review until the requested records confirm the diagnosis; regular review is not a denial.",
+ "key_pages": [
+  2,
+  3,
+  4
+ ],
+ "profile": "Right breast mass, BI-RADS 5, with an abnormal right axillary node, and an indeterminate bone scan (T10 and left 7th rib). No biopsy pathology and no confirmed distant metastasis is in any agency-obtained record.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only suspicion: BI-RADS 5 'highly suggestive of malignancy' and a bone scan read as indeterminate with degenerative change or a healing rib fracture as alternatives. No pathology report confirming breast carcinoma and no biopsy or imaging read as metastatic disease."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The records that would confirm the diagnosis (surgeon's biopsy pathology and oncology notes) were requested by the DDS on 02/03/2026 and 02/24/2026 and have not been received. The only mention of 'cancer' is the claimant's own report, relayed in the PCP note and on her forms; the PCP states the pathology is not in the chart."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; breast cancer has no waiting period once confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 13 needs two things: biopsy-confirmed breast cancer and distant metastases, inoperable disease, or recurrence. No agency-obtained pathology is in the file. The mammogram/US (1F) is BI-RADS 5, which is only suggestive, and says no biopsy was done there. The biopsy result appears only in the patient's report in 3F. The bone scan (2F) is indeterminate and offers degenerative change or a healing fracture as alternatives, so it does not establish distant metastases. The surgeon's and oncology records that would hold the key findings are unanswered requests. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

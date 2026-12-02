@@ -1,0 +1,35 @@
+{
+ "case_id": "x162",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "Hospital and SCI clinic records the DDS obtained itself document a complete T8 injury (AIS A) with LEMS 0/50 and no sensory or motor function below the level. The loss began 08/16/2025 and was unchanged on 03/12/2026, about 7 months, so the 3-month requirement is met and the claim should go to fast-track review.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T8, AIS A, with no motor or sensory function below T8 and LEMS 0/50, documented by hospital and SCI clinic exams",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Discharge summary documents ISNCSCI exam with no motor or sensory function below T8 and no sacral sparing (AIS A, complete); SCI clinic exam on 03/12/2026 shows no motor function in any lower extremity muscle group bilaterally, LEMS 0/50."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Both records were obtained by the DDS directly from the providers (Health IT for Northfield Regional Medical Center, Electronic Records Express for Northfield Rehabilitation Institute)."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Loss began 08/16/2025 and was unchanged on the latest agency-obtained exam 03/12/2026, about 7 months, more than 3 continuous months."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition: the records show complete loss of leg function from a spinal cord injury. The hospital discharge summary (Exhibit 1F, obtained by DDS through Health IT) documents a complete T8 spinal cord injury, AIS A, on 08/20/2025 with lower extremity motor score 0/50. Source: the SCI clinic note of 03/12/2026 (Exhibit 2F) was obtained by DDS through Electronic Records Express. It shows LEMS 0/50, no motor function in any lower extremity muscle group bilaterally, and AIS A unchanged since 08/20/2025. Duration: from the 08/16/2025 injury to the 03/12/2026 note is about 7 months of continuous complete loss, well over the 3-month minimum. The spasms recorded in the note are involuntary and produce no purposeful movement, so they do not count as leg function. The CAL/QDD flag played no part in this decision."
+ }
+}

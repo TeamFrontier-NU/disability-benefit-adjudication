@@ -1,0 +1,35 @@
+{
+ "case_id": "x005",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The key question is whether esophagoscopy biopsy pathology diagnoses esophageal carcinoma. The agency-obtained pathology shows Barrett's esophagus with low-grade dysplasia, explicitly negative for high-grade dysplasia and invasive carcinoma, and the treating gastroenterologist writes that no esophageal cancer has been found. Barrett's esophagus does not confirm esophageal cancer under the rule card, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Barrett's esophagus (C2M4) with low-grade dysplasia and a benign peptic esophageal stricture, status post dilation; EGD biopsies are negative for high-grade dysplasia and for invasive carcinoma. No esophageal cancer is diagnosed.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained EGD pathology shows Barrett's esophagus with low-grade dysplasia only, negative for high-grade dysplasia and invasive carcinoma; stricture biopsy is benign. Barrett's esophagus is a listed non-confirming look-alike, and the barium stricture only suggests malignancy."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The key pathology and GI records were obtained directly from the providers (ERE, fax, HIT), but they do not show cancer. The 'cancer' wording appears only in the claimant's own forms and portal printout."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to esophageal cancer in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation of esophageal cancer. Esophageal Cancer (row 9) requires pathology from esophagoscopy showing esophageal carcinoma. The DDS obtained the biopsy pathology (4F, fax in answer to a DDS request). It shows Barrett's esophagus with low-grade dysplasia that is negative for invasive carcinoma, and the stricture biopsy is negative for malignancy. Barrett's with or without dysplasia and stricture are listed as not confirming the condition. The GI follow-up (5F) states that no esophageal cancer has been found on endoscopy or biopsy. The only cancer claim is the claimant's handwritten note on a portal printout (6F), which is reference only. The unanswered thoracic surgery request would not change this, since the GI note says thoracic surgery referral is not indicated. The condition is not met, so the claim goes to regular review."
+ }
+}

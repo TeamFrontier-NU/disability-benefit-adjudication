@@ -1,0 +1,35 @@
+{
+ "case_id": "x233",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The agency's own records show a pancreatic head mass, a stent and a very high CA 19-9, which strongly suggest pancreatic cancer but do not diagnose it. The tissue diagnosis of adenocarcinoma exists only in a copy the claimant brought in, and the DDS request for the original is unanswered, so the claim goes to regular review until the report arrives from the source.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records show a 3.1 cm pancreatic head mass with biliary obstruction, stent placement and CA 19-9 of 1,860 and 2,140, but no tissue diagnosis; the adenocarcinoma cytology appears only in a claimant-submitted copy.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In agency-obtained records the diagnosis is a pancreatic head mass highly suspicious for malignancy; ERCP brush cytology was non-diagnostic and the EUS-FNA report is not in the chart. Imaging plus CA 19-9 alone does not confirm pancreatic adenocarcinoma."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only pathology/cytology diagnosing adenocarcinoma (EUS-FNA, 04/22/2026) is a copy the claimant submitted at the field office. The DDS request to Great Lakes Digestive Institute is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to pancreatic cancer; the condition itself is not established from agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Pancreatic cancer requires pathology showing non-islet cell adenocarcinoma. The only pathology confirming ductal adenocarcinoma is the Great Lakes EUS-FNA cytology (Exhibit 3F), and the claimant submitted it at the field office, so it is reference only. The agency-obtained records (1F Northport, 2F Tamarack) show a pancreatic head mass on CT, an elevated CA 19-9 and non-diagnostic brush cytology. The gastroenterologist states that tissue diagnosis is not documented, and imaging plus a raised CA 19-9 alone does not confirm the condition. The DDS request to Great Lakes is unanswered, so the key finding depends on an unanswered request. Regular review."
+ }
+}

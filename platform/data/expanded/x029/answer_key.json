@@ -1,0 +1,35 @@
+{
+ "case_id": "x029",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The only statement of glioblastoma comes from a letter the claimant supplied, and the practice named in it has no records on this patient. The records the agency obtained from the hospital show the biopsy diagnosed tumefactive demyelination with no neoplasm. Without agency-obtained pathology of glioblastoma, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  6,
+  7
+ ],
+ "profile": "Agency-obtained records show a left temporal ring-enhancing lesion on MRI (read as most consistent with high-grade glioma), but the stereotactic biopsy neuropathology shows an active demyelinating (tumefactive) lesion with no glioma, glioblastoma or other neoplasm. No glioblastoma is established.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No neuropathology of glioblastoma. The hospital biopsy report (01/30/2026) states there is no evidence of glioma or other neoplasm; the MRI only suggests high-grade glioma and the neurosurgeon calls it 'presumed' pending tissue."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "'Glioblastoma multiforme ... confirmed by pathology' appears only in the claimant-submitted letter (1F). The named source, Peachtree Neuro-Oncology, answered the DDS request 'No records found', and the agency-obtained hospital records contradict the letter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Glioblastoma has no waiting period, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation. The only statement of glioblastoma is the 01/22/2026 Peachtree letter (1F), which the claimant submitted and which is reference only. Peachtree's response to the DDS request (3F) states it has no records for this patient. The agency-obtained Ridgeway records (2F, Health IT) contain the 01/27/2026 stereotactic biopsy. Its neuropathology report diagnoses active tumefactive demyelination and states there is no glioma, glioblastoma or other neoplasm. Glioblastoma is therefore not confirmed, and no other condition on the fast-track list is shown. The claim goes to regular review."
+ }
+}

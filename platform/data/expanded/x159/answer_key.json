@@ -1,0 +1,35 @@
+{
+ "case_id": "x159",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The treating neurologist and neuropsychologist both document amnestic MCI with preserved independence, state dementia criteria are not met and that Alzheimer's disease has not been diagnosed. The only 'Alzheimer's' wording comes from the claimant's flag and the daughter's letter, so the condition requirement of rule card v2 is not met and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Amnestic mild cognitive impairment, single domain, with preserved functional independence (MoCA 24-25/30, CDR 0.5, FAQ 2/30; neuropsychology: dementia criteria not met). Alzheimer's disease has not been diagnosed; etiology undetermined and biomarkers pending.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained neurology and neuropsychology records diagnose amnestic MCI, state dementia criteria are not met, and explicitly state that no Alzheimer's disease diagnosis has been made. Rule card v2 requires an Alzheimer's diagnosis documenting progressive dementia with cognitive and functional testing."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The agency-obtained records are what show the condition is not established. The 'Alzheimer's' statement appears only in the claimant-submitted daughter's letter, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Not applicable: Alzheimer's disease not confirmed. (Onset age 61 would be before 65, but this does not matter without the diagnosis.)"
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The claimant is under 65 (DOB 07/18/1964). The agency-obtained records do not support Young-Onset Alzheimer's Disease. The neurologist (Exhibit 3F) diagnoses amnestic MCI, says it does not meet dementia criteria, and states explicitly that no Alzheimer's diagnosis has been made. The neuropsychological evaluation (Exhibit 2F) also says dementia criteria are not met and that it does not establish Alzheimer's. Mild cognitive impairment is listed as not confirming the condition. The only assertion of Alzheimer's is the daughter's statement (4F), which the claimant submitted and is reference only. Because no agency-obtained record confirms the condition, the source requirement is not met either. The CAL flag reflects the allegation only. Duration does not apply because the condition is not confirmed. The claim goes to regular review."
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "case_id": "x159",
+ "title": "Memory complaints, 61 y/o roofer: amnestic MCI, function preserved; Alzheimer's disease not diagnosed in agency records",
+ "claim_type": "concurrent",
+ "filing_date": "2026-03-29",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Alder Falls Family Medicine",
+  "Cedar Lake Memory & Neurology Center",
+  "Evergreen Neuropsychology"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_alder_falls_family_medicine_records",
+   "title": "Alder Falls Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Falls Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_alder_falls_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_evergreen_neuropsychology_records",
+   "title": "Evergreen Neuropsychology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "EVERGREEN NEUROPSYCHOLOGY ASSOCIATES",
+   "doc_date": "",
+   "file": "docs/D03_evergreen_neuropsychology_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+   "title": "Cedar Lake Memory and Neurology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cedar Lake Memory & Neurology Center",
+   "doc_date": "",
+   "file": "docs/D04_cedar_lake_memory_and_neurology_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_family_statement_claimant",
+   "title": "Family statement claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Statement of Dana Whitaker-Pruitt",
+   "doc_date": "",
+   "file": "docs/D05_family_statement_claimant.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/29/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

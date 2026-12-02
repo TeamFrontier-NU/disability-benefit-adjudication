@@ -1,0 +1,76 @@
+{
+ "case_id": "x081",
+ "title": "Gastric adenocarcinoma, stage IV with biopsy-proven liver metastases; claimant wrote only 'tumor in stomach'",
+ "claim_type": "ssdi",
+ "filing_date": "2026-07-02",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Sonoran Cancer Institute",
+  "Saguaro Regional Medical Center",
+  "Saguaro Primary Care"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_saguaro_regional_medical_center_records",
+   "title": "Saguaro Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SAGUARO REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_saguaro_regional_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_sonoran_cancer_institute_records",
+   "title": "Sonoran Cancer Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Sonoran Cancer Institute",
+   "doc_date": "",
+   "file": "docs/D03_sonoran_cancer_institute_records.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/02/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

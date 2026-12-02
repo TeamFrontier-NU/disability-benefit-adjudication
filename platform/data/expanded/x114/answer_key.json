@@ -1,0 +1,35 @@
+{
+ "case_id": "x114",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "Agency-obtained pathology shows adenocarcinoma of the lung with metastatic nodes at stations 4R and 7, and the thoracic surgeon states the tumor is unresectable. That meets the non-small cell lung cancer rule with no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Non-small cell lung cancer (adenocarcinoma, RUL) with biopsy-proven N2 mediastinal nodal spread (stations 4R, 7), stage IIIB, declared unresectable by the thoracic surgeon.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "EBUS pathology shows NSCLC adenocarcinoma with metastatic nodes at 4R and 7 (beyond the hilar nodes), and the thoracic surgeon states the tumor is unresectable."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and surgery consult came from Aspen Creek Regional Medical Center via Health IT; the oncology note came via ERE, all in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to non-small cell lung cancer once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The pathology report (Exhibit 1F, p.1) confirms invasive adenocarcinoma, a non-small cell lung carcinoma, from the right upper lobe biopsy. It also shows metastatic NSCLC in the mediastinal nodes at stations 4R and 7, which is spread beyond the hilar nodes. The thoracic surgeon's consult (Exhibit 1F, p.2) documents that the tumor is unresectable, and the oncology note (Exhibit 2F) confirms this. Both exhibits came to DDS directly from the providers, through Health IT and Electronic Records Express, in answer to DDS requests. NSCLC has no duration requirement. Condition, source and duration requirements are all met, so the claim goes to fast-track review. The unanswered request to the PCP is not needed for this decision."
+ }
+}

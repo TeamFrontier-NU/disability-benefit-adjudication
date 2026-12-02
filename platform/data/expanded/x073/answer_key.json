@@ -1,0 +1,35 @@
+{
+ "case_id": "x073",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "Both records, obtained directly from the providers, establish fibromyalgia with a normal strength, gait, joint and laboratory work-up. Fibromyalgia is a real and treated condition but is not on the fast-track list, so the claim goes to regular review, which does not deny benefits. The QDD flag came from the claimant's wording alone.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Fibromyalgia (widespread pain, fatigue, poor sleep) with normal strength, gait, joint exam and inflammatory labs; plus HTN, GERD, obesity and moderate depression. Not a fast-track condition.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show fibromyalgia only, with no evidence of inflammatory, muscle or neurologic disease. Fibromyalgia is not on the rule card's condition list."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records came directly from the providers (ERE, Health IT), but they do not describe a listed condition."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Duration is only relevant for a qualifying condition; the three-month rule applies only to spinal cord injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F rheumatology via ERE, 2F PCP via Health IT) confirm fibromyalgia, depression, HTN, GERD, obesity and vitamin D insufficiency. None of these is among the 13 fast-track conditions, so the claim goes to regular review. The QDD selection reflects only the claimant's allegations and is not a finding. Source and duration checks do not apply because no listed condition is present."
+ }
+}

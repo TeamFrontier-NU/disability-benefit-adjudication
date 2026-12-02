@@ -1,0 +1,34 @@
+{
+ "case_id": "x151",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "Liver core biopsy pathology obtained by the DDS from the hospital diagnoses hepatocellular carcinoma, and the treating hepatologist's note agrees. Source is agency-obtained and HCC has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Hepatocellular carcinoma (segment 6, 6.1 cm) confirmed by liver core biopsy pathology on a background of HCV cirrhosis",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the segment 6 liver mass diagnoses hepatocellular carcinoma, moderately differentiated, with immunostains excluding metastasis and cholangiocarcinoma. Hepatology note confirms biopsy-proven HCC."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology obtained directly from Huron Ridge Medical Center via Health IT, and the hepatology note from Great Lakes Liver & Digestive Care via ERE, both in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Hepatocellular carcinoma has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The Huron Ridge surgical pathology report (Exhibit 1F) shows a needle core biopsy of the liver segment 6 mass diagnostic of hepatocellular carcinoma. Immunohistochemistry (HepPar-1, arginase-1 and glypican-3 positive; CK7, CK19 and CDX2 negative) excludes metastatic adenocarcinoma and cholangiocarcinoma. DDS obtained this report directly through Health IT in answer to its own request. The hepatology note (2F, via Electronic Records Express) separately supports the diagnosis with a LI-RADS 5 MRI and AFP of 388 and later 296. HCC has no waiting period, and the unanswered Pinecrest request is not needed. All three checks are met, independent of the claimant-based CAL flag."
+ }
+}

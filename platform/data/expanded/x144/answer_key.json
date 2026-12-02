@@ -1,0 +1,35 @@
+{
+ "case_id": "x144",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The primary care notes and MRI show a real, worsening cognitive problem but expressly leave the cause undetermined. The only Alzheimer's diagnosis is on a printout the claimant brought in, and the request to the neurology clinic that would confirm it, with neuropsychological testing, has not been answered. Until agency-obtained records confirm the diagnosis, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Progressive cognitive decline at age 50 with MoCA falling from 21/30 to 17/30, nonspecific mild hippocampal/parietal volume loss on MRI, and etiology undetermined. The agency-obtained records establish only cognitive impairment under evaluation; no Alzheimer's diagnosis, neuropsychological testing or biomarkers have been received.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records say 'etiology undetermined' and 'No dementia diagnosis established'; the MRI is 'nonspecific' and not diagnostic. They point toward a neurodegenerative process but do not diagnose Alzheimer's disease or include neuropsychological test results."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The Alzheimer's diagnosis appears only on a claimant-submitted portal printout (3F). The DDS request to Triangle Memory & Neurology (11/05/2026, follow-up 11/20/2026) is unanswered, so there is no agency-obtained confirmation yet."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established from agency-obtained records; no waiting period applies to young-onset Alzheimer's anyway."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The records the agency obtained do not confirm Alzheimer's disease. The primary care records (1F, Electronic Records Express) document progressive cognitive decline with MoCA scores falling from 21 to 17, but the doctor states the cause is undetermined and that no dementia diagnosis was established. The MRI (2F, fax in answer to a DDS request) shows volume loss that the radiologist calls nonspecific and 'not diagnostic of any specific entity.' The only Alzheimer's diagnosis (G30.0) is on a patient-portal after-visit summary the claimant submitted (3F), which is reference only. The DDS request to Triangle Memory & Neurology (Dr. Pathak) is still unanswered. The CAL flag reflects the claimant's allegation only. No waiting period applies to this condition, but because neither the condition nor the source requirement is met, the claim goes to regular review."
+ }
+}

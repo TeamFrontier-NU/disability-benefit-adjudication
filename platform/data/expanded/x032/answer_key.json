@@ -1,0 +1,34 @@
+{
+ "case_id": "x032",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The medical facts are all there: a complete T10 AIS A injury confirmed by exams obtained directly from the hospitals. The only failed check is duration. The injury was on 06/13/2026 and the last agency-obtained exam is 09/02/2026, about 11 weeks, so the 3-continuous-month requirement is not yet shown. This goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T10, AIS A, LEMS 0/50, with no voluntary movement or sensation below T10 in both legs, from a fall on 06/13/2026.",
+ "scenario": "N_duration",
+ "difficulty": "hard",
+ "failed_check": "duration",
+ "condition_check": {
+  "status": "met",
+  "reason": "Inpatient and rehabilitation exams (ISNCSCI 06/18, 06/29 and 09/02/2026) document AIS A with LEMS 0/50, no motor or sensory function below T10 and no sacral sparing. The MRI alone only suggests it, but the clinical exams confirm it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All the confirming exams are in records the Michigan DDS obtained directly from Huron Valley Medical Center (Health IT) and Northern Pines Rehabilitation Hospital (Electronic Records Express)."
+ },
+ "duration_check": {
+  "status": "not_met",
+  "reason": "Loss began 06/13/2026 and the latest agency-obtained record is the 09/02/2026 rehab exam, 81 days (about 11.5 weeks, under 3 continuous months). The 3-month point (09/13/2026) falls after that last record, even though the screen was printed on 09/14/2026; printing or review dates do not count as evidence of loss."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Agency-obtained records confirm a complete spinal cord injury: the HVMC discharge summary (Health IT) and the Northern Pines notes (Electronic Records Express) show AIS A, lower extremity motor score 0/50, and no voluntary movement in any lower-extremity muscle group. The condition and source checks are therefore met. The duration check is not. Loss of function began at the fall on 06/13/2026. The latest agency-obtained record is dated 09/02/2026, which is 11 weeks after the injury, short of the required 3 continuous months (06/13 to 09/13/2026). The unanswered PCP request adds nothing yet. The claim goes to regular review."
+ }
+}

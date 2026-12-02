@@ -1,0 +1,35 @@
+{
+ "case_id": "x277",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The bone marrow report, written in WHO-HAEM5 / ICD-O / ELN shorthand, diagnoses AML with 68% blasts, which is the acute leukemia the card requires pathology for, and the DDS obtained it from the hospital. No duration applies, and first remission does not remove the diagnosis. The ED smear review and the claimant's printout alone would only have suggested it.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Acute myeloid leukemia (AML with mutated NPM1, FLT3-ITD positive) diagnosed by bone marrow aspirate/biopsy with flow cytometry, 68% marrow blasts; now in first complete remission on consolidation.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Hematopathology report SP26-00718 gives 'AML with mutated NPM1 (WHO-HAEM5; ICD-O 9877/3)' with 68% marrow blasts and a myeloid flow phenotype (cMPO+, CD34/CD117+); ICD-10 C92.00. The oncologist's note repeats the diagnosis. The language is entirely technical (WHO-HAEM5, ICD-O, ELN 2022, C92.00), but it is a bone marrow pathology diagnosis of acute myeloid leukemia at well above 20% blasts."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The marrow pathology (and ED smear review) came from Mesquite Creek Regional Hospital via Health IT, and the oncology note from Prairie Rose Cancer Institute via ERE, both in answer to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for acute leukemia under rule card v2; remission after treatment (CR1, MRD-negative) does not undo the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The bone marrow biopsy final report (Exhibit 1F) diagnoses acute myeloid leukemia, and flow cytometry confirms myeloid lineage. The DDS obtained this report directly from the hospital through Health IT, so it counts as agency-obtained evidence. The claimant's portal printout (3F) is reference only and is not needed. Under the rule card, remission (CR1, MRD-negative per 2F) does not undo the diagnosis. Acute leukemia has no waiting period. The pending Prairie Rose inpatient chart request does not affect the key finding. All three checks are met, so the claim goes to fast-track review."
+ }
+}

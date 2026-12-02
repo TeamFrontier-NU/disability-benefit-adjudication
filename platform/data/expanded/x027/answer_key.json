@@ -1,0 +1,35 @@
+{
+ "case_id": "x027",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The cytology addendum to the Rainier Peak discharge summary, obtained directly by DDS, reports adenocarcinoma of pancreatic ductal type from the EUS-FNA of the head mass, and the oncologist's note repeats it. That meets the pancreatic cancer rule with no waiting period, even though the diagnosis list in the same summary still reads 'pending'. The claim goes to fast-track review.",
+ "key_pages": [
+  8,
+  9
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma, confirmed by EUS-guided fine needle aspiration cytology of the pancreatic head mass (RC26-0871, 03/02/2026, reported 03/06/2026); now stage IV on mFOLFIRINOX.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Cytopathology of the EUS-FNA specimen reports adenocarcinoma, pancreatic ductal type, with IHC negative for neuroendocrine markers (so not an islet cell tumor). The result sits in the 03/06/2026 addendum at the end of the discharge summary and is repeated in the oncology history."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The cytology addendum and the CT, EUS/ERCP and discharge records came from Rainier Peak Medical Center through Health IT; the oncology note came through Electronic Records Express; PCP notes came by fax in answer to DDS requests. Nothing the decision rests on came from the claimant."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Pancreatic cancer has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The cytopathology report (RC26-0871) is quoted in the discharge summary addendum in Exhibit 2F. It shows pancreatic ductal adenocarcinoma from the EUS-FNA of the head mass. Immunostains are negative for synaptophysin and chromogranin, which argues against a neuroendocrine (islet cell) tumor. This meets the rule card's requirement of pathology showing non-islet cell adenocarcinoma of the pancreas. Exhibit 2F was obtained by the DDS directly from the hospital through Health IT, so it is an acceptable source. Exhibit 3F, the oncology note obtained through Electronic Records Express, independently confirms biopsy-proven pancreatic ductal adenocarcinoma. The unanswered requests to Bellmont Imaging and Urgent Care are not needed for this finding. Pancreatic cancer has no waiting period. Fast-track review is supported by the records, not by the screen flag."
+ }
+}

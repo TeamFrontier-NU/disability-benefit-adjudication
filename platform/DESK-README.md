@@ -83,6 +83,7 @@ restarts: download it from Oversight → Settings and data.
 | `desk_views/` | The six pages |
 | `desk/efolder.py` | Builds a case from a claim folder; reads exhibit stamps and the exhibit list |
 | `desk/library.py` | Case sources: study folders, simulated library, expanded set, uploads |
+| `data/expanded/` | The 200 expanded synthetic claims (88 fast track, 112 regular review), copied from project files `05-expanded-cases/platform-format`. The desk shows the claimant's name, not the generator's title, and shows the reference answer only after a signed decision. No AI readings are recorded for them yet, so in replay mode they sit in the human queue. |
 | `desk/engine.py` | Reader modes, the locked pipeline, the desk's extra checks, fail-safe routing |
 | `desk/audit.py` | Random draws and the statistics |
 | `desk/store.py` | SQLite decision and audit log (`data/desk.db`, not committed) |

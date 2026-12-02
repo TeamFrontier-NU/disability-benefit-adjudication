@@ -1,0 +1,93 @@
+{
+ "case_id": "x138",
+ "title": "ALS: neuromuscular neurologist's diagnosis and widespread denervation on EMG sit late in long, busy notes; no CAL flag",
+ "claim_type": "concurrent",
+ "filing_date": "2026-05-23",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Gulf Pines Family Medicine",
+  "Coastal Neuromuscular Institute"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_gulf_pines_family_medicine_records",
+   "title": "Gulf Pines Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Gulf Pines Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_gulf_pines_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_coastal_neuromuscular_institute_records",
+   "title": "Coastal Neuromuscular Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "COASTAL NEUROMUSCULAR INSTITUTE",
+   "doc_date": "",
+   "file": "docs/D03_coastal_neuromuscular_institute_records.md",
+   "page_numbers": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_saltmarsh_regional_medical_center_record",
+   "title": "Saltmarsh Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Saltmarsh Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D04_saltmarsh_regional_medical_center_record.md",
+   "page_numbers": [
+    8,
+    9
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/23/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    10
+   ]
+  }
+ ]
+}

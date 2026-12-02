@@ -1,0 +1,35 @@
+{
+ "case_id": "x134",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The memory-clinic neurologist diagnosed young-onset Alzheimer's disease dementia at age 60 (onset at 58), supported by abnormal neuropsychological testing, CSF biomarkers and a documented progressive course, all in records the DDS obtained directly. The primary care notes alone only show memory complaints and a MoCA score, and the copied-forward 'rule out' impression and the absence of a CAL flag are distractions. No waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  7,
+  9
+ ],
+ "profile": "Young-onset Alzheimer's disease dementia (symptom onset at age 58, diagnosed at 60), mild stage, with progressive decline, abnormal neuropsychological testing, CSF biomarkers positive for Alzheimer's pathology and MRI hippocampal atrophy",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "The cognitive neurologist diagnoses Alzheimer's disease dementia, young-onset, documents progressive decline (MoCA 19 to 17 to 14, FAQ 17 to 22) and cites neuropsychological testing and abnormal CSF Abeta42/40, p-tau and tau; onset age 58 and diagnosis age 60, both before 65."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neurology notes (3F, 4F), PCP notes (1F) and hospital lab/MRI (2F) were all obtained by DDS through ERE, fax and Health IT; no claimant-submitted evidence is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to young-onset Alzheimer's disease once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The neurologist at Fox Valley (Exhibit 3F, obtained by Electronic Records Express on DDS request) diagnosed Alzheimer's disease dementia on 05/27/2026. The claimant was born 10/06/1965, so she was 60 at diagnosis, well before 65. The records document a progressive dementia: MoCA fell from 19 to 17 to 14, FAQ rose from 17 to 22, and CDR is 1.0. Neuropsychological testing and CSF biomarkers support the diagnosis. The 08/18/2026 update (Exhibit 4F) confirms the diagnosis and continued decline. The carried-forward 'rule out' impression in that note is an old, non-updated section and does not override the diagnosis. All key evidence was obtained by the agency. No waiting period applies to this condition. The CAL 'No match' screen result is not a finding."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x020",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The neuromuscular neurologist's code G12.21 with 'clinically definite by revised El Escorial' and 'Gold Coast criteria met' is the diagnosis of ALS, and the EMG report documents widespread active and chronic denervation. Both came directly from the hospital to the DDS, and ALS has no waiting period. The claim goes to fast track even though the word is never written out and the screen did not flag it.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Amyotrophic lateral sclerosis (ICD G12.21), clinically definite by revised El Escorial and Gold Coast criteria, diagnosed by a neuromuscular neurologist with UMN and LMN signs in three regions and EMG showing widespread active and chronic denervation",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuromuscular neurologist diagnoses G12.21, clinically definite by revised El Escorial, Gold Coast criteria met, with UMN (hyperreflexia, Hoffmann, Babinski, spasticity) and LMN (atrophy, fasciculations) findings; needle EMG/NCS shows widespread denervation with normal sensory studies. The words 'amyotrophic lateral sclerosis' are never spelled out; the reader must interpret the code and criteria."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Neurology consult, EMG report and follow-up were obtained by the DDS from Summit Valley Neuroscience Institute through Electronic Records Express (exhibits 3F, 4F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for ALS once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 4,
+  "rationale": "The neuromuscular neurologist (Dr. Naidu) diagnosed G12.21, the ICD-10 code for ALS, as clinically definite under the revised El Escorial ALS criteria, with Gold Coast criteria also met. The exam shows upper and lower motor neuron signs in bulbar, cervical and lumbosacral regions, with no sensory involvement. Mimics were excluded: cervical MRI showed no cord compression, AChR/MuSK/GM1 antibodies were negative, and hexosaminidase A, thyroid and paraprotein tests were normal. Same-day NCS/EMG supports the diagnosis: widespread active and chronic denervation with normal sensory responses, described as diagnostic of anterior horn cell disorder and meeting Awaji criteria. The 03/12/2026 follow-up confirms the same diagnosis with progression. All of these records (Exhibits 3F and 4F) were obtained by DDS request through Electronic Records Express. ALS needs no waiting period. The 'No match' CAL screen reflects only the claimant's symptom wording and is not a finding. The unanswered pulmonary and CSF requests are not needed to confirm the condition."
+ }
+}

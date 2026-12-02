@@ -1,0 +1,35 @@
+{
+ "case_id": "x058",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The imaging and hepatology records, obtained by the DDS, show cirrhosis with an indeterminate LR-3 observation that stayed unchanged at 3 months, a mildly raised AFP, and no biopsy. Rule card v2 requires pathology or LR-5 imaging with an elevated AFP, so HCC is not confirmed and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  7
+ ],
+ "profile": "Compensated cirrhosis (prior HCV, SVR) with a 1.5 cm segment 6 observation categorized LI-RADS LR-3 (indeterminate) on two multiphase MRIs; mildly elevated AFP; no pathology and no LR-5 imaging; HCC is not diagnosed",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Rule card v2 needs liver pathology showing cancer, or CT/MRI read as diagnostic of HCC together with an elevated AFP. The AFP is mildly elevated (18.4, then 16.9), but both MRIs read the observation as LR-3 (intermediate probability, not diagnostic of HCC, no arterial phase hyperenhancement, no washout, no capsule, no growth). No biopsy was done and the hepatologist states no HCC diagnosis has been made."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Imaging and hepatology records were obtained directly by the DDS (Health IT and ERE), but they do not confirm HCC; the 'liver cancer' wording comes only from the claimant's portal printout and handwritten note."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to HCC, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes from the claimant's own words ('Liver cancer'). Under the rule card, HCC is confirmed only by pathology or by CT/MRI read as diagnostic of HCC together with an elevated AFP. The agency-obtained records (Health IT imaging and ERE hepatology) do not meet either route. No biopsy was performed. Both MRIs (01/22/2026 and 04/28/2026) read the segment 6 observation as LR-3, 'not diagnostic of HCC', with no APHE, washout or growth. AFP is mildly elevated (18.4, then 16.9), but an elevated AFP without diagnostic imaging does not qualify. The hepatologist explicitly states that no HCC diagnosis has been made. Cirrhosis alone is not on the list. The claimant-submitted portal note is reference only and in any case shows only a screening US-3 finding. The unanswered Dunmore Family Practice request would not change this. The condition is not confirmed, so the claim goes to regular review."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x161",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "A cognitive neurologist diagnosed early-onset Alzheimer's disease at age 49 and documented progressive decline with neuropsychological testing, MRI, CSF and amyloid PET. All of it came from providers on DDS request, and no waiting period applies. Fast-track review is appropriate.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Early-onset (young-onset) Alzheimer's disease dementia in a 49-year-old, diagnosed by a behavioral neurologist with neuropsychological testing, MRI, CSF and amyloid PET confirmation, and documented progressive decline",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neurologist diagnoses early-onset Alzheimer's disease with onset before age 50; neuropsychological testing (major neurocognitive disorder due to Alzheimer's), MRI hippocampal atrophy, abnormal CSF and positive amyloid PET; serial MoCA 20, 19, 18, 15 and CDR 1.0 to 2.0 show progression."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All key records (neurology, neuropsychology, PCP) were obtained directly from the providers by DDS (Health IT, ERE, fax)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for young-onset Alzheimer's disease under rule card v2."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition is met. The neurologist (Exhibit 3F) diagnoses early-onset Alzheimer's disease in a 49-year-old (DOB 05/04/1976), well before age 65. The records document a progressive dementia with serial MoCA scores of 20, 19, 18 and 15, and CDR rising from 1.0 to 2.0. They also include formal neuropsychological testing (Exhibit 2F) showing an amnestic profile consistent with Alzheimer's disease, with depression excluded. CSF and amyloid PET results are concordant. Source is met. Exhibits 1F, 2F and 3F were all obtained by DDS request (fax, Electronic Records Express, Health IT). The unanswered MRI request is not needed, because the key finding does not depend on it. Duration has no waiting period for a CAL condition. The CAL flag was not relied on."
+ }
+}

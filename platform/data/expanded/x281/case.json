@@ -1,0 +1,107 @@
+{
+ "case_id": "x281",
+ "title": "Memory complaints with MoCA 21/30 in severe depression; neuropsychology and neurology find no Alzheimer's disease or dementia",
+ "claim_type": "ssdi",
+ "filing_date": "2026-05-11",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Cascade Family Medicine",
+  "Tamarack Neurology & Memory Clinic",
+  "Harbor Behavioral Health"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_family_letter_claimant",
+   "title": "Family letter claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Rachel Ortiz",
+   "doc_date": "",
+   "file": "docs/D02_family_letter_claimant.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D03_cascade_family_medicine_records",
+   "title": "Cascade Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cascade Family Medicine",
+   "doc_date": "",
+   "file": "docs/D03_cascade_family_medicine_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_tamarack_neurology_records",
+   "title": "Tamarack Neurology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "TAMARACK NEUROLOGY & MEMORY CLINIC",
+   "doc_date": "",
+   "file": "docs/D04_tamarack_neurology_records.md",
+   "page_numbers": [
+    5,
+    6
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_tamarack_valley_neuropsychology_records",
+   "title": "Tamarack Valley Neuropsychology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "TAMARACK VALLEY NEUROPSYCHOLOGY",
+   "doc_date": "",
+   "file": "docs/D05_tamarack_valley_neuropsychology_records.md",
+   "page_numbers": [
+    7,
+    8
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/11/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

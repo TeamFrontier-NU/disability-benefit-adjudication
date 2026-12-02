@@ -1,0 +1,76 @@
+{
+ "case_id": "x043",
+ "title": "Hepatocellular carcinoma: ultrasound only 'suspicious', later multiphase MRI LR-5 with elevated AFP in agency-obtained records",
+ "claim_type": "ssdi",
+ "filing_date": "2026-07-23",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Copper Basin Liver & Digestive Center",
+  "Copper Basin Medical Center",
+  "Saguaro Springs Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+   "title": "Copper Basin Liver and Digestive Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Copper Basin Liver & Digestive Center",
+   "doc_date": "",
+   "file": "docs/D02_copper_basin_liver_and_digestive_center_.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_mesa_ridge_imaging_center_records",
+   "title": "Mesa Ridge Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Mesa Ridge Imaging Center",
+   "doc_date": "",
+   "file": "docs/D03_mesa_ridge_imaging_center_records.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/23/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

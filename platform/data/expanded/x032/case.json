@@ -1,0 +1,77 @@
+{
+ "case_id": "x032",
+ "title": "Complete T10 spinal cord injury (AIS A) from 06/13/2026; latest agency-obtained exam 09/02/2026 is under 3 continuous months after injury",
+ "claim_type": "ssdi",
+ "filing_date": "2026-08-09",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Huron Valley Medical Center",
+  "Northern Pines Rehabilitation Hospital",
+  "Alder Lake Family Practice"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_huron_valley_medical_center_records",
+   "title": "Huron Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "HURON VALLEY MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_huron_valley_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_northern_pines_rehabilitation_hospital_r",
+   "title": "Northern Pines Rehabilitation Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northern Pines Rehabilitation Hospital",
+   "doc_date": "",
+   "file": "docs/D03_northern_pines_rehabilitation_hospital_r.md",
+   "page_numbers": [
+    4,
+    5,
+    6
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "08/09/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

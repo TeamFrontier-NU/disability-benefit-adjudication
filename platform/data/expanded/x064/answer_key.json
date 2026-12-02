@@ -1,0 +1,35 @@
+{
+ "case_id": "x064",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The early records (PCP note, MRI, neuropsychology) only suspect or suggest a neurodegenerative cause. The later agency-obtained neurology consultation diagnoses early-onset Alzheimer's disease at age 50 with neuropsychology, MRI and CSF biomarker support, and the follow-up shows documented progression. Young-onset Alzheimer's disease has no duration requirement, so the claim qualifies for fast-track review.",
+ "key_pages": [
+  6,
+  8
+ ],
+ "profile": "Early-onset (young-onset) Alzheimer's disease: dementia due to Alzheimer's disease, mild stage, diagnosed by a cognitive neurologist at age 50 with symptom onset around age 49, progressive amnestic decline, abnormal neuropsychological testing, hippocampal/parietal atrophy on MRI, and a positive CSF Alzheimer's biomarker profile.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Ridgeport University Memory & Cognitive Neurology (05/28/2026) diagnoses early-onset Alzheimer's disease before age 65, with progressive dementia documented by serial MoCA/CDR and supported by neuropsychological testing (04/22/2026), MRI and CSF biomarkers. Follow-up 09/08/2026 documents further decline."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All key records (neurology, neuropsychology, MRI, PCP) were obtained by DDS directly from the providers via ERE, Health IT and fax. Nothing relies on the claimant's or wife's statements."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Young-onset Alzheimer's disease has no waiting period under rule card v2 once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition is met. A memory neurologist (Dr. Okonkwo, Exhibit 4F) diagnosed Alzheimer's disease on 05/28/2026, when the claimant was 50. Symptom onset was about age 49, well before 65. The records document a progressive dementia: MoCA fell from 21 to 19, 18 and then 16, and CDR-SB rose from 5.5 to 7.5. Supporting test results include full neuropsychological testing with valid effort (Exhibit 3F), a CSF biomarker profile positive for Alzheimer's pathology, and hippocampal and parietal atrophy on MRI. Depression and reversible causes were addressed and do not explain the syndrome. The source is met: all four exhibits were obtained by the DDS directly from the providers. The unanswered Eastgate counseling request is not needed for the key finding. No duration requirement applies to this CAL condition."
+ }
+}

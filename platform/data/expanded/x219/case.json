@@ -1,0 +1,89 @@
+{
+ "case_id": "x219",
+ "title": "Right hilar mass, CT 'highly suspicious for malignancy'; EBUS pathology requested by DDS and not received",
+ "claim_type": "ssdi",
+ "filing_date": "2026-06-30",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Alder Creek Family Medicine",
+  "Evergreen Valley Medical Center",
+  "Cascade Chest & Pulmonary Associates"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_alder_creek_family_medicine_records",
+   "title": "Alder Creek Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Creek Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_alder_creek_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_evergreen_valley_medical_center_records",
+   "title": "Evergreen Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Evergreen Valley Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_evergreen_valley_medical_center_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_cascade_chest_and_pulmonary_records",
+   "title": "Cascade Chest and Pulmonary records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cascade Chest & Pulmonary Associates",
+   "doc_date": "",
+   "file": "docs/D04_cascade_chest_and_pulmonary_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "06/30/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

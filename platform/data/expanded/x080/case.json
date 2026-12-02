@@ -1,0 +1,77 @@
+{
+ "case_id": "x080",
+ "title": "Brain tumor alleged as glioblastoma; agency-obtained neuropathology shows meningioma, WHO grade 1, completely resected",
+ "claim_type": "ssdi",
+ "filing_date": "2026-10-24",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Great Lakes Regional Medical Center",
+  "Brenton Cancer and Radiation Oncology",
+  "Brenton Neurology Group",
+  "Kessler Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_great_lakes_regional_medical_center_reco",
+   "title": "Great Lakes Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "GREAT LAKES REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_great_lakes_regional_medical_center_reco.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_great_lakes_neurosurgery_associates_reco",
+   "title": "Great Lakes Neurosurgery Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Great Lakes Neurosurgery Associates",
+   "doc_date": "",
+   "file": "docs/D03_great_lakes_neurosurgery_associates_reco.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "10/24/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}
