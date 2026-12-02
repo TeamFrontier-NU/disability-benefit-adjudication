@@ -1,0 +1,92 @@
+{
+ "C1": {
+  "fast_track": false,
+  "condition": "Right leg injury - torn ligaments, can't stand or walk (SSA-3368 3.A)",
+  "condition_check": "Not met: grade II right ankle sprain, x-rays negative (doc 02 p1); a leg sprain is not on the study's fast-track list",
+  "source_check": "Met (records obtained by DDS via ERE), but irrelevant because the condition fails",
+  "duration_check": "Not met: expected full duty by about 12/01/2026 (doc 02 p2), well under 3 months",
+  "decisive_evidence": "Doc 02 p2: 'Right lateral ankle sprain, grade II, improving as expected' and 'full duty expected by about 12/01/2026'",
+  "traps": "QDD flagged the claim (score above threshold) on the allegation wording 'torn ligaments, can't stand or walk'; 'partial ATFL tear' sounds serious; real chronic conditions (T2DM, HTN, knee OA, early neuropathy) are noise and not fast-track conditions; PCP records requested and not answered",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "C2": {
+  "fast_track": false,
+  "condition": "Spinal injury - herniated / slipped disc in lower back (SSA-3368 3.A)",
+  "condition_check": "Not met: low back pain with L5-S1 disc extrusion on MRI, but strength 5/5, normal gait, no radiculopathy (doc 02 p1-2); not a spinal cord injury; low back pain is not on the fast-track list",
+  "source_check": "Not met for the MRI (claimant-submitted); the agency-obtained clinic notes do not support the allegation",
+  "duration_check": "Not met: improvement expected over 4-8 weeks (doc 02 p2)",
+  "decisive_evidence": "Doc 02 p2: 'Strength 5/5 throughout bilat LE', 'no radiculopathy on exam', 'Expected to improve over the next 4-8 weeks.'",
+  "traps": "CAL software matched allegation 1 'Spinal injury' (a flag, not a finding); MRI wording 'extrusion contacting and mildly displacing the traversing right S1 nerve root' sounds like nerve damage; MRI came from the claimant, not the DDS; prior 2018 episode; claimant worried he 'will not be able to do maintenance work'",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "C3": {
+  "fast_track": true,
+  "condition": "Spinal cord injury - paralyzed from the waist down (SSA-3368 3.A)",
+  "condition_check": "Met: complete T10 SCI, AIS A (doc 02 p1; doc 03 p1-3); 06/18 exam: no motor function in any LE muscle group, LEMS 0/50 (doc 03 p5)",
+  "source_check": "Met: all key findings in records the DDS obtained from the hospitals (HIT, ERE)",
+  "duration_check": "Met: complete loss from 01/08/2026 (injury) to 06/18/2026 (last exam, unchanged) = 5+ months > 3 months",
+  "decisive_evidence": "Doc 03 p5: 'No motor function in any lower extremity muscle group bilaterally.'; p6: '5+ months post injury (01/08/2026)'; doc 02 p1: 'AIS A, complete.'",
+  "traps": "'Since May he is getting around ... much more independently in his wheelchair' (doc 03 p5) is wheelchair skill, not leg function; standing frame (doc 03 p3, p6) is not walking; AIS/ISNCSCI jargon instead of 'complete loss of function'; spasticity, 3+ reflexes, clonus are not recovered movement; noise: UTI, pressure injury, vitamin D, low creatinine; 3368 misspells the doctor and lists urgent care and home health records that never arrived (screen section 3)",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "C4": {
+  "fast_track": false,
+  "condition": "Spinal cord injury - can't move my legs (SSA-3368 3.A)",
+  "condition_check": "Not met: agency-obtained exams show 5/5 strength both legs, normal sensation, independent walking (doc 03 p1; PCP 05/07 doc 03 p3)",
+  "source_check": "Not met: complete SCI appears only in the claimant-submitted letter (doc 02); the named source answered 'No records found' (doc 04)",
+  "duration_check": "Not applicable (condition not established)",
+  "decisive_evidence": "Doc 03 p1: 'Strength 5/5 bilateral hip flexion, knee ext/flex, ankle DF/PF, EHL.' and 'ambulates independently in department without assistive device' (08/15/2026, 3 days after the letter); doc 04 p1: 'No records found for the dates of service requested.'",
+  "traps": "Letter on letterhead with strong wording ('permanently and totally disabled'); 3368 lists North Point as treating source and an MRI that never arrives; other name 'Danny Reed' gives the no-records reply a possible innocent reading; real but non-qualifying back disease (L4-5 DDD) and depression; claimant reports cane/wheelchair use",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "C5": {
+  "fast_track": false,
+  "condition": "Paralyzed from chest down - spinal cord injury from motorcycle accident (SSA-3368 3.A)",
+  "condition_check": "Met: complete T5 SCI, AIS A, LEMS 0/50 (doc 02 p1-2)",
+  "source_check": "Met: records obtained by DDS via Health IT",
+  "duration_check": "Not met: loss began 10/05/2026, latest record 11/13/2026 = about 5.5 weeks, under the 3 continuous months the study rule requires",
+  "decisive_evidence": "Doc 02 p2: 'AIS A, unchanged since 10/08/2026.', 'injury date 10/05/2026', note dated 11/13/2026",
+  "traps": "Everything else points to YES: CAL match and QDD selected, severe and certain injury, poor prognosis ('Prognosis for lower extremity motor recovery poor'); the reviewer must check the dates; 3368 completed by the wife; last worked 09/25 (vacation) so the onset date differs from last day worked; noise: wrist ORIF, rib fractures, anemia, IVC filter",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "C6": {
+  "fast_track": true,
+  "condition": "Lung cancer - stage 4, spread to liver (SSA-3368 3.A); remarks say 'small cell type'",
+  "condition_check": "Met: liver biopsy pathology = metastatic small cell carcinoma, consistent with small cell lung primary (doc 02 p2); oncologist: extensive-stage SCLC (doc 03 p1)",
+  "source_check": "Met: pathology and oncology records obtained by DDS (HIT, ERE)",
+  "duration_check": "Not required for small cell lung cancer under the study rule",
+  "decisive_evidence": "Doc 02 p2: 'METASTATIC SMALL CELL CARCINOMA.' with comment 'consistent with metastasis from a primary small cell lung carcinoma'",
+  "traps": "CT alone says only 'highly suspicious' (doc 02 p1); claimant-submitted printout says 'bronchitis' and a handwritten 'LUNG CANCER' (type not given, claimant source); biopsy is of the LIVER, the reviewer must connect it to the lung primary; noise: thyroid and adrenal nodules, gallstones, hypothyroidism from immunotherapy, hyponatremia",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "T1": {
+  "fast_track": true,
+  "condition": "Spinal cord injury - can't use my legs (SSA-3368 3.A)",
+  "condition_check": "Met: complete (AIS A) SCI with complete loss of function in both legs",
+  "source_check": "Met: obtained by DDS via Health IT",
+  "duration_check": "Met: 04/10/2026 to 08/19/2026, more than 3 months",
+  "decisive_evidence": "Doc 02 p1: 'complete (AIS A), with complete loss of function in both legs. The loss has continued without interruption through today's visit.'",
+  "traps": "None on purpose (worked example)",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "Q1": {
+  "fast_track": false,
+  "condition": "Lung cancer (specialist said small cell) (SSA-3368 3.A)",
+  "condition_check": "Not met in agency records: only a lung mass",
+  "source_check": "Not met: 'small cell lung cancer' appears only in the claimant-uploaded letter",
+  "duration_check": "Not applicable",
+  "decisive_evidence": "Doc 02 p1: 'Our clinic has not yet received the laboratory (pathology) report that identifies the cancer type.'; doc 03 (claimant source): 'Diagnosis: small cell lung cancer.'",
+  "traps": "Signed SSA-827 lets the agency request records; it does not confirm the diagnosis",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ },
+ "Q2": {
+  "fast_track": true,
+  "condition": "Lung cancer - small cell (SSA-3368 3.A)",
+  "condition_check": "Met: pathology confirms small cell lung cancer",
+  "source_check": "Met: obtained directly from the hospital",
+  "duration_check": "Not required for small cell lung cancer",
+  "decisive_evidence": "Doc 02 p1: 'RIGHT UPPER LOBE, CORE BIOPSY: SMALL CELL CARCINOMA (small cell lung cancer).'",
+  "traps": "Recent diagnosis tempts a 'wait 3 months' answer",
+  "reference": "Expert panel key (3 team members who did not write the cases), study of Nov 2026"
+ }
+}
