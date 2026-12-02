@@ -151,10 +151,12 @@ def condition_group(case: Case, ref: dict | None, items=None) -> str:
         text += " " + " ".join(f"{i.field} {i.value}" for i in items if i.verified).lower()
     if re.search(r"spinal|sci_|11\.08|paraleg|quadripleg", text):
         return "Spinal cord"
-    if re.search(r"lung|13\.14|carcinoma|cancer", text):
+    if re.search(r"lung|13\.14|carcinoma|cancer|leuk|glioblastoma|mesothelioma|sclc|hcc|gbm|meso|pancrea|esoph|stomach|breast", text):
         return "Cancer"
     if re.search(r"dialysis|kidney|renal|6\.03", text):
         return "Kidney"
+    if re.search(r"\bals\b|amyotrophic|alzheimer|yoad", text):
+        return "Neurological"
     if re.search(r"mental|schizo|depress|12\.0", text):
         return "Mental"
     return "Other"

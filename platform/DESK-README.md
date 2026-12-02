@@ -7,7 +7,7 @@ pipeline (`fasttrack/`) that the evaluation tested. Team 06 · Frontier · SEL_P
 ```
 Claim folder ─► Collect ─► AI reads ─► Code verifies ─► SSA rules ─► Examiner signs ─► Claimant notice
 (SSA-16, 3368,  exhibit     checklist,   quote on page,   11.08, 13.14,  fast track or     EN / ES / ZH
- 827, records)  stamps      quote+page   who wrote it     6.03, grid     regular review
+ 827, records)  stamps      quote+page   who wrote it     CAL x12, SCI   regular review
                                          and how it came                 (never a denial)
                        ▲ blind arm (10%): AI hidden until the examiner decides ── Oversight: experiment,
                          second-examiner audit (20% of fast tracks)              audit, equity, validation

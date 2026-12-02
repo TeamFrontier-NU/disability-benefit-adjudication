@@ -129,11 +129,12 @@ with right:
             with st.container(border=True):
                 st.markdown(f"**{rr.label}** " + (ui.chip("met", "ok") if rr.met else ui.chip("not met", "no")),
                             unsafe_allow_html=True)
-                st.caption(ui.RULE_PLAIN.get(rr.path, ""))
+                st.caption(ui.RULE_PLAIN.get(rr.path, "") if rr.path in ui.RULE_PLAIN else "")
                 for c in rr.criteria:
                     st.markdown(f'<div class="crit">{"✅" if c["met"] else "⬜"} {html.escape(c["name"])}</div>',
                                 unsafe_allow_html=True)
-                its = [i for i in items if i.field in FIELDS_FOR.get(rr.path, [])]
+                its = [i for i in items if i.field in FIELDS_FOR.get(rr.path, []) or i.field.startswith(rr.path + ".")
+                       or (i.field in {"lookalike", "contradiction"} and i.value.lower().startswith(rr.path))]
                 if its:
                     with st.expander(f"Quotes behind this rule ({len(its)})", expanded=rr.met):
                         st.markdown("".join(quote_html(i) for i in its), unsafe_allow_html=True)
@@ -141,6 +142,8 @@ with right:
                     st.caption(rr.note)
         if others:
             st.caption("Rules with no supporting finding: " + ", ".join(x.label for x in others))
+        if r.reader_ok and not relevant:
+            st.caption("No finding for any condition on the rule card.")
 
         cannot = [i for i in items if i.verified and not i.counts_for_rules and i.field not in
                   {"visit_date", "diagnosis", "alleged_onset_date"}]
@@ -157,7 +160,7 @@ with right:
                 st.markdown("".join(quote_html(i) for i in dropped), unsafe_allow_html=True)
 
         if r.timeline:
-            with st.expander("Timeline (for the duration rule)", expanded=r.run.routing.path == "11.08"):
+            with st.expander("Timeline (for the duration rule)", expanded=r.run.routing.path in {"11.08", "sci"}):
                 for t in r.timeline:
                     st.markdown(f"- **{t['date']:%m/%d/%Y}** · {html.escape(t['label'])}"
                                 + (f" (p.{t['page']})" if t.get("page") else ""))

@@ -21,8 +21,9 @@ steps = [
     ("2 · Read", "The AI fills a fixed checklist. Every finding must quote the file word for word and give the page."),
     ("3 · Verify", "Code checks each quote on its page. A finding counts only if it is in a medical record the DDS "
                    "requested from a provider the claimant listed."),
-    ("4 · Rule", "SSA's own criteria, written as code: Listings 11.08, 13.14, 6.03 and the medical-vocational grid. "
-                 "Mental disorders always go to an examiner."),
+    ("4 · Rule", "SSA's own criteria, written as code. Rule card v2: 12 Compassionate Allowances conditions (evidence "
+                 "from their POMS sections) plus complete spinal cord injury for 3 months. The earlier simulated cases "
+                 "use the locked v1 rules (Listings 11.08, 13.14, 6.03, grid)."),
     ("5 · Sign", "The examiner confirms the track. Fast track or regular review; the tool has no way to deny."),
 ]
 for col, (h, t) in zip(c, steps):
@@ -71,14 +72,14 @@ st.markdown("""
   data-use agreement and a security review.
 - A pilot in one state DDS, starting in shadow mode: the desk proposes, examiners decide as today, and the
   blind arm and audit measure the gap before anything changes for claimants.
-- A broader rule set (more Compassionate Allowance conditions), each one validated on labeled cases before it is
-  switched on.
+- The rest of the Compassionate Allowances list (about 280 conditions), each one validated on labeled cases
+  before it is switched on.
 """)
 
 st.markdown("#### Limits of this build")
 st.markdown("""
 - Every case is simulated. Accuracy on real records, scans and handwriting is unknown.
 - Our pilot had 27 participants in the main analysis, students rather than examiners, and an AI panel that was always right.
-- The rule set covers four paths; most claims go to regular review by design.
+- The rule card covers 13 conditions; most claims go to regular review by design.
 - On a free cloud host the decision log resets when the app restarts. Download it from Oversight to keep it.
 """)
