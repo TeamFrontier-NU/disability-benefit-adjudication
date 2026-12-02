@@ -2,7 +2,7 @@
 robustness checks and figures for the final presentation.
 
     python study/analysis/final_evaluation.py --responses <data>/responses.csv \
-        --key <answer_key>/final.csv --participants <data>/participants_summary.csv \
+        --key <answer_key>/final.csv --exclude <id,id> \
         --survey <data>/survey.csv --out <folder>
 
 Writes into <folder>: supplementary.md, summary_table.csv, robustness.csv and figures/*.png.
@@ -114,7 +114,7 @@ def fig_shares(stats, title, ylabel, path, ylim=(0, 1)):
     plt.close(fig)
 
 
-def fig_time(r, path):
+def fig_time(r, path, title):
     fig, ax = plt.subplots(figsize=(6.4, 3.6), dpi=200)
     rng = np.random.default_rng(1)
     for i, arm in enumerate(["noai", "ai"]):
@@ -131,8 +131,7 @@ def fig_time(r, path):
     ax.set_yticks([0, 1], [LAB["noai"], LAB["ai"]], color=INK)
     ax.set_ylim(-0.5, 1.7)
     ax.set_xlabel("Seconds per case (log scale)", color=INK2)
-    ax.set_title("Time per case: no clear difference (−14%, 95% CI −49% to +46%)",
-                 color=INK, loc="left", fontsize=11)
+    ax.set_title(title, color=INK, loc="left", fontsize=11)
     style(ax)
     ax.grid(axis="x", color=GRID, lw=0.8)
     ax.grid(axis="y", visible=False)
@@ -167,7 +166,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--responses", required=True)
     ap.add_argument("--key", required=True)
-    ap.add_argument("--participants", required=True)
+    ap.add_argument("--exclude", default="", help="comma-separated participant IDs left out of the main analysis (e.g. team members); shown as a robustness row")
+    ap.add_argument("--label", default="Study data")
     ap.add_argument("--survey", required=True)
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
@@ -175,13 +175,17 @@ def main():
     (out / "figures").mkdir(parents=True, exist_ok=True)
 
     r = load(a.responses, a.key)
-    ps = pd.read_csv(a.participants, dtype={"participant_id": str})
-    team = set(ps.loc[ps["team_member"].astype(str) == "True", "participant_id"])
+    excl = {x.strip() for x in a.exclude.split(",") if x.strip()}
+    r_all = r
+    r = r_all[~r_all["participant_id"].isin(excl)].copy()
     sv = pd.read_csv(a.survey, dtype={"participant_id": str})
     sv = sv.join(sv["answers_json"].map(json.loads).apply(pd.Series))
+    sv = sv[sv["participant_id"].isin(set(r["participant_id"]))]
 
     L = ["# Final evaluation: supplementary analysis", "",
-         "Nov 19, 2026 session. 24 completers (12 Human + AI, 12 Human only), 3 cases each, 72 case answers.",
+         f"{a.label}. {r['participant_id'].nunique()} completers analysed ("
+         + ", ".join(f"{LAB[k]} {v}" for k, v in r.groupby('arm')['participant_id'].nunique().items())
+         + f"), 3 cases each, {len(r)} case answers. Left out of the main analysis: {len(excl)} participant(s) ({', '.join(sorted(excl)) or 'none'}).",
          "Answer key: expert key in `04-evaluation/07-answer-keys-and-blind-review/answer_keys.csv` "
          "(C3 and C6 = fast track; C1, C2, C4, C5 = regular review). The AI panel matched the key on all 6 cases "
          "(protocol of Nov 15), so AI alone scores 6/6 on this case set by construction.", ""]
@@ -194,8 +198,8 @@ def main():
     rows = []
     L += ["## 1. Pre-registered models with randomization-inference p-values", "",
           "OLS with case fixed effects, SEs clustered by participant (as pre-registered). The permutation p "
-          "reshuffles the arm label across the 24 people 5,000 times (seed 425); it does not rely on large-sample "
-          "approximations, which matter with 24 clusters.", "",
+          f"reshuffles the arm label across the {r['participant_id'].nunique()} people 5,000 times (seed 425); it does not rely on "
+          "large-sample approximations, which matter with this few clusters.", "",
           "| Outcome | Human only | Human + AI | Difference (AI − none) | CI | cluster p | permutation p | answers / people |",
           "|---|---|---|---|---|---|---|---|"]
     for name, (y, d, lev) in specs.items():
@@ -217,7 +221,7 @@ def main():
     pd.DataFrame(rows).to_csv(out / "summary_table.csv", index=False)
     h3 = ols(r[r["key"] == "no"], "wrong_ft", 0.90)
     L += ["", f"H3 non-inferiority: the upper end of the 90% CI is {h3['hi']*100:+.1f} pp, below the +10 pp margin, so "
-          "Human + AI does not let more wrong fast tracks through (it lets fewer).", ""]
+          "Human + AI does not let wrong fast tracks rise by 10 points or more.", ""]
 
     # --- Robustness
     def spec(lab, d):
@@ -232,8 +236,8 @@ def main():
     sets = [("All answers (main)", r),
             ("Drop answers < 10 s", r[r["seconds"] >= 10]),
             ("Drop answers < 15 s", r[r["seconds"] >= 15]),
-            ("Drop 4 all-fast people", r[~r["participant_id"].isin(fast_people)]),
-            ("Drop 2 team members", r[~r["participant_id"].isin(team)]),
+            (f"Drop {len(fast_people)} all-fast people", r[~r["participant_id"].isin(fast_people)]),
+            (f"Add back {len(excl)} excluded", r_all),
             ("Only answers that opened records", r[r["opened_records"] == 1])]
     rob, forest = zip(*[spec(l, d) for l, d in sets])
     pd.DataFrame(rob).to_csv(out / "robustness.csv", index=False)
@@ -241,9 +245,8 @@ def main():
           "No speed threshold was fixed before the data came in, so the main analysis keeps every answer and the "
           "thresholds below are sensitivity checks.", "",
           pd.DataFrame(rob).to_markdown(index=False), "",
-          "Reading: the accuracy gain holds when the very fast answers or the team members are dropped, but it "
-          "shrinks and loses precision under the 15 s rule, which removes half of the answers. The time difference "
-          "is never distinguishable from zero.", ""]
+          "Reading: compare each row with the main row. Under the 15 s rule about half of the answers are removed, so that row "
+          "is the least precise.", ""]
 
     # --- Mechanism / process
     proc = r.groupby("arm").agg(answers=("case_id", "size"), opened_records=("opened_records", "mean"),
@@ -261,8 +264,9 @@ def main():
           "Confidence (1 to 5) by correctness:", "", cal.to_markdown(), "",
           f"- AI arm: answers agreed with the AI panel in {ai['correct'].mean()*100:.0f}% of cases "
           f"({ai['correct'].sum()} of {len(ai)}); people overrode a correct suggestion {len(ai)-ai['correct'].sum()} times.",
-          "- Most people decided from the one-page fast-track screen without opening the medical records, in both "
-          "arms. The study therefore measures a quick screening decision more than a full record review.", ""]
+          f"- Medical records were opened in only {r['opened_records'].mean()*100:.0f}% of case answers; the rest were decided "
+          "from the one-page fast-track screen. The study therefore measures a quick screening decision more than a "
+          "full record review.", ""]
 
     # --- Per case
     pc = r.pivot_table(index=["case_id", "key"], columns="arm", values="correct", aggfunc=["mean", "count"])
@@ -271,8 +275,7 @@ def main():
         if "%" in c:
             pc[c] = (pc[c]*100).round(0)
     L += ["## 4. Per case (descriptive)", "", pc.reset_index().to_markdown(index=False), "",
-          "C5 (a severe injury that has not yet lasted 3 months) is where the AI helped most: Human only 29%, "
-          "Human + AI 78%. C1 is the only case where Human only did as well or better.", ""]
+          ""]
 
     # --- Survey
     s_ai = sv[sv["arm"] == "ai"]
@@ -284,18 +287,23 @@ def main():
           f"- Human + AI (n = {len(s_ai)}): AI helpfulness mean {s_ai['q1'].astype(float).mean():.1f} / 5, "
           f"trust in AI mean {s_ai['q2'].astype(float).mean():.1f} / 5.",
           f"- Human only (n = {len(s_no)}), hardest step: " + ", ".join(f"{k} {v}" for k, v in hard.items()) + ".",
-          f"- {heard} of 24 said they had heard what the study tests before taking part.", ""]
+          f"- {heard} of {len(sv)} said they had heard what the study tests before taking part.", ""]
 
     # --- Figures
     acc = {"All cases": boot_share(r, "correct"),
            "Fast-track cases\n(C3, C6)": boot_share(r[r["key"] == "yes"], "correct"),
            "Regular-review cases\n(C1, C2, C4, C5)": boot_share(r[r["key"] == "no"], "correct")}
-    fig_shares(acc, "Accuracy: Human + AI 83% vs Human only 58% (+27 pp, 95% CI +5 to +49)",
+    e_acc, e_t = ols(r, "correct"), ols(r, "log_time")
+    m_acc = r.groupby("arm")["correct"].mean()
+    fig_shares(acc, f"Accuracy: Human + AI {m_acc['ai']*100:.0f}% vs Human only {m_acc['noai']*100:.0f}% "
+               f"({e_acc['b']*100:+.0f} pp, 95% CI {e_acc['lo']*100:+.0f} to {e_acc['hi']*100:+.0f})",
                "Correct decisions", out / "figures/fig1_accuracy.png", (0, 1.12))
     err = {"Missed fast track\n(should be yes, said no)": boot_share(r[r["key"] == "yes"], "missed_ft"),
            "Wrong fast track\n(should be no, said yes)": boot_share(r[r["key"] == "no"], "wrong_ft")}
     fig_shares(err, "Both error types fell with AI", "Error rate", out / "figures/fig2_errors.png", (0, 0.85))
-    fig_time(r, out / "figures/fig3_time.png")
+    fig_time(r, out / "figures/fig3_time.png",
+             f"Time per case: {(np.exp(e_t['b'])-1)*100:+.0f}% with AI (95% CI {(np.exp(e_t['lo'])-1)*100:+.0f}% "
+             f"to {(np.exp(e_t['hi'])-1)*100:+.0f}%)")
     fig_forest(list(forest), out / "figures/fig4_robustness.png")
     L += ["## Figures", "", "- `figures/fig1_accuracy.png`, `fig2_errors.png`, `fig3_time.png`, `fig4_robustness.png`", ""]
     (out / "supplementary.md").write_text("\n".join(L) + "\n", encoding="utf-8")
