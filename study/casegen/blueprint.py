@@ -1,10 +1,11 @@
 """Write the case blueprint: one row per case with the intended answer and the settings the writer
 must follow. Deterministic for a given seed, so the set can be regenerated or extended.
 
-    python study/casegen/blueprint.py --out OUT/blueprint.csv            # 400 cases
-    python study/casegen/blueprint.py --out OUT/blueprint.csv --n 450
+    python study/casegen/blueprint.py --out OUT/blueprint.csv            # 300 cases
+    python study/casegen/blueprint.py --out OUT/blueprint.csv --n 400
 
-13 listed conditions x 28 cases (13 yes, 15 no) = 364, plus non-listed "no" cases up to --n.
+300 (default, the $40 plan): 13 listed conditions x 21 (10 yes, 11 no) = 273 + 27 non-listed.
+400: 13 x 28 (13 yes, 15 no) = 364 + 36 non-listed.
 """
 from __future__ import annotations
 
@@ -14,7 +15,7 @@ import datetime as dt
 import random
 from pathlib import Path
 
-from conditions import DIFFICULTY, LISTED, NO_MIX, NO_MIX_SCI, NONLISTED, SCENARIOS, YES_MIX
+from conditions import DIFFICULTY, LISTED, MIXES, NONLISTED, SCENARIOS
 
 FIRST_F = ("Maria Aisha Brenda Carmen Danielle Elena Fatima Gloria Hannah Imani Jasmine Keiko Latoya Linh Monique "
            "Nadia Olivia Priya Rosa Shanice Tamara Ursula Valeria Wanda Yesenia Zoe Beth Christine Deborah Erin "
@@ -45,8 +46,9 @@ COMPLETED = ["self"] * 7 + ["spouse", "adult child", "sibling", "parent"]
 def rows(n: int, seed: int) -> list[dict]:
     rng = random.Random(seed)
     plan: list[tuple[str, str]] = []
+    m = MIXES[300 if n < 400 else 400]
     for key in LISTED:
-        mix = {**YES_MIX, **(NO_MIX_SCI if key == "sci" else NO_MIX)}
+        mix = {**m["yes"], **(m["no_sci"] if key == "sci" else m["no"])}
         plan += [(key, sc) for sc, k in mix.items() for _ in range(k)]
     plan += [("nonlisted", "N_nonlisted")] * max(0, n - len(plan))
     rng.shuffle(plan)
@@ -102,7 +104,7 @@ def rows(n: int, seed: int) -> list[dict]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
-    ap.add_argument("--n", type=int, default=400)
+    ap.add_argument("--n", type=int, default=300)
     ap.add_argument("--seed", type=int, default=20261202)
     a = ap.parse_args()
     r = rows(a.n, a.seed)

@@ -179,10 +179,17 @@ SCENARIOS = {
                         "claimant's wording."),
 }
 
-YES_MIX = {"Y_clear": 3, "Y_buried": 2, "Y_misleading_early": 2, "Y_claimant_plus_agency": 2, "Y_screen_missed": 2,
-           "Y_jargon": 2}
-NO_MIX = {"N_lookalike": 4, "N_suspected": 3, "N_claimant_only": 3, "N_contradicted": 2, "N_pending": 3}
-NO_MIX_SCI = {"N_lookalike": 4, "N_duration": 3, "N_claimant_only": 3, "N_contradicted": 2, "N_pending": 3}
+# Per listed condition. "300" (the $40 plan): 13 x 21 = 273 + 27 non-listed. "400": 13 x 28 = 364 + 36.
+MIXES = {
+    300: dict(yes={"Y_clear": 2, "Y_buried": 2, "Y_misleading_early": 2, "Y_claimant_plus_agency": 1,
+                   "Y_screen_missed": 2, "Y_jargon": 1},
+              no={"N_lookalike": 3, "N_suspected": 2, "N_claimant_only": 2, "N_contradicted": 2, "N_pending": 2},
+              no_sci={"N_lookalike": 3, "N_duration": 2, "N_claimant_only": 2, "N_contradicted": 2, "N_pending": 2}),
+    400: dict(yes={"Y_clear": 3, "Y_buried": 2, "Y_misleading_early": 2, "Y_claimant_plus_agency": 2,
+                   "Y_screen_missed": 2, "Y_jargon": 2},
+              no={"N_lookalike": 4, "N_suspected": 3, "N_claimant_only": 3, "N_contradicted": 2, "N_pending": 3},
+              no_sci={"N_lookalike": 4, "N_duration": 3, "N_claimant_only": 3, "N_contradicted": 2, "N_pending": 3}),
+}
 
 DIFFICULTY = {"Y_clear": "easy", "Y_claimant_plus_agency": "medium", "Y_screen_missed": "medium", "Y_jargon": "hard",
               "Y_buried": "hard", "Y_misleading_early": "hard", "N_lookalike": "hard", "N_suspected": "medium",
