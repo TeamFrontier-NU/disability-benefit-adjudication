@@ -6,7 +6,7 @@ import streamlit as st
 from fasttrack.models import RULE_SOURCES
 from desk import library, store, ui
 
-ui.setup("Review a case")
+ui.setup("Case review")
 
 es = ui.entries()
 ids = [e.case_id for e in es]
@@ -32,7 +32,7 @@ h1, h2, h3, h4 = st.columns(4)
 h1.markdown(f"**Claimant**  \n{html.escape(case.title)}")
 h2.markdown(f"**Claim**  \n{case.claim_type}, filed {case.filing_date}")
 h3.markdown(f"**Alleged onset**  \n{screen.alleged_onset if screen and screen.alleged_onset else 'see forms'}")
-h4.markdown("**Review type**  \n" + ("Blind review (random draw): decide first, then see the AI" if arm == "blind"
+h4.markdown("**Review type**  \n" + ("Independent review (AI shown after you sign)" if arm == "blind"
                                      else "Assisted review"))
 if screen and screen.allegations:
     st.markdown("**Alleged conditions (claimant's words, SSA-3368 3.A):** " + "; ".join(screen.allegations))
@@ -43,8 +43,8 @@ with st.spinner("The AI is reading the claim folder..." if mode != "replay" else
 if mode != "replay":
     st.caption(f"Live reading: {r.run.read.reader}, {r.run.seconds:.0f} s, about ${r.cost_usd:.3f}.")
 elif not r.reader_ok:
-    st.warning("There is no recorded AI reading for this case. It is in the human queue until it is read. "
-               "Switch the AI reader to live in the sidebar (if a key is set) to read it now.")
+    st.warning("No AI reading for this case yet. Review it from the documents. "
+               "To read it now, set the AI reader to live in the sidebar.")
 
 hide_ai = arm == "blind" and last is None
 items = r.run.read.items
@@ -114,14 +114,13 @@ def quote_html(it):
 with right:
     st.subheader("AI reading")
     if hide_ai:
-        st.info("**Blind review.** This case was drawn at random for review without the AI. Read the folder and "
-                "sign your decision below; the AI's reading appears afterwards. Comparing blind and assisted cases "
-                "is how the agency keeps measuring whether the tool helps.")
+        st.info("**Independent review.** This case was drawn at random for review without the AI. "
+                "The AI reading appears after you sign.")
     else:
         sub = "; ".join(r.reasons[:3])
         ui.route_box(r.route, sub)
         if not r.reader_ok:
-            st.caption("No AI findings to show. The documents on the left are complete; decide from them.")
+            st.caption("No AI findings. Decide from the documents.")
         relevant = [] if not r.reader_ok else [x for x in r.run.routing.rule_results
                     if x.met or any(c["met"] for c in x.criteria) or x.path == r.run.routing.path]
         others = [] if not r.reader_ok else [x for x in r.run.routing.rule_results if x not in relevant]
@@ -190,7 +189,7 @@ with right:
 
 # ------------------------------------------------------------------ decision
 st.divider()
-st.subheader("Your decision")
+st.subheader("Decision")
 if last:
     word = "Fast track" if last["decision"] == "fast_track" else "Regular review"
     st.success(f"Signed by {last['examiner']} on {last['ts'][:16].replace('T', ' ')} UTC: **{word}** "
@@ -213,7 +212,7 @@ if last:
     c1, c2 = st.columns(2)
     if c1.button("Write the claimant notice", type="primary"):
         st.switch_page("desk_views/notice.py")
-    if c2.button("Next case in the queue"):
+    if c2.button("Next case"):
         decided = {x["case_id"] for x in store.decisions()}
         nxt = next((x.case_id for x in es if x.case_id not in decided and x.source == e.source), None)
         if nxt:
@@ -223,8 +222,7 @@ if last:
             st.switch_page("desk_views/queue.py")
     st.stop()
 
-st.caption("The screening decision only chooses the track. Regular review is not a denial: the claim then gets "
-           "the usual full review.")
+st.caption("Regular review is not a denial.")
 ai_ft = r.route == "fast_track"
 with st.form("decide"):
     choice = st.radio("Track", ["fast_track", "regular_review"],
@@ -239,7 +237,7 @@ with st.form("decide"):
 if go:
     differs = choice is not None and ((choice == "fast_track") != ai_ft) and not hide_ai
     if not ui.examiner():
-        st.error("Enter your examiner name or ID in the sidebar first.")
+        st.error("Enter your examiner ID under \"Signed in as\" in the sidebar first.")
     elif choice is None:
         st.error("Choose a track.")
     elif differs and not reason.strip():

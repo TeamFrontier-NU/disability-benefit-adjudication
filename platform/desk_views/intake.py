@@ -9,10 +9,7 @@ import streamlit as st
 from desk import library, ui
 from desk.efolder import FolderFile, build_case
 
-ui.setup("Add a claim folder")
-st.caption("Upload the files of one claim (PDF, text, or a .zip of the folder), or type a document in. "
-           "Who wrote each record and how it reached the DDS are read from the folder's own stamps and exhibit "
-           "list. Check them below: they decide whether a record can support a fast track, so the AI never sets them.")
+ui.setup("New claim folder", lead="Upload the files of one claim (PDF, text or .zip), or type a document in.")
 
 SRC = {"application": "Application (field office)", "claimant_form": "Claimant form (SSA-3368, 3373, 827)",
        "ams_record": "Medical record (doctor, hospital, clinic)", "ce_report": "Consultative exam report",
@@ -76,8 +73,7 @@ title = st.text_input("Claimant name (as on the application)", value=case.title 
 rows = [dict(doc_id=d.doc_id, Document=d.title, Pages=f"{min(d.pages)}-{max(d.pages)}" if d.pages else "",
              **{"Who wrote it": d.source_type, "How it arrived": d.received_via, "Provider": d.provider,
                 "Latest date of service": d.doc_date}) for d in case.documents]
-st.markdown("**Check the labels.** Records with no receipt stamp start as 'handed in by the claimant', the safe "
-            "choice: such a record is shown to the examiner but can never put a claim on the fast track by itself.")
+st.markdown("**Check the document labels.** Unstamped records default to 'handed in by the claimant'.")
 edited = st.data_editor(
     pd.DataFrame(rows), hide_index=True, width="stretch", disabled=["doc_id", "Document", "Pages"],
     column_config={
