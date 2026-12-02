@@ -6,7 +6,7 @@ Generates 300 (up to 500) synthetic initial adult disability claim files in the 
 |---|---|
 | `rule_card_v2.md` | The rules every case is labeled by: the study's three checks (condition, source, duration), widened to 13 conditions (12 SSA Compassionate Allowances conditions, with confirming evidence from their POMS sections, plus the study's spinal cord injury rule). |
 | `conditions.py` | Per condition: what confirms it, look-alikes, lay wording, age range. The 13 scenarios (6 fast-track, 7 regular-review) and the mix per condition. |
-| `blueprint.py` | Seeded plan of the set: one row per case with condition, scenario, intended answer, claimant, dates, state, claim type, difficulty. 400 cases by default: 13 conditions x 28 (13 yes, 15 no) + 36 non-listed. |
+| `blueprint.py` | Seeded plan of the set: one row per case with condition, scenario, intended answer, claimant, dates, state, claim type, difficulty. 300 cases by default (13 conditions x 21: 10 yes, 11 no; + 27 non-listed); `--n 400` gives 13 x 28 + 36. |
 | `prompts.py` | Generation prompt (cached system prompt with rule card v2 and the reference cases) and the blind-check prompt and JSON schema. |
 | `postprocess.py` | Parses a reply into `cases/<ID>/`, writes the screen sheet, renders the PDFs with `study/materials/build_case.py`, corrects exhibit page counts, finds every quoted sentence in the PDFs (and its page), and exports the product's format to `platform-format/<id>/`. |
 | `generate.py` | `pilot`, `run` (Message Batches, half price, 50 cases per batch), `collect`, `blind`, `study`, `redo`, `process`, `report`. Stops before the budget (default $38). |
