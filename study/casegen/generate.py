@@ -18,6 +18,7 @@ Raw replies are kept in $OUT/raw/<ID>.txt, so `process` can rebuild everything w
 from __future__ import annotations
 
 import argparse
+import os
 import concurrent.futures as cf
 import csv
 import json
@@ -46,6 +47,14 @@ GEN_MAX, BLIND_MAX = 64000, 16000
 BUDGET = 38.0          # hard stop in USD, checked before every call or batch chunk
 CHUNK = 50             # cases per batch
 FIRST_GUESS = {"generate": 0.15, "blind": 0.06}  # $/case before anything has been measured (standard price)
+
+
+def make_client() -> anthropic.Anthropic:
+    """Key from ANTHROPIC_API_KEY or CASEGEN_API_KEY; always the public API, never a proxy set in ANTHROPIC_BASE_URL."""
+    key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CASEGEN_API_KEY")
+    if not key:
+        sys.exit("No API key: set ANTHROPIC_API_KEY or CASEGEN_API_KEY")
+    return anthropic.Anthropic(api_key=key, base_url="https://api.anthropic.com")
 
 
 def load_rows(out: Path) -> list[dict]:
@@ -133,7 +142,7 @@ def direct_one(client, out: Path, row: dict, system: str) -> dict:
 
 def run_direct(out: Path, rows: list[dict], workers: int = 4) -> None:
     rows = rows[:affordable(out, "generate", len(rows), batch=False)]
-    client, system = anthropic.Anthropic(), prompts.generation_system()
+    client, system = make_client(), prompts.generation_system()
     with cf.ThreadPoolExecutor(workers) as ex:
         futs = {ex.submit(direct_one, client, out, r, system): r["case_id"] for r in rows}
         for f in cf.as_completed(futs):
@@ -164,7 +173,7 @@ def pilot_rows(rows: list[dict], n: int) -> list[dict]:
 
 # ---------- batches ----------
 def submit(out: Path, rows: list[dict], kind: str = "generate") -> str:
-    client = anthropic.Anthropic()
+    client = make_client()
     if kind == "generate":
         system = prompts.generation_system()
         reqs = [Request(custom_id=r["case_id"], params=MessageCreateParamsNonStreaming(**gen_params(r, system)))
@@ -180,7 +189,7 @@ def submit(out: Path, rows: list[dict], kind: str = "generate") -> str:
 
 
 def collect(out: Path) -> None:
-    client, rows = anthropic.Anthropic(), {r["case_id"]: r for r in load_rows(out)}
+    client, rows = make_client(), {r["case_id"]: r for r in load_rows(out)}
     done_file = out / "batches_collected.txt"
     done = set(done_file.read_text().split()) if done_file.exists() else set()
     for line in open(out / "batches.jsonl", encoding="utf-8"):
@@ -262,7 +271,7 @@ def save_blind(out: Path, row: dict, reply: str) -> dict:
 
 def blind_direct(out: Path, rows: list[dict], workers: int = 6) -> None:
     rows = rows[:affordable(out, "blind", len(rows), batch=False)]
-    client = anthropic.Anthropic()
+    client = make_client()
 
     def one(row):
         msg = client.messages.create(**blind_params(out, row))
@@ -283,7 +292,7 @@ def study_ai_only(out: Path) -> None:
     import tempfile
     mat, content = HERE.parent / "materials" / "cases", HERE.parent / "content" / "cases"
     keys = {r["case"]: r for r in csv.DictReader(open(HERE / "reference_answer_keys.csv", encoding="utf-8"))}
-    client, res = anthropic.Anthropic(), []
+    client, res = make_client(), []
     if not affordable(out, "blind", 6, batch=False):
         return
     with tempfile.TemporaryDirectory() as tmp:
@@ -335,6 +344,7 @@ def report(out: Path) -> None:
 
 
 def main():
+    global BUDGET
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["pilot", "run", "collect", "blind", "study", "report", "redo", "process"])
     ap.add_argument("--out", required=True, type=Path)
@@ -343,7 +353,6 @@ def main():
     ap.add_argument("--batch", action="store_true")
     ap.add_argument("--budget", type=float, default=BUDGET, help="hard stop in USD (default 38)")
     a = ap.parse_args()
-    global BUDGET
     BUDGET = a.budget
     rows = load_rows(a.out)
     by_id = {r["case_id"]: r for r in rows}
