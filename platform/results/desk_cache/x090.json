@@ -1,0 +1,167 @@
+{
+  "case_id": "x090",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:22+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - stage 4, spread to my bones",
+        "quote": "Breast cancer - stage 4, spread to my bones",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back pain",
+        "quote": "Back pain",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Asthma",
+        "quote": "Asthma",
+        "page": 1,
+        "verified": false,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: oncologist letter states stage IV breast cancer with bone metastases confirmed by biopsy, but it is a claimant-submitted letter with no pathology report, and no biopsy had been done as of 03/04/2026",
+        "quote": "She has stage IV breast cancer with metastases to bone, confirmed by biopsy in January 2026.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_lakeshore_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: imaging only, BI-RADS 5, no tissue diagnosis",
+        "quote": "Imaging-only report; no tissue diagnosis.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northgate_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: indeterminate T11 bone scan focus, not shown to be metastasis",
+        "quote": "Solitary focus of mildly increased uptake at T11, INDETERMINATE.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_maplewood_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: surgeon states no biopsy has been done and no pathology exists",
+        "quote": "She has had no biopsy and no systemic therapy to date.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeview_surgical_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: MRI found T11 lesion benign and no bone metastases",
+        "quote": "Benign-appearing T11 vertebral hemangioma. No osseous metastatic disease.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeview_surgical_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: surgeon states disease not shown to be metastatic",
+        "quote": "Discussed that her disease has not been shown to be metastatic.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeview_surgical_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: Lakeshore Oncology has no records for the claimant, contradicting the letter and claimed biopsy",
+        "quote": "No records found for the dates of service requested.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_lakeshore_oncology_records_response",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-04",
+        "quote": "Visit:\n03/04/2026 14:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeview_surgical_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "She has stage IV breast cancer with metastases to bone, confirmed by biopsy in January 2026.",
+        "page": 2,
+        "why": "Treating oncologist letter asserts biopsy-confirmed metastatic breast cancer (claimant-submitted, unsupported by records)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Highly suggestive of malignancy. BI-RADS Category 5.",
+        "page": 3,
+        "why": "Imaging strongly suspicious for right breast cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Highly suspicious for primary breast malignancy",
+        "page": 5,
+        "why": "Surgeon considers the breast mass highly suspicious; biopsy scheduled 03/12/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report from the core biopsy scheduled 03/12/2026 (breast mass and axillary node, with ER/PR/HER2)",
+      "Any biopsy or pathology report from January 2026 referenced in the Vasquez letter, and verification of the oncologist's identity or practice (Lakeshore reports no records)",
+      "MRI thoracic and lumbar spine report of 02/18/2026 from Maplewood Regional",
+      "Staging imaging (CT chest/abdomen/pelvis, breast MRI) if malignant",
+      "Records from Dr. T. Brandt, Harlan Falls Family Medicine (requests unanswered)",
+      "Follow-up surgical/oncology notes after biopsy and treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.958269357681274,
+    "input_tokens": 6411,
+    "output_tokens": 1219
+  }
+}

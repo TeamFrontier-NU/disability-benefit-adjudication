@@ -1,0 +1,217 @@
+{
+  "case_id": "x135",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:13+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer (hepatocellular carcinoma) - tumor on my liver",
+        "quote": "Liver cancer (hepatocellular carcinoma) - tumor on my liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Constant tiredness and pain in right side",
+        "quote": "Constant tiredness and pain in right side",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Anxiety, panic",
+        "quote": "Anxiety, panic",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound only, LI-RADS US-3, cannot exclude HCC, no pathology and no diagnostic CT/MRI",
+        "quote": "Positive screen, US LI-RADS category US-3. Cannot exclude hepatocellular carcinoma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_marlowhealth_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: nurse's phone remark in claimant's handwritten note that it is probably liver cancer, not a pathology or imaging finding",
+        "quote": "Dr's nurse said on phone it is probably LIVER CANCER (HCC). MRI scheduled 6/19. Told family.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_marlowhealth_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: elevated AFP alone without a lesion diagnostic of HCC; hepatologist calls it nonspecific",
+        "quote": "Mildly elevated AFP 9.1-9.6, nonspecific, in the setting of chronic HBV with low-level viremia. Not diagnostic of HCC in the absence of a suspicious lesion.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_marlow_digestive_and_liver_associates_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 9.6 H on 06/09/2026 and 9.1 H on 07/14/2026 (ref 0.0-8.3 ng/mL); hepatologist calls it nonspecific",
+        "quote": "Mildly elevated AFP 9.1-9.6, nonspecific, in the setting of chronic HBV with low-level viremia.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_marlow_digestive_and_liver_associates_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: MRI shows LR-1 cavernous hemangioma, no imaging evidence of HCC",
+        "quote": "Findings are diagnostic of a cavernous hemangioma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: MRI states no imaging evidence of hepatocellular carcinoma",
+        "quote": "No observation with arterial phase hyperenhancement and washout or capsule; no imaging evidence of hepatocellular carcinoma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: hepatologist finds no HCC and no biopsy indicated",
+        "quote": "No evidence of hepatocellular carcinoma by imaging or labs; liver biopsy is not indicated.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_marlow_digestive_and_liver_associates_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: PCP confirms benign hemangioma, no cancer, AFP normalized",
+        "quote": "Hepatic hemangioma, benign (MRI 06/19/2026), per hepatology no cancer, no biopsy. AFP now normal.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_pinecrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-19",
+        "quote": "Exam date:\n06/19/2026 10:15",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit:\n07/14/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_marlow_digestive_and_liver_associates_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-14",
+        "quote": "Visit:\n10/14/2026 14:00",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_pinecrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as a real estate agent 07/2026, says she cannot concentrate with clients.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_pinecrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Positive screen, US LI-RADS category US-3. Cannot exclude hepatocellular carcinoma.",
+        "page": 2,
+        "why": "Initial ultrasound concern for HCC, though later superseded by MRI",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "GAD-7 = 14 (moderate-severe).",
+        "page": 7,
+        "why": "Documents moderate-severe anxiety symptoms, a non-fast-track impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Panic episodes 2-3x/wk (racing heart, chest tightness, 10-15 min), poor sleep, tired in the afternoons.",
+        "page": 7,
+        "why": "Supports functional limits from anxiety and fatigue",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working as a real estate agent 07/2026, says she cannot concentrate with clients.",
+        "page": 7,
+        "why": "Work stopped after onset because of concentration problems",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Alder Creek Urgent Care (requested 09/03/2026, no response)",
+      "Liver biopsy report: claimant lists a 07/2026 biopsy at Marlow Regional, but no biopsy is in file and hepatology says none was indicated",
+      "Mental health treatment records (Pinecrest Behavioral Health counseling) and a mental status exam",
+      "Repeat AFP and hepatic panel 10/2026 and surveillance US/AFP 12/2026",
+      "Work history and earnings records for the real estate agent job (SSA-3369 and earnings after 06/2026)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 10.339261531829834,
+    "input_tokens": 7493,
+    "output_tokens": 1725
+  }
+}

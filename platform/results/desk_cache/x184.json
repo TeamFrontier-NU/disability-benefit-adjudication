@@ -1,0 +1,177 @@
+{
+  "case_id": "x184",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:30+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "INVASIVE DUCTAL CARCINOMA, NO SPECIAL TYPE (NST), NOTTINGHAM GRADE 2 (tubules 3, nuclei 2, mitoses 1; total 6/9).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "CARCINOMA INVOLVING BONE, MAMMARY PHENOTYPE (GATA3+, ER+), morphology and immunoprofile identical to the right breast primary (SP26-04112).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "pM1(OSS) for the purpose of staging (ICD-10: C79.51).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "50 y/o premenopausal F with de novo stage IV HR+/HER2-low breast ca, osseous only (R ilium, L3), cM1(OSS), on 1L OFS + AI + CDK4/6i, cycle 3.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-29",
+        "quote": "Visit:\n07/29/2026 10:20",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Visit:\n06/10/2026",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 05/2026; was a forklift operator, not able to return per pt report and exam (lifting, prolonged sitting).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day worked was 05/03/2026. I stopped because of the pain and the diagnosis.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer, it is in my bones",
+        "quote": "Conditions (3.A): Breast cancer, it is in my bones; Back and hip pain; High blood pressure",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan alone was indeterminate for metastasis, but later bone biopsy confirmed carcinoma",
+        "quote": "IMPRESSION: Foci of increased uptake right iliac wing and L3, indeterminate.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. RIGHT BREAST, 10 O'CLOCK, CORE BIOPSY: - INVASIVE DUCTAL CARCINOMA, NO SPECIAL TYPE (NST), NOTTINGHAM GRADE 2",
+        "page": 4,
+        "why": "Biopsy-confirmed breast cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CARCINOMA INVOLVING BONE, MAMMARY PHENOTYPE (GATA3+, ER+), morphology and immunoprofile identical to the right breast primary (SP26-04112).",
+        "page": 5,
+        "why": "Bone biopsy confirms distant metastasis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "pM1(OSS) for the purpose of staging (ICD-10: C79.51).",
+        "page": 5,
+        "why": "Pathology staging as metastatic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "50 y/o premenopausal F with de novo stage IV HR+/HER2-low breast ca, osseous only (R ilium, L3), cM1(OSS), on 1L OFS + AI + CDK4/6i, cycle 3.",
+        "page": 7,
+        "why": "Oncologist assessment of stage IV disease on treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Intent of treatment: palliative/disease control. Pt aware.",
+        "page": 7,
+        "why": "Palliative treatment intent",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 05/2026; was a forklift operator, not able to return per pt report and exam (lifting, prolonged sitting).",
+        "page": 6,
+        "why": "Not working, unable to return to past job",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Kittering Family Medicine (Dr. Hobart) records, requested but no response",
+      "Alder Valley Urgent Care records, requested but no response",
+      "CT report of 05/09/2026 (C/A/P) itself",
+      "Back MRI 06/2026 report at Alder Valley Medical Center",
+      "Radiation therapy treatment summary",
+      "Keystone Cancer Institute notes from 05/21/2026 and 06/10/2026 and restaging after C4"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.159806728363037,
+    "input_tokens": 8274,
+    "output_tokens": 1435
+  }
+}

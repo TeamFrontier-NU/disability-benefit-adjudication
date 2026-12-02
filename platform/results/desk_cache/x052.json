@@ -1,0 +1,159 @@
+{
+  "case_id": "x052",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:26+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - cancer of the lining of the lung, from asbestos",
+        "quote": "Mesothelioma - cancer of the lining of the lung, from asbestos",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid on the right lung, drain in my side",
+        "quote": "Fluid on the right lung, drain in my side",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Short of breath, very tired",
+        "quote": "Short of breath, very tired",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-05",
+        "quote": "Visit:\n11/05/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_thornapple_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Pt not currently able to work (dyspnea with exertion, drain care).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_thornapple_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: CT imaging only, concerning for malignant pleural disease; mesothelioma and metastasis both considerations, tissue sampling recommended, no pathology",
+        "quote": "Malignant pleural mesothelioma and pleural metastatic disease are both considerations.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_port_alder_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: cytology shows atypical mesothelial cells, malignancy neither confirmed nor excluded, nondiagnostic",
+        "quote": "Atypical mesothelial cells present; malignancy can be neither confirmed nor excluded on this specimen.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_port_alder_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: treating pulmonologist says concerning for mesothelioma but surgical pathology not received; no tissue diagnosis in hand",
+        "quote": "Surgical pathology from the 10/08/2026 pleural biopsy has not been received by this office.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_thornapple_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: claimant-submitted portal message relays biopsy result as malignant mesothelioma, but the pathology report itself is not shown or in file",
+        "quote": "Malignant mesothelioma, epithelioid type. Please call to schedule an oncology visit.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Malignant mesothelioma, epithelioid type. Please call to schedule an oncology visit.",
+        "page": 5,
+        "why": "Surgeon's office message reports final biopsy result of malignant mesothelioma (not the pathology report itself)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "nodular, circumferential right pleural thickening measuring up to 1.4 cm along the posterolateral costal pleura, with involvement of the mediastinal pleura and the major fissure.",
+        "page": 2,
+        "why": "CT findings concerning for malignant pleural disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Immunostains on the cell block show mesothelial cells positive for calretinin and WT1, confirming mesothelial lineage",
+        "page": 3,
+        "why": "Supports mesothelial process, though nondiagnostic for malignancy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Clinical picture is concerning for malignant pleural mesothelioma (asbestos-related pleural plaques left, family and school exposure).",
+        "page": 4,
+        "why": "Treating pulmonologist's clinical suspicion with asbestos exposure history",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt not currently able to work (dyspnea with exertion, drain care).",
+        "page": 4,
+        "why": "Treating source states inability to work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Surgical pathology report from VATS pleural biopsy 10/08/2026 (Port Alder Regional HIM/Pathology) - request unanswered",
+      "Operative report for VATS 10/08/2026",
+      "Records from Great Lakes Cardiothoracic Surgery (Dr. Okafor), request pending",
+      "Oncology evaluation and staging records once available",
+      "Lindenfield Family Medicine records and chest x-ray 09/2026",
+      "Work activity/earnings information since alleged onset 09/14/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.227928876876831,
+    "input_tokens": 6072,
+    "output_tokens": 1278
+  }
+}

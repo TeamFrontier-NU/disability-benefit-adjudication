@@ -1,0 +1,182 @@
+{
+  "case_id": "x118",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:18+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "Malignant mesothelioma, epithelioid type, confirmed on pleural biopsy",
+        "quote": "AMENDED FINAL DIAGNOSIS: A. RIGHT PARIETAL PLEURA, COSTAL, BIOPSY: MALIGNANT MESOTHELIOMA,",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_valle_verde_regional_medical_center_path",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "Addendum states findings diagnostic of malignant mesothelioma",
+        "quote": "These findings are diagnostic of",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_valle_verde_regional_medical_center_path",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: preliminary pathology 05/08/2026 only atypical mesothelial proliferation, not diagnostic; superseded by addendum 05/14/2026",
+        "quote": "Atypical mesothelial proliferation within fibrous pleural thickening; concerning, but not diagnostic of malignancy on H&E sections alone.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_valle_verde_regional_medical_center_path",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: cytology suspicious but not diagnostic; not pathology confirmation",
+        "quote": "ATYPICAL MESOTHELIAL CELLS PRESENT; suspicious but not diagnostic, cannot exclude reactive mesothelial hyperplasia; pleural biopsy recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_valle_verde_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: imaging only, concerning for malignancy, no pathology",
+        "quote": "concerning for a malignant pleural process,",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_valle_verde_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit:\n09/22/2026 09:20",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_bayshore_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:30",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_creek_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 04/2026.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_bayshore_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day worked 04/03/2026.",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid on right lung, hard to breathe",
+        "quote": "Fluid on right lung, hard to breathe",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Exposed to asbestos as a young man - lung problem",
+        "quote": "Exposed to asbestos as a young man - lung problem",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, WITH INVASION OF CHEST WALL ADIPOSE TISSUE AND SKELETAL MUSCLE.",
+        "page": 6,
+        "why": "Biopsy pathology confirming malignant pleural mesothelioma with chest wall invasion",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "63 y/o M with epithelioid malignant pleural mesothelioma (asbestos exposure, shipyard 1981-86), stage IIIA, responding to chemo-immunotherapy, here for C6.",
+        "page": 9,
+        "why": "Oncologist confirms diagnosis and ongoing chemo-immunotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "He cannot return to his accounting job during treatment.",
+        "page": 9,
+        "why": "Treating oncologist reports inability to work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 04/2026.",
+        "page": 8,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Bilateral calcified pleural plaques, consistent with prior asbestos exposure.",
+        "page": 4,
+        "why": "Supports asbestos exposure link to mesothelioma",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pacific Pulmonary Associates (Dr. Venn) records, requested 08/24/2026 and 09/21/2026 with no response",
+      "Thoracic surgery (Dr. A. Rao) operative note for 05/06/2026 VATS biopsy and talc pleurodesis",
+      "PET/CT report 05/28/2026 and CT chest/abdomen/pelvis report 09/10/2026",
+      "Tumor board note 05/21/2026",
+      "Germline BAP1 test result (pending)",
+      "Employer or earnings records to confirm no work or earnings above SGA since 04/2026",
+      "Palliative care records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.141047954559326,
+    "input_tokens": 11111,
+    "output_tokens": 1387
+  }
+}

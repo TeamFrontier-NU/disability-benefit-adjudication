@@ -1,0 +1,148 @@
+{
+  "case_id": "x293",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:26:39+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Bone marrow pathology: acute myeloid leukemia with mutated NPM1 (claimant-submitted portal printout)",
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1; bone marrow blasts 74%.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_north_star_pathology_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-09",
+        "quote": "Arrival:\n08/09/2026 21:10",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Collected:\n08/11/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_north_star_pathology_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - blood cancer, in chemotherapy",
+        "quote": "Leukemia - blood cancer, in chemotherapy",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Low blood counts, bleeding and bruising",
+        "quote": "Low blood counts, bleeding and bruising",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Infections / fevers",
+        "quote": "Infections / fevers",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "Works as home health RN.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED labs and smear show circulating blasts, but the facility states no diagnosis established and no formal hematopathology; suspected only",
+        "quote": "Findings concerning for acute leukemia; diagnosis not established at this facility.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1; bone marrow blasts 74%.",
+        "page": 4,
+        "why": "Bone marrow pathology printout names AML, though it is claimant-submitted via portal and not a DDS-requested record",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Manual diff\nblasts 61%, neut 8%, lymph 22%, mono 7%, other 2%",
+        "page": 2,
+        "why": "ED differential with 61% blasts supports the leukemia picture",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Marked leukocytosis with circulating blasts, anemia and severe thrombocytopenia, with early coagulopathy and tumor-lysis labs.",
+        "page": 3,
+        "why": "Contemporaneous ED findings consistent with acute leukemia and severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Discussed by phone with on-call hematology/oncology at North Star University Medical Center (Dr. N. Okonkwo), who accepted for transfer for bone marrow evaluation and treatment.",
+        "page": 3,
+        "why": "Shows urgent transfer for leukemia workup and treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I am still in treatment at North Star.",
+        "page": 6,
+        "why": "Claimant reports ongoing treatment",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "North Star hematology/oncology and inpatient records (requested 10/05/2026, records will follow)",
+      "Official North Star bone marrow pathology report sent directly from the facility, with flow cytometry and cytogenetics/molecular reports",
+      "Treatment records documenting chemotherapy and course",
+      "Oncologist's diagnosis note confirming AML",
+      "Work and earnings information, since ED note lists the claimant as working as a home health RN and the current work status is unclear",
+      "Pinecrest blood culture results and the urgent care records from 07/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.6855340003967285,
+    "input_tokens": 4717,
+    "output_tokens": 1110
+  }
+}

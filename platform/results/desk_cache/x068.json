@@ -1,0 +1,141 @@
+{
+  "case_id": "x068",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:13+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 38.6 ng/mL, flagged high (ref <10)",
+        "quote": "Liver lesion seg 6, 2.2 cm, LR-4 on MRI with AFP 38.6 (up from 6.8).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_digestive_and_liver_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Tired all the time, swollen belly, joint pain",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: MRI LI-RADS 4 (probable HCC), not LR-5, not diagnostic; no pathology yet (biopsy scheduled 08/25/2026)",
+        "quote": "Final category: LI-RADS 4 (probable HCC), not diagnostic of HCC.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_crossing_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: hepatologist states imaging not diagnostic and no tissue diagnosis obtained",
+        "quote": "Suspicious for HCC but imaging is not diagnostic (LR-4, not LR-5). No tissue diagnosis has been obtained;",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_digestive_and_liver_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound only shows new lesion, needs further imaging for characterization",
+        "quote": "New 2.3 cm hypoechoic segment 6 liver lesion. US LI-RADS category US-3 (positive).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_crossing_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 03/2026 as claims adjuster.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_digestive_and_liver_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: I was let go from work 03/20/2026 because I could not keep up.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-06",
+        "quote": "Visit: 08/06/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_digestive_and_liver_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Liver lesion seg 6, 2.2 cm, LR-4 on MRI with AFP 38.6 (up from 6.8).",
+        "page": 4,
+        "why": "Elevated and rising AFP with a probable HCC lesion; only the imaging part is missing for the imaging-plus-AFP route",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "IMPRESSION 1. 2.2 cm segment 6 observation, LI-RADS 4 (LR-4), probable HCC.",
+        "page": 3,
+        "why": "Probable HCC on MRI, raises concern pending pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "US-guided biopsy of the segment 6 lesion is scheduled for 08/25/2026.",
+        "page": 4,
+        "why": "Pathology expected soon and could confirm HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cirrhosis (Child-Pugh A6), T2DM (A1c 7.1% 06/2026), hyperlipidemia, GERD, knee OA, hx cholecystectomy 2008.",
+        "page": 4,
+        "why": "Documented cirrhosis and other medical conditions supporting severity",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Liver biopsy pathology report (scheduled 08/25/2026)",
+      "Liver tumor board recommendation (08/19/2026)",
+      "Repeat multiphase CT/MRI if LR-5 is reached",
+      "Hill Country Family Medicine records (Dr. Okafor), no response",
+      "Cedar Bluff Regional Medical Center CT abdomen report, no response",
+      "Post-biopsy hepatology follow-up note (approx 09/2026)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.654900074005127,
+    "input_tokens": 5617,
+    "output_tokens": 1164
+  }
+}

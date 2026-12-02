@@ -1,0 +1,140 @@
+{
+  "case_id": "x010",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:53+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "Esophageal adenocarcinoma on biopsy pathology",
+        "quote": "A. DISTAL ESOPHAGUS (35-40 CM FROM INCISORS), ENDOSCOPIC BIOPSIES: ADENOCARCINOMA, MODERATELY DIFFERENTIATED (G2), INVASIVE; ICD-O-3 8140/3, C15.5.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_susquehanna_crossing_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-18",
+        "quote": "Procedure\ndate:\n03/18/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_susquehanna_crossing_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-24",
+        "quote": "Visit:\n06/24/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlan_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since\n03/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlan_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She stopped work on 03/02/2026 because she could not keep food down.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cannot swallow solid food, narrowing of the food pipe",
+        "quote": "Conditions (3.A): Cannot swallow solid food, narrowing of the food pipe; Acid reflux for many years; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: barium esophagram only shows stricture, no pathology; superseded by biopsy",
+        "quote": "IMPRESSION: Distal esophageal stricture, 5 cm in length, with irregular contour. Endoscopic evaluation is recommended.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_harlan_falls_imaging_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: gastric biopsies show only mild gastritis, no gastric cancer; the cancer is esophageal",
+        "quote": "B. GASTRIC ANTRUM, BIOPSIES: Mild chronic inactive gastritis.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_susquehanna_crossing_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. DISTAL ESOPHAGUS (35-40 CM FROM INCISORS), ENDOSCOPIC BIOPSIES: ADENOCARCINOMA, MODERATELY DIFFERENTIATED (G2), INVASIVE; ICD-O-3 8140/3, C15.5.",
+        "page": 3,
+        "why": "Biopsy pathology from esophagoscopy showing esophageal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Case reviewed by second pathologist (Dr. Stroud) 03/22/2026, concur.",
+        "page": 3,
+        "why": "Second pathologist concurrence on diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Dx: Distal esophageal adenoCA (Siewert I), C15.5, 8140/3, G2, cT3 N1 M0, AJCC 8 cStage III.",
+        "page": 4,
+        "why": "Oncologist confirms esophageal cancer diagnosis and stage",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt\nunable to work during multimodality treatment.",
+        "page": 4,
+        "why": "Treating oncologist states inability to work during treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Family medicine records (Dr. Okafor), requested but not answered",
+      "Imaging center barium swallow and CT records, requested but not answered",
+      "EUS report 04/09/2026 and PET/CT report 04/13/2026",
+      "Restaging PET/CT and EGD (planned week of 07/20/2026) and surgical consult/operative and surgical pathology reports",
+      "Chemoradiation treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.260965824127197,
+    "input_tokens": 6107,
+    "output_tokens": 1156
+  }
+}

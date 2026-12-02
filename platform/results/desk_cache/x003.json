@@ -1,0 +1,224 @@
+{
+  "case_id": "x003",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:00:56+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - spread to my bones",
+        "quote": "Conditions (3.A): Breast cancer - spread to my bones; Back and rib pain; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back and rib pain",
+        "quote": "Back and rib pain",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Exam date:\n04/14/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-21",
+        "quote": "Procedure\ndate:\n04/21/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-03",
+        "quote": "Visit:\n06/03/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Exam date:\n06/10/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 05/15/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Took last route 05/15, stopped driving due to pain and fatigue.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: imaging only (BI-RADS 5, highly suggestive of malignancy), no pathology report in file",
+        "quote": "Left breast 2.4 cm irregular spiculated mass with pleomorphic calcifications, BI-RADS 5 - highly suggestive of malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: biopsy performed but pathology pending at time of report; no pathology result in file",
+        "quote": "Pathology is pending at the time of this report; results will be sent directly by the pathology laboratory to the ordering provider.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan indeterminate for metastasis, not confirmed distant metastatic disease",
+        "quote": "Findings are indeterminate; metastatic disease is not excluded.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: claimant-reported phone message that biopsy was positive, no pathology report",
+        "quote": "Dr. Nakimura's office told me by phone that the biopsy was positive and the cancer is in my bones.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: abnormal axillary nodes on imaging only, suspicious, not pathology-confirmed",
+        "quote": "Abnormal left axillary lymph nodes, suspicious.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: treating physician declines to state diagnosis without pathology",
+        "quote": "Final pathology not available to me. Will not state diagnosis until report in hand.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Left breast 2.4 cm irregular spiculated mass with pleomorphic calcifications, BI-RADS 5 - highly suggestive of malignancy.",
+        "page": 2,
+        "why": "Imaging strongly suggests breast cancer; biopsy was done",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt states someone from Dr. Nakamura's oncology office (Umpqua Valley Cancer Care) phoned her 05/28 and told her the biopsy was \"positive\" and that she needs to be seen.",
+        "page": 4,
+        "why": "Reported positive biopsy; pathology to be obtained",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Back and R rib pain, new, with mildly elevated alk phos.",
+        "page": 4,
+        "why": "Symptoms and lab finding compatible with possible bone metastasis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are indeterminate; metastatic disease is not excluded.",
+        "page": 5,
+        "why": "Bone scan foci at L2 and rib raise possibility of bone metastases",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Took last route 05/15, stopped driving due to pain and fatigue.",
+        "page": 4,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Surgical pathology report from Cascade Pathology Associates (requisition CPA-26-4417), breast and axillary node cores 04/21/2026",
+      "Umpqua Valley Cancer Care (Dr. Nakamura) oncology consult notes from 06/08/2026 onward, staging and treatment plan",
+      "CT or MRI of thoracolumbar spine (MRI listed by claimant 06/2026) and any biopsy confirming bone metastases",
+      "Receptor status (ER/PR/HER2) and staging workup",
+      "Follow-up primary care notes after 06/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.488937854766846,
+    "input_tokens": 5879,
+    "output_tokens": 1526
+  }
+}

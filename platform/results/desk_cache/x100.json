@@ -1,0 +1,118 @@
+{
+  "case_id": "x100",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:20+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit:\n09/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_nephrology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-05",
+        "quote": "Visit:\n11/05/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_casa_verde_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad kidneys",
+        "quote": "Conditions (3.A): Bad kidneys; High blood pressure; Sugar (diabetes); Swollen feet and very tired all the time",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 07/09/2026; he was sent home after feeling dizzy on his route and has not gone back.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work as a delivery driver 07/2026 after an episode of dizziness on his route",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_nephrology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "kidney failure/dialysis: claimant reports kidney failure, but records show CKD 3b, not on dialysis; no listed CAL condition documented",
+        "quote": "Counseled that CKD 3b is not kidney failure and that he is not on dialysis.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_nephrology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "CKD stage G3b/A3 (eGFR 38 mL/min/1.73 m2, UACR 640 mg/g), due to diabetic kidney disease and hypertensive nephrosclerosis.",
+        "page": 2,
+        "why": "Documents chronic kidney disease with significant proteinuria",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Says he cannot return to driving route work.",
+        "page": 4,
+        "why": "Reports inability to return to past work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue most afternoons, naps 1-2 h. Ankle swelling by evening, improves with elevation overnight.",
+        "page": 2,
+        "why": "Documents symptoms affecting function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue, multifactorial (mild anemia, CKD, deconditioning).",
+        "page": 4,
+        "why": "Clinician-documented fatigue with identified causes",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Palo Alto Springs Urgent Care records (07/2026 visit, labs, CT of kidneys) - request unanswered",
+      "Medical source statement or work-status note from Dr. Okafor or Dr. Quintero",
+      "Repeat BMP/potassium results and subsequent nephrology notes (12/2026 visit)",
+      "Earlier labs and records documenting CKD progression",
+      "CT scan report of kidneys from 07/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.554320573806763,
+    "input_tokens": 4438,
+    "output_tokens": 841
+  }
+}

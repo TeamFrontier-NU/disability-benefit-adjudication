@@ -1,0 +1,176 @@
+{
+  "case_id": "x110",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:13:21+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "Invasive ductal carcinoma of left breast, core biopsy",
+        "quote": "INVASIVE DUCTAL CARCINOMA, NOTTINGHAM GRADE 2 (tubule formation 3, nuclear grade 2, mitotic score 1; total 6/9).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.pathology",
+        "value": "Liver biopsy: metastatic carcinoma consistent with breast primary",
+        "quote": "METASTATIC CARCINOMA, CONSISTENT WITH BREAST PRIMARY (INVASIVE DUCTAL CARCINOMA).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Distant metastasis to liver, biopsy-proven",
+        "quote": "METASTATIC CARCINOMA, CONSISTENT WITH BREAST PRIMARY (INVASIVE DUCTAL CARCINOMA).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Tumor board: stage IV, surgery not indicated",
+        "quote": "stage IV (de novo metastatic) hormone receptor-positive, HER2-negative breast cancer; surgery not indicated; refer to medical oncology.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Oncologist: stage IV with liver and bone metastases",
+        "quote": "Stage IV (de novo metastatic) ER-positive, PR-positive, HER2-negative invasive ductal carcinoma of the left breast with liver and bone metastases (C50.412 / C78.7 / C79.51).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Disease not amenable to surgery",
+        "quote": "Disease is incurable and not amenable to surgery; treatment goal is control and quality of life.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-05",
+        "quote": "Visit: 03/05/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Unable to work since 11/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 11/14/2025.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - stage 4, spread to bones and liver",
+        "quote": "Conditions (3.A): Breast cancer - stage 4, spread to bones and liver; Bone pain, tired all the time from chemo; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "METASTATIC CARCINOMA, CONSISTENT WITH BREAST PRIMARY (INVASIVE DUCTAL CARCINOMA).",
+        "page": 2,
+        "why": "Liver core biopsy shows distant metastasis from breast cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "INVASIVE DUCTAL CARCINOMA, NOTTINGHAM GRADE 2 (tubule formation 3, nuclear grade 2, mitotic score 1; total 6/9).",
+        "page": 2,
+        "why": "Breast biopsy pathology confirms the cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "stage IV (de novo metastatic) hormone receptor-positive, HER2-negative breast cancer; surgery not indicated; refer to medical oncology.",
+        "page": 3,
+        "why": "Tumor board: metastatic and not surgical",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Disease is incurable and not amenable to surgery; treatment goal is control and quality of life.",
+        "page": 5,
+        "why": "Oncologist states incurable and inoperable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Unable to work since 11/2025.",
+        "page": 4,
+        "why": "Not working since alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mild LFT elevation c/w hepatic mets, stable.",
+        "page": 5,
+        "why": "Ongoing liver metastasis findings with active treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Millbrook Family Medicine (Dr. Pruitt) records, requested 02/12/2026 and 03/05/2026 with no response",
+      "Restaging CT chest/abdomen/pelvis and bone scan planned ~04/2026",
+      "Imaging reports (PET/CT 12/09/2025, spine MRI 01/2026, bone scan) as full reports",
+      "Ongoing oncology treatment notes after 03/05/2026",
+      "Earnings/work history confirmation from employer or SSA records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.329107761383057,
+    "input_tokens": 5817,
+    "output_tokens": 1452
+  }
+}

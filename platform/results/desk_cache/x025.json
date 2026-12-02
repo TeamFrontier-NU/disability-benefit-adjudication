@@ -1,0 +1,197 @@
+{
+  "case_id": "x025",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:58+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer that has spread to my bones and liver",
+        "quote": "Breast cancer that has spread to my bones and liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back pain",
+        "quote": "Conditions (3.A): Breast cancer that has spread to my bones and liver; Back pain; Migraines",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: claimant-submitted letter states biopsy-proven metastatic invasive ductal carcinoma, but the practice has no record of the patient and no pathology report exists",
+        "quote": "She has biopsy-proven invasive ductal carcinoma of the right breast with metastases to the bone and liver (stage IV).",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_gulf_coast_cancer_specialists_letter",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: imaging only, BI-RADS 5, no pathology",
+        "quote": "BI-RADS CATEGORY 5 - HIGHLY SUGGESTIVE OF MALIGNANCY.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_baycrest_womens_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: indeterminate bone scan focus, favored degenerative, not confirmed metastasis",
+        "quote": "Solitary mild L2 focus, indeterminate; favored to represent degenerative change, but a metastasis cannot be entirely excluded.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: CT shows no distant metastatic disease",
+        "quote": "No evidence of distant metastatic disease in the chest, abdomen, pelvis or visualized skeleton.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: oncology office reports no chart or consultation for the patient, contradicting the 1F letter",
+        "quote": "No chart, appointment or consultation on file.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_gulf_coast_cancer_specialists_records_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: surgeon states no tissue diagnosis and not metastatic by imaging",
+        "quote": "No tissue diagnosis has been obtained.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_baycrest_breast_surgery_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: surgeon states malignancy not confirmed, not stage IV, treatment intent curative",
+        "quote": "malignancy not yet confirmed by tissue. No distant metastasis demonstrated; not currently staged as stage IV.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_baycrest_breast_surgery_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-04",
+        "quote": "Visit: 02/04/2026 13:30",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_baycrest_breast_surgery_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-19",
+        "quote": "Visit: 03/19/2026 09:50",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_baycrest_breast_surgery_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-12",
+        "quote": "Exam date: 01/12/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_baycrest_womens_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "forklift operator (off work since 12/2025 for back pain)",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_baycrest_breast_surgery_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "BI-RADS CATEGORY 5 - HIGHLY SUGGESTIVE OF MALIGNANCY.",
+        "page": 3,
+        "why": "Imaging highly suspicious for breast cancer; abnormal axillary node, biopsy recommended",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Right breast mass, BI-RADS 5, clinically T2 N1 if confirmed malignant",
+        "page": 7,
+        "why": "Surgeon considers suspected breast malignancy with nodal involvement, pending biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Low back pain 5-6/10 for 2 months, no leg weakness, no bowel/bladder change.",
+        "page": 7,
+        "why": "Documents ongoing back pain symptoms since about onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "US-guided core biopsy breast and axillary node rebooked 03/26/2026, 08:00 at Baycrest Women's Imaging",
+        "page": 8,
+        "why": "Biopsy pending; may yield pathology confirming cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Breast and axillary node core biopsy pathology (rebooked 03/26/2026) with ER/PR/HER2",
+      "Records from Dr. R. Valdes / Gulf Coast Cancer Specialists verifying the 01/29/2026 letter's authenticity (office reports no record)",
+      "Pelican Primary Care (Dr. A. Whitfield) records, request unanswered",
+      "Breast MRI and lumbar MRI if obtained",
+      "Any spine and liver MRI claimed at Suncoast Regional 01/2026 (none in file)",
+      "Oncology consultation and staging after tissue diagnosis",
+      "Work history and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.369377374649048,
+    "input_tokens": 7856,
+    "output_tokens": 1483
+  }
+}

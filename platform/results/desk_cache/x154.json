@@ -1,0 +1,158 @@
+{
+  "case_id": "x154",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:41+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (GRADE 2), ARISING IN BARRETT'S ESOPHAGUS.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "Findings are diagnostic of adenocarcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Procedure date: 06/10/2026 08:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-09",
+        "quote": "Visit: 09/09/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 05/2026 (chef).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 05/08/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer",
+        "quote": "Conditions (3.A): Esophageal cancer; Trouble swallowing, lost weight; Acid reflux (GERD)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: EGD impression only suspicious for malignancy with pathology pending (superseded by later pathology report)",
+        "quote": "findings suspicious for malignancy. Pathology pending.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: esophagram imaging only, concerning for neoplasm, no pathology",
+        "quote": "Irregular distal esophageal stricture with mucosal irregularity, concerning for neoplasm.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_coastal_imaging_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (GRADE 2), ARISING IN BARRETT'S ESOPHAGUS.",
+        "page": 3,
+        "why": "Surgical pathology from esophageal biopsy showing esophageal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Esophageal adenocarcinoma, distal, biopsy-proven (EGD bx, Palmetto Bay SP26-08217, 06/12/2026).",
+        "page": 4,
+        "why": "Treating oncologist confirms biopsy-proven esophageal cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neoadjuvant chemoradiation (CROSS): carboplatin AUC 2 / paclitaxel 50 mg/m2 weekly x 5 with 41.4 Gy in 23 fractions.",
+        "page": 4,
+        "why": "Ongoing intensive cancer treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 05/2026 (chef).",
+        "page": 4,
+        "why": "Not working, consistent with no SGA",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Thoracic surgery (Dr. Ibarra) consult for planned esophagectomy ~6-8 wks after CRT, tentatively 10/2026.",
+        "page": 5,
+        "why": "Further major treatment planned",
+        "verified": false,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Coastal Family Medicine (Dr. Whitfield), requested 08/26/2026, no response",
+      "Restaging PET/CT result (week of 09/14/2026)",
+      "CT chest/abdomen/pelvis report 06/19/2026 and EUS report 06/24/2026",
+      "Thoracic surgery consult and any operative/surgical pathology report",
+      "Chemoradiation treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.806107044219971,
+    "input_tokens": 6472,
+    "output_tokens": 1141
+  }
+}

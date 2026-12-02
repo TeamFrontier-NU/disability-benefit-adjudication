@@ -1,0 +1,135 @@
+{
+  "case_id": "x015",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:02:46+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "Malignant mesothelioma, epithelioid type, right parietal pleura, VATS biopsy",
+        "quote": "Findings are diagnostic of malignant pleural mesothelioma, epithelioid type.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sabine_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "Pleural biopsy final diagnosis",
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sabine_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-24",
+        "quote": "Visit:\n03/24/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 12/15/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not\nworking.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - cancer of the lining of the lung, from asbestos at work",
+        "quote": "Conditions (3.A): Mesothelioma - cancer of the lining of the lung, from asbestos at work; Fluid on right lung, short of breath",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Findings are diagnostic of malignant pleural mesothelioma, epithelioid type.",
+        "page": 2,
+        "why": "Surgical pathology report confirms malignant mesothelioma, the key finding for the meso rule",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Clinical stage cT3 N0 M0 (AJCC 8th), unresectable given chest wall invasion and bulk of disease.",
+        "page": 4,
+        "why": "Oncologist documents unresectable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Epithelioid malignant mesothelioma, right pleura, biopsy-proven (VATS pleural biopsy, Sabine Ridge SP26-00873, 01/26/2026).",
+        "page": 4,
+        "why": "Treating oncologist confirms biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 12/15/2025.",
+        "page": 4,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Dyspnea on exertion after about 40 feet.",
+        "page": 4,
+        "why": "Shows significant functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "47 y/o F with unresectable epithelioid pleural mesothelioma on first-line chemo-immunotherapy, C3D1 today, tolerating with\ngrade 1 nausea and fatigue.",
+        "page": 4,
+        "why": "Active chemotherapy for the condition",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Millbrook Family Medicine (Dr. Okafar), requested 03/10/2026, no response",
+      "Restaging CT after cycle 4 (about 04/2026)",
+      "Full PET/CT report from 02/2026",
+      "CT chest report from 01/05/2026",
+      "Operative report and hospital records from 01/22/2026 VATS and catheter placement",
+      "Pulmonary function tests or exercise testing",
+      "Employer or earnings records to confirm no work since 12/15/2025",
+      "Palliative care and pulmonary rehab records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.617860794067383,
+    "input_tokens": 4896,
+    "output_tokens": 1024
+  }
+}

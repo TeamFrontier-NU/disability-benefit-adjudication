@@ -1,0 +1,163 @@
+{
+  "case_id": "x063",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:50+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - paralyzed from the waist down after car wreck",
+        "quote": "Spinal cord injury - paralyzed from the waist down after car wreck",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken back (fusion surgery)",
+        "quote": "Broken back (fusion surgery)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken ribs",
+        "quote": "Broken ribs",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-14",
+        "quote": "Arrival:\n03/14/2026 19:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-15",
+        "quote": "Exam date:\n03/15/2026 02:10",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: suspected spinal cord injury with bilateral leg deficit at presentation, but formal ASIA/ISNCSCI exam deferred; no complete loss documented",
+        "quote": "Exam limited by pain and hypotension; formal ASIA/ISNCSCI exam deferred pending stabilization.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: bedside leg motor 0-1/5, inconsistent, during spinal shock; no AIS grade, not documented as complete loss",
+        "quote": "Bedside lower extremity motor screen 0-1/5 bilaterally, inconsistent, limited by pain, opioids and ongoing spinal shock.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: MRI shows severe cord injury, but cord continuity uncertain and classification deferred to clinical exam",
+        "quote": "Continuity of the cord at T8 is difficult to confirm on sagittal images.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: no AIS grade; neurologic classification deferred to rehab, whose records are not in file",
+        "quote": "Formal ISNCSCI examination with AIS grade was not completed during this admission because of spinal shock, sedation and pain limitation.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dunmore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "last worked 03/13/2026 shift ended morning of 03/14",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "T8 burst fracture-dislocation with thoracic spinal cord injury, status post T6-T10 posterior instrumented fusion and T8 laminectomy.",
+        "page": 4,
+        "why": "Documents a thoracic spinal cord injury from trauma with surgery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Severe spinal cord injury at T8 with hemorrhagic contusion, T2 signal change T7-T9.",
+        "page": 3,
+        "why": "MRI confirms severe cord injury correlating with clinical deficit",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Unable to lift either leg off the bed on initial bedside screening.",
+        "page": 2,
+        "why": "Bilateral leg weakness at onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Bedside lower extremity motor screen 0-1/5 bilaterally, inconsistent, limited by pain, opioids and ongoing spinal shock.",
+        "page": 4,
+        "why": "Severe bilateral leg motor loss at discharge, though not formally classified",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cumberland Valley Rehabilitation Hospital inpatient rehab and SCI clinic records (requested 07/06/2026, no response)",
+      "Formal ISNCSCI/ASIA exam with AIS grade",
+      "Serial lower-extremity motor exams from 3 months or more after injury showing complete loss",
+      "Nerve and bladder test results from 04/2026",
+      "Recent treating source statement on current leg function and wheelchair use",
+      "Pellam Family Medicine records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.013282775878906,
+    "input_tokens": 5336,
+    "output_tokens": 1231
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "case_id": "x089",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:14+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "visit_date",
+        "value": "2025-11-04",
+        "quote": "Visit:\n11/04/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 09:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sabine_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Emphysema - can't breathe, can't climb or carry pipe",
+        "quote": "Conditions (3.A): Emphysema - can't breathe, can't climb or carry pipe; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Emphysema - can't breathe, can't climb or carry pipe; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I used up my sick time and had to stop work 10/14/2025 after the breathing spell that sent me to urgent care.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not been back at work since 10/14, says she cannot do ladders or crawl spaces.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "COPD, GOLD 2 (moderate), group B; mild centrilobular emphysema on CT. Spirometry confirms persistent airflow obstruction.",
+        "page": 3,
+        "why": "Documents moderate COPD with exertional limitation, relevant to a regular (non-fast-track) disability evaluation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "DOE at 1 flight of stairs or ~2 blocks on level ground at normal pace.",
+        "page": 3,
+        "why": "Describes functional limitation from breathing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Moderate obstructive ventilatory defect (post-BD FEV1/FVC below LLN, FEV1 58% predicted) without significant bronchodilator response.",
+        "page": 4,
+        "why": "Objective PFT evidence of impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Counseled that return to heavy trade work with fumes may aggravate symptoms.",
+        "page": 3,
+        "why": "Supports inability to return to past work as a plumber",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Marlow Springs Urgent Care records from 10/14/2025 (requested, no response), including the CXR report",
+      "Follow-up PCP notes after 11/04/2025 (BP recheck, symptoms)",
+      "Pulmonary rehabilitation and repeat spirometry records",
+      "Work history and earnings records to confirm work stopped and no earnings above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 4.803430795669556,
+    "input_tokens": 4964,
+    "output_tokens": 830
+  }
+}

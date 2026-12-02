@@ -1,0 +1,210 @@
+{
+  "case_id": "x129",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:30+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "invasive adenocarcinoma, poorly cohesive (signet ring) type, stomach biopsy",
+        "quote": "A. STOMACH, LESSER CURVATURE, BODY/ANTRUM, ENDOSCOPIC BIOPSIES: INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, POORLY COHESIVE (SIGNET RING CELL) TYPE.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_osage_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "stage IV, biopsy-proven hepatic metastases, unresectable",
+        "quote": "Stage IV gastric adenocarcinoma with biopsy-proven hepatic metastases; unresectable.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "liver core biopsy metastatic adenocarcinoma consistent with gastric primary",
+        "quote": "CT-guided core biopsy segment 8 liver lesion 09/04/2026 (OVMC): metastatic poorly differentiated adenocarcinoma, consistent with gastric primary.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "oncology confirms metastatic, unresectable",
+        "quote": "57 y/o F with stage IV gastric adenocarcinoma, liver metastases, unresectable, on first-line FOLFOX + nivolumab, C4D1.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit:\n07/14/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_bluff_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-11",
+        "quote": "Visit:\n09/11/2026 09:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-03",
+        "quote": "Visit:\n11/03/2026 10:15",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Mom's last day teaching was 05/29/2026 (end of school year).",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach problem - big ulcer in stomach, can't keep food down, chemo treatment",
+        "quote": "Stomach problem - big ulcer in stomach, can't keep food down, chemo treatment",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Low blood count (anemia)",
+        "quote": "Low blood count (anemia)",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure, thyroid",
+        "quote": "High blood pressure, thyroid",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: EGD alone, suspicious for malignancy with tissue diagnosis pending (superseded by later pathology)",
+        "quote": "Large ulcerated gastric mass of the lesser curvature, body and antrum, suspicious for malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_osage_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. STOMACH, LESSER CURVATURE, BODY/ANTRUM, ENDOSCOPIC BIOPSIES: INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, POORLY COHESIVE (SIGNET RING CELL) TYPE.",
+        "page": 5,
+        "why": "Pathology-confirmed gastric adenocarcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV gastric adenocarcinoma with biopsy-proven hepatic metastases; unresectable.",
+        "page": 6,
+        "why": "Distant metastases and unresectable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Metastatic gastric adenocarcinoma (poorly cohesive/signet ring type), biopsy-proven in stomach (08/03/2026) and liver (09/04/2026).",
+        "page": 7,
+        "why": "Oncologist confirms metastatic disease with biopsies of both sites",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Goals of care: incurable disease, treatment is palliative.",
+        "page": 8,
+        "why": "Incurable disease on palliative chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working.",
+        "page": 7,
+        "why": "Not working, no substantial gainful activity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue 5/10, naps most afternoons, needs help with grocery shopping and cooking.",
+        "page": 7,
+        "why": "Functional limitations from disease and treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Liver core biopsy pathology report 09/04/2026 (OVMC), only referenced in oncology notes",
+      "PET/CT 08/20/2026 and MRI liver 08/27/2026 reports from Marlow Springs Imaging (request unanswered)",
+      "Cedar Bluff Urgent Care records (request unanswered)",
+      "HER2/MMR addendum pathology report",
+      "Restaging CT 10/28/2026 report",
+      "Port placement and chemotherapy infusion records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.43442702293396,
+    "input_tokens": 10339,
+    "output_tokens": 1618
+  }
+}

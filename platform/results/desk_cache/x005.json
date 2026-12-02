@@ -1,0 +1,178 @@
+{
+  "case_id": "x005",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:14+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer - Barrett's with cancer cells, cannot swallow food",
+        "quote": "Esophageal cancer - Barrett's with cancer cells, cannot swallow food",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "claimant note on portal printout: esophageal cancer",
+        "quote": "THIS IS ESOPHAGEAL CANCER - cells turning to cancer. Doctor wants to burn it off. Cannot keep food down.",
+        "page": 7,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D06_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: Barrett's esophagus with low-grade dysplasia only; biopsies negative for invasive carcinoma",
+        "quote": "NEGATIVE for high-grade dysplasia and for invasive carcinoma.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_mesquite_pathology_group_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: stricture biopsies negative for malignancy; peptic stricture, not cancer",
+        "quote": "Negative for dysplasia and for malignancy.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_mesquite_pathology_group_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: portal summary says dysplasia only (abnormal cell changes), not carcinoma",
+        "quote": "Barrett's esophagus with dysplasia (abnormal cell changes)",
+        "page": 7,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D06_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: barium study with stricture, malignancy not excluded; imaging only, no pathology of carcinoma",
+        "quote": "Peptic stricture favored; underlying malignancy cannot be excluded radiographically.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_mesa_regional_medical_center_radio",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: treating gastroenterologist states no esophageal cancer found on endoscopy or biopsy",
+        "quote": "No esophageal cancer has been found on endoscopy or biopsy to date.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lonestar_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: gastroenterologist states low-grade dysplasia is precancerous, not cancer",
+        "quote": "Low-grade dysplasia is a precancerous change, not cancer; reviewed the difference at length and gave her a written handout.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lonestar_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: no malignant lesion identified",
+        "quote": "Thoracic surgery referral not indicated at this time; no resectable or malignant lesion identified.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lonestar_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-12",
+        "quote": "Visit:\n01/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_mesa_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-16",
+        "quote": "Visit:\n06/16/2026 14:10",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lonestar_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "Still working 12 h shifts but \"dreading meals.\"",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_mesa_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Progressive solid-food dysphagia with known Barrett's: stricture vs malignancy.",
+        "page": 2,
+        "why": "Documents progressive swallowing symptoms and weight loss, though cancer was not confirmed",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Barrett's esophagus (C2M4) with confirmed low-grade dysplasia.",
+        "page": 5,
+        "why": "Confirmed precancerous condition with ongoing treatment (ablation planned)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Smooth 2 cm distal esophageal stricture with delayed passage of the 13 mm tablet, proximal to a 3 cm hiatal hernia.",
+        "page": 3,
+        "why": "Objective esophageal abnormality supporting functional swallowing limits",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Any pathology showing esophageal carcinoma (none; biopsies 02/17/2026 negative for malignancy)",
+      "Cedar Mesa Thoracic Surgery (Dr. Villanueva) records, requested twice with no response",
+      "CT chest report 03/2026 from Cedar Mesa Regional Medical Center, listed by claimant but not in file",
+      "Pathology/EGD from repeat dilation 04/21/2026 and the planned 08/2026 repeat EGD with biopsies at Gulf Plains University Hospital",
+      "Work activity and earnings records, since claimant reported working 12-hour shifts in 01/2026",
+      "Clarification of the claimant's 03/2026 biopsy date versus the 02/17/2026 EGD"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.601573705673218,
+    "input_tokens": 8805,
+    "output_tokens": 1409
+  }
+}

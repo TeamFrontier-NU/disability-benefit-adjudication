@@ -1,0 +1,160 @@
+{
+  "case_id": "x037",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:05:31+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - doctors think it is blood cancer",
+        "quote": "Conditions (3.A): Leukemia - doctors think it is blood cancer; Anemia, tired all the time; Easy bruising and bleeding gums",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: peripheral smear only, concerning for acute leukemia, lineage cannot be assigned, no marrow or flow diagnosis",
+        "quote": "INTERPRETATION: Marked leukocytosis with circulating blasts, concerning for acute leukemia.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pine_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: bone marrow report nondiagnostic, acute leukemia not established",
+        "quote": "Report: NONDIAGNOSTIC; inadequate for classification.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: acute leukemia suspected only, not confirmed",
+        "quote": "Acute leukemia has not been established; bone marrow pathology is nondiagnostic.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 08/22.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-29",
+        "quote": "Arrival: 08/29/2026 18:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pine_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-01",
+        "quote": "Visit: 09/01/2026 09:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-15",
+        "quote": "Visit: 09/15/2026 10:10",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: no tissue or flow diagnosis; CML not supported by negative BCR::ABL1, AML only on differential",
+        "quote": "Acute leukemia is suspected on peripheral findings only; no tissue or flow diagnosis at this time.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_plains_hematology_oncology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "CBC with marked leukocytosis, anemia, thrombocytopenia (see lab report). Manual differential called by lab: circulating blasts.",
+        "page": 2,
+        "why": "Significant hematologic abnormality with circulating blasts",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Circulating blasts 24% of leukocytes: medium to large cells with fine chromatin, 1-2 nucleoli",
+        "page": 4,
+        "why": "Blasts on smear support a possible acute leukemia, though not diagnostic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has not worked since 08/22. Filed for SSDI 09/12.",
+        "page": 8,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work status: remain off work pending diagnosis; form letter provided to patient.",
+        "page": 8,
+        "why": "Treating hematologist advises staying off work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Repeat bone marrow aspirate and biopsy, left posterior iliac crest, with IR guidance at PHRMC, scheduled 09/21/2026.",
+        "page": 8,
+        "why": "Repeat marrow may yield a diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Repeat bone marrow biopsy and aspirate report (scheduled 09/21/2026) with flow cytometry, cytogenetics, FISH",
+      "Repeat peripheral blood flow cytometry results",
+      "Myeloid NGS panel result",
+      "Coastal Plains Hematology & Oncology records after 09/15/2026, including the 09/28/2026 visit",
+      "Marlow Family Medicine (Dr. Hendricks) records, including 06/2026 labs",
+      "PHRMC records of the 09/21/2026 IR-guided marrow procedure",
+      "Any treatment records (induction chemotherapy or leukemia center referral)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.659380197525024,
+    "input_tokens": 8727,
+    "output_tokens": 1230
+  }
+}

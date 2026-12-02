@@ -1,0 +1,152 @@
+{
+  "case_id": "x216",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Nervous breakdown - can't function, can't leave the house",
+        "quote": "Nervous breakdown - can't function, can't leave the house",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Panic attacks",
+        "quote": "Panic attacks",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Can't sleep, can't concentrate",
+        "quote": "Can't sleep, can't concentrate",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Date of service:",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_behavioral_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Date: 09/02/2026 10:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_behavioral_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-08",
+        "quote": "VISIT 04/08/2026 (post urgent care f/u)",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_whitfield_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-24",
+        "quote": "VISIT 06/24/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_whitfield_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I lost my job after the breakdown.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "he left his shift crying, had a panic attack at home with chest tightness and was seen at an urgent care (ECG reportedly normal), then did not return to work.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_behavioral_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Major depressive disorder, recurrent, moderate (F33.1).",
+        "page": 2,
+        "why": "Documented psychiatric diagnosis with PHQ-9 of 16 at intake",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I live with no income and my mother helps with rent.",
+        "page": 5,
+        "why": "Claimant reports no income, relevant to financial need and no work",
+        "verified": true,
+        "source_type": "claimant_form"
+      },
+      {
+        "quote": "Off work note x 4 wks given.",
+        "page": 4,
+        "why": "PCP took him off work after the onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Major depressive disorder, recurrent, moderate, partial response to treatment.",
+        "page": 3,
+        "why": "Ongoing treatment with only partial response",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Greenfield Urgent Care records of 04/06/2026 (request unanswered)",
+      "Employer records and work history for the call center job and reason for separation",
+      "Therapist (CBT) treatment notes",
+      "Functional or activities of daily living information from third parties",
+      "Psychiatric notes between 05/12/2026 and 09/02/2026 (e.g., 06/09/2026 visit)",
+      "Mental status or consultative examination if needed"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.02951979637146,
+    "input_tokens": 4808,
+    "output_tokens": 821
+  }
+}

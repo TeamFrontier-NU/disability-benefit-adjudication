@@ -1,0 +1,122 @@
+{
+  "case_id": "x008",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:36+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Acute leukemia (blood cancer), starting chemotherapy",
+        "quote": "Conditions (3.A): Acute leukemia (blood cancer), starting chemotherapy; Severe anemia and low platelets, bleeding gums; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-14",
+        "quote": "Arrival:\n05/14/2026 16:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-18",
+        "quote": "Date:\n05/18/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_carolina_highlands_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: peripheral smear pathologist review says concerning for acute leukemia, lineage cannot be assigned, flow cytometry pending, marrow recommended; no definitive pathology diagnosis",
+        "quote": "Findings are concerning for acute leukemia. Lineage (myeloid versus lymphoid) cannot be assigned on morphology alone.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: transfer summary states type not yet determined, no bone marrow performed at this hospital",
+        "quote": "No bone marrow aspirate or biopsy was performed at this hospital.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: claimant portal after-visit summary lists AML as reason for admission, but it is not a pathology report",
+        "quote": "Acute myeloid leukemia (AML)",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_carolina_highlands_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Worked at call center until 05/12, left early for fatigue.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "WBC 94.2 K/uL with 71% blasts, Hgb 6.9, platelets 18.",
+        "page": 5,
+        "why": "Marked leukocytosis with circulating blasts and severe cytopenias strongly suggest acute leukemia, though not definitive pathology.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Acute myeloid leukemia (AML)",
+        "page": 6,
+        "why": "Treating cancer institute portal lists AML as the reason for admission and induction chemotherapy is planned (claimant copy, no pathology).",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Your care team will begin induction chemotherapy this week.",
+        "page": 6,
+        "why": "Indicates treatment for acute leukemia being started.",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Bone marrow biopsy/aspirate pathology report from Carolina Highlands Cancer Institute",
+      "Flow cytometry result (send-out RL-880412) establishing AML or ALL lineage",
+      "Carolina Highlands Cancer Institute hematology/oncology admission notes, diagnosis and treatment records (requests of 06/26, 07/17, 08/07 unanswered)",
+      "Cytogenetic/molecular studies if done",
+      "Chemotherapy and discharge records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.591853141784668,
+    "input_tokens": 6066,
+    "output_tokens": 952
+  }
+}

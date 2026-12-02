@@ -1,0 +1,163 @@
+{
+  "case_id": "x185",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:37+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "A. PANCREAS, HEAD MASS, EUS-FNB: ADENOCARCINOMA, PDAC TYPE (ICD-O-3 8500/3, C25.0), GRADE 2 (MODERATELY DIFFERENTIATED).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "Profile argues against NET and acinar differentiation.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cancer of the pancreas",
+        "quote": "Conditions (3.A): Cancer of the pancreas; Jaundice, bile duct stent; Weight loss, type 2 diabetes (new)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Claimant states the tumor is not removable yet",
+        "quote": "Dr. Venkatraman said the tumor is not removable yet and they are shrinking it first.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 03/02/2026 after my yellow skin and the first scan.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit:\n07/14/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-23",
+        "quote": "Visit:\n02/23/2026 14:00",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_county_primary_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT 03/10/2026 only concerning for a pancreatic neoplasm and recommended tissue diagnosis (imaging alone, superseded by later pathology)",
+        "quote": "concerning for a pancreatic neoplasm. Tissue diagnosis recommended (EUS-guided sampling).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: oncology states borderline resectable, not unresectable; no distant metastasis (not a pathology part but relevant to advanced status)",
+        "quote": "borderline resectable per NCCN (SMV abutment < 180 deg)",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: claimant says tumor not removable, but oncology records describe disease as borderline resectable, cM0, no distant disease",
+        "quote": "07/08/2026 restaging CT C/A/P: mass 2.4 cm (from 3.2), SMV abutment unchanged, no distant disease.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. PANCREAS, HEAD MASS, EUS-FNB: ADENOCARCINOMA, PDAC TYPE (ICD-O-3 8500/3, C25.0), GRADE 2 (MODERATELY DIFFERENTIATED).",
+        "page": 3,
+        "why": "Pathology report showing pancreatic adenocarcinoma, non-islet cell (NET markers negative).",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "PDAC, C25.0, cT3 cN1 cM0 (AJCC 8th ed. stage IIB), borderline resectable per NCCN (SMV abutment < 180 deg), biopsy-proven (EUS-FNB 03/18/2026, BVMC SP26-04417; KRAS G12D, MSS).",
+        "page": 4,
+        "why": "Oncologist confirms biopsy-proven pancreatic ductal adenocarcinoma under active treatment.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reports she has not been able to work at a computer, \"can't focus past an hour.\"",
+        "page": 4,
+        "why": "Functional limitation on work ability.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I stopped working 03/02/2026 after my yellow skin and the first scan.",
+        "page": 7,
+        "why": "Not working since shortly after onset.",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Valley Imaging Associates MRI abdomen report (request unanswered)",
+      "Oncology records from 04/2026 to 06/2026 and the treatment chemotherapy notes",
+      "Restaging CT 07/08/2026 report",
+      "Full molecular/NGS report referenced in pathology",
+      "Employer/earnings information to confirm no work above SGA",
+      "Statement of function from treating sources"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.740997791290283,
+    "input_tokens": 6995,
+    "output_tokens": 1367
+  }
+}

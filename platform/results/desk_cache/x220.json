@@ -1,0 +1,136 @@
+{
+  "case_id": "x220",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:48+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "adenocarcinoma, ductal type, pancreas head mass EUS-FNA (patient portal summary, not official report)",
+        "quote": "FINAL DIAGNOSIS: Pancreas head mass, EUS-guided FNA - adenocarcinoma, ductal type.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_bluegrass_digestive_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Yellow skin and eyes, lost 30 pounds; Diabetes",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-11",
+        "quote": "Visit: 12/11/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tolliver_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-12",
+        "quote": "Visit: 02/12/2026 14:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT only, highly suspicious for adenocarcinoma, tissue sampling recommended",
+        "quote": "Findings highly suspicious for pancreatic adenocarcinoma; tissue sampling recommended.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: ERCP brushings nondiagnostic; GI notes tissue diagnosis not documented in its records",
+        "quote": "Tissue diagnosis not yet documented in our records; EUS-FNA result needed before oncology and surgical referrals can be finalized.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Work: off work from 12/12/2025 pending workup, letter given.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tolliver_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FINAL DIAGNOSIS: Pancreas head mass, EUS-guided FNA - adenocarcinoma, ductal type.",
+        "page": 5,
+        "why": "Portal summary states ductal adenocarcinoma on EUS-FNA of pancreatic head mass (claimant-submitted, not official report)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "3.1 cm pancreatic head/uncinate mass with double duct sign and biliary obstruction.",
+        "page": 3,
+        "why": "Imaging showing pancreatic head mass supports the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CA 19-9 remains markedly elevated.",
+        "page": 4,
+        "why": "Elevated tumor marker supports pancreatic cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Per patient, EUS-FNA was done 01/22/2026 and he was later told by that office that the biopsy \"showed cancer.\"",
+        "page": 4,
+        "why": "Treating GI notes patient was told the biopsy showed cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt 148 lb today (was 158 on 12/11).",
+        "page": 4,
+        "why": "Ongoing weight loss and severity of illness",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Official EUS-FNA procedure note and surgical pathology report from Bluegrass Digestive & Endoscopy Center (Dr. Marchetti); DDS request unanswered",
+      "Staging chest CT",
+      "MRI abdomen 01/2026 mentioned by claimant",
+      "Oncology and surgical consultation notes and tumor board outcome",
+      "Treatment records (chemotherapy or surgery plans)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.162297248840332,
+    "input_tokens": 5746,
+    "output_tokens": 1070
+  }
+}

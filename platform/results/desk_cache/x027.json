@@ -1,0 +1,148 @@
+{
+  "case_id": "x027",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:15+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "FINAL DIAGNOSIS: PANCREAS, HEAD MASS, EUS-FNA: ADENOCARCINOMA, PANCREATIC DUCTAL TYPE.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rainier_peak_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "pancreatic ductal adenocarcinoma, biopsy-proven by EUS-FNA 03/02/2026; IHC CK7+, synaptophysin neg.",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northwest_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Diabetes; Tired all the time, lost 30 pounds",
+        "page": 11,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-20",
+        "quote": "Visit:\n02/20/2026 08:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-21",
+        "quote": "Visit:\n05/21/2026 09:20",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northwest_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; husband drives her to infusion.",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northwest_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped work 02/16/2026 because of yellow skin and pain, and I was in the hospital 03/02 to 03/04.",
+        "page": 11,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT 02/24/2026 only 'concerning for pancreatic head neoplasm', tissue diagnosis recommended; imaging alone, superseded by later cytology",
+        "quote": "Findings are concerning for pancreatic head neoplasm; tissue diagnosis recommended (EUS-guided sampling).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rainier_peak_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FINAL DIAGNOSIS: PANCREAS, HEAD MASS, EUS-FNA: ADENOCARCINOMA, PANCREATIC DUCTAL TYPE.",
+        "page": 8,
+        "why": "Cytopathology report diagnosing pancreatic ductal adenocarcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV pancreatic head cancer (C25.0 / C78.7), 2 hepatic metastases on MRI 04/2026",
+        "page": 9,
+        "why": "Oncologist documents stage IV disease with liver metastases",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not a surgical candidate at present given hepatic metastases.",
+        "page": 10,
+        "why": "Unresectable disease; palliative chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; husband drives her to infusion.",
+        "page": 9,
+        "why": "Not working, ongoing chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to perform her usual plumbing work, which involves heavy lifting and crawl spaces.",
+        "page": 10,
+        "why": "Oncologist states inability to do past work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bellmont Imaging Center MRI liver report 04/2026 (requested, no response)",
+      "05/05/2026 CT chest/abdomen/pelvis restaging report",
+      "Bellmont Urgent Care records (no response)",
+      "Full cytopathology report RC26-0871 as original document",
+      "Earnings/work activity records since 02/16/2026 onset",
+      "Palliative care notes (visit 06/10/2026)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.10690712928772,
+    "input_tokens": 12515,
+    "output_tokens": 1104
+  }
+}

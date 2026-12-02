@@ -1,0 +1,199 @@
+{
+  "case_id": "x116",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:01+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Brain cancer - glioblastoma",
+        "quote": "Brain cancer - glioblastoma",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Seizures",
+        "quote": "Seizures",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Severe headaches",
+        "quote": "Severe headaches",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Claimant states the tumor is a glioblastoma",
+        "quote": "Dr. Lindquist at Southeast Neuro-Oncology told me the tumor is a glioblastoma.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: claimant-submitted letter states biopsy-proven glioblastoma, but no pathology report in file; the only biopsy (05/20/2026) showed no tumor",
+        "quote": "Mr. Park has biopsy-proven glioblastoma (IDH-wildtype, WHO grade 4).",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_southeast_neuro_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: imaging only, no pathology; differential includes abscess, metastasis, demyelination",
+        "quote": "most consistent with high-grade glioma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: biopsy pathology shows no tumor, contradicting the glioblastoma claim",
+        "quote": "REACTIVE GLIOSIS WITH CHRONIC INFLAMMATION; NO DIAGNOSTIC TUMOR IDENTIFIED.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: treating neurosurgeon states no tissue diagnosis of glioblastoma exists",
+        "quote": "No tissue diagnosis of glioblastoma or any other neoplasm exists at this time.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: neurosurgery notes no prior biopsy and no outside records, contradicting the letter's claim of biopsy-proven glioblastoma",
+        "quote": "No prior biopsy or craniotomy; the first tissue sampling was 05/20/2026 here.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: Southeast Neuro-Oncology has no chart or pathology for the patient, contradicting the letter attributed to Dr. Lindqvist",
+        "quote": "No patient chart, referral or outside pathology on file.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southeast_neuro_oncology_records_respons",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Exam date:",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-03",
+        "quote": "Visit:",
+        "page": 5,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/09.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_oakridge_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "3.2 cm ring-enhancing right temporal lobe mass with surrounding vasogenic edema and 3 mm midline shift, most consistent with high-grade glioma.",
+        "page": 3,
+        "why": "Imaging suggests a high-grade glioma, though it is not a tissue diagnosis.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Imaging remains most suspicious for high-grade glioma; abscess, metastasis and demyelination not excluded.",
+        "page": 5,
+        "why": "The treating surgeon still suspects high-grade glioma, and a resection is scheduled 06/23/2026 that may give pathology.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "right temporal ring-enhancing lesion 3.4 x 2.9 x 3.0 cm, slightly larger than 03/10/2026",
+        "page": 5,
+        "why": "The lesion is growing, which supports a serious process.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work note: off work until after surgery.",
+        "page": 5,
+        "why": "The claimant is not working and is off work.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Surgical pathology and neuropathology from the craniotomy/resection scheduled 06/23/2026",
+      "Operative report and intraoperative frozen section",
+      "MRI brain report 06/01/2026 (only an outside read is quoted in the chart)",
+      "CT head report 03/09/2026 and ED records",
+      "Records from Ashford Springs Family Medicine (Dr. Whitfield), no response to requests",
+      "Verification of the 04/02/2026 Lindqvist letter's authenticity and any treating relationship with Southeast Neuro-Oncology",
+      "Neuro-oncology evaluation after final pathology",
+      "Seizure and neurology treatment records, and the hospital admission records from 03/2026",
+      "Employer and earnings information"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.405797719955444,
+    "input_tokens": 6660,
+    "output_tokens": 1472
+  }
+}

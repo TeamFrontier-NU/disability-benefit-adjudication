@@ -1,0 +1,144 @@
+{
+  "case_id": "x176",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:00+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Thyroid cancer",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, no energy; Bad right knee, can't kneel or stand for long",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tired all the time, no energy",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, no energy; Bad right knee, can't kneel or stand for long",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad right knee, can't kneel or stand for long",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, no energy; Bad right knee, can't kneel or stand for long",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-09",
+        "quote": "Visit:\n04/09/2026 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinebrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit:\n08/12/2026 09:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_lakes_endocrinology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work 03/16/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Works as hotel housekeeper, off work since 03/16/2026 per pt because of knee pain",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinebrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "none of the 13 listed conditions: papillary thyroid carcinoma with pathology is not a listed CAL condition (thyroid cancer is not on the rule card); it is also no evidence of disease",
+        "quote": "No evidence of disease. Excellent response to therapy; no active malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_lakes_endocrinology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "none of the 13 listed conditions: thyroid cancer pathology (2019) does not match any rule on the card",
+        "quote": "PAPILLARY THYROID CARCINOMA, CLASSIC TYPE, right lobe, 1.3 cm.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_st_anselm_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Works as hotel housekeeper, off work since 03/16/2026 per pt because of knee pain with kneeling and long days on his feet.",
+        "page": 2,
+        "why": "Not working since alleged onset; knee pain limits kneeling and standing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "R knee patellofemoral pain syndrome with mild PF OA (M22.2X1).",
+        "page": 2,
+        "why": "Documented knee impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue, likely multifactorial: suspected OSA (STOP-BANG 5), obesity, low vit D.",
+        "page": 2,
+        "why": "Documented fatigue with possible contributing conditions; sleep study pending",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Lakeside Urgent Care records (02/2026 visit and right knee MRI); request unanswered",
+      "Home sleep study results",
+      "Physical therapy records and any later primary care follow-up notes",
+      "Orthopedic evaluation or knee MRI report",
+      "Function report and work history details for the housekeeper job"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.2313432693481445,
+    "input_tokens": 5234,
+    "output_tokens": 1005
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "case_id": "x021",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "Gastric adenocarcinoma, signet ring cell type, biopsy-proven (cited in oncology note)",
+        "quote": "Stage IV (cT4a N2 M1) gastric adenocarcinoma, poorly cohesive (signet ring cell) type, biopsy-proven (gastric bx S26-03112 02/20/2026; liver bx S26-04507 03/09/2026).",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_northern_regional_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.pathology",
+        "value": "Pathology comparison states the gastric body biopsies showed invasive signet ring cell gastric adenocarcinoma",
+        "quote": "which showed invasive poorly cohesive (signet ring cell type) gastric adenocarcinoma, and are morphologically identical.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Distant metastasis to liver confirmed by pathology",
+        "quote": "METASTATIC ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Unresectable per surgical oncology",
+        "quote": "Surgical oncology (Dr. Petrov) reviewed 03/18: not a surgical candidate, unresectable given hepatic metastases.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_northern_regional_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-04",
+        "quote": "Visit: 05/04/2026 10:20",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_northern_regional_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-18",
+        "quote": "Procedure date: 02/18/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeview_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 02/09/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_northern_regional_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach ulcer, bleeding stomach",
+        "quote": "Conditions (3.A): Stomach ulcer, bleeding stomach; Anemia (low iron); Lost about 30 pounds, no energy",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: EGD impression suspicious for malignancy, pathology pending at that time; not itself a pathology report",
+        "quote": "Ulcerated gastric body mass, suspicious for malignancy. Pathology pending.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeview_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: CT only, liver lesions indeterminate, not diagnostic of metastases (superseded by liver biopsy)",
+        "quote": "Two hypoattenuating hepatic lesions, indeterminate, concerning for but not diagnostic of metastases.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "METASTATIC ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES.",
+        "page": 6,
+        "why": "Liver biopsy pathology confirms metastatic adenocarcinoma consistent with gastric primary",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Surgical oncology (Dr. Petrov) reviewed 03/18: not a surgical candidate, unresectable given hepatic metastases.",
+        "page": 7,
+        "why": "Documents unresectable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV (cT4a N2 M1) gastric adenocarcinoma, poorly cohesive (signet ring cell) type, biopsy-proven",
+        "page": 7,
+        "why": "Oncologist documents stage IV biopsy-proven gastric cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Goals of care: incurable,",
+        "page": 7,
+        "why": "Treating oncologist states disease is incurable, palliative treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 02/09/2026.",
+        "page": 7,
+        "why": "Not working since just before alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Gastric endoscopic biopsy pathology report S26-03112 (02/20/2026) itself; only cited in other records",
+      "PET-CT report 03/02/2026",
+      "Surgical oncology consult note (Dr. Petrov, 03/18/2026)",
+      "Twin Harbor Urgent Care records (02/01/2026), no response",
+      "Twin Harbor Imaging MRI abdomen, no response",
+      "Initial oncology consult note 03/16/2026 and chemotherapy records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.203200817108154,
+    "input_tokens": 8480,
+    "output_tokens": 1401
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "x167",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:09+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer",
+        "quote": "Conditions (3.A): Stomach cancer; Anemia, needed blood transfusions; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer (claimant's note: oncologist said stomach cancer)",
+        "quote": "Dr. Ramen at the cancer place said stomach cancer. Waiting on the PET scan to see if it spread. Not sure about surgery.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: EGD/CT show ulcerated gastric mass suspicious for malignancy, but final pathology pending, no pathology in file",
+        "quote": "Ulcerated gastric mass, distal body/antrum, with bleeding stigmata; appearance suspicious for malignancy. Histology pending.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saranac_falls_general_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: discharge summary says mass suspicious for malignancy; pathology pending and staging not performed",
+        "quote": "Final surgical pathology from the 01/14/2026 biopsies was pending at the time of this dictation. Staging has not been performed.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saranac_falls_general_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: CT perigastric lymph nodes only, no distant metastasis or pathology-confirmed advanced disease",
+        "quote": "CT abdomen/pelvis on 01/13 showed circumferential wall thickening of the distal gastric body and antrum, up to 2.1 cm, with perigastric lymph nodes up to 1.2 cm short axis.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saranac_falls_general_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: claimant-reported oncologist statement only, no oncology or pathology record",
+        "quote": "The cancer doctor (Dr. Ramen) told me it is stomach cancer.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: PCP states no tissue diagnosis available",
+        "quote": "Ulcerated gastric mass seen on EGD 01/14/2026, tissue diagnosis not available to this office.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 01/09/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-20",
+        "quote": "Visit: 03/20/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-14",
+        "quote": "Procedure date: 01/14/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saranac_falls_general_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "4 cm ulcerated, friable, nodular mass with raised irregular margins and a fibrin-covered base.",
+        "page": 4,
+        "why": "Endoscopic gastric mass, suspicious for malignancy; supports need to obtain pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Weight 11/18/2025 was 78.0 kg.",
+        "page": 5,
+        "why": "Documents ongoing weight loss (70.9 kg on 03/20/2026) consistent with significant illness",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 01/09/2026.",
+        "page": 5,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Dr. Ramen at the cancer place said stomach cancer.",
+        "page": 6,
+        "why": "Claimant reports an oncologist diagnosed stomach cancer (not a medical record)",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Final surgical pathology report from Finger Lakes Pathology Associates for 01/14/2026 gastric biopsies",
+      "Lakeshore Cancer Institute oncology notes (02/10/2026 visit onward) including staging and treatment plan",
+      "CT chest report 02/24/2026",
+      "PET/CT report (scheduled 03/26/2026)",
+      "Gastroenterology follow-up note 03/10/2026",
+      "EUS/staging and surgical consultation records to show resectability, metastases or recurrence",
+      "CT abdomen/pelvis 01/13/2026 formal radiology report"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.337741374969482,
+    "input_tokens": 6333,
+    "output_tokens": 1302
+  }
+}

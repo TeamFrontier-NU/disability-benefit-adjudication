@@ -1,0 +1,170 @@
+{
+  "case_id": "x023",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:45+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ISNCSCI examination 03/29/2026 after resolution of spinal shock: NLI T8, AIS A, LEMS 0/50, no sacral sparing.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ozark_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "No volitional activation of any LE key muscle on repeated testing; flexor spasms noted with stretch.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "NLI T8; AIS A; LEMS 0/50 (R 0/25, L 0/25); UEMS 50/50.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-03-21",
+        "quote": "In the ED, exam showed no LE motor activity and sensation absent below the nipple line",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ozark_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-08-13",
+        "quote": "ISNCSCI exam today (08/13/2026), performed supine by Dr. Lindqvist: NLI T8; AIS A; LEMS 0/50 (R 0/25, L 0/25); UEMS 50/50.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-13",
+        "quote": "Visit:\n08/13/2026 10:20",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-09",
+        "quote": "Visit:\n07/09/2026 14:00",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_ozark_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day worked 03/20/2026.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back and spine surgery after car accident",
+        "quote": "Conditions (3.A): Back and spine surgery after car accident; Broken ribs, collapsed lung; Bladder and bowel problems",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: spouse notes legs move at night, but physicians attribute this to spasms, not volitional motor function",
+        "quote": "At night her legs jump and shake and sometimes it looks like she is moving them.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_statement_from_spouse_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ISNCSCI examination 03/29/2026 after resolution of spinal shock: NLI T8, AIS A, LEMS 0/50, no sacral sparing.",
+        "page": 3,
+        "why": "Complete injury (AIS A) with no leg motor function, documented after spinal shock resolved",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Classification: AIS A, NLI T8, unchanged from 03/29/2026 and 04/07/2026.",
+        "page": 5,
+        "why": "Complete loss persisted through inpatient rehab discharge",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Injury classification unchanged from the 03/29/2026 inpatient examination (NLI T8, AIS A, LEMS 0/50).",
+        "page": 6,
+        "why": "Complete loss still present 08/13/2026, over 4 months after injury, exceeding 3 continuous months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No change in neurologic classification at ~21 weeks. Prognosis for conversion remains poor.",
+        "page": 6,
+        "why": "Treating physician expects no recovery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Uses ultralight chair for all mobility",
+        "page": 6,
+        "why": "Functional dependence on wheelchair consistent with complete paralysis",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pemberton Home Health records (requested, no response)",
+      "Hollis County EMS run report (requested, no response)",
+      "Urodynamics report from Gateway 06/2026",
+      "Neurosurgery follow-up notes and standing thoracolumbar films",
+      "Culture result from 07/09/2026 visit",
+      "Employer/earnings records (Tri-State warehouse) to confirm no work since onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.686587572097778,
+    "input_tokens": 9542,
+    "output_tokens": 1243
+  }
+}

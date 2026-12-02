@@ -1,0 +1,148 @@
+{
+  "case_id": "x053",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:33+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Fluid around my right lung, possible cancer of the lung lining (mesothelioma)",
+        "quote": "Fluid around my right lung, possible cancer of the lung lining (mesothelioma)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: cytology only atypical mesothelial cells, non-diagnostic for malignancy; no pathology confirming malignant mesothelioma",
+        "quote": "ATYPICAL MESOTHELIAL CELLS PRESENT; NON-DIAGNOSTIC FOR MALIGNANCY.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_regional_medical_center",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: imaging raises concern only, tissue sampling required, no pathology",
+        "quote": "Findings raise concern for malignant pleural disease; differential includes malignant pleural mesothelioma and pleural metastases.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_regional_medical_center",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: treating pulmonologist states tissue diagnosis not established; biopsy pending",
+        "quote": "Tissue diagnosis of malignant mesothelioma has not been established.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: claimant's handwritten note says mesothelioma, but the physician message says the fluid test could not tell whether cells are cancer",
+        "quote": "\"Dr. says it is mesothelioma. Waiting on biopsy date.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "meso: cytology states findings are insufficient for diagnosis of malignant mesothelioma",
+        "quote": "The findings are insufficient for a diagnosis of malignant mesothelioma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_regional_medical_center",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-28",
+        "quote": "Visit: 05/28/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 03/09/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Nodular pleural thickening along the right costal and diaphragmatic pleura, up to 1.1 cm in thickness, with extension along the right mediastinal pleura.",
+        "page": 2,
+        "why": "Imaging concerning for malignant pleural disease, though not pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mesothelioma is high on the differential, but pleural metastasis or other malignancy is not excluded.",
+        "page": 4,
+        "why": "Treating physician considers mesothelioma likely; confirmation pending biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "05/12/2026 PET/CT: FDG-avid nodular R pleural thickening, SUVmax 5.1",
+        "page": 4,
+        "why": "Supports suspicion of malignancy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Serum soluble mesothelin-related peptide 2.9 nmol/L (ref < 2.0).",
+        "page": 4,
+        "why": "Elevated biomarker supportive of mesothelioma, not diagnostic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "VATS with pleural biopsy scheduled 06/23/2026",
+        "page": 4,
+        "why": "Pathology expected soon and could confirm the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "VATS pleural biopsy histology and IHC report (scheduled 06/23/2026)",
+      "Cytology result from the 05/28/2026 repeat thoracentesis (pending)",
+      "Response from Volunteer Thoracic Surgery (Dr. Lindqvist) to the DDS request, including operative note",
+      "PET/CT report of 05/12/2026 (full radiology report)",
+      "Follow-up CT for the 6 mm LUL nodule due 06/2026",
+      "Records from Cumberland Family Medicine"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.761426210403442,
+    "input_tokens": 5914,
+    "output_tokens": 1204
+  }
+}

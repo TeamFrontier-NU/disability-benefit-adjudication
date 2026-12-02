@@ -1,0 +1,192 @@
+{
+  "case_id": "x187",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:51+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "SMALL CELL CARCINOMA, consistent with primary lung origin (see comment).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlow_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "These findings establish small cell carcinoma (high-grade neuroendocrine carcinoma); with the right perihilar mass and mediastinal adenopathy on CT, a pulmonary primary is most likely.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlow_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "Limited-stage small cell lung cancer, biopsy-proven (EBUS-FNA station 7, Harlow Creek path HC26-C-02217, 02/16/2026).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_linden_falls_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Visit:\n04/14/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_linden_falls_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-12",
+        "quote": "Date of\nprocedure:\n02/12/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlow_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-03",
+        "quote": "Exam date:\n02/03/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlow_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_linden_falls_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I have not been able to work since 01/26/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cancer in my chest",
+        "quote": "Conditions (3.A): Cancer in my chest; Bad cough, short of breath; Anxiety",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad cough, short of breath",
+        "quote": "Conditions (3.A): Cancer in my chest; Bad cough, short of breath; Anxiety",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Anxiety",
+        "quote": "Conditions (3.A): Cancer in my chest; Bad cough, short of breath; Anxiety",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: bronchial washing only atypical cells suspicious for small cell carcinoma, not diagnostic (specimen D); ROSE was preliminary with final diagnosis deferred",
+        "quote": "D. BRONCHIAL WASHING, RIGHT UPPER LOBE:\n- Atypical cells, suspicious for small cell carcinoma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlow_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "SMALL CELL CARCINOMA, consistent with primary lung origin (see comment).",
+        "page": 4,
+        "why": "Cytopathology final diagnosis of small cell carcinoma of lung origin (SCLC rule)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Limited-stage small cell lung cancer, biopsy-proven (EBUS-FNA station 7, Harlow Creek path HC26-C-02217, 02/16/2026).",
+        "page": 5,
+        "why": "Treating oncologist confirms biopsy-proven SCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work during treatment; patient reports she has applied for SSDI.",
+        "page": 5,
+        "why": "Oncologist states she cannot work during active chemoradiation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Proceed with C3 cisplatin/etoposide today.",
+        "page": 5,
+        "why": "Ongoing intensive treatment shows severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I have not been able to work since 01/26/2026.",
+        "page": 7,
+        "why": "Not working since alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Linden Falls Family Medicine (Dr. Hobbs), requested twice with no response",
+      "Radiation oncology records (Dr. Voss) and PET/CT 02/24/2026 and brain MRI 02/26/2026 reports",
+      "Restaging CT chest after chemoradiation and any later oncology notes",
+      "Chemotherapy administration records for cycles 1-4",
+      "Employer/earnings information confirming no work since 01/26/2026",
+      "Mental health treatment records for anxiety"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.041407823562622,
+    "input_tokens": 6508,
+    "output_tokens": 1320
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "case_id": "x157",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:01+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - paralyzed from waist down, cannot walk",
+        "quote": "Spinal cord injury - paralyzed from waist down, cannot walk",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cannot control bladder or bowels",
+        "quote": "Cannot control bladder or bowels",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken back (L2), spinal fusion surgery",
+        "quote": "Broken back (L2), spinal fusion surgery",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-13",
+        "quote": "ADMISSION NEUROLOGIC EXAMINATION (09/13/2025): Motor 0/5 in all key muscles L2-S1 bilaterally.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_coquina_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-24",
+        "quote": "NEUROLOGIC EXAMINATION AT DISCHARGE (09/24/2025):",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_coquina_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-10-28",
+        "quote": "NEUROLOGIC EXAM AT DISCHARGE (10/28/2025)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_rehabilitation_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Visit: 04/14/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_coquina_spine_and_physiatry_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: admission exam showed motor 0/5 in all lower-extremity key muscles (AIS B), but motor function returned by post-op day 4 and the injury was incomplete (AIS C, then D); cauda equina (nerve root) injury, not complete loss for 3 continuous months",
+        "quote": "Motor 0/5 in all key muscles L2-S1 bilaterally.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_coquina_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: claimant's note says paralyzed and doctors said severe damage to spinal cord; MRI report shows cauda equina compression with conus intact, no complete loss documented",
+        "quote": "Doctors said severe damage to my spinal cord and that I was paralyzed.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_patient_portal_mri_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: discharge exam shows motor return and incomplete injury, not complete loss of function",
+        "quote": "Motor incomplete, AIS C, improved from AIS B on admission.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_coquina_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: rehab discharge shows incomplete injury with progressive motor recovery and walking 150 ft with walker",
+        "quote": "Cauda equina syndrome, incomplete, with ongoing motor recovery.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_rehabilitation_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: April 2026 exam shows voluntary movement in all lower extremity muscle groups, AIS D, ambulating",
+        "quote": "Incomplete injury (AIS D) with voluntary movement in all lower extremity muscle groups bilaterally; LEMS 36/50.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_coquina_spine_and_physiatry_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: conus medullaris intact on MRI; injury is to cauda equina nerve roots, not spinal cord",
+        "quote": "The conus medullaris terminates at the L1-L2 level and appears intact.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_patient_portal_mri_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Motor 0/5 in all key muscles L2-S1 bilaterally.",
+        "page": 2,
+        "why": "Initial total loss of lower-extremity motor function after the fall",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cauda equina syndrome secondary to L2 burst fracture (lower motor neuron pattern, retention type).",
+        "page": 2,
+        "why": "Serious neurologic injury with neurogenic bladder and bowel",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Self-cath 4-5x/day, no UTI since December.",
+        "page": 4,
+        "why": "Ongoing bladder impairment requiring catheterization",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Ambulates 40 ft household distances with bilateral forearm crutches and right AFO, mild right foot drop, can stand from chair without arms.",
+        "page": 4,
+        "why": "Persistent significant walking limitation with assistive devices",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wheelchair only for longer outings.",
+        "page": 4,
+        "why": "Continued mobility limitation 7 months after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Recovery may continue to 18-24 months post injury.",
+        "page": 4,
+        "why": "Recovery is uncertain and still ongoing, impairment may persist",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Gulf Neurodiagnostics EMG/nerve conduction results (requested 03/10/2026, no response)",
+      "Spine surgery follow-up notes and operative report",
+      "Outpatient PT/OT records since 10/28/2025",
+      "Imaging after fusion (X-rays 12/2025)",
+      "Formal ISNCSCI/AIS exams between 10/28/2025 and 04/14/2026",
+      "Work activity and earnings information; claimant not documented as working or not working",
+      "Records documenting 12-month duration/prognosis of functional limitations"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.960608959197998,
+    "input_tokens": 6423,
+    "output_tokens": 1631
+  }
+}

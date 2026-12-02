@@ -1,0 +1,159 @@
+{
+  "case_id": "x277",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:26:02+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "AML with mutated NPM1 diagnosed on bone marrow biopsy",
+        "quote": "AML with mutated NPM1 (WHO-HAEM5; ICD-O 9877/3); marrow blasts 68% of nucleated cells by aspirate differential.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mesquite_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-19",
+        "quote": "Arrival: 01/19/2026 07:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mesquite_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Visit: 04/14/2026 09:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_prairie_rose_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; asks about paperwork for SSDI.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_prairie_rose_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She had to stop work 01/17/2026 when she got too weak and was bleeding from her gums.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia",
+        "quote": "Leukemia - blood cancer, doing chemo in the hospital",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Very low blood counts, needs transfusions",
+        "quote": "Very low blood counts, needs transfusions",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak, tired, gets infections",
+        "quote": "Weak, tired, gets infections",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED peripheral smear only concerning for acute leukemia, not a diagnosis (superseded by bone marrow report)",
+        "quote": "Smear review: blasts 71%, concerning for acute leukemia.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mesquite_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "AML with mutated NPM1 (WHO-HAEM5; ICD-O 9877/3); marrow blasts 68% of nucleated cells by aspirate differential.",
+        "page": 4,
+        "why": "Bone marrow pathology diagnosing acute myeloid leukemia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AML, NPM1-mutated, FLT3-ITD+ (ELN 2022 intermediate), dx by BM bx 01/21/2026 (MCRH SP26-00718); now CR1, MRD-neg by flow.",
+        "page": 5,
+        "why": "Oncologist confirms AML diagnosis based on marrow biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Disability: pt cannot work during consolidation/transplant planning; letter to be completed on request.",
+        "page": 6,
+        "why": "Treating oncologist states claimant cannot work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; asks about paperwork for SSDI.",
+        "page": 5,
+        "why": "Not working, consistent with alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Allo-HCT referral to BMT program placed; donor workup for brother started.",
+        "page": 6,
+        "why": "Ongoing intensive treatment with transplant planned",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Prairie Rose Cancer Institute inpatient chart 01/2026-03/2026 (pending)",
+      "Cedar Ridge Family Medicine records (Dr. Okonkwo), no response",
+      "Oncologist disability/functional letter referenced in the 04/14/2026 note",
+      "Bone marrow transplant records and outcome once available",
+      "Earnings record or employer information for work after alleged onset",
+      "CT head report from 02/2026 listed on SSA-3368"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.005681991577148,
+    "input_tokens": 7584,
+    "output_tokens": 1117
+  }
+}

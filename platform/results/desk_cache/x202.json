@@ -1,0 +1,222 @@
+{
+  "case_id": "x202",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:22:25+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Alzheimer's disease dementia, mild stage, early onset (age 54), biomarker-supported (CSF and amyloid PET).",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_highland_cognitive_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 22/30 on 09/22/2025",
+        "quote": "MoCA 22/30 (-3 delayed recall, -2 orientation to date and place, -1 serial 7s, -1 clock, -1 abstraction).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 18/30 on 04/28/2026",
+        "quote": "MoCA 18/30 (delayed recall 0/5, orientation 3/6, visuospatial 2/5, naming 2/3).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MMSE 21/30, CDR 1.0 on 03/24/2026",
+        "quote": "MMSE 21/30. CDR global 1.0 (sum of boxes 6.5).",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_highland_cognitive_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "Neuropsychological evaluation 03/10/2026",
+        "quote": "Neuropsychological evaluation 03/10/2026 (Dr. A. Sandoval): impaired delayed recall (1st percentile), impaired visuospatial and executive function, relative sparing of basic attention; profile consistent with an amnestic-predominant neurodegenerative disorder.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_highland_cognitive_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-22",
+        "quote": "Visit:\n09/22/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-28",
+        "quote": "Visit:\n04/28/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-24",
+        "quote": "Visit:\n03/24/2026 09:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_highland_cognitive_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Lost job 10/17/2025 for errors.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early-onset Alzheimer's disease",
+        "quote": "Early-onset Alzheimer's disease - memory loss, confusion, cannot work",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Sleep apnea",
+        "quote": "Sleep apnea",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: PCP records do not confirm Alzheimer's diagnosis; diagnosis only by sister's report and pending neurology records",
+        "quote": "diagnosis cannot be confirmed from our records.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_vista_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: MRI shows nonspecific volume loss only, no diagnosis of Alzheimer's",
+        "quote": "Mild generalized volume loss, slightly greater than expected for age. Nonspecific; correlate clinically.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Alzheimer's disease dementia, mild stage, early onset (age 54), biomarker-supported (CSF and amyloid PET).",
+        "page": 5,
+        "why": "Neurologist diagnosis of Alzheimer's at age 54 with biomarker support (claimant-submitted copy)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "CSF 03/12/2026: Abeta42/40 ratio low, phospho-tau181 elevated, total tau elevated.",
+        "page": 5,
+        "why": "Biomarker evidence supporting Alzheimer's",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Amyloid PET 03/17/2026: positive.",
+        "page": 5,
+        "why": "Amyloid PET supports diagnosis",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "MoCA 18/30 (delayed recall 0/5, orientation 3/6, visuospatial 2/5, naming 2/3).",
+        "page": 3,
+        "why": "Progressive decline on cognitive testing in treating PCP record",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Progressive cognitive decline with loss of independence in IADLs.",
+        "page": 3,
+        "why": "Documents progressive dementia with functional loss",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lost job 10/17/2025 for errors.",
+        "page": 3,
+        "why": "Work stopped at alleged onset due to cognitive errors",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Direct neurology records from Highland Cognitive & Behavioral Neurology (Dr. Teague); DDS request 06/16/2026 unanswered, file copy is claimant-submitted",
+      "Neuropsychological evaluation report from Dr. A. Sandoval (03/10/2026)",
+      "CSF analysis lab report (03/12/2026)",
+      "Amyloid PET report (03/17/2026)",
+      "Follow-up neurology notes after 03/24/2026 and donepezil treatment records",
+      "Employer statement / work history confirming job loss and no current work",
+      "Sleep study report 12/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.8404700756073,
+    "input_tokens": 5652,
+    "output_tokens": 1645
+  }
+}

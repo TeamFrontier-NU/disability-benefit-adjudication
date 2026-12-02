@@ -1,0 +1,136 @@
+{
+  "case_id": "x077",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:11+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "Neurologist M. Oyelaran, MD diagnoses ALS",
+        "quote": "DIAGNOSIS: Amyotrophic lateral sclerosis (ALS), meets Gold Coast criteria with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_neurosciences_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.emg",
+        "value": "EMG/NCS consistent with diffuse motor neuron disorder in the setting of ALS",
+        "quote": "Findings are consistent with a diffuse motor neuron disorder, in the clinical setting of ALS.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_neurosciences_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-19",
+        "quote": "Visit:\n05/19/2026 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Date of\nvisit:\n08/11/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_neurosciences_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I had to stop work 09/04/2026 because I could no longer use the mouse or tablet.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Muscle wasting disease",
+        "quote": "Conditions (3.A): Muscle wasting disease; Weak hands, trouble gripping and typing; Neck problem (possible pinched nerve)",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: not applicable; cervical MRI only showed mild C5-6 spondylosis, which does not explain findings (alternative cervical radiculopathy not supported)",
+        "quote": "mild C5-6 spondylosis without cord compression or cord signal change, no significant foraminal stenosis.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_neurosciences_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "DIAGNOSIS: Amyotrophic lateral sclerosis (ALS), meets Gold Coast criteria with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 4,
+        "why": "Neurologist's definitive ALS diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are consistent with a diffuse motor neuron disorder, in the clinical setting of ALS.",
+        "page": 5,
+        "why": "EMG/NCS supports ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Alternative causes (multifocal motor neuropathy, inclusion body myositis, Kennedy disease, thyroid, B12, Lyme, paraproteinemia) have been excluded or are not supported.",
+        "page": 4,
+        "why": "Mimics excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "He can no longer perform computer mouse and tablet-based work given hand weakness; work leave paperwork completed.",
+        "page": 4,
+        "why": "Functional loss, work stopped",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Start riluzole 50 mg twice daily; LFTs in 1 month.",
+        "page": 4,
+        "why": "Treatment consistent with ALS diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Lakeshore Imaging cervical spine MRI report (request unanswered; only reviewed in neurology note)",
+      "Neurology follow-up notes (due 11/2026) and ALS clinic records",
+      "Pulmonary function testing and ALSFRS-R follow-up",
+      "Records from the multidisciplinary ALS clinic (speech, nutrition, respiratory)",
+      "Employer/work history confirmation of work stop date 09/04/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.048199415206909,
+    "input_tokens": 6027,
+    "output_tokens": 1129
+  }
+}

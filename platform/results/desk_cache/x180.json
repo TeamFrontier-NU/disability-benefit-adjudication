@@ -1,0 +1,153 @@
+{
+  "case_id": "x180",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:06+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "yes",
+        "quote": "Segment 6 observation measuring 2.6 cm, LI-RADS category LR-5 (definitely HCC).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP 418.6 ng/mL, markedly elevated (ref < 8.3)",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_digestive_and_liver_specialist",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit: 03/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Visit: 08/11/2026 14:05",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-20",
+        "quote": "Visit: 05/20/2026 09:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_digestive_and_liver_specialist",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I am a registered nurse and my last day at work was 05/15/2026.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "RN (not working since mid-May)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cirrhosis of the liver and a spot on my liver",
+        "quote": "Conditions (3.A): Cirrhosis of the liver and a spot on my liver; Type 2 diabetes; Arthritis in both knees; Extreme tiredness",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound US-3 positive lesion only, no pathology; characterization by CT/MRI recommended",
+        "quote": "New 2.3 cm segment 6 hypoechoic lesion, US-3 (positive) on ultrasound surveillance.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Segment 6 observation measuring 2.6 cm, LI-RADS category LR-5 (definitely HCC).",
+        "page": 5,
+        "why": "MRI read as diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP 418.6 ng/mL, markedly elevated (ref < 8.3)",
+        "page": 7,
+        "why": "Elevated AFP paired with LR-5 MRI",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "together with the LR-5 MRI this meets noninvasive diagnostic criteria for hepatocellular carcinoma, biopsy not required.",
+        "page": 7,
+        "why": "Hepatologist diagnoses HCC by imaging plus AFP",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She stopped working last week (final shift 05/15).",
+        "page": 6,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology/biopsy report if any liver procedure was done",
+      "Tumor board outcome and treatment records (06/2026 onward)",
+      "Staging CT chest result",
+      "Records of the planned liver procedure at Riverside",
+      "Follow-up hepatology notes after 05/20/2026",
+      "Fox Valley Eye Care records (no response)",
+      "Employer/earnings information to confirm no work above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.51675271987915,
+    "input_tokens": 9678,
+    "output_tokens": 982
+  }
+}

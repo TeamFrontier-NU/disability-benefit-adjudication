@@ -1,0 +1,158 @@
+{
+  "case_id": "x263",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:32+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "ADENOCARCINOMA, POORLY COHESIVE (SIGNET-RING CELL) TYPE, WHO grade 3 (poorly differentiated),",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "B. OMENTUM AND PELVIC PERITONEUM, BIOPSIES: Involved by poorly cohesive (signet-ring cell)",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_bend_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Staging complete. Final cM1.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_bend_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "AJCC 8 clinical stage IVB: cT4a cN2 cM1 (P1, CY1). HER2 IHC 1+, pMMR, PD-L1 CPS 6,",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northshore_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "No R0 resection pathway at this",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_bend_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Procedure\ndate:\n05/12/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-14",
+        "quote": "Visit:\n10/14/2026 10:30",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northshore_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer",
+        "quote": "Conditions (3.A): Stomach cancer; Weight loss, can't keep much food down; Low blood count (anemia)",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since\n04/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northshore_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. PERITONEAL WASHINGS (cytology): POSITIVE for adenocarcinoma cells (CY1).",
+        "page": 6,
+        "why": "Cytology confirms peritoneal spread of gastric adenocarcinoma (distant metastasis).",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "ADENOCARCINOMA, POORLY COHESIVE (SIGNET-RING CELL) TYPE, WHO grade 3 (poorly differentiated),",
+        "page": 3,
+        "why": "Biopsy pathology confirms gastric adenocarcinoma.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Intent: non-curative, systemic.",
+        "page": 7,
+        "why": "Oncologist documents non-curative treatment of stage IV disease.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work in her prior capacity.",
+        "page": 8,
+        "why": "Treating oncologist states work limitation.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "wt 118 lb (was 148 lb 04/2026)",
+        "page": 7,
+        "why": "Documents significant weight loss and severity.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Treatment records from Lakemont Family Medicine (Dr. Oakes), request unanswered",
+      "Work history and earnings records (pay stubs) to confirm no work above SGA since onset",
+      "Palliative care records",
+      "Oncology notes from 06/2026 to 09/2026 (cycles 1-8)",
+      "Imaging report for 10/08/2026 restaging CT"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.966658592224121,
+    "input_tokens": 9025,
+    "output_tokens": 1025
+  }
+}

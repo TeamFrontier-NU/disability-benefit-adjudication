@@ -1,0 +1,221 @@
+{
+  "case_id": "x252",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:09+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, PANCREATIC DUCTAL TYPE, MODERATELY DIFFERENTIATED.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lone_star_university_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "Findings are diagnostic of pancreatic ductal adenocarcinoma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lone_star_university_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tumor on my pancreas, bile duct blocked",
+        "quote": "Tumor on my pancreas, bile duct blocked",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Jaundice, weight loss, no energy",
+        "quote": "Jaundice, weight loss, no energy",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Chemo side effects - nerve pain in hands and feet",
+        "quote": "Chemo side effects - nerve pain in hands and feet",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/09.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_lone_star_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working on 03/09/2026 when I turned yellow and could not keep going.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Exam date:\n03/10/2026 17:22",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_bend_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-16",
+        "quote": "OFFICE VISIT 03/16/2026 / ERCP 03/18/2026 / RESULT ADDENDUM 03/23/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_hill_country_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-02",
+        "quote": "Procedure\ndate:\n04/02/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lone_star_university_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit:\n07/14/2026 10:50",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_lone_star_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT showed mass concerning for adenocarcinoma, imaging only, no tissue diagnosis at that time (later superseded by biopsy pathology)",
+        "quote": "concerning for pancreatic adenocarcinoma. Tissue diagnosis recommended (EUS with sampling).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_bend_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: brush cytology suspicious only, not diagnostic",
+        "quote": "Atypical glandular cells, SUSPICIOUS for adenocarcinoma; scant cellularity, not diagnostic.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_hill_country_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: on-site cytology favors adenocarcinoma, final pathology pending at that time",
+        "quote": "On-site cytology favors adenocarcinoma. Await final pathology.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lone_star_university_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, PANCREATIC DUCTAL TYPE, MODERATELY DIFFERENTIATED.",
+        "page": 5,
+        "why": "Biopsy pathology showing ductal adenocarcinoma of the pancreas, non-neuroendocrine",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuroendocrine tumor excluded by immunohistochemistry (see comment).",
+        "page": 5,
+        "why": "Excludes islet cell/neuroendocrine tumor",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pancreatic ductal adenocarcinoma, head, borderline resectable (cT3 N0 M0 by imaging), biopsy-proven by EUS-FNB 04/02/2026",
+        "page": 6,
+        "why": "Treating oncologist confirms biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 03/09.",
+        "page": 6,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work during treatment.",
+        "page": 7,
+        "why": "Treating oncologist statement on inability to work during chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Oxaliplatin-related grade 2 sensory neuropathy.",
+        "page": 7,
+        "why": "Documented treatment side effects limiting function",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Marlow Springs Family Medicine (PCP), requested twice with no response",
+      "MRI abdomen report from Marlow Springs Imaging Center, no response",
+      "Outcome of 07/22/2026 surgical tumor board and any surgery or operative/pathology report",
+      "Molecular profiling (KRAS) addendum to pathology",
+      "Ongoing oncology notes after 07/14/2026 and further chemotherapy records",
+      "Functional assessment (RFC) from treating source for neuropathy and fatigue limits"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.08026123046875,
+    "input_tokens": 9356,
+    "output_tokens": 1520
+  }
+}

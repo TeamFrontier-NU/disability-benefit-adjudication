@@ -1,0 +1,195 @@
+{
+  "case_id": "x164",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:49+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Esophagus cancer",
+        "quote": "Conditions (3.A): Esophagus cancer; Cannot swallow food, losing weight; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cannot swallow food, losing weight",
+        "quote": "Conditions (3.A): Esophagus cancer; Cannot swallow food, losing weight; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Esophagus cancer; Cannot swallow food, losing weight; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-21",
+        "quote": "Visit:\n04/21/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alamar_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit:\n05/12/2026 13:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_southern_plains_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 02/16/2026 as hotel housekeeper, states he could not keep up and was too tired.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alamar_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Former hotel housekeeper, not working since 02/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_southern_plains_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging only, no pathology; neoplasm cannot be excluded",
+        "quote": "Irregular distal esophageal stricture, 4 cm, with shouldered margins; neoplasm cannot be excluded.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_rio_alamar_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: CT concerning for neoplasm, biopsy recommended, no tissue diagnosis",
+        "quote": "Findings are concerning for esophageal neoplasm; endoscopic biopsy recommended for tissue diagnosis.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_rio_alamar_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: GI states no tissue diagnosis, malignancy suspected not established (as of 05/12/2026)",
+        "quote": "No tissue diagnosis has been obtained; esophageal malignancy is suspected but not established.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_southern_plains_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: hearsay of biopsy showing cancer via sister's phone call, no written pathology report",
+        "quote": "Dr. Venkatraman's office told me on the phone that the biopsy showed cancer. I do not have the written report yet.",
+        "page": 3,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_mendoza_family_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: claimant-side remark that results show cancer, no pathology report",
+        "quote": "The doctor's office told us the results show cancer.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: CT shows no distant metastatic disease (relevant to advanced disease, not a listed requirement for esophageal)",
+        "quote": "No CT evidence of distant metastatic disease.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_rio_alamar_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Dr. Venkatraman's office told me on the phone that the biopsy showed cancer.",
+        "page": 3,
+        "why": "Sister reports biopsy showed cancer; secondhand, but points to pathology that should be obtained",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings are concerning for esophageal neoplasm; endoscopic biopsy recommended for tissue diagnosis.",
+        "page": 5,
+        "why": "CT concerning for esophageal neoplasm, supports likelihood of cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt down from 172 lb (11/2025) to 154 lb today.",
+        "page": 2,
+        "why": "Documented weight loss consistent with severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 02/16/2026 as hotel housekeeper, states he could not keep up and was too tired.",
+        "page": 2,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report from 06/02/2026 EGD biopsy (Rio Alamar Regional Hospital Pathology) - not answered",
+      "EGD procedure report from Rio Alamar Endoscopy Center (06/2026) - not answered",
+      "Post-EGD follow-up note from Dr. Venkataraman with biopsy results",
+      "EUS staging and oncology/surgical evaluation records if cancer confirmed",
+      "Updated treatment and weight records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.41789984703064,
+    "input_tokens": 6148,
+    "output_tokens": 1391
+  }
+}

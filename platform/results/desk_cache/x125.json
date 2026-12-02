@@ -1,0 +1,182 @@
+{
+  "case_id": "x125",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:04+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - cancer of the lining of my right lung",
+        "quote": "Mesothelioma - cancer of the lining of my right lung",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid around right lung, short of breath",
+        "quote": "Fluid around right lung, short of breath",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: cytology shows atypical mesothelial cells, not diagnostic of malignancy; no tissue biopsy yet",
+        "quote": "ATYPICAL MESOTHELIAL CELLS, NOT DIAGNOSTIC OF MALIGNANCY.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: imaging differential only, no pathology",
+        "quote": "Differential includes malignant pleural mesothelioma, metastatic pleural disease, and infectious or inflammatory pleuritis.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: treating physician says mesothelioma suspected, not established, no tissue diagnosis",
+        "quote": "Malignant pleural mesothelioma is suspected but has not been established; there is no tissue diagnosis to date.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_prairie_thoracic_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "meso: the 06/10/2026 letter claims biopsy-proven mesothelioma, but the same physician's 08/12/2026 note says no pleural tissue specimen has been obtained",
+        "quote": "No pleural tissue specimen has been obtained.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_prairie_thoracic_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "meso: cytology report states malignancy not established and diagnosis requires tissue biopsy, contradicting the letter's biopsy-proven claim",
+        "quote": "a diagnosis of malignant mesothelioma requires demonstration of invasion on a tissue biopsy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: claimant-submitted letter states biopsy-proven mesothelioma but is not pathology and conflicts with the treating records",
+        "quote": "He has biopsy-proven malignant pleural mesothelioma, epithelioid type, involving the right pleura, with a recurrent malignant pleural effusion.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_lone_prairie_thoracic_associates_claiman",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit: 08/12/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_prairie_thoracic_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-02",
+        "quote": "Exam date: 03/02/2026 10:48",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "47 y/o M, RN, med-surg, last worked 03/09/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_prairie_thoracic_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Nodular pleural thickening along the right costal and diaphragmatic pleura, measuring up to 9 mm.",
+        "page": 2,
+        "why": "CT findings concerning for mesothelioma with asbestos exposure",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "PET/CT 07/14/2026: FDG-avid right pleural thickening, SUVmax 6.1, mildly avid right paratracheal node SUVmax 3.4, no distant disease.",
+        "page": 4,
+        "why": "PET supports a suspected malignancy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Malignant pleural mesothelioma is suspected but has not been established; there is no tissue diagnosis to date.",
+        "page": 4,
+        "why": "Treating specialist strongly suspects mesothelioma; biopsy scheduled",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "VATS with right pleural biopsy and talc pleurodesis, Dr. Okafor (thoracic surgery), Cedar Fork Regional, scheduled 09/02/2026.",
+        "page": 4,
+        "why": "Pathology pending that could confirm the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Dyspnea after 1 flight of stairs or 1/2 block on level ground, similar to last visit.",
+        "page": 4,
+        "why": "Documents functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "VATS pleural biopsy pathology with IHC from Cedar Fork (09/02/2026), requested and awaiting response",
+      "Operative report of the VATS procedure",
+      "Any 04/2026 biopsy report the claimant listed on SSA-3368 (the treating notes show none was done)",
+      "Clarification from Dr. Whitfield of the basis for the 06/10/2026 'biopsy-proven' statement",
+      "PET/CT report 07/14/2026 and the 07/02/2026 thoracentesis records",
+      "Primary care records from Ana Reyes, MD (no response) and Larkspur Family Medicine",
+      "Visit notes from Lone Prairie 04/21/2026 and 06/03/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.345731258392334,
+    "input_tokens": 6213,
+    "output_tokens": 1537
+  }
+}

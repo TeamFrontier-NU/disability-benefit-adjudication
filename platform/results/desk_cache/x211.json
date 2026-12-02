@@ -1,0 +1,210 @@
+{
+  "case_id": "x211",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:09+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "MRI LI-RADS LR-5 (definitely HCC), claimant-submitted portal printout",
+        "quote": "LI-RADS category: LR-5 (definitely HCC). 2.6 cm segment 6 observation.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_lakeshore_imaging_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 212.4 ng/mL (04/09/2026)",
+        "quote": "AFP 212.4 ng/mL",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 94.6 ng/mL (12/04/2025)",
+        "quote": "AFP (12/04/2025)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-09",
+        "quote": "Visit: 04/09/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-20",
+        "quote": "Exam date: 11/20/2025 08:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-09",
+        "quote": "Exam date: 01/09/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_lakeshore_imaging_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 01/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "He stopped working 01/14/2026 because of swelling and exhaustion.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Steven has liver cancer.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cirrhosis of the liver, fluid in belly",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver, fluid in belly; Diabetes",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound US-3 observation only, no pathology or diagnostic CT/MRI in DDS-requested records",
+        "quote": "New 2.4 cm segment 6 hypoechoic observation. US LI-RADS category US-3 (positive).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: treating hepatologist has not received or acted on the MRI report; characterization pending, no biopsy",
+        "quote": "Segment 6 liver lesion (US-3 on 11/20/2025) with rising AFP; characterization pending.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: no pathology; liver cancer not confirmed by biopsy",
+        "quote": "No liver biopsy has been performed.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "LI-RADS category: LR-5 (definitely HCC). 2.6 cm segment 6 observation.",
+        "page": 5,
+        "why": "MRI read as diagnostic of HCC (claimant-submitted portal printout; source not verified by DDS)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "AFP 212.4 ng/mL",
+        "page": 3,
+        "why": "Elevated and rising AFP, supporting the imaging plus AFP route",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP (12/04/2025)",
+        "page": 3,
+        "why": "Earlier elevated AFP of 94.6 ng/mL showing a rising trend",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Child-Pugh B (7). MELD-Na 11.",
+        "page": 3,
+        "why": "Documents significant cirrhosis severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 01/2026.",
+        "page": 3,
+        "why": "Treating record confirms work stopped around the alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "New 2.4 cm segment 6 hypoechoic observation.",
+        "page": 2,
+        "why": "Ultrasound found a new liver lesion in a cirrhotic liver, consistent with the later MRI",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Official Lakeshore Imaging Center MRI abdomen report of 01/09/2026 (request unanswered, no response to follow-up)",
+      "Liver biopsy or pathology report, if performed",
+      "Tumor board or multidisciplinary review notes",
+      "Hepatology follow-up after 04/09/2026 and any repeat multiphase CT/MRI",
+      "Records of the 12/04/2025 hepatology visit including the AFP lab report",
+      "Treatment records for the liver lesion (oncology, transplant, or locoregional therapy)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.265390396118164,
+    "input_tokens": 4706,
+    "output_tokens": 1402
+  }
+}

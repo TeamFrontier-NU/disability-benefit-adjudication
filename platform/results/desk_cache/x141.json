@@ -1,0 +1,204 @@
+{
+  "case_id": "x141",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:48+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Early Alzheimer's - forgets how to do his job, gets lost, can't handle money",
+        "quote": "Early Alzheimer's - forgets how to do his job, gets lost, can't handle money",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Depression",
+        "quote": "Depression",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit:\n05/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-04",
+        "quote": "Visit:\n08/04/2026 08:40",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 01/2026 when employer let him go after errors.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 19/30 on 05/12/2026",
+        "quote": "MoCA 19/30 (visuospatial/executive 2/5, naming 3/3, attention 4/6, language 2/3, abstraction 1/2, delayed recall 1/5, orientation 4/6).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 18/30 on 08/04/2026",
+        "quote": "MoCA 18/30 (delayed recall 0/5, orientation 4/6, visuospatial/executive 2/5).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: possible early-onset Alzheimer disease only in a differential; etiology not determined, no Alzheimer's diagnosis",
+        "quote": "Possible early-onset Alzheimer disease vs depression vs OSA vs B12 deficiency vs vascular; etiology not determined.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: MRI atrophy nonspecific, imaging only, no clinician diagnosis of Alzheimer's",
+        "quote": "Nonspecific; may be seen in a neurodegenerative process including early Alzheimer's disease, but also within normal variation.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: treating physician states Alzheimer's disease diagnosis has not been established",
+        "quote": "No neurology evaluation or neuropsychological testing has been completed, and a diagnosis of Alzheimer's disease has not been established.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_buckeye_valley_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neurology holds no diagnosis or test results, patient not yet seen; contradicts claimant statement that Westbrook testing was done in August",
+        "quote": "Patient has not yet been seen at this practice.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbrook_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: claimant form says memory testing done at Westbrook in August, but Westbrook reports no clinical notes or tests",
+        "quote": "Memory testing at Westbrook was done in August (3368 section 4).",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MoCA 18/30 (delayed recall 0/5, orientation 4/6, visuospatial/executive 2/5).",
+        "page": 3,
+        "why": "Documented cognitive impairment on repeat testing, mildly worsening",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cognitive impairment, progressive per family, etiology not yet determined (G31.84).",
+        "page": 3,
+        "why": "Progressive cognitive decline documented at age 59",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mild bilateral medial temporal and parietal volume loss.",
+        "page": 4,
+        "why": "MRI atrophy compatible with a neurodegenerative process",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mother had memory loss, dx dementia in her 60s (type unknown).",
+        "page": 2,
+        "why": "Family history of early dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Daughter now handles bills after missed payments.",
+        "page": 2,
+        "why": "Functional impact of cognitive decline",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Neurology evaluation and diagnosis (visit scheduled 11/18/2026)",
+      "Formal neuropsychological testing",
+      "Dementia biomarkers or other work-up establishing etiology",
+      "Sleep study results for OSA",
+      "Millbrook Behavioral Health counseling records (no response)",
+      "Follow-up B12/MMA recheck results",
+      "Records after 08/04/2026 from Buckeye Valley Family Medicine"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.683287620544434,
+    "input_tokens": 5481,
+    "output_tokens": 1447
+  }
+}

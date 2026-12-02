@@ -1,0 +1,182 @@
+{
+  "case_id": "x039",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:05:51+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to the lymph nodes in my chest",
+        "quote": "Lung cancer - spread to the lymph nodes in my chest",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "COPD",
+        "quote": "Conditions (3.A): Lung cancer - spread to the lymph nodes in my chest; Short of breath, cough, coughing up blood; COPD",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT only, highly suspicious for primary lung malignancy with clinical N2 nodes; no pathology, histologic type unknown",
+        "quote": "Findings are highly suspicious for primary lung malignancy with ipsilateral mediastinal nodal metastases (clinical N2); tissue sampling is recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_silver_creek_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: no pathology of small cell carcinoma; EBUS cytology nondiagnostic",
+        "quote": "Final cytologic interpretation: NONDIAGNOSTIC - insufficient diagnostic material; no malignant cells identified.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: suspected lung cancer, no tissue diagnosis; stage and operability only presumptive",
+        "quote": "No tissue diagnosis has been obtained to date; histologic type is unknown.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_valley_pulmonary_associates_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: nodal spread is presumptive and imaging-only, pending tissue and nodal confirmation; operability not assessed",
+        "quote": "Operability cannot be assessed until diagnosis and staging are complete.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_valley_pulmonary_associates_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: cytology of the sampled nodes showed no malignant cells, so nodal spread was not confirmed by pathology",
+        "quote": "A. LYMPH NODE, STATION 7, FNA: Benign-appearing lymphocytes and anthracotic pigment-laden macrophages. No malignant cells identified.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-12",
+        "quote": "Visit:\n11/12/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_valley_pulmonary_associates_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-20",
+        "quote": "Exam date:\n08/20/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_silver_creek_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped\nworking as a CNA 06/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_valley_pulmonary_associates_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I live with my sister and have no income since June.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Right hilar (station 10R) node 1.6 cm short axis, SUVmax 7.4.",
+        "page": 2,
+        "why": "PET-avid hilar and mediastinal nodes suggest possible spread beyond hilar nodes, but imaging only",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "4.1 cm hypermetabolic spiculated right upper lobe mass with FDG-avid right hilar, right lower paratracheal and subcarinal nodes.",
+        "page": 2,
+        "why": "Large lung mass with nodal involvement on imaging supports likely advanced lung cancer pending tissue",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "A negative or nondiagnostic EBUS aspirate does not exclude metastasis in nodes that are FDG-avid on PET.",
+        "page": 3,
+        "why": "Pathologist notes nondiagnostic result does not rule out malignancy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CT-guided transthoracic core needle biopsy of RUL mass scheduled with IR for 12/03/2026 (delayed for prior authorization).",
+        "page": 4,
+        "why": "Confirmatory biopsy is scheduled; delay is not a finding against the claim",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working as a CNA 06/2026.",
+        "page": 4,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology from CT-guided core biopsy of RUL mass (scheduled 12/03/2026) with histologic type and biomarkers",
+      "Rocky Pass Oncology Consultants records (request pending)",
+      "Alder Springs Family Health (Dr. Reyes) records (no response to request)",
+      "Tumor board and thoracic surgery evaluation of resectability",
+      "Chest CT with contrast for staging",
+      "Chest radiograph report 07/14/2026",
+      "Earnings records to confirm no work since 06/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 10.471678733825684,
+    "input_tokens": 5828,
+    "output_tokens": 1458
+  }
+}

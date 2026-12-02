@@ -1,0 +1,204 @@
+{
+  "case_id": "x098",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:15+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer - stage 3, doctors say it can't be operated on",
+        "quote": "Pancreatic cancer - stage 3, doctors say it can't be operated on",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Jaundice and 25 lb weight loss",
+        "quote": "Jaundice and 25 lb weight loss",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes (new)",
+        "quote": "Diabetes (new)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: oncologist letter states adenocarcinoma confirmed by EUS biopsy, but the actual surgical pathology report is negative for malignancy and shows IgG4-related pancreatitis",
+        "quote": "He has pancreatic ductal adenocarcinoma of the head of the pancreas, confirmed by EUS-guided biopsy on 06/24/2026.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_peninsula_hepatobiliary_oncology_letter_",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT pancreatic head mass only, neoplasm not excluded, no pathology",
+        "quote": "Impression: pancreatic head mass with obstructive biliary dilation; neoplasm not excluded, mass-forming pancreatitis in the differential; tissue sampling recommended.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: surgical pathology of EUS biopsy is negative for malignancy and no adenocarcinoma identified",
+        "quote": "NEGATIVE FOR MALIGNANCY. NO ADENOCARCINOMA IDENTIFIED.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: brush cytology showed no malignant cells",
+        "quote": "Brush cytology (reported 06/15): no malignant cells, scant atypia not diagnostic.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: pathology consistent with IgG4-related autoimmune pancreatitis rather than adenocarcinoma",
+        "quote": "Findings are consistent with IgG4-related (type 1 autoimmune) pancreatitis in the appropriate clinical setting.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: oncology practice that issued the letter has no record of the patient",
+        "quote": "No patient chart, referral, or appointment on file.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_peninsula_hepatobiliary_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Consult:\n06/10/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-12",
+        "quote": "ERCP 06/12/2026 (propofol, Dr. Venkataraman)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-24",
+        "quote": "Collected:\n06/24/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 05/29/2026 because of the jaundice and the hospital stay.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "The tumor is locally advanced and unresectable (stage III), and he has obstructive jaundice with a biliary stent in place.",
+        "page": 2,
+        "why": "Claimant-submitted oncologist letter describing unresectable pancreatic adenocarcinoma, but contradicted by pathology and the practice's own records response",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "2.8 x 2.4 cm ill-defined hypoenhancing mass in the pancreatic head with upstream CBD dilation to 13 mm and intrahepatic biliary dilation.",
+        "page": 3,
+        "why": "Imaging documents a significant pancreatic head mass with obstructive jaundice",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "10 Fr x 9 cm plastic biliary stent placed with good bile drainage.",
+        "page": 3,
+        "why": "Objective severe impairment: obstructive jaundice requiring stenting",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "60 y/o M, office manager, with 3 wk of progressive jaundice, dark urine, pale stools, itching, and 25 lb weight loss since ~04/2026.",
+        "page": 3,
+        "why": "Documents significant symptoms and weight loss",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work 05/29/2026 because of the jaundice and the hospital stay.",
+        "page": 7,
+        "why": "Work stopped after alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Dr. L. Ramirez confirming a treating relationship; the practice reports no chart for the patient",
+      "Peninsula Imaging Center MRCP report (request unanswered)",
+      "Primary care records from Harlan Hallett MD (request unanswered)",
+      "Follow-up records after 06/30/2026 including any repeat biopsy, IgG4 treatment such as steroids, and response",
+      "Verification of the authenticity and source of the 07/01/2026 oncologist letter",
+      "Outpatient EUS procedure note from 06/24/2026",
+      "Records documenting any course of treatment and current functional status"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.369073152542114,
+    "input_tokens": 6322,
+    "output_tokens": 1632
+  }
+}

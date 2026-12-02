@@ -1,0 +1,200 @@
+{
+  "case_id": "x117",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:10+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Bone marrow pathology report final diagnosis: acute myeloid leukemia with mutated NPM1",
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_cancer_institute_inpatient_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Hematopathology comment establishes AML diagnosis",
+        "quote": "The morphologic, flow cytometric and immunophenotypic findings establish the diagnosis of acute myeloid leukemia.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_cancer_institute_inpatient_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Addendum interpretation of molecular studies",
+        "quote": "Interpretation: AML with mutated NPM1 and co-occurring FLT3-ITD and DNMT3A mutations; normal karyotype.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_cancer_institute_inpatient_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED smear with blasts only, suspected leukemia, no tissue or flow diagnosis at that facility",
+        "quote": "Smear reviewed by lab pathologist: 71% blasts, concerning for acute leukemia.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sierra_pines_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: admission H&P presumed acute leukemia, type not established until marrow",
+        "quote": "Diagnosis is not yet established; bone marrow aspirate and biopsy scheduled for 05/20/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayshore_cancer_institute_inpatient_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Acute myeloid leukemia (claimant's words)",
+        "quote": "Acute myeloid leukemia (blood cancer) - chemotherapy, hospital stays",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak, tired, cannot lift (claimant's words)",
+        "quote": "Weak, tired all the time, can't lift or move patients",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Asthma (claimant's words)",
+        "quote": "Asthma",
+        "page": 10,
+        "verified": false,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-18",
+        "quote": "Arrival:",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sierra_pines_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit:",
+        "page": 8,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D04_bayshore_cancer_institute_clinic_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; employer aware of treatment.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_bayshore_cancer_institute_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I was working until 05/15/2026.",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1.",
+        "page": 6,
+        "why": "Bone marrow pathology by hematopathologist diagnoses AML, the CAL acute leukemia key finding",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The blast percentage exceeds the 20% threshold for acute leukemia.",
+        "page": 6,
+        "why": "Pathology comment supports acute leukemia diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Acute myeloid leukemia with mutated NPM1, FLT3-ITD positive, diagnosed by bone marrow biopsy 05/20/2026 (Bayshore HP26-04417).",
+        "page": 8,
+        "why": "Treating hematologist confirms marrow-based diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Risk of relapse with FLT3-ITD and DNMT3A merits transplant in CR1.",
+        "page": 9,
+        "why": "High-risk disease needing allogeneic transplant",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Expected to remain off work through transplant evaluation and at least 12 months.",
+        "page": 9,
+        "why": "Physician expects work absence of at least 12 months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cannot return to work as a CNA during treatment: immunosuppressed, risk of infection from patient contact, lifting and fatigue limitations.",
+        "page": 9,
+        "why": "Treating source explains work limitations",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cedar Ridge Family Medicine (Dr. Okafor) records, requested 08/04/2026 with no response",
+      "Valley Imaging Center chest X-ray/CT records, no response",
+      "Transplant consultation notes and HSCT records after 10/08/2026",
+      "Records of lumbar puncture 06/2026 and CSF results",
+      "Hospital discharge summary for admission 05/18-06/17/2026 and chemotherapy records",
+      "Post-09/22/2026 follow-up labs and marrow results",
+      "Work history and earnings records to address SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.690137147903442,
+    "input_tokens": 10201,
+    "output_tokens": 1446
+  }
+}

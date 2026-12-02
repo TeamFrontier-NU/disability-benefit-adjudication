@@ -1,0 +1,182 @@
+{
+  "case_id": "x088",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:09+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, acinar predominant pattern (non-small cell lung carcinoma).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_magnolia_ridge_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "METASTATIC ADENOCARCINOMA, consistent with lung primary (TTF-1+, napsin A+).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_magnolia_ridge_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Stage IIIA (cT2b N2 M0) non-small cell lung cancer, adenocarcinoma, unresectable per multidisciplinary thoracic tumor board 09/22/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_pines_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Dr. Kessler (thoracic surgery) felt the multistation N2 disease is not amenable to upfront resection,",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_pines_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-22",
+        "quote": "Visit:\n07/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-20",
+        "quote": "Visit:\n08/20/2026 14:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_magnolia_ridge_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-09",
+        "quote": "Visit:\n11/09/2026 11:15",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_pines_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 08/17/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_pines_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 08/17/2026 because of my cough, shortness of breath and the cancer work-up.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - spread to lymph nodes in my chest; COPD / emphysema; High blood pressure and diabetes",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT imaging only, suspicious for carcinoma and nodal metastasis, no tissue diagnosis (superseded by later pathology)",
+        "quote": "4.4 cm FDG-avid spiculated right upper lobe mass, suspicious for primary bronchogenic carcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_magnolia_ridge_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, acinar predominant pattern (non-small cell lung carcinoma).",
+        "page": 5,
+        "why": "Pathology confirms non-small cell lung carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "METASTATIC ADENOCARCINOMA, consistent with lung primary (TTF-1+, napsin A+).",
+        "page": 5,
+        "why": "Nodal metastasis in station 7 confirmed on cytology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IIIA (cT2b N2 M0) non-small cell lung cancer, adenocarcinoma, unresectable per multidisciplinary thoracic tumor board 09/22/2026.",
+        "page": 6,
+        "why": "Oncologist documents unresectable disease with N2 spread",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work during treatment.",
+        "page": 6,
+        "why": "Treating oncologist states claimant cannot work during chemoradiation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 08/17/2026.",
+        "page": 6,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Rivertown Urgent Care records (requested 10/20/2026, no response), including claimed chest CT 05/2026 and 08/2026",
+      "Addendum with NGS molecular results (the oncology note reports them, but the lab report itself is not in the file)",
+      "Brain MRI report 09/10/2026",
+      "Tumor board note 09/22/2026",
+      "Radiation oncology records",
+      "Restaging CT chest after chemoradiation (~12/2026)",
+      "Employer/earnings information to confirm work stopped and earnings below SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.058254718780518,
+    "input_tokens": 8986,
+    "output_tokens": 1303
+  }
+}

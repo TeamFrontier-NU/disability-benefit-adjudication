@@ -1,0 +1,204 @@
+{
+  "case_id": "x066",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:06+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (gastric adenocarcinoma, diffuse/poorly cohesive type, Lauren classification).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_keystone_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "Findings are diagnostic of gastric adenocarcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_keystone_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Stage IV (cT3 N+ M1) gastric adenocarcinoma with hepatic metastases and peritoneal carcinomatosis.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "09/04/2026 US-guided liver biopsy: metastatic adenocarcinoma consistent with gastric primary.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "09/10/2026 Surgical oncology consult (Dr. R. Levin): stage IV disease, unresectable; no role for gastrectomy.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-27",
+        "quote": "Visit:",
+        "page": 4,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-20",
+        "quote": "Procedure",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_keystone_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working, wife drives him.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "08/17/2026: stopped working (barber) because of pain, vomiting.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped work 08/17/2026 because of pain and vomiting.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer - it has spread to my liver",
+        "quote": "Conditions (3.A): Stomach cancer - it has spread to my liver; Diabetes; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes",
+        "quote": "Conditions (3.A): Stomach cancer - it has spread to my liver; Diabetes; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Stomach cancer - it has spread to my liver; Diabetes; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (gastric adenocarcinoma, diffuse/poorly cohesive type, Lauren classification).",
+        "page": 3,
+        "why": "Pathology-confirmed gastric cancer from biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV (cT3 N+ M1) gastric adenocarcinoma with hepatic metastases and peritoneal carcinomatosis.",
+        "page": 4,
+        "why": "Distant metastatic disease documented by treating oncologist",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "09/04/2026 US-guided liver biopsy: metastatic adenocarcinoma consistent with gastric primary.",
+        "page": 4,
+        "why": "Liver biopsy confirms metastasis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "09/10/2026 Surgical oncology consult (Dr. R. Levin): stage IV disease, unresectable; no role for gastrectomy.",
+        "page": 4,
+        "why": "Unresectable disease per surgical oncology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt has applied for SSDI; records release on file. He is unable to work.",
+        "page": 5,
+        "why": "Treating oncologist states unable to work; on active chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Liver biopsy pathology report dated 09/04/2026 (only summarized in oncology note)",
+      "CT chest/abdomen/pelvis report dated 09/02/2026 from Keystone Valley Hospital",
+      "Surgical oncology consult note from Dr. R. Levin dated 09/10/2026",
+      "Palliative care note from 10/20/2026",
+      "Millbrook Family Medicine records (request unanswered)",
+      "Biomarker report (HER2, MMR, PD-L1, claudin 18.2)",
+      "Restaging CT after cycle 6 and ongoing oncology notes"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.445886611938477,
+    "input_tokens": 5457,
+    "output_tokens": 1447
+  }
+}

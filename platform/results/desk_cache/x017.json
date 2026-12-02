@@ -1,0 +1,133 @@
+{
+  "case_id": "x017",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:02:59+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Thyroid cancer",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, weak; Tingling in hands, low calcium",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tired all the time, weak",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, weak; Tingling in hands, low calcium",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tingling in hands, low calcium",
+        "quote": "Conditions (3.A): Thyroid cancer; Tired all the time, weak; Tingling in hands, low calcium",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit:\n09/22/2026 10:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-05",
+        "quote": "Visit:\n11/05/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_endocrinology_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 07/2026, says he can't keep up with the pace.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped welding 07/2026 and has applied for disability.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_endocrinology_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "Thyroid cancer is not a listed fast-track condition; papillary thyroid carcinoma, stage I, no evidence of disease, so no listed rule met (the CAL match is allegation-based only)",
+        "quote": "Papillary thyroid carcinoma, AJCC 8 stage I (pT1b N0 M0), treated 2019; currently no evidence of disease.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_endocrinology_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Post-surgical hypoparathyroidism, mild, on calcium/calcitriol.",
+        "page": 3,
+        "why": "Documented ongoing medical condition causing symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue and hand tingling most consistent with borderline calcium and vitamin D plus sleep issues rather than cancer recurrence.",
+        "page": 4,
+        "why": "Treating endocrinologist confirms symptoms from hypoparathyroidism and low vitamin D, not a listed cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 07/2026, says he can't keep up with the pace.",
+        "page": 3,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Ozark Urgent Care records (August 2026 visit for hand cramps; request unanswered)",
+      "Work history and earnings records, employer statement for welding job",
+      "Serial calcium/PTH results after the treatment change (6-week recheck)",
+      "Functional assessment or work restrictions from a treating source",
+      "Mental health evaluation if depressive symptoms persist"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.193605184555054,
+    "input_tokens": 5596,
+    "output_tokens": 919
+  }
+}

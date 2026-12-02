@@ -1,0 +1,200 @@
+{
+  "case_id": "x006",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:22+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer - tumor on my pancreas, doctors are watching it",
+        "quote": "Pancreatic cancer - tumor on my pancreas, doctors are watching it",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatitis - constant stomach pain after eating",
+        "quote": "Pancreatitis - constant stomach pain after eating",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Underactive thyroid",
+        "quote": "Underactive thyroid",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "pancreatic cancer per claimant note",
+        "quote": "The doctor told me it is a tumor on the pancreas and I have pancreatic cancer.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: cystic lesion/IPMN on cytology, negative for malignancy, no adenocarcinoma",
+        "quote": "NEGATIVE for high-grade dysplasia and for malignancy.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: cytology shows IPMN, not adenocarcinoma",
+        "quote": "No adenocarcinoma identified. No neuroendocrine cells identified.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: imaging only, suspected IPMN, no pathology of cancer",
+        "quote": "Pancreatic head cystic lesion, favor branch-duct or mixed IPMN; cannot exclude other cystic neoplasm.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: elevated CA 19-9 during pancreatitis, nonspecific, later normal",
+        "quote": "CA 19-9 of 118 was felt to be nonspecific given acute inflammation and transient biliary dilation",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: treating GI states no tissue diagnosis of adenocarcinoma and not pancreatic cancer",
+        "quote": "No tissue diagnosis of pancreatic adenocarcinoma has been made; this is not pancreatic cancer at this time.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: multidisciplinary conference found no features of malignancy",
+        "quote": "Multidisciplinary pancreas conference: IPMN, mixed type, no features of malignancy established.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "Visit:\n07/08/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-16",
+        "quote": "Procedure\ndate:\n04/16/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as a line cook in March and states she cannot stand through an 8-hour shift.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_digestive_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 03/09/2026 when I went to the hospital with pancreatitis.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Stopped working as a line cook in March and states she cannot stand through an 8-hour shift.",
+        "page": 6,
+        "why": "Work stopped; functional limitation reported",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Intermittent postprandial epigastric discomfort 2-4/10, worse with fatty meals, relieved by small meals. Fatigue most afternoons.",
+        "page": 6,
+        "why": "Ongoing symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "pancreatoduodenectomy discussed as an option given MPD involvement",
+        "page": 6,
+        "why": "Premalignant lesion with surgical consideration, lifelong surveillance",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Rogue Basin Imaging MRI/MRCP report 06/12/2026 (request unanswered)",
+      "Alder Falls Family Medicine records (Dr. Okafor), request unanswered",
+      "Surgical consult note from Dr. A. Rao 06/24/2026",
+      "Multidisciplinary pancreas conference record 06/17/2026",
+      "Surveillance EUS/MRI results and repeat cytology/pathology when done",
+      "Physician statement on functional limitations"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.344619989395142,
+    "input_tokens": 8666,
+    "output_tokens": 1369
+  }
+}

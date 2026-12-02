@@ -1,0 +1,187 @@
+{
+  "case_id": "x161",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:26+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Early-onset Alzheimer's disease (G30.0), onset before age 50, with a progressive course. Biomarker-confirmed.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hartwell_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Early-onset Alzheimer's disease dementia, now moderate stage, with documented decline in cognition and function across four serial assessments over six months.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hartwell_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "Cognition: MoCA 20/30 (-4 delayed recall, -2 orientation, -2 visuospatial/executive, -1 attention, -1 naming).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "Neuropsychological profile is most consistent with a major neurocognitive disorder due to Alzheimer's disease.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_fairhaven_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 15/30 today (20/30 on 10/14/2025, 19/30 on 11/18/2025, 18/30 on 12/09/2025). CDR global 1.0 on 12/09/2025, now 2.0 (sum of boxes 11.0). FAQ 21/30.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hartwell_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-10-14",
+        "quote": "Visit:\n10/14/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-02",
+        "quote": "Visit:\n04/02/2026 09:40",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hartwell_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-18",
+        "quote": "Date of\ntesting:\n11/18/2025",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_fairhaven_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "His last day of work was 08/29/2025.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not able to work or live alone; mother is primary caregiver.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hartwell_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, gets confused and lost",
+        "quote": "Conditions (3.A): Early onset Alzheimer's - memory loss, gets confused and lost; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Early-onset Alzheimer's disease (G30.0), onset before age 50, with a progressive course. Biomarker-confirmed.",
+        "page": 5,
+        "why": "Neurologist diagnosis of Alzheimer's at age 49, before 65",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Amyloid PET (01/09/2026): positive for cortical amyloid, Centiloid 78.",
+        "page": 5,
+        "why": "Biomarker confirmation of Alzheimer's pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CSF 12/16/2025: Abeta42/40 ratio 0.041 (abnormal < 0.060); p-tau181 71 pg/mL (abnormal > 59); total tau 602 pg/mL (abnormal > 400).",
+        "page": 5,
+        "why": "Abnormal CSF biomarkers support Alzheimer's",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MoCA 15/30 today (20/30 on 10/14/2025, 19/30 on 11/18/2025, 18/30 on 12/09/2025).",
+        "page": 5,
+        "why": "Serial cognitive tests show progressive decline",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuropsychological profile is most consistent with a major neurocognitive disorder due to Alzheimer's disease.",
+        "page": 3,
+        "why": "Formal neuropsychological testing documents dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work or live alone; mother is primary caregiver.",
+        "page": 5,
+        "why": "Functional impairment and inability to work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Fairhaven Imaging Associates MRI brain report (request unanswered; Hartwell notes outside images reviewed)",
+      "Hartwell initial visit note 12/09/2025",
+      "Full CSF and amyloid PET reports",
+      "Maple Ridge follow-up records after 10/14/2025",
+      "Employer or earnings records confirming work ended 08/29/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.698859214782715,
+    "input_tokens": 5559,
+    "output_tokens": 1392
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "case_id": "x144",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:04+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Early-onset Alzheimer's disease (G30.0)",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_triangle_memory_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 21/30 on 06/09/2026",
+        "quote": "MoCA 21/30 (visuospatial/exec 3/5, naming 3/3, attention 4/6, delayed recall 1/5, orientation 5/6; +1 for education <=12 yrs included).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 17/30 on 09/22/2026",
+        "quote": "MoCA 17/30 today (visuospatial/exec 2/5, naming 3/3, attention 3/6, delayed recall 0/5, orientation 4/6; education adjustment included).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Visit:\nMemory concerns, F/U",
+        "page": 2,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote not found on the cited page"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "50 y/o F, 3-month f/u with husband.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-06",
+        "quote": "Exam date:",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_piedmont_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-15",
+        "quote": "The neurologist told me on 10/15 it is early onset Alzheimer's.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 03/16/2026 after my supervisor wrote me up for repeated claim errors.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Still not working.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, confusion, can't work",
+        "quote": "Conditions (3.A): Early onset Alzheimer's - memory loss, confusion, can't work; Depression; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: MRI volume loss is nonspecific and not diagnostic of any specific entity",
+        "quote": "Nonspecific; can be seen in early neurodegenerative disease, but is not diagnostic of any specific entity.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_piedmont_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: treating PCP stated no dementia diagnosis established and etiology undetermined as of 09/22/2026, before the portal printout diagnosis",
+        "quote": "No dementia diagnosis established at this visit.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: Alzheimer's diagnosis appears only on a claimant-submitted portal printout without a neurology note, testing or biomarkers",
+        "quote": "This is the paper with my diagnosis. Dr. said Alzheimers. - M. Olsen",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_triangle_memory_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Early-onset Alzheimer's disease (G30.0)",
+        "page": 5,
+        "why": "Neurologist's visit summary lists early-onset Alzheimer's diagnosis at age 50",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "MoCA 17/30 today (visuospatial/exec 2/5, naming 3/3, attention 3/6, delayed recall 0/5, orientation 4/6; education adjustment included).",
+        "page": 3,
+        "why": "Worsening cognitive test scores over 3 months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cognitive decline, progressive over about 18 months; etiology undetermined.",
+        "page": 3,
+        "why": "Documents progressive decline; concern for early neurodegenerative process",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mild bilateral hippocampal and parietal volume loss, somewhat more than expected for age 50.",
+        "page": 4,
+        "why": "MRI atrophy compatible with early neurodegenerative disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Husband now manages finances and meds; she got lost on a familiar route twice in 08/2026 and no longer drives alone.",
+        "page": 3,
+        "why": "Functional decline",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Triangle Memory & Neurology office notes from Dr. Pathak (10/15/2026 visit); request unanswered",
+      "Neuropsychological testing results (scheduled 11/10/2026)",
+      "CSF amyloid/tau results or other biomarkers, if done",
+      "Neurologist's documented basis for the Alzheimer's diagnosis and progressive dementia",
+      "Follow-up primary care records after 09/22/2026",
+      "Third-party function information from husband"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.371265888214111,
+    "input_tokens": 5483,
+    "output_tokens": 1472
+  }
+}

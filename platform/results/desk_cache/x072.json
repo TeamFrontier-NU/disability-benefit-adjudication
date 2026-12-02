@@ -1,0 +1,222 @@
+{
+  "case_id": "x072",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:45+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, confusion",
+        "quote": "Early onset Alzheimer's - memory loss, confusion",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Sleep apnea",
+        "quote": "Sleep apnea",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "I have been told by my neurologist that I have early Alzheimer's.",
+        "quote": "I have been told by my neurologist that I have early Alzheimer's.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "He has been diagnosed with early-onset Alzheimer's disease, confirmed by neuropsychological testing and brain MRI showing hippocampal atrophy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_cumberland_memory_neurology_letter_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Visit:\n01/22/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-07",
+        "quote": "Visit:\n04/07/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 24/30 on 01/22/2026 with mild deficit, no dementia diagnosed",
+        "quote": "Cognition: MoCA 24/30 (visuospatial/executive 4/5, naming 3/3, attention 4/6, language 2/3, abstraction 2/2, delayed recall 2/5, orientation 6/6).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 27/30 on 04/07/2026, improved",
+        "quote": "Cognition: MoCA 27/30 (delayed recall 4/5, attention 5/6).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Was let go from fabrication job 11/2025 after errors on a cut list and conflict with supervisor (pt's report).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: claimant-submitted neurologist letter states Alzheimer's with neuropsychological testing and hippocampal atrophy, but no clinical records; neurology has no records and the patient has not been seen",
+        "quote": "He has been diagnosed with early-onset Alzheimer's disease, confirmed by neuropsychological testing and brain MRI showing hippocampal atrophy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_cumberland_memory_neurology_letter_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: PCP states no dementia or Alzheimer's diagnosis, MoCA improving",
+        "quote": "No diagnosis of dementia or Alzheimer's disease.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: MRI shows no hippocampal atrophy, contradicting the letter",
+        "quote": "Volume normal for age; hippocampi without atrophy.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: patient has not been seen by neurology; letter from neurologist is unsupported",
+        "quote": "Has not yet been seen by neurology; new-patient appointment is scheduled for 05/19/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neurology practice reports no records for the patient",
+        "quote": "[X] No records found for the dates of service requested.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cumberland_memory_neurology_records_resp",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: independent in ADLs, no dementia on exam",
+        "quote": "No evidence of dementia on exam; independent in ADLs/IADLs.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "He has been diagnosed with early-onset Alzheimer's disease, confirmed by neuropsychological testing and brain MRI showing hippocampal atrophy.",
+        "page": 2,
+        "why": "Neurologist letter states Alzheimer's diagnosis at age 59 (claimant-submitted, uncorroborated)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Cognition: MoCA 24/30 (visuospatial/executive 4/5, naming 3/3, attention 4/6, language 2/3, abstraction 2/2, delayed recall 2/5, orientation 6/6).",
+        "page": 3,
+        "why": "Documented mild cognitive deficit",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Was let go from fabrication job 11/2025 after errors on a cut list and conflict with supervisor (pt's report).",
+        "page": 3,
+        "why": "Work ended around alleged onset with memory-related errors",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Neurology evaluation and records from Cumberland Memory & Neurology (new-patient visit scheduled 05/19/2026); verify letter authenticity and whether seen under another name",
+      "Neuropsychological testing report referenced in the letter",
+      "Verification of Dr. R. Whitfield's letter with the practice",
+      "Ridgeline Sleep Center records (no response)",
+      "Formal MRI report from Laurel Fork Regional Imaging",
+      "Employer records on termination and work history"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.159187078475952,
+    "input_tokens": 4962,
+    "output_tokens": 1651
+  }
+}

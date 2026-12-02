@@ -1,0 +1,201 @@
+{
+  "case_id": "x236",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:23+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease) - muscle wasting, weak hands and arms",
+        "quote": "ALS (Lou Gehrig's disease) - muscle wasting, weak hands and arms",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Numbness in right hand and arm",
+        "quote": "Numbness in right hand and arm",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Neck pain",
+        "quote": "Neck pain",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "Claimant-submitted letter from Dr. Vasquez (Gateway Neurology) states ALS diagnosis",
+        "quote": "Ms. Holt has amyotrophic lateral sclerosis (ALS), confirmed by EMG.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_gateway_neurology_letter",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day at nursing home 11/07/2025 per pt (employer reduced her hours then she stopped).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-10-22",
+        "quote": "VISIT 10/22/2025 09:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-18",
+        "quote": "VISIT 12/18/2025 10:15",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Visit:\n03/10/2026 09:00",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_ozark_neurology_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: Gateway Neurology letter asserts ALS confirmed by EMG, but the practice reports no chart, appointment or EMG, and no EMG report supports it",
+        "quote": "No chart, appointment, EMG or billing entry found.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_gateway_neurology_records_response",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: primary care considered motor neuron disease only as not excluded; ulnar neuropathy vs C8 radiculopathy favored",
+        "quote": "Ulnar neuropathy vs C8 radiculopathy favored; motor neuron disease not excluded.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "als: treating neurologist states ALS is not supported and criteria are not met",
+        "quote": "ALS is not supported; clinical and electrodiagnostic criteria for ALS are not met.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_ozark_neurology_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "als: EMG/NCS shows no electrodiagnostic evidence of a diffuse motor neuron disorder",
+        "quote": "Findings do not meet electrodiagnostic criteria for ALS.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_ozark_neurology_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "als: letter's claim of EMG confirmation contradicted; no prior neurologist EMG report exists",
+        "quote": "there is no EMG report or note from any prior neurologist in the referral packet.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_ozark_neurology_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [
+      {
+        "quote": "This is a terminal illness and she should be approved without delay.",
+        "page": 2
+      }
+    ],
+    "evidence_for_approval": [
+      {
+        "quote": "Ms. Holt has amyotrophic lateral sclerosis (ALS), confirmed by EMG.",
+        "page": 2,
+        "why": "Claimant-submitted letter asserting ALS diagnosis (contradicted by other records)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Severe right ulnar neuropathy localized to the elbow, axonal with focal slowing across the elbow.",
+        "page": 8,
+        "why": "Objective severe nerve impairment of right hand supports functional limitation under regular rules",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mild atrophy R FDI and ADM.",
+        "page": 7,
+        "why": "Documented right hand weakness and atrophy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Moderate right C6-7 foraminal stenosis abutting the exiting right C7 root",
+        "page": 5,
+        "why": "Objective MRI finding supporting neck/arm symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Any actual Gateway Neurology/Dr. Vasquez chart, visit note or EMG report (practice reports none exists; verify practice name, address and provider identity)",
+      "Verification of authorship of the 01/16/2026 Vasquez letter",
+      "Bellmont Physical Therapy records (no response)",
+      "Orthopedic/hand surgery evaluation and follow-up neurology after 03/10/2026",
+      "Treatment notes after 03/2026 and work history/earnings records",
+      "Functional assessment of hand use from treating sources"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.029825925827026,
+    "input_tokens": 8634,
+    "output_tokens": 1420
+  }
+}

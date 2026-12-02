@@ -1,0 +1,187 @@
+{
+  "case_id": "x262",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:26+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "Invasive ductal carcinoma, grade 2 of right breast core biopsy (claimant-submitted portal printout)",
+        "quote": "Invasive ductal carcinoma, grade 2. ER positive (95%), PR positive (80%), HER2 negative (IHC 1+)",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_keystone_cancer_partners_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Stage IV metastatic breast cancer with osseous metastases",
+        "quote": "Stage IV (metastatic) invasive ductal carcinoma of the right breast with osseous metastases.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_keystone_cancer_partners_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "breast.advanced",
+        "value": "PET/CT osseous metastases",
+        "quote": "Multiple FDG-avid osseous lesions (T9, L2, right 6th rib, left iliac bone) consistent with osseous metastases.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_keystone_cancer_partners_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-30",
+        "quote": "CLINICAL SUMMARY - VISIT OF 06/30/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_keystone_cancer_partners_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit:\n07/14/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working at law firm 05/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer that has spread to my bones",
+        "quote": "Conditions (3.A): Breast cancer that has spread to my bones; Constant back and rib pain, extreme tiredness; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: imaging only (BI-RADS 5), no pathology report in the DDS-requested records",
+        "quote": "BI-RADS 5: highly suggestive of malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_county_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan indeterminate foci, differential includes metastatic disease versus degenerative or post-traumatic change; not diagnostic of metastasis",
+        "quote": "Differential includes metastatic disease versus degenerative or post-traumatic change.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_county_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: PCP chart holds no pathology or staging; biopsy result only by patient report",
+        "quote": "Pathology report from Brandywine Breast Surgery is not in our chart; requested 07/02/2026, not yet received.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: claimant says biopsy was 04/2026, but the portal lists biopsy 05/13/2026 and the PCP noted a mass first found 04/2026 with imaging 05/06/2026 before any biopsy; date discrepancy",
+        "quote": "I think the biopsy was in April.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Stage IV (metastatic) invasive ductal carcinoma of the right breast with osseous metastases.",
+        "page": 5,
+        "why": "Oncologist problem list shows metastatic breast cancer (claimant-submitted printout)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Invasive ductal carcinoma, grade 2. ER positive (95%), PR positive (80%), HER2 negative (IHC 1+)",
+        "page": 5,
+        "why": "Biopsy result reported on the portal summary",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Multiple FDG-avid osseous lesions (T9, L2, right 6th rib, left iliac bone) consistent with osseous metastases.",
+        "page": 5,
+        "why": "PET/CT reports distant bone metastases",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Your cancer has spread to your bones. This is not curable, but it is treatable.",
+        "page": 5,
+        "why": "Treating oncologist's discussion of metastatic disease",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Stopped working at law firm 05/2026.",
+        "page": 4,
+        "why": "Not working since after alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Per patient, core biopsy was done at Brandywine Breast Surgery in 05/2026 and she was told \"it is cancer.\"",
+        "page": 4,
+        "why": "Consistent history of biopsy-confirmed cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Original pathology report from Brandywine Breast Surgery (05/2026 core biopsy)",
+      "Keystone Cancer Partners oncology records, including the 06/26/2026 PET/CT report and treatment notes",
+      "Tri-County Imaging thoracic spine MRI (07/2026) and any CT report",
+      "Source-issued oncology records to replace the claimant-printed portal summary",
+      "Alkaline phosphatase and other labs from 06/2026 and 08/2026 at Keystone"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.505717515945435,
+    "input_tokens": 5444,
+    "output_tokens": 1507
+  }
+}

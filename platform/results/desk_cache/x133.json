@@ -1,0 +1,209 @@
+{
+  "case_id": "x133",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:55+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Lower extremity motor score 0/50: no voluntary contraction in hip flexors, knee extensors, ankle dorsiflexors, long toe extensors or ankle plantar flexors on either side.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_carolina_neuro_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Neuro (ISNCSCI): UEMS 50/50. LEMS 0/50. No voluntary motor function in any lower extremity muscle group bilaterally.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_carolina_neuro_rehabilitation_sci_clinic",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Traumatic paraplegia, neurological level T10, AIS A (complete), injury date 03/14/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_carolina_neuro_rehabilitation_sci_clinic",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-03-14",
+        "quote": "He complained of mid-back pain and stated that he could not feel or move his legs.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_eastbrook_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-03-14",
+        "quote": "On examination 03/14 and daily since, there is no voluntary movement in either lower extremity",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_eastbrook_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-09-10",
+        "quote": "AIS A, unchanged from 03/27/2026 and 05/07/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_carolina_neuro_rehabilitation_sci_clinic",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-10",
+        "quote": "Visit:\n09/10/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_carolina_neuro_rehabilitation_sci_clinic",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-27",
+        "quote": "ADMISSION EXAMINATION (03/27/2026): ISNCSCI performed after return of the bulbocavernosus reflex (spinal shock resolved).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_carolina_neuro_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-07",
+        "quote": "DISCHARGE EXAMINATION (05/07/2026): Repeat ISNCSCI unchanged from admission.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_carolina_neuro_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "Has started cutting hair for friends at home while seated in the chair, \"just to feel useful.\"",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_carolina_neuro_rehabilitation_sci_clinic",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broke my back, can't walk",
+        "quote": "Conditions (3.A): Broke my back, can't walk; Broken left leg (rod put in); Collapsed lung",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken left leg (rod put in)",
+        "quote": "Conditions (3.A): Broke my back, can't walk; Broken left leg (rod put in); Collapsed lung",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Collapsed lung",
+        "quote": "Conditions (3.A): Broke my back, can't walk; Broken left leg (rod put in); Collapsed lung",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Neuro (ISNCSCI): UEMS 50/50. LEMS 0/50. No voluntary motor function in any lower extremity muscle group bilaterally.",
+        "page": 5,
+        "why": "Complete loss of leg motor function at 09/10/2026 exam, about 6 months after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "ISNCSCI classification: AIS A (complete), neurological level T10.",
+        "page": 3,
+        "why": "Complete SCI classified after spinal shock resolved, 03/27/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Repeat ISNCSCI unchanged from admission. LEMS 0/50.",
+        "page": 3,
+        "why": "Complete loss persisted at 05/07/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Approximately 6 months post injury with no motor or sensory recovery below the level.",
+        "page": 5,
+        "why": "Duration over 3 continuous months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The leg movements seen with transfers are involuntary flexor and extensor spasms.",
+        "page": 3,
+        "why": "Leg movements are not voluntary, so not a contradiction",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Poor for recovery of lower extremity motor function given AIS A at 6 weeks post injury.",
+        "page": 4,
+        "why": "Poor prognosis for recovery",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Eastbrook Urgent Care (requested, no response)",
+      "Records from Piedmont Home Health (requested, no response)",
+      "Details of the home hair-cutting work (hours, earnings) to assess SGA",
+      "Employment and earnings records, including from the hair stylist job before onset",
+      "Any SCI clinic or therapy notes between 05/08/2026 and 09/10/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.98622751235962,
+    "input_tokens": 6638,
+    "output_tokens": 1484
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "case_id": "x244",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:47+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "MRI 03/06/2026 segment 8 observation LI-RADS LR-5",
+        "quote": "Segment 8 observation measuring 3.1 cm: LI-RADS v2018 category LR-5.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_mission_vale_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 1,284.6 ng/mL (ref < 8.1), collected 02/24/2026",
+        "quote": "RESULT SUMMARY: AFP 1,284.6 ng/mL (H; reference < 8.1 ng/mL).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pacific_coast_reference_laboratory_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 388.0 ng/mL on 07/22/2026",
+        "quote": "AFP 388.0 ng/mL",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-10",
+        "quote": "Exam date:",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pacific_ridge_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-24",
+        "quote": "Visit:",
+        "page": 3,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-28",
+        "quote": "Visit:",
+        "page": 4,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-06",
+        "quote": "Exam date:",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_mission_vale_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 02/13/2026, unable to stand full shifts.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver disease - cirrhosis from hepatitis C",
+        "quote": "Liver disease - cirrhosis from hepatitis C",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mass or spot on my liver",
+        "quote": "Mass or spot on my liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Belly pain and tiredness, can't stand at a register",
+        "quote": "Belly pain and tiredness, can't stand at a register",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: no pathology; diagnosis rests on imaging plus AFP, no biopsy performed (the claimant's form lists a liver biopsy 03/2026, but the records state none was done)",
+        "quote": "meets AASLD noninvasive diagnostic criteria, no biopsy performed.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sierra_pacific_liver_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: claimant form lists a liver biopsy at Sierra Pacific 03/2026, but hepatology records state no biopsy was performed",
+        "quote": "biopsy: Liver at Sierra Pacific Liver Institute 03/2026",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Segment 8 observation measuring 3.1 cm: LI-RADS v2018 category LR-5.",
+        "page": 6,
+        "why": "Multiphase MRI read as LR-5, diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "RESULT SUMMARY: AFP 1,284.6 ng/mL (H; reference < 8.1 ng/mL).",
+        "page": 5,
+        "why": "Markedly elevated AFP, which with LR-5 imaging satisfies the HCC imaging plus AFP route",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "meets AASLD noninvasive diagnostic criteria, no biopsy performed.",
+        "page": 4,
+        "why": "Treating hepatologist states diagnosis made noninvasively",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "not a transplant or resection candidate at this time (multifocal, portal HTN w/ plt 96)",
+        "page": 4,
+        "why": "Treating team documents multifocal disease that is not resectable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working.",
+        "page": 4,
+        "why": "Not working; treatment ongoing with TACE x2",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "not able to sustain standing or lifting work; fatigue ongoing with treatment cycles.",
+        "page": 4,
+        "why": "Treating physician documents functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Mission Vale Family Medicine (Dr. Villanueva), requested 05/12/2026 with no response",
+      "Interventional radiology / TACE procedure reports (04/14/2026, 07/21/2026) from MVRMC",
+      "MRI report of 06/10/2026 and follow-up imaging",
+      "Liver conference note of 03/19/2026",
+      "Any biopsy or pathology report, if one exists (claimant lists a biopsy but records say none was done)",
+      "AFP results of 05/12/2026 and 07/22/2026 lab reports",
+      "Restaging MRI ~09/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.157484292984009,
+    "input_tokens": 8343,
+    "output_tokens": 1490
+  }
+}

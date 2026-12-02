@@ -1,0 +1,137 @@
+{
+  "case_id": "x076",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:04+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "Malignant mesothelioma, epithelioid type, on right parietal pleura thoracoscopic biopsy",
+        "quote": "A. RIGHT PARIETAL PLEURA, THORACOSCOPIC BIOPSY: MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_oak_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "Visceral pleura involved by malignant mesothelioma on wedge biopsy",
+        "quote": "B. RIGHT LOWER LOBE, WEDGE BIOPSY: Visceral pleura involved by malignant mesothelioma, epithelioid type.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_oak_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: pleural fluid cytology only showed atypical mesothelial cells, nondiagnostic for malignancy (later superseded by biopsy)",
+        "quote": "Nondiagnostic for malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_oak_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: CT imaging only, mesothelioma in differential, no tissue diagnosis at that time",
+        "quote": "mesothelioma is in the differential, as are metastatic disease and benign inflammatory pleural thickening.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_oak_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-04",
+        "quote": "Visit:\n11/04/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_texas_thoracic_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 07/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_texas_thoracic_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid on my lung, asbestos",
+        "quote": "Conditions (3.A): Fluid on my lung, asbestos; Short of breath, tired all the time; Chest pain on the right side",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. RIGHT PARIETAL PLEURA, THORACOSCOPIC BIOPSY: MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 4,
+        "why": "Surgical pathology confirms malignant mesothelioma, the pathology the rule requires",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The immunoprofile (below) supports mesothelial lineage and excludes lung adenocarcinoma and metastatic carcinoma.",
+        "page": 4,
+        "why": "IHC supports the diagnosis and excludes lung cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Malignant pleural mesothelioma, epithelioid, right, cT2 cN0 cM0, biopsy-proven.",
+        "page": 5,
+        "why": "Treating oncologist confirms biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "not a surgical candidate (poor reserve, bulky pleural-based disease), systemic therapy recommended.",
+        "page": 5,
+        "why": "Shows severity and need for systemic treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work 07/2026.",
+        "page": 5,
+        "why": "Work stopped at about the alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Hillcrest Family Medicine (primary care), requested and not answered",
+      "Marlow Express Care chest X-ray 07/2026, requested and not answered",
+      "Operative note for the 09/01/2026 VATS biopsy and the 09/22/2026 indwelling catheter placement",
+      "PET/CT report of 10/21/2026 and tumor board note of 10/28/2026",
+      "Restaging CT after cycle 3 and ongoing oncology treatment records",
+      "Work and earnings records since 07/2026 to confirm no substantial gainful activity"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.963003158569336,
+    "input_tokens": 6846,
+    "output_tokens": 1178
+  }
+}

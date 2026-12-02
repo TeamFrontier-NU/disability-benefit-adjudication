@@ -1,0 +1,213 @@
+{
+  "case_id": "x016",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:02:54+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Diagnosis: Amyotrophic lateral sclerosis (ALS), spinal-onset, with combined upper and lower motor neuron signs.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "ALS, spinal onset, diagnosis unchanged from 06/23/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.emg",
+        "value": "yes",
+        "quote": "Findings are diagnostic of a diffuse, active and chronic motor neuron disorder and, in the clinical setting, support amyotrophic lateral sclerosis.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Visit:\n03/10/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pecan_hollow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-22",
+        "quote": "Date of\nservice:\n04/22/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_brazos_ridge_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Study date:\n06/09/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-23",
+        "quote": "Visit:\n06/23/2026 09:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-14",
+        "quote": "Visit:\n10/14/2026 10:40",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I cut my hours on 01/12/2026 and stopped working 03/20/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "hair stylist (stopped working 03/2026)",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_southern_plains_neuromuscular_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weakness and wasting of right hand, now left hand too",
+        "quote": "Weakness and wasting of right hand, now left hand too",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Muscle twitching, trouble swallowing and talking",
+        "quote": "Muscle twitching, trouble swallowing and talking",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease)",
+        "quote": "Told it may be ALS (Lou Gehrig's disease), nerve and muscle tests done",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "als: neurologist Okafor on 04/22/2026 only suspected motor neuron disease, ALS on differential, diagnosis not established (superseded by later diagnosis)",
+        "quote": "Suspect motor neuron disease; ALS is on the differential but a diagnosis is not established at this visit.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_brazos_ridge_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Diagnosis: Amyotrophic lateral sclerosis (ALS), spinal-onset, with combined upper and lower motor neuron signs.",
+        "page": 5,
+        "why": "Neuromuscular specialist diagnoses ALS with Gold Coast criteria met",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are diagnostic of a diffuse, active and chronic motor neuron disorder and, in the clinical setting, support amyotrophic lateral sclerosis.",
+        "page": 4,
+        "why": "EMG/NCS supports ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Meets Gold Coast criteria for ALS.",
+        "page": 5,
+        "why": "Formal diagnostic criteria met",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "ALS, spinal onset, diagnosis unchanged from 06/23/2026; progression over 4 months (ALSFRS-R down 8 points, FVC 82% -> 65%).",
+        "page": 6,
+        "why": "Diagnosis confirmed at follow-up with progression",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No evidence of structural, metabolic, inflammatory or infectious cause on workup",
+        "page": 5,
+        "why": "Alternative causes excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Coastal Bend Urgent Care chest X-ray 01/2026 (request unanswered)",
+      "Brazos Ridge Imaging MRI cervical spine report 04/17/2026 (only referenced in other notes)",
+      "Speech-language pathology swallow evaluation",
+      "Overnight oximetry and later FVC/ALSFRS-R follow-up",
+      "Employer or earnings records confirming work stopped"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.7861998081207275,
+    "input_tokens": 9330,
+    "output_tokens": 1394
+  }
+}

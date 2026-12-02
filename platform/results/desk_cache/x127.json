@@ -1,0 +1,185 @@
+{
+  "case_id": "x127",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:13+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - stage 4, spread to my bones",
+        "quote": "Breast cancer - stage 4, spread to my bones",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back pain",
+        "quote": "Conditions (3.A): Breast cancer - stage 4, spread to my bones; Back pain; Tired all the time, anxiety",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "DUCTAL CARCINOMA IN SITU (DCIS), HIGH NUCLEAR GRADE, SOLID AND CRIBRIFORM PATTERNS WITH COMEDONECROSIS, EXTENT 2.0 CM.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan with indeterminate foci at L3 and right 8th rib, but MRI showed benign hemangioma and CT showed healing rib fracture, no metastasis",
+        "quote": "Two indeterminate foci (L3 vertebral body and right posterior 8th rib). Metastasis cannot be excluded on this study alone.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: pure DCIS (stage 0) with no invasive carcinoma, not metastatic, inoperable or recurrent",
+        "quote": "NO INVASIVE CARCINOMA IDENTIFIED.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: oncologist states no invasive carcinoma, distant metastatic disease, or recurrence",
+        "quote": "No evidence of invasive carcinoma, distant metastatic disease, or recurrence.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeline_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: MRI shows no osseous metastatic disease in the lumbar spine",
+        "quote": "L3 vertebral hemangioma, benign. No MRI evidence of osseous metastatic disease in the lumbar spine.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: CT shows rib focus is a healing fracture, no suspicious lesion",
+        "quote": "Healing right 8th rib fracture accounting for the bone scan focus.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: oncologist found bone scan foci benign",
+        "quote": "Bone scan foci are benign: L3 vertebral hemangioma and healing right 8th rib fracture.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeline_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She is not working since 03/2026 and has applied for disability.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeline_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Visit: 07/14/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeline_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-10",
+        "quote": "Exam date: 02/10/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashby_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Patient had understood the 04/22 bone scan report as proof that cancer had spread to bone.",
+        "page": 5,
+        "why": "Claimant's belief only; the oncologist corrected it, so it gives no support for metastasis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Chronic low back pain 3-4/10, aching, no radiation, no leg weakness or bladder change.",
+        "page": 5,
+        "why": "Documents ongoing symptoms relevant to a regular (non-fast-track) disability assessment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue 4/10, worse afternoons, improving since RT ended.",
+        "page": 5,
+        "why": "Documents fatigue and treatment effects for a standard evaluation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mood: anxious about \"stage 4.\"",
+        "page": 5,
+        "why": "Documents anxiety for a standard evaluation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Peachtree Family Medicine (Dr. Bright) records, requested 06/08/2026, no response (back pain, anxiety, fatigue)",
+      "Surgical consultation notes from Dr. Delacroix",
+      "Radiation oncology treatment summary",
+      "Physical therapy records for back pain",
+      "Psychology or mental health records for anxiety",
+      "Work history and function reports for non-fast-track evaluation"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.611151456832886,
+    "input_tokens": 8221,
+    "output_tokens": 1364
+  }
+}

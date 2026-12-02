@@ -1,0 +1,187 @@
+{
+  "case_id": "x193",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:21:22+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "1. G30.0 / F02.A0 - Clinical Stage 4 (AA 2024), Core 1 biomarkers A+ T+ N+ (PET and CSF concordant), age at symptom onset 48.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "1. G30.0 / F02.A0 progressing over 5 months despite cholinesterase inhibitor, Clinical Stage 4 approaching 5; A+ T+ N+ as before.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 17/30 (delayed recall 0/5, orientation 4/6). MMSE 22/30. CDR global 1, CDR-SB 6.0.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "IMPRESSION: Major NCD (DSM-5-TR), amnestic-predominant multidomain, mild severity.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 14/30 (was 17/30 on 01/22/2026). MMSE 19/30 (was 22/30).",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 09/18/2025: 22/30 (visuospatial/exec 4/5, naming 3/3, attention 5/6, language 2/3, abstraction 1/2, delayed recall 1/5, orientation 6/6).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Visit:\n01/22/2026 09:40",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-23",
+        "quote": "Visit:\n06/23/2026 10:10",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_neuroscience_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-18",
+        "quote": "Visit:\n09/18/2025 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "He began making mistakes at work in the summer of 2025 and was let go on 12/05/2025.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, confusion, cannot do his accounting work",
+        "quote": "Conditions (3.A): Early onset Alzheimer's - memory loss, confusion, cannot do his accounting work; High blood pressure; Sleep apnea",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "1. G30.0 / F02.A0 - Clinical Stage 4 (AA 2024), Core 1 biomarkers A+ T+ N+ (PET and CSF concordant), age at symptom onset 48.",
+        "page": 6,
+        "why": "Neurologist diagnosis of Alzheimer's disease at age 49, with biomarker confirmation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "IMPRESSION: 1. Amyloid PET positive (BAPL 3; Centiloid 91).",
+        "page": 4,
+        "why": "Amyloid PET supports Alzheimer's pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "IMPRESSION: Major NCD (DSM-5-TR), amnestic-predominant multidomain, mild severity.",
+        "page": 5,
+        "why": "Neuropsychological testing documents dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MoCA 14/30 (was 17/30 on 01/22/2026). MMSE 19/30 (was 22/30).",
+        "page": 7,
+        "why": "Documented progressive cognitive decline over time",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Disclosed dx with mother present.",
+        "page": 6,
+        "why": "Diagnosis formally given by neurologist",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "24-hour supervision recommended; mother and father are the caregivers.",
+        "page": 7,
+        "why": "Severe functional impact",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bayview Sleep Center sleep study (requested, no response)",
+      "CSF lab report (12/18/2025) and APOE/genetic panel source reports",
+      "Neurology initial consult note of 11/06/2025",
+      "EEG report from Suncoast Neuroscience Institute",
+      "Employer or earnings records confirming work end date and no earnings above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.176427841186523,
+    "input_tokens": 8192,
+    "output_tokens": 1427
+  }
+}

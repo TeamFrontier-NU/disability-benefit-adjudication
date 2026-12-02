@@ -1,0 +1,138 @@
+{
+  "case_id": "x278",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:26:08+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, involving parietal pleura, with invasion of chest wall adipose tissue.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, same as part A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - cancer of the lining of my right lung",
+        "quote": "Conditions (3.A): Mesothelioma - cancer of the lining of my right lung; Fluid around right lung, short of breath; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-18",
+        "quote": "Visit:\n11/18/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeshore_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 08/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeshore_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 08/14/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: pleural fluid cytology showed atypical mesothelial cells, nondiagnostic for malignancy (superseded by the biopsy)",
+        "quote": "Pleural fluid\ncytology 08/18/2026 (C26-3310): atypical mesothelial cells, nondiagnostic for malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, involving parietal pleura, with invasion of chest wall adipose tissue.",
+        "page": 2,
+        "why": "Surgical pathology from VATS biopsy confirms malignant mesothelioma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Malignant pleural mesothelioma, epithelioid, right, biopsy-proven (VATS parietal pleural biopsy, NLMC S26-08417, 09/14/2026).",
+        "page": 3,
+        "why": "Treating oncologist confirms the biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "09/29/2026 thoracic tumor board: not a candidate for pleurectomy/decortication (FEV1 48% predicted); systemic therapy recommended.",
+        "page": 3,
+        "why": "Shows treatment is ongoing and surgery is not an option",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to work as a delivery driver.",
+        "page": 4,
+        "why": "Treating oncologist states she cannot return to past work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 08/2026.",
+        "page": 3,
+        "why": "Not working, consistent with the alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Brookhaven Family Medicine records (Dr. Lindqvist) - request unanswered",
+      "Imaging reports in full (CT chest 08/06/2026, PET/CT 09/22/2026)",
+      "Pleural fluid cytology report C26-3310",
+      "Thoracic surgery (Dr. Brandt) operative note and clinic notes",
+      "Employer or earnings records to confirm work activity and earnings since onset",
+      "Pulmonary function test results",
+      "Chemotherapy infusion records for C1 and C2"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.399954557418823,
+    "input_tokens": 4869,
+    "output_tokens": 1071
+  }
+}

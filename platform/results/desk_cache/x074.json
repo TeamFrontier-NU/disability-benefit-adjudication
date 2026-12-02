@@ -1,0 +1,151 @@
+{
+  "case_id": "x074",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:57+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes",
+        "quote": "Conditions (3.A): Diabetes; Nerve damage in feet",
+        "page": 4,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Nerve damage in feet",
+        "quote": "Conditions (3.A): Diabetes; Nerve damage in feet",
+        "page": 4,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "Visit:\n07/08/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-06",
+        "quote": "Date of\nstudy:\n08/06/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_straits_neurodiagnostic_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working at pharmacy 05/2026 because standing 8 h hurts his feet.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "He last worked 05/17/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: EMG/NCS performed by a neurologist, but showed diabetic polyneuropathy and no motor neuron disease; no ALS diagnosis",
+        "quote": "No\nelectrodiagnostic evidence of motor neuron disease, radiculopathy, or entrapment\nneuropathy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_straits_neurodiagnostic_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: strength 5/5 in both legs, normal gait, no complete loss of leg function",
+        "quote": "Neuro: Strength 5/5 throughout bilateral upper and lower extremities.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "als: neurologist EMG found no motor neuron disease, no weakness, atrophy or fasciculations",
+        "quote": "No atrophy and no fasciculations.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_straits_neurodiagnostic_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Type 2 diabetes mellitus with diabetic peripheral polyneuropathy, distal, sensory predominant (E11.42).",
+        "page": 2,
+        "why": "Documents a diagnosed medically determinable impairment (not a fast-track condition).",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Length-dependent, predominantly axonal sensorimotor polyneuropathy of the lower extremities, moderate in severity, consistent with diabetic polyneuropathy.",
+        "page": 3,
+        "why": "Objective electrodiagnostic confirmation of neuropathy.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working at pharmacy 05/2026 because standing 8 h hurts his feet.",
+        "page": 2,
+        "why": "Work stopped due to symptoms, near alleged onset.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "no restrictions documented on this visit beyond avoiding prolonged standing > 2 h without a break.",
+        "page": 2,
+        "why": "Documents a standing limitation.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Eastgate Eye Clinic records (requested, no response)",
+      "Podiatry records and foot x-ray report from 06/2026",
+      "Records after 07/08/2026 for follow-up of neuropathy and diabetes control",
+      "Function report and work history details (SSA-3369/3373)",
+      "Medical source statement on standing/walking limits"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.578708648681641,
+    "input_tokens": 3911,
+    "output_tokens": 1019
+  }
+}

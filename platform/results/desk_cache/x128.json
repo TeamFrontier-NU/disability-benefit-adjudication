@@ -1,0 +1,214 @@
+{
+  "case_id": "x128",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:21+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to the lymph nodes in my chest",
+        "quote": "Lung cancer - spread to the lymph nodes in my chest",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Right lung surgery (lobe removed), can't breathe well",
+        "quote": "Right lung surgery (lobe removed), can't breathe well",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Chest wall pain from surgery",
+        "quote": "Chest wall pain from surgery",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT only, nodes FDG-avid and concerning for metastasis, but EBUS and surgical pathology negative for nodal disease",
+        "quote": "FDG-avid right paratracheal, subcarinal and right hilar nodes, concerning for nodal metastatic disease (cN2 if confirmed).",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_patient_portal_pet_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "nsclc.pathology",
+        "value": "Invasive adenocarcinoma of the right upper lobe (NSCLC pathology, but resected, no advanced features)",
+        "quote": "INVASIVE ADENOCARCINOMA, acinar predominant (70% acinar, 20% lepidic, 10% papillary), IASLC grade 2.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: surgical pathology shows no nodal spread (pN0)",
+        "quote": "Regional lymph nodes: 0 of 14 lymph nodes positive for metastatic carcinoma (pN0).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: tumor completely resected with negative margins, so not unresectable",
+        "quote": "Bronchial, vascular and parenchymal margins are negative for carcinoma (R0 resection).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: EBUS of hilar and mediastinal nodes negative for malignancy",
+        "quote": "NO MALIGNANT CELLS IDENTIFIED in any of the four sampled lymph node stations (4R, 7, 10R, 11R).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: oncologist states no recurrence or metastatic disease",
+        "quote": "No CT evidence of local recurrence or metastatic disease.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_creek_regional_cancer_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-09",
+        "quote": "Visit: 04/09/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_thoracic_surgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-20",
+        "quote": "Visit: 08/20/2026 09:40",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_creek_regional_cancer_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working (custodian, lifts to 40 lb).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_thoracic_surgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned to work (custodian).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_alder_creek_regional_cancer_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 03/16/2026; surgery was 03/19/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Post-thoracotomy pain syndrome, early - continue gabapentin 300 mg TID, acetaminophen.",
+        "page": 4,
+        "why": "Documents ongoing post-surgical pain impairment, relevant to regular (non-fast-track) evaluation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reduced pulmonary function after lobectomy - expected; pulmonary rehab referral.",
+        "page": 4,
+        "why": "Reduced lung function after surgery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "FEV1 1.62 L",
+        "page": 4,
+        "why": "Post-op PFT shows reduced FEV1 (64% predicted)",
+        "verified": false,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work: remains limited to light-medium duty for now; PCP and surgeon to reassess lifting limits.",
+        "page": 5,
+        "why": "Ongoing work limitation 5 months post-op",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Persistent aching and numbness along right lateral chest scar, 2-3/10 on gabapentin 300 mg BID.",
+        "page": 5,
+        "why": "Persistent chest wall pain and numbness",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Alder Creek Family Medicine (Dr. Tran) - requests unanswered",
+      "CT-guided core biopsy report SP26-01388 (02/27/2026)",
+      "Pulmonary rehab and pulmonology records, full PFTs",
+      "Pain management or medication records for post-thoracotomy pain",
+      "Work history and earnings records",
+      "Surgeon follow-up on lifting limits/functional capacity"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.581615686416626,
+    "input_tokens": 8409,
+    "output_tokens": 1497
+  }
+}

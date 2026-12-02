@@ -1,0 +1,180 @@
+{
+  "case_id": "x034",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:05:11+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "METASTATIC CARCINOMA, morphology and immunoprofile consistent with breast primary.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "invasive ductal carcinoma, Nottingham grade 2, ER 95% / PR 60% / HER2 IHC 1+ negative, Ki-67 25%, right breast 10 o'clock core biopsy, collected 04/16/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "distant metastasis",
+        "quote": "Stage IV (de novo metastatic) invasive ductal carcinoma of the right breast, ER+/PR+/HER2-negative, biopsy-proven liver metastases.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "distant metastasis",
+        "quote": "Findings are those of metastatic carcinoma of breast origin and are concordant with the patient's known right breast invasive ductal carcinoma",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-06",
+        "quote": "Visit:",
+        "page": 3,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_hematology_oncology_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "05/11/2026 stopped working (assembler).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer that spread to my liver",
+        "quote": "Breast cancer that spread to my liver",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tired all the time, sick to my stomach from the cancer pills",
+        "quote": "Tired all the time, sick to my stomach from the cancer pills",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pain in my right side",
+        "quote": "Pain in my right side",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: mammogram only, no tissue diagnosis in that report (BI-RADS 5, highly suggestive of malignancy); pathology is in 1F",
+        "quote": "IMPRESSION: Highly suggestive of malignancy. BI-RADS 5. Tissue diagnosis recommended.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "METASTATIC CARCINOMA, morphology and immunoprofile consistent with breast primary.",
+        "page": 2,
+        "why": "Liver biopsy pathology showing metastatic breast carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV (de novo metastatic) invasive ductal carcinoma of the right breast, ER+/PR+/HER2-negative, biopsy-proven liver metastases.",
+        "page": 3,
+        "why": "Treating oncologist documents stage IV breast cancer with biopsy-proven distant metastases",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "04/16/2026 R breast 10 o'clock core bx (CRMC S26-04417): IDC, grade 2, ER 95%, PR 60%, HER2 IHC 1+, Ki-67 25%.",
+        "page": 3,
+        "why": "Breast biopsy confirms invasive ductal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Disease is incurable; treatment goal is control. Pt understands.",
+        "page": 4,
+        "why": "Oncologist states disease incurable, ongoing treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "05/11/2026 stopped working (assembler).",
+        "page": 3,
+        "why": "Work stopped at alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Surgical pathology report S26-04417 (breast core biopsy 04/16/2026) itself",
+      "PET scan report 06/2026 and CT reports 04/30, 07/28 and 09/2026",
+      "Millbrook Family Practice records (Dr. Tillery) - request unanswered",
+      "Oncology treatment notes from 05/2026 through 09/2026",
+      "Functional/work-activity details and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.075699090957642,
+    "input_tokens": 5448,
+    "output_tokens": 1276
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "case_id": "x081",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:31+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "Invasive adenocarcinoma, poorly differentiated, signet ring features, gastric mass biopsy",
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (gastric type, diffuse pattern by Lauren).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saguaro_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Stage IV with biopsy-proven hepatic metastases",
+        "quote": "Stage IV gastric adenocarcinoma (cT4a N2 M1) with biopsy-proven hepatic metastases.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Unresectable per surgical oncology",
+        "quote": "05/26/2026 Surgical oncology (Dr. A. Whitfield): unresectable stage IV disease, no role for gastrectomy.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Liver biopsy metastatic adenocarcinoma consistent with gastric primary",
+        "quote": "05/19/2026 US-guided liver core bx (segment 6): metastatic adenocarcinoma, c/w gastric primary.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Visit:\n08/11/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-05",
+        "quote": "Procedure\ndate:\n05/05/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saguaro_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; unable to sustain a desk workday.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 04/20/2026 because of pain, vomiting and weakness.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tumor in stomach",
+        "quote": "Conditions (3.A): Tumor in stomach; Chemo side effects, tired all the time; Anemia",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (gastric type, diffuse pattern by Lauren).",
+        "page": 3,
+        "why": "Pathology-confirmed gastric cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV gastric adenocarcinoma (cT4a N2 M1) with biopsy-proven hepatic metastases.",
+        "page": 4,
+        "why": "Distant metastatic disease confirmed by biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "05/26/2026 Surgical oncology (Dr. A. Whitfield): unresectable stage IV disease, no role for gastrectomy.",
+        "page": 4,
+        "why": "Surgeon found disease unresectable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Treatment intent is palliative; pt understands disease is incurable.",
+        "page": 5,
+        "why": "Palliative intent, incurable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; unable to sustain a desk workday.",
+        "page": 4,
+        "why": "Not working, functional limitation from fatigue",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Saguaro Primary Care (Dr. Okafor) records, requested 07/10/2026, no response",
+      "Full 05/14/2026 CT chest/abdomen/pelvis report",
+      "05/19/2026 liver biopsy pathology report (only summarized in oncology note)",
+      "Surgical oncology consult note from 05/26/2026 (Dr. Whitfield)",
+      "06/2026 brain MRI report mentioned by claimant",
+      "Pathology addendum of 05/12/2026 (ancillary studies)",
+      "Earlier Sonoran Cancer Institute oncology notes and chemotherapy records",
+      "Palliative care records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.964051961898804,
+    "input_tokens": 5739,
+    "output_tokens": 1255
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "case_id": "x032",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:56+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "Complete SCI T10 AIS A, no motor or sensory function below T10 (06/18/2026 exam)",
+        "quote": "ISNCSCI examination on 06/18/2026 after return of the bulbocavernosus reflex showed neurological level T10, no motor or sensory function below T10 and no sacral sparing, AIS A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_huron_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "LEMS 0/50 at discharge, no voluntary movement in any lower extremity muscle group",
+        "quote": "Lower extremity motor score 0/50, no voluntary movement in any lower extremity muscle group.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_huron_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "Repeat exam 09/02/2026 shows no voluntary contraction in either leg",
+        "quote": "LEMS 0/50, no voluntary contraction in any lower extremity muscle group bilaterally on repeat ISNCSCI today.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_pines_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-06-13",
+        "quote": "He was awake, complaining of mid-back pain, and could not move or feel his legs at the scene.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_huron_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-09-02",
+        "quote": "No motor or sensory recovery below the injury level.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_pines_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-29",
+        "quote": "NEUROLOGIC EXAMINATION AT DISCHARGE (06/29/2026)",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_huron_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Seen 09/02/2026, day 66 of acute inpatient rehab after fall from ladder on 06/13/2026 with T10 AIS A SCI, s/p T9-L1 PSF.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_pines_rehabilitation_hospital_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day at the barbershop was Friday 06/12/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - fell off ladder, paralyzed from the waist down",
+        "quote": "Spinal cord injury - fell off ladder, paralyzed from the waist down",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "T11 burst fracture (AO type A4) with retropulsion, with complete spinal cord injury, neurological level T10, ASIA Impairment Scale A.",
+        "page": 2,
+        "why": "Discharge diagnosis of complete SCI from trauma surgeon",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuro (ISNCSCI 06/29/2026): UEMS 50/50. LEMS 0/50 - hip flexors, knee extensors, ankle dorsiflexors, long toe extensors, ankle plantar flexors all 0/5 bilaterally.",
+        "page": 4,
+        "why": "Bilateral absent leg motor function on rehab admission",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Traumatic paraplegia, neurological level T10, AIS A (complete), injury date 06/13/2026; 11 weeks post injury. No motor or sensory recovery below the injury level.",
+        "page": 5,
+        "why": "Complete loss persisting about 11 weeks, over 2.5 months after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AIS A, unchanged since 06/18/2026.",
+        "page": 5,
+        "why": "Complete status persisted from 06/18 to 09/02, beyond 2 months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prognosis for lower extremity motor recovery poor.",
+        "page": 6,
+        "why": "Poor recovery outlook supports expected continued loss",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Ambulation Not functional Not functional Not a goal",
+        "page": 5,
+        "why": "Functional status shows no walking",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records after 09/02/2026 (rehab discharge planned 09/25/2026 and SCI outpatient clinic notes) to document complete loss through at least 3 continuous months (09/13/2026)",
+      "Alder Lake Family Practice records (requested 08/18/2026, no response)",
+      "EMG report of the legs at Northern Pines 08/2026 listed on the claimant's form but not in file",
+      "Operative report from T9-L1 fusion (06/14/2026)",
+      "Formal ISNCSCI worksheets"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.443147659301758,
+    "input_tokens": 7757,
+    "output_tokens": 1413
+  }
+}

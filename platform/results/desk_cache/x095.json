@@ -1,0 +1,166 @@
+{
+  "case_id": "x095",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:51+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Possible cancer of the esophagus - trouble swallowing, losing weight",
+        "quote": "Possible cancer of the esophagus - trouble swallowing, losing weight",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Acid reflux (GERD)",
+        "quote": "Acid reflux (GERD)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Low iron / anemia",
+        "quote": "Low iron / anemia",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-04",
+        "quote": "FLUOROSCOPY - BARIUM ESOPHAGRAM (12/04/2025 09:20)",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_hollow_regional_hospital_radiology_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-09",
+        "quote": "CT CHEST WITH IV CONTRAST (12/09/2025 14:10)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_hollow_regional_hospital_radiology_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-18",
+        "quote": "Visit:\n12/18/2025 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_hollow_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-12",
+        "quote": "Procedure\ndate:\n02/12/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_hollow_regional_hospital_endoscopy_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 11/2025 due to fatigue and eating difficulty.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_hollow_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging only (esophagram/CT) suspicious for neoplasm, benign stricture not excluded; no pathology",
+        "quote": "suspicious for esophageal neoplasm; benign stricture with inflammation not excluded. Tissue diagnosis by endoscopic biopsy is needed.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_hollow_regional_hospital_radiology_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: endoscopy shows stricture, malignancy not excluded; pathology pending, no tissue diagnosis",
+        "quote": "Pathology pending; no tissue diagnosis has been established.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_hollow_regional_hospital_endoscopy_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: GI consult states no tissue diagnosis; differential includes peptic stricture",
+        "quote": "No tissue diagnosis has been obtained.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_hollow_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Distal esophagus at 33 to 38 cm from the incisors: circumferential narrowing with nodular, friable, erythematous mucosa and surface exudate.",
+        "page": 5,
+        "why": "Endoscopic findings concerning for esophageal malignancy, though not a tissue diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Irregular distal esophageal stricture, 4 cm, with tablet obstruction.",
+        "page": 2,
+        "why": "Imaging abnormality with neoplasm in differential",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt loss 14 lb since 08/2025.",
+        "page": 4,
+        "why": "Documents significant symptoms and functional impact",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report for EGD biopsies 02/12/2026 (case S26-02108), Tri-Hollow Regional Hospital Anatomic Pathology",
+      "Follow-up GI office notes from Dr. Okonkwo after EGD with results",
+      "Staging studies (EUS, CT/PET) if malignancy confirmed",
+      "Pine Hollow Family Medicine (Dr. Whitfield) records",
+      "Work history/earnings information"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.4521472454071045,
+    "input_tokens": 5796,
+    "output_tokens": 1093
+  }
+}

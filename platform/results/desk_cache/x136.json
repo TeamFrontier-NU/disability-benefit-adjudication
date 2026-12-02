@@ -1,0 +1,155 @@
+{
+  "case_id": "x136",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:22+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "Invasive adenocarcinoma of right upper lobe (NSCLC), with nodal adenocarcinoma",
+        "quote": "C. LUNG, RIGHT UPPER LOBE, BIOPSY: INVASIVE ADENOCARCINOMA, acinar predominant (ICD-O 8140/3), grade 2 (IASLC).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.pathology",
+        "value": "Station 7 node positive for adenocarcinoma",
+        "quote": "A. LYMPH NODE, STATION 7, EBUS-TBNA: POSITIVE FOR MALIGNANCY - ADENOCARCINOMA, TTF-1 and napsin A positive.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "Spread beyond hilar nodes: EBUS-proven mediastinal N2 disease",
+        "quote": "Lung adenocarcinoma, RUL, cT3 N2 M0, stage IIIB (AJCC 8th ed.), EBUS-proven N2 (stations 4R, 7).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "Mediastinal node (4R) positive for adenocarcinoma on pathology",
+        "quote": "B. LYMPH NODE, STATION 4R, EBUS-TBNA: POSITIVE FOR MALIGNANCY - ADENOCARCINOMA, morphology and immunoprofile as in A.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_hartwell_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-19",
+        "quote": "Visit:\n03/19/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-21",
+        "quote": "Visit:\n05/21/2026 09:50",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "6. Not working. Disability forms on file.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - doctors say stage 3, in the lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - doctors say stage 3, in the lymph nodes in my chest; COPD / emphysema; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. LYMPH NODE, STATION 7, EBUS-TBNA: POSITIVE FOR MALIGNANCY - ADENOCARCINOMA, TTF-1 and napsin A positive.",
+        "page": 3,
+        "why": "Pathology confirming NSCLC (adenocarcinoma) in mediastinal node",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "C. LUNG, RIGHT UPPER LOBE, BIOPSY: INVASIVE ADENOCARCINOMA, acinar predominant (ICD-O 8140/3), grade 2 (IASLC).",
+        "page": 3,
+        "why": "Primary lung tumor biopsy shows adenocarcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lung adenocarcinoma, RUL, cT3 N2 M0, stage IIIB (AJCC 8th ed.), EBUS-proven N2 (stations 4R, 7).",
+        "page": 4,
+        "why": "Oncologist documents spread beyond hilar nodes (stage IIIB)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last worked 02/18/2026.",
+        "page": 4,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "6. Not working. Disability forms on file.",
+        "page": 5,
+        "why": "Not working currently",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Esophagitis G2, anemia G2, thrombocytopenia G1, fatigue G2.",
+        "page": 5,
+        "why": "Treatment toxicity and functional impact on concurrent chemoradiation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Hartwell Family Medicine (Dr. Okafor) records - requested, no response",
+      "Hartwell Imaging Associates chest CT 02/2026 report - requested, no response",
+      "Restaging CT chest/abdomen after radiation (~06/2026) and durvalumab consolidation records",
+      "Radiation oncology treatment summary",
+      "Clarify biopsy date: claimant form says 04/2026 but pathology collected 03/11/2026",
+      "Pulmonary function test report supporting COPD allegation"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.630995035171509,
+    "input_tokens": 6936,
+    "output_tokens": 1426
+  }
+}

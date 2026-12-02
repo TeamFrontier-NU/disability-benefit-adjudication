@@ -1,0 +1,185 @@
+{
+  "case_id": "x105",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:57+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Claimant-submitted letter from Dr. Vandermeer states AML confirmed by bone marrow biopsy 06/10/2026 with 62% blasts; no pathology report itself in file and the source's own records response found no records",
+        "quote": "The diagnosis of acute myeloid leukemia was confirmed by bone marrow biopsy on 06/10/2026, with 62% blasts.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_northshore_cancer_and_blood_letter_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - acute myeloid (AML), on chemotherapy",
+        "quote": "Leukemia - acute myeloid (AML), on chemotherapy",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Low platelets, bleeding and bruising",
+        "quote": "Low platelets, bleeding and bruising",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Asthma",
+        "quote": "Conditions (3.A): Leukemia - acute myeloid (AML), on chemotherapy; Low platelets, bleeding and bruising; Asthma",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: circulating blasts with pancytopenia, concerning for acute leukemia, but only rule out; no marrow or flow pathology",
+        "quote": "Leukocytosis with circulating blasts, pancytopenia (D72.829) - rule out acute leukemia",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: high suspicion only; type and diagnosis not established without marrow/flow",
+        "quote": "high suspicion for acute leukemia; type (AML vs ALL) and diagnosis not established without marrow/flow.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: hospital hematology states no marrow biopsy was performed and no pathology diagnosis on file; patient no-showed marrow 06/10",
+        "quote": "No bone marrow biopsy has been performed at this facility and no pathology diagnosis is on file.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: claimant did not attend the 06/10/2026 marrow biopsy at Tamarack Valley",
+        "quote": "Pt did not arrive for marrow biopsy 06/10/2026 (no-show), and did not attend labs.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: Northshore, the claimed source of the biopsy and letter, reports no records for the requested dates",
+        "quote": "No records found for the dates of service requested.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northshore_cancer_and_blood_records_resp",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-29",
+        "quote": "Arrival: 05/29/2026 16:12",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-02",
+        "quote": "Visit: 06/02/2026 08:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Works as a custodian, last shift 05/22.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_valley_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "The diagnosis of acute myeloid leukemia was confirmed by bone marrow biopsy on 06/10/2026, with 62% blasts.",
+        "page": 2,
+        "why": "Treating oncologist letter states marrow-confirmed AML (claimant-submitted, unverified)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Marked leukocytosis with circulating blasts, anemia and thrombocytopenia. Findings concerning for acute leukemia;",
+        "page": 3,
+        "why": "ED findings strongly suggest acute leukemia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Manual diff: blasts",
+        "page": 3,
+        "why": "38% circulating blasts with WBC 58.3 and platelets 31",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I started chemo in the hospital in June.",
+        "page": 8,
+        "why": "Claimant reports chemotherapy treatment",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Actual bone marrow biopsy/pathology and flow cytometry report",
+      "Northshore Cancer & Blood records (search under other names or verify Dr. Vandermeer's practice and the letter's authenticity)",
+      "Records of the hospital where chemo was started in June 2026",
+      "Hamlin Urgent Care records (no response)",
+      "Treatment and chemotherapy records, and the oncologist's chart notes",
+      "Verify identity or alias (Eddie Romero) and the provider that did the marrow"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.584248065948486,
+    "input_tokens": 5782,
+    "output_tokens": 1432
+  }
+}
