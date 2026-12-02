@@ -1,0 +1,215 @@
+{
+  "case_id": "x159",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:18+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, confusion",
+        "quote": "Conditions (3.A): Early onset Alzheimer's - memory loss, confusion; Right knee arthritis; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "My mother has early onset Alzheimer's disease (daughter's statement)",
+        "quote": "My mother has early onset Alzheimer's disease.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_family_statement_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-11",
+        "quote": "Visit:\n02/11/2026 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-21",
+        "quote": "Visit:\n05/21/2026 14:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 24/30 on 02/11/2026; no dementia diagnosis made",
+        "quote": "MoCA 24/30 (delayed recall 2/5, serial 7s 4/5, date error x1).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "Neuropsychological testing showing mild delayed memory weakness, dementia criteria not met",
+        "quote": "Criteria for dementia are not met.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 25/30, MMSE 28/30, CDR 0.5 on 05/21/2026",
+        "quote": "MoCA 25/30 (delayed recall 3/5, date 1 error). MMSE 28/30.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: memory impairment with cognitive testing, but diagnosed as amnestic MCI, not Alzheimer's or dementia",
+        "quote": "Amnestic mild cognitive impairment, single domain; does not meet criteria for dementia.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: Alzheimer's only in differential (prodromal), no diagnosis made",
+        "quote": "Prodromal Alzheimer's disease is in the differential along with contributions from depression and possible sleep-disordered breathing.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: treating neurologist states Alzheimer's diagnosis has not been made",
+        "quote": "A diagnosis of Alzheimer's disease has not been made and was not given to the patient or family.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neuropsychology does not establish Alzheimer's diagnosis",
+        "quote": "This evaluation does not establish a diagnosis of Alzheimer's disease; etiologic determination is deferred to the treating neurologist.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: PCP made no dementia diagnosis",
+        "quote": "No dx of dementia made today.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: daughter's claimant-submitted letter asserts Alzheimer's, not a clinician diagnosis",
+        "quote": "The doctors told us it is the beginning of Alzheimer's like my grandmother had.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_family_statement_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped roofing 02/27/2026 after employer raised concerns about safety at heights; has not sought other work.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_lake_memory_and_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MoCA 24/30 (delayed recall 2/5, serial 7s 4/5, date error x1).",
+        "page": 2,
+        "why": "Documented objective memory deficit",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pattern consistent with amnestic mild cognitive impairment, single domain.",
+        "page": 3,
+        "why": "Objective delayed recall impairment on neuropsychological testing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prodromal Alzheimer's disease is in the differential along with contributions from depression and possible sleep-disordered breathing.",
+        "page": 5,
+        "why": "Neurologist is considering Alzheimer's; workup ongoing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped roofing 02/27/2026 after employer raised concerns about safety at heights; has not sought other work.",
+        "page": 5,
+        "why": "Stopped work due to cognitive concerns",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "mild bilateral mesial temporal volume loss, MTA score 1 bilat (within normal limits for age)",
+        "page": 5,
+        "why": "MRI shows mild temporal volume loss",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Plasma p-tau217 result (ordered 05/21/2026, pending)",
+      "Any amyloid PET or CSF biomarker results (not performed)",
+      "Neurologist's initial visit note of 03/05/2026",
+      "Full MRI brain report 03/19/2026 from Cedar Lake Medical Center",
+      "Ridgemont Sleep Center sleep study (no response to request)",
+      "Follow-up neurology and repeat cognitive testing (due 11/2026) to show progression",
+      "Employer/work records on reasons for stopping work"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.480736017227173,
+    "input_tokens": 6326,
+    "output_tokens": 1626
+  }
+}

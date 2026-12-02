@@ -1,0 +1,187 @@
+{
+  "case_id": "x054",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:40+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "AIS A, LEMS 0/50, no voluntary contraction in any lower extremity key muscle group (05/11/2026 exam)",
+        "quote": "No voluntary contraction in any lower extremity key muscle group bilaterally.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeview_rehabilitation_institute_discha",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "AIS A complete, no motor function in any lower extremity muscle group, unchanged on serial exams",
+        "quote": "AIS A (complete), neurological level T8. No motor function in any lower extremity muscle group bilaterally.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeview_rehabilitation_institute_sci_cl",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "AIS A with LEMS 0/50 at discharge from trauma hospital",
+        "quote": "ASIA Impairment Scale: AIS A. Lower extremity motor score 0/50 on both examinations.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mohawk_crossing_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-02-14",
+        "quote": "Unable to move or feel his legs at the scene.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mohawk_crossing_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-09-22",
+        "quote": "Findings unchanged from ISNCSCI exams of 02/17/2026, 03/02/2026 and 05/11/2026.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeview_rehabilitation_institute_sci_cl",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit: 09/22/2026 09:30",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeview_rehabilitation_institute_sci_cl",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-03",
+        "quote": "Visit: 06/03/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mohawk_crossing_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-21",
+        "quote": "Visit: 07/21/2026 14:00",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_fairhaven_primary_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-18",
+        "quote": "Visit: 08/18/2026 11:15",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_northern_tier_urology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "Doing some freelance design on a laptop 1-2 h/day, cannot sit longer than 3 h before skin check.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeview_rehabilitation_institute_sci_cl",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Paralyzed from the chest down after fall from ladder",
+        "quote": "Conditions (3.A): Paralyzed from the chest down after fall from ladder; Broken back, surgery with rods; Diabetes; Bladder and bowel problems",
+        "page": 11,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "AIS A (complete), unchanged from examinations of 02/17/2026 and 03/02/2026.",
+        "page": 6,
+        "why": "Complete injury confirmed on serial exams after spinal shock resolved",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings unchanged from ISNCSCI exams of 02/17/2026, 03/02/2026 and 05/11/2026. Now 7 months post injury (injury date 02/14/2026).",
+        "page": 8,
+        "why": "Complete loss persisting beyond 3 continuous months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Motor and sensory complete injury at 3 months post injury (AIS A); recovery of lower extremity function not expected. Permanent wheelchair user.",
+        "page": 6,
+        "why": "Prognosis of permanence",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lower extremity motor score 0/50.",
+        "page": 8,
+        "why": "Latest exam shows no leg motor function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuro per SCI clinic: complete T8 injury, no voluntary leg movement.",
+        "page": 10,
+        "why": "Independent specialist corroboration",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "LE: no voluntary movement, tone increased, flexor spasms.",
+        "page": 4,
+        "why": "Neurosurgery exam at 3 months shows no voluntary leg movement",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Fairhaven Imaging Center MRI records (requested, no response)",
+      "Valley Home Care home health records (requested, no response)",
+      "Details and earnings of the freelance design work (SGA assessment)",
+      "Work history and earnings records",
+      "Any ISNCSCI exam after 09/22/2026 if available"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.686622381210327,
+    "input_tokens": 12177,
+    "output_tokens": 1304
+  }
+}

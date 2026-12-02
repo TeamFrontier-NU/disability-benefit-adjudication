@@ -1,0 +1,201 @@
+{
+  "case_id": "x028",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:24+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "gbm.pathology",
+        "value": "yes",
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_palmetto_bay_regional_medical_center_pat",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "gbm.pathology",
+        "value": "yes",
+        "quote": "These findings support the diagnosis of glioblastoma, IDH-wildtype, CNS WHO grade 4 (WHO CNS5).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_palmetto_bay_regional_medical_center_pat",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "gbm.pathology",
+        "value": "yes",
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, left temporal lobe (C71.2).",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_coastal_neuro_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-11",
+        "quote": "Arrival: 02/11/2026 12:48",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-13",
+        "quote": "Visit: 02/13/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-28",
+        "quote": "Visit: 05/28/2026 14:10",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_coastal_neuro_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not able to work at present.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_coastal_neuro_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned to work as a bank teller;",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_coastal_neuro_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Brain tumor - surgery, now radiation and chemo pills",
+        "quote": "Conditions (3.A): Brain tumor - surgery, now radiation and chemo pills; Seizures; Memory and word-finding trouble, can't drive",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: imaging only (MRI most consistent with high-grade glioma, tissue diagnosis required), predates pathology confirmation",
+        "quote": "4.1 cm ring-enhancing necrotic mass in the left temporal lobe, most consistent with high-grade glioma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: neurosurgery impression presumed high-grade glioma, tissue diagnosis pending at that time",
+        "quote": "Left temporal enhancing mass, presumed high-grade glioma, tissue diagnosis pending.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: claimant's form gives surgery date as March 2026 and biopsy 03/2026, whereas records show craniotomy and pathology in February 2026",
+        "quote": "Surgery was in early March 2026 (I think), radiation started right after.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 6,
+        "why": "Neuropathology of resected tumor shows glioblastoma, WHO grade 4",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cytokeratin AE1/AE3 negative (metastatic carcinoma not supported).",
+        "page": 6,
+        "why": "Pathology excludes metastasis as alternative",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "3/18/2026-04/29/2026: radiation 60 Gy/30 fx with concurrent temozolomide 75 mg/m2 daily (given 7 days/wk).",
+        "page": 7,
+        "why": "Active treatment for glioblastoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Adjuvant temozolomide 150 mg/m2 days 1-5 every 28 days, C1D1 planned 06/01/2026, up to 6 cycles, CBC before each cycle.",
+        "page": 8,
+        "why": "Ongoing treatment planned",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Word-finding difficulty and short-term memory lapses persist; husband manages bills and appointments.",
+        "page": 7,
+        "why": "Residual functional deficits",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work at present.",
+        "page": 8,
+        "why": "Treating oncologist states unable to work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Seabright Urgent Care records (requested 04/21/2026, no response), including the 01/2026 CT head",
+      "Operative report for 02/18/2026 craniotomy",
+      "Post-op MRI 02/19/2026 and MRI 05/20/2026 reports",
+      "Pre-op language neuropsychology report (02/16/2026) and formal neuropsychological testing",
+      "Molecular report MG26-0188",
+      "Employer/earnings records to confirm no work activity since onset",
+      "Radiation oncology treatment summary",
+      "Follow-up neuro-oncology notes after 05/28/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.927029609680176,
+    "input_tokens": 9667,
+    "output_tokens": 1456
+  }
+}

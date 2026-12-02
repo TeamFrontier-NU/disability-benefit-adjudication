@@ -1,0 +1,199 @@
+{
+  "case_id": "x134",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:03+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yoad: Alzheimer's disease dementia, young-onset, diagnosed 05/27/2026 by neurologist; DOB 10/06/1965, age 60",
+        "quote": "Diagnosis: Alzheimer's disease dementia, young-onset (symptom onset at age 58), mild stage, supported by neuropsychological testing and CSF biomarkers.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 19/30 on 03/03/2026",
+        "quote": "Cognitive screen: MoCA 19/30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "Neuropsychological summary consistent with Alzheimer's dementia",
+        "quote": "Profile is consistent with amnestic-predominant Alzheimer's disease dementia and is not explained by depression or poor effort.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 14/30 on 08/18/2026, decline from 17/30",
+        "quote": "MoCA 14/30 (was 17/30 on 04/21/2026).",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-03",
+        "quote": "VISIT 03/03/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-07",
+        "quote": "VISIT 04/07/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-27",
+        "quote": "Visit:\n05/27/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-18",
+        "quote": "Visit:\n08/18/2026 09:50",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 01/2026 (employer told her she was \"mixing up orders\").",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Memory loss and confusion",
+        "quote": "Memory loss and confusion - I forget everything, get lost, can't keep track of my work",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes",
+        "quote": "Diabetes (sugar)",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Diagnosis: Alzheimer's disease dementia, young-onset (symptom onset at age 58), mild stage, supported by neuropsychological testing and CSF biomarkers.",
+        "page": 7,
+        "why": "Neurologist diagnosis of Alzheimer's at age 60, before 65",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Overall CSF profile positive for Alzheimer's disease pathology.",
+        "page": 7,
+        "why": "Biomarker support for the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MoCA 14/30 (was 17/30 on 04/21/2026).",
+        "page": 9,
+        "why": "Documented progressive cognitive decline on testing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Course has been progressive over about 2.5 years with functional decline (FAQ 17/30, CDR 1.0)",
+        "page": 7,
+        "why": "Records progressive dementia with functional decline",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She now needs supervision for medications, finances, bathing prompts and cannot be left alone safely.",
+        "page": 9,
+        "why": "Severe functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt not able to sustain employment; daughter completing disability paperwork support.",
+        "page": 9,
+        "why": "Treating neurologist notes inability to sustain work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Heartland Urgent Care records (requested 07/08/2026, no response)",
+      "Formal radiology and CSF laboratory source reports",
+      "Full 04/21/2026 initial neurology consultation note",
+      "EEG results",
+      "Employer or earnings records to confirm work stopped",
+      "Formal neuropsychological report in full"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.351970434188843,
+    "input_tokens": 11243,
+    "output_tokens": 1284
+  }
+}

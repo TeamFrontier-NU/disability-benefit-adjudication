@@ -1,0 +1,134 @@
+{
+  "case_id": "x172",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:37+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Brain tumor",
+        "quote": "Conditions (3.A): Brain tumor; Headaches every day; Seizure (one) - cannot drive",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Headaches every day",
+        "quote": "The tumor was removed in March but I still have headaches almost every day and cannot lift or climb like before.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: claimant alleges brain tumor and screen matched GBM, but neuropathology shows WHO grade 1 meningioma, not glioblastoma",
+        "quote": "MENINGOTHELIAL MENINGIOMA, CNS WHO GRADE 1.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: neuropathology states the tumor is not a glioma and is negative for GFAP",
+        "quote": "This is a benign, slow-growing tumor of the meninges and does not represent a glioma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: follow-up records a benign WHO grade 1 meningioma with no recurrence",
+        "quote": "Complete (Simpson grade I) resection of a benign WHO grade 1 meningioma. No evidence of recurrence.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_prairie_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-16",
+        "quote": "Visit: 09/16/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_prairie_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 03/06/2026, the day of the seizure.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned to work as plumber, asks about lifting restrictions.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_prairie_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Headaches persist, bifrontal pressure-type, 4-5 days/wk, 4/10, worse with screen time and heat, lasting 2-4 h.",
+        "page": 4,
+        "why": "Ongoing headaches after surgery support functional limitation, though not a fast-track condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has not returned to work as plumber, asks about lifting restrictions.",
+        "page": 4,
+        "why": "Has not returned to work; lifting and climbing limits remain",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lifting up to 25 lb now, advance as tolerated; no climbing above 6 ft until review in 6 months.",
+        "page": 4,
+        "why": "Documented physical restrictions relevant to his plumber work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Marlow Family Medicine (Dr. Villareal) records, requested twice with no response, including headache treatment and topiramate start 05/2026",
+      "Neurosurgery clinic notes between 03/13/2026 and 09/16/2026 (2-week post-op visit)",
+      "Headache diary and any neurology evaluation",
+      "EEG report from 03/2026 and follow-up normal EEG from 06/2026",
+      "Completed medical source statement or disability form from Dr. Okonkwo with work restrictions",
+      "Employer or work history details for the plumber job"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.247196912765503,
+    "input_tokens": 5244,
+    "output_tokens": 998
+  }
+}

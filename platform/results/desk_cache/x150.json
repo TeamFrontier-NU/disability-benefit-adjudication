@@ -1,0 +1,165 @@
+{
+  "case_id": "x150",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:28+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer - can't swallow food, losing weight",
+        "quote": "Esophageal cancer - can't swallow food, losing weight",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer - can't swallow food, losing weight; Acid reflux; Diabetes",
+        "quote": "Conditions (3.A): Esophageal cancer - can't swallow food, losing weight; Acid reflux; Diabetes",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging only (esophagram/CT), stricture favored peptic, malignancy not established, no pathology of carcinoma",
+        "quote": "Malignancy cannot be excluded on this study; endoscopy with biopsy recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oak_ridge_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: CT wall thickening nonspecific, neoplasm only in differential, no pathology",
+        "quote": "Distal esophageal wall thickening with upstream dilatation, nonspecific; differential includes peptic stricture/inflammatory change and neoplasm.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oak_ridge_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: family statement says it looked like cancer, but no biopsy diagnosis of carcinoma",
+        "quote": "it looked like esophageal cancer",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_family_statement_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: surgical pathology negative for malignancy, consistent with peptic stricture",
+        "quote": "Negative for intestinal metaplasia, dysplasia and malignancy.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oak_ridge_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: follow-up GI states benign by histology on two biopsy sets, no malignancy",
+        "quote": "Peptic stricture of the distal esophagus, benign by histology on two sets of biopsies, with LA grade C esophagitis (2/2026), healing.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: CT showed no lymphadenopathy or distant disease",
+        "quote": "No lymphadenopathy or distant disease in the imaged chest and upper abdomen.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oak_ridge_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-18",
+        "quote": "Visit:\n02/18/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Visit:\n06/10/2026 09:45",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work as an assembler 01/20/2026 due to fatigue and not being able to eat on shift.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_riverside_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Progressive solid-food dysphagia with distal esophageal stricture on barium swallow and wall thickening on CT.",
+        "page": 6,
+        "why": "Documented significant dysphagia and weight loss, relevant to functional limitation, though not a fast-track cancer finding",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work as an assembler 01/20/2026 due to fatigue and not being able to eat on shift.",
+        "page": 6,
+        "why": "Work stopped at the alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Iron deficiency anemia, improving on oral iron.",
+        "page": 7,
+        "why": "Ongoing medical impairment besides the stricture",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Brantley Family Medicine (Dr. Hollander) records, requested with no response",
+      "Report of the 03/2026 PET scan the claimant listed on SSA-3368",
+      "Pathology report S26-07102 (05/20/2026 biopsies) and the procedure reports for the 03/17/2026 and 05/20/2026 EGDs",
+      "Records documenting functional limitations for a regular (non-fast-track) disability evaluation"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.94980263710022,
+    "input_tokens": 8663,
+    "output_tokens": 1228
+  }
+}

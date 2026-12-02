@@ -1,0 +1,142 @@
+{
+  "case_id": "x209",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:00+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "C. LUNG, RIGHT UPPER LOBE, CORE BIOPSY: INVASIVE ADENOCARCINOMA, ACINAR AND SOLID PATTERNS, NON-SMALL CELL LUNG CANCER.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_bluegrass_regional_cancer_institute_clai",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "ADENOCARCINOMA OF LUNG ORIGIN, METASTATIC TO STATION 7 AND STATION 4R LYMPH NODES (N2 disease).",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_bluegrass_regional_cancer_institute_clai",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - stage 3, in the lymph nodes in his chest",
+        "quote": "Conditions (3.A): Lung cancer - stage 3, in the lymph nodes in his chest; COPD / breathing problems; Diabetes",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "surgery is not an option (claimant's mother's statement)",
+        "quote": "The doctor in Lexford told us it is lung cancer (adenocarcinoma) in the nodes in the middle of his chest and that surgery is not an option.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-03",
+        "quote": "Visit: 06/03/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bellmont_pulmonary_and_sleep_associates_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped driving his delivery route 05/26/2026 because of fatigue and dyspnea.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bellmont_pulmonary_and_sleep_associates_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT imaging only, no tissue diagnosis at time of study",
+        "quote": "No tissue diagnosis at time of study.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cardinal_ridge_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: pulmonology note says suspected cancer, no tissue diagnosis as of 06/03/2026 (superseded by later pathology)",
+        "quote": "No tissue diagnosis has been obtained as of today.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bellmont_pulmonary_and_sleep_associates_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "C. LUNG, RIGHT UPPER LOBE, CORE BIOPSY: INVASIVE ADENOCARCINOMA, ACINAR AND SOLID PATTERNS, NON-SMALL CELL LUNG CANCER.",
+        "page": 4,
+        "why": "Pathology showing NSCLC (claimant-submitted patient copy)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "ADENOCARCINOMA OF LUNG ORIGIN, METASTATIC TO STATION 7 AND STATION 4R LYMPH NODES (N2 disease).",
+        "page": 4,
+        "why": "Nodal spread beyond the hilar nodes (N2)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "FDG-avid subcarinal node (station 7) 2.4 cm, SUVmax 10.4.",
+        "page": 2,
+        "why": "Imaging corroborates mediastinal nodal involvement",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped driving his delivery route 05/26/2026 because of fatigue and dyspnea.",
+        "page": 3,
+        "why": "Work stopped at the alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Oncology and pathology records from Bluegrass Regional Cancer Institute obtained directly from the source (DDS request unanswered)",
+      "Source-issued copy of the pathology report BR26-05512",
+      "Molecular testing results (EGFR, ALK, ROS1, etc.)",
+      "Staging brain MRI report from 06/2026",
+      "Oncology treatment plan and notes documenting inoperability and stage",
+      "Harlow Family Medicine records (diabetes, blood pressure)",
+      "Updated pulmonary follow-up notes after the 06/2026 evaluation"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.566519260406494,
+    "input_tokens": 5212,
+    "output_tokens": 1232
+  }
+}

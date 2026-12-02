@@ -1,0 +1,168 @@
+{
+  "case_id": "x147",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:11+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - spread to my bones",
+        "quote": "Conditions (3.A): Breast cancer - spread to my bones; Bone pain in back and ribs; Asthma",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: biopsy 02/10/2026 nondiagnostic, no carcinoma identified; BI-RADS 5 imaging only, no pathology",
+        "quote": "NONDIAGNOSTIC. Scant fragments of fibrous breast stroma and fat with cautery and crush artifact.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_red_mesa_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: no tissue diagnosis of malignancy established; imaging highly suspicious only",
+        "quote": "No tissue diagnosis of malignancy has been established to date.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan foci indeterminate for metastasis, not confirmed",
+        "quote": "Metastatic disease cannot be confirmed or excluded on this study.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_red_mesa_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: MRI favors benign hemangioma over bone metastasis",
+        "quote": "9 mm L2 vertebral body focus, T1 hypointense/T2 hyperintense, favored atypical hemangioma; metastasis considered less likely.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: surgeon states no cancer proven, contradicting the alleged breast cancer with spread to bones",
+        "quote": "Reviewed that no cancer has been proven.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "breast: metastasis not established; MRI favors benign hemangioma",
+        "quote": "Metastasis not established; MRI favors benign hemangioma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit: 05/12/2026 10:45",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Exam date: 01/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_front_range_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 12/2025.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_bluffs_breast_care_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 12/15/2025 because of the pain and a lump in my breast.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Left breast 2:00 mass with associated pleomorphic calcifications, highly suggestive of malignancy. BI-RADS Category 5.",
+        "page": 2,
+        "why": "Strongly suspicious imaging; a tissue diagnosis is pending",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "High suspicion for breast carcinoma.",
+        "page": 5,
+        "why": "Treating surgeon highly suspects cancer; repeat biopsy scheduled 06/04/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CA 15-3 41 U/mL H",
+        "page": 5,
+        "why": "Mildly elevated tumor marker, though nonspecific",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Repeat MRI-guided core biopsy pathology (scheduled 06/04/2026) of the left breast mass and axillary node",
+      "Staging CT chest/abdomen/pelvis (claimant lists a CT 03/2026, but the file says none was obtained)",
+      "Follow-up lumbar MRI to characterize L2 and rib foci",
+      "Records from Teresa Pham, MD (primary care), request unanswered",
+      "Oncology records if cancer is confirmed",
+      "Receptor testing (ER/PR/HER2) results if carcinoma is confirmed",
+      "Records for asthma and back pain"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.201714754104614,
+    "input_tokens": 6491,
+    "output_tokens": 1183
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "case_id": "x097",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:05+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - non-small cell, stage 3, in the lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - non-small cell, stage 3, in the lymph nodes in my chest; Shortness of breath and cough; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: claimant-submitted oncology letter states NSCLC adenocarcinoma, stage IIIA, unresectable, but no pathology report supports it and the oncology office has no records",
+        "quote": "She has non-small cell lung cancer (adenocarcinoma) of the right upper lobe with mediastinal lymph node involvement, clinical stage IIIA (cT2b N2 M0).",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_cumberland_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT imaging only, suspicious for malignancy, no pathology; granulomatous disease noted as an identical appearance",
+        "quote": "Findings are suspicious for primary lung malignancy with ipsilateral mediastinal nodal involvement.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: pathology of nodes and lung shows necrotizing granulomatous inflammation with fungal organisms, no malignancy",
+        "quote": "Negative for malignancy. No malignant cells identified in any specimen.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: treating pulmonologist diagnoses culture-proven chronic pulmonary histoplasmosis, no evidence of malignancy",
+        "quote": "No evidence of malignancy on tissue sampling of nodes or lung.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: Cumberland Oncology has no chart for the claimant, contradicting the submitted letter",
+        "quote": "No chart, appointment history or referral on file.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_cumberland_oncology_records_response",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-03",
+        "quote": "Visit: 09/03/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "Exam date: 07/08/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day worked 06/22/2026, I could not keep up with calls because of coughing and breathlessness.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Her disease is unresectable and she is to begin concurrent chemotherapy and radiation.",
+        "page": 2,
+        "why": "Claimant-submitted letter states unresectable stage IIIA NSCLC, but it is uncorroborated by pathology and the oncology office has no records.",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Fatigue persists, naps in afternoon.",
+        "page": 5,
+        "why": "Ongoing symptoms from a documented condition, relevant to functional limitation.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "DOE with 2 flights of stairs, was 1 flight.",
+        "page": 5,
+        "why": "Documents exertional dyspnea, though improving.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Any pathology report confirming NSCLC (none exists; the 07/20/2026 pathology was negative for malignancy)",
+      "Cumberland Oncology treatment records and the brain MRI 08/2026 (office reports no chart)",
+      "Verification of the Dr. Marchetti letter's authenticity",
+      "Millbrook Family Medicine (Dr. Pruitt) records, requested and unanswered",
+      "Final fungal culture report and histoplasmosis treatment records",
+      "CT chest 06/29/2026 and 08/28/2026 reports",
+      "Pulmonary function test 08/12/2026 report and a functional/RFC assessment"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.703684329986572,
+    "input_tokens": 7160,
+    "output_tokens": 1225
+  }
+}

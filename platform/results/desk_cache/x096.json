@@ -1,0 +1,169 @@
+{
+  "case_id": "x096",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:58+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "MRI 12/18/2025 read as LR-5 (definitely HCC), patient portal copy of result summary",
+        "quote": "Category: LR-5 (definitely HCC).",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_illini_valley_imaging_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 214 ng/mL (high) on 02/12/2026",
+        "quote": "AFP rising 96 -> 214.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 96 ng/mL flagged high on 10/27/2025",
+        "quote": "New 3.2 cm hypoechoic liver lesion on US in cirrhosis, AFP 96.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-10-27",
+        "quote": "VISIT 10/27/2025",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-12",
+        "quote": "VISIT 02/12/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 10/31/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer - doctors found a spot on my liver",
+        "quote": "Conditions (3.A): Liver cancer - doctors found a spot on my liver; Cirrhosis / hepatitis B; Tired all the time, pain in right side",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound lesion in cirrhosis, imaging only, no pathology; US LI-RADS US-3 needs further imaging",
+        "quote": "New 3.2 cm hypoechoic segment 6 lesion. US LI-RADS category US-3 (positive).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_county_memorial_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: no tissue diagnosis; treating physician strongly suspects HCC but will not record a confirmed diagnosis",
+        "quote": "No tissue diagnosis to date.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: biopsy not done, so no pathology",
+        "quote": "Biopsy not done yet.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_illini_valley_imaging_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Category: LR-5 (definitely HCC).",
+        "page": 5,
+        "why": "MRI summary reads as diagnostic of HCC (claimant-submitted portal copy; full signed report not in file)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "AFP rising 96 -> 214.",
+        "page": 4,
+        "why": "Elevated and rising AFP supports the imaging-plus-AFP route",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "HCC strongly suspected.",
+        "page": 4,
+        "why": "Treating physician strongly suspects HCC in a cirrhotic patient with a liver lesion",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day of work was 10/31/2025.",
+        "page": 4,
+        "why": "Work stopped shortly after alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reports 2 months of fatigue, dull RUQ ache, 6 lb wt loss.",
+        "page": 3,
+        "why": "Symptoms and weight loss consistent with the alleged condition",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Complete signed MRI report from Illini Valley Imaging Center (12/18/2025); the request was not answered",
+      "Hepatology records from Heartland Digestive & Liver Associates (Dr. Nayar); the request was not answered",
+      "Liver biopsy or pathology report, if the biopsy has been done",
+      "Any later AFP results and follow-up imaging",
+      "Work and earnings records for 10/2025 to 10/31/2025 to check SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.229320764541626,
+    "input_tokens": 4951,
+    "output_tokens": 1167
+  }
+}

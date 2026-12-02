@@ -1,0 +1,199 @@
+{
+  "case_id": "x281",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:26:17+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Early onset Alzheimer's - memory loss, can't think or concentrate",
+        "quote": "Conditions (3.A): Early onset Alzheimer's - memory loss, can't think or concentrate; Depression; Anxiety, can't sleep",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "VISIT 01/22/2026 - SUBJECTIVE",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "VISIT 03/12/2026 - INTERVAL",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-09",
+        "quote": "VISIT 04/09/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tamarack_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "VISIT 07/08/2026 (50 y/o)",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tamarack_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "stopped working 11/14/2025",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: MoCA 21/30 documented cognitive impairment on screening, but only 'early dementia vs cognitive symptoms of depression'; no Alzheimer's diagnosis",
+        "quote": "Memory loss, cognitive impairment on screening (MoCA 21). Early dementia vs cognitive symptoms of depression.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: sister's report that doctors said it looks like early Alzheimer's; hearsay, not a clinician diagnosis",
+        "quote": "The doctors at the memory clinic told us it looks like early Alzheimer's.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_family_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neurologist states Alzheimer's disease is not diagnosed and favors depression-related symptoms",
+        "quote": "Alzheimer's disease is not diagnosed; no biomarker testing is indicated at this time.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tamarack_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neurologist finds no Alzheimer's or other dementia and cognition recovered with depression treatment",
+        "quote": "No evidence of Alzheimer's disease or other dementia.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tamarack_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: neuropsychology testing does not support a neurocognitive disorder due to Alzheimer's",
+        "quote": "Findings do not support a neurocognitive disorder (dementia or mild neurocognitive disorder) due to Alzheimer's disease or any other etiology.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_tamarack_valley_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: no progressive pattern of decline described, contrary to progressive dementia",
+        "quote": "No progressive pattern is described: symptoms were maximal at the time of worst mood and sleep disturbance, per patient and sister, and have fluctuated.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tamarack_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MoCA 21/30 (visuospatial/executive 4/5, naming 3/3, attention 3/6, language 1/3, abstraction 2/2, delayed recall 1/5, orientation 6/6).",
+        "page": 3,
+        "why": "Documented cognitive screening impairment at onset, though later attributed to depression",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Major depressive disorder, severe, recurrent (PHQ-9 22).",
+        "page": 3,
+        "why": "Severe depression diagnosed; may support a non-CAL medical-vocational claim",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MDD, severe, recurrent - partial response.",
+        "page": 4,
+        "why": "Ongoing severe depression with only partial response in March 2026",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "BDI-II 38 Severe depression",
+        "page": 7,
+        "why": "Severe depression on testing 05/27/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Still gets overwhelmed with multitasking.",
+        "page": 6,
+        "why": "Residual functional limitation after improvement",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings do not support a neurocognitive disorder",
+        "page": 8,
+        "why": "Not supportive of the CAL, but shows depression with cognitive inefficiency for regular adjudication",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Harbor Behavioral Health counseling records (request unanswered)",
+      "Psychiatric evaluation or mental RFC/function report",
+      "Employer or work-activity records after 11/2025",
+      "Clinician-diagnosed Alzheimer's disease (none in file)",
+      "Records after 07/2026 showing course of depression and cognition",
+      "Tamarack Imaging Center MRI report 04/02/2026 (full)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.085761785507202,
+    "input_tokens": 7674,
+    "output_tokens": 1478
+  }
+}

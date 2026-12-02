@@ -1,0 +1,180 @@
+{
+  "case_id": "x149",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:20+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "malignant mesothelioma, epithelioid type, right parietal and visceral pleura VATS biopsy (claimant-submitted photocopy)",
+        "quote": "A. RIGHT PARIETAL PLEURA, VATS BIOPSY: MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_mid_state_pathology_copy_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "meso.pathology",
+        "value": "findings diagnostic of malignant pleural mesothelioma",
+        "quote": "The findings are diagnostic of malignant pleural mesothelioma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_mid_state_pathology_copy_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: CT only, concerning for malignant pleural disease, mesothelioma should be considered; no pathology",
+        "quote": "Findings are concerning for malignant pleural disease; mesothelioma should be considered in the setting of asbestos exposure, and metastatic disease is in the differential.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlan_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: pleural fluid cytology atypical mesothelial cells, insufficient for diagnosis of malignancy",
+        "quote": "Atypical mesothelial cells present; insufficient for a definitive diagnosis of malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlan_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: treating pulmonologist states malignancy only suspected, no tissue diagnosis available to that office",
+        "quote": "Pleural malignancy suspected; tissue diagnosis not available to this office.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-04",
+        "quote": "Visit: 06/04/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-09",
+        "quote": "Exam date: 03/09/2026 10:22",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlan_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/2026 (landscaper).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma",
+        "quote": "Mesothelioma - cancer of the lining of my right lung",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid on the right lung",
+        "quote": "Fluid on the right lung, drained",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Shortness of breath",
+        "quote": "Shortness of breath",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "B. RIGHT VISCERAL PLEURA, VATS BIOPSY: MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, with invasion into subpleural fat.",
+        "page": 5,
+        "why": "Surgical pathology diagnosing malignant mesothelioma (claimant-submitted photocopy; source reliability to be decided)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "The findings are diagnostic of malignant pleural mesothelioma.",
+        "page": 5,
+        "why": "Pathologist's conclusion with IHC support",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Pt states he had VATS with pleural biopsy about 04/07/2026 and was told the result was \"mesothelioma.\"",
+        "page": 4,
+        "why": "Corroborates that biopsy was done and reported as mesothelioma, though by patient history",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Effusion has re-accumulated over the past 3 weeks; DOE now after one flight of stairs.",
+        "page": 4,
+        "why": "Ongoing symptomatic recurrent effusion",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "irregular nodular pleural thickening along the right costal and diaphragmatic pleura measuring up to 1.2 cm, with extension along the right mediastinal pleura.",
+        "page": 2,
+        "why": "Imaging consistent with pleural malignancy with asbestos exposure",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Operative note and surgical pathology directly from Mid-State Thoracic Surgery (Dr. Lindqvist); requests unanswered, to verify the claimant-submitted photocopy",
+      "Oncology records and staging",
+      "Pathology report with patient identifiers such as MRN from the lab to authenticate the photocopy",
+      "Thoracentesis fluid results from 06/06/2026",
+      "Treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.23601508140564,
+    "input_tokens": 6299,
+    "output_tokens": 1365
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "case_id": "x151",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:34+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.pathology",
+        "value": "yes",
+        "quote": "HEPATOCELLULAR CARCINOMA, MODERATELY DIFFERENTIATED (WHO grade 2), trabecular and pseudoglandular patterns.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_huron_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "yes",
+        "quote": "Multiphase MRI 01/22/2026: 6.1 cm segment 6 mass with nonrim arterial phase hyperenhancement, nonperipheral washout and enhancing capsule, LI-RADS 5, no tumor in vein.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_liver_and_digestive_care_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP 12/11/2025 was 388 ng/mL.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_liver_and_digestive_care_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP down from 388 to 296 but still elevated.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_liver_and_digestive_care_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit: 05/12/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_liver_and_digestive_care_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 12/15/2025 because of fatigue, RUQ pain and abdominal swelling.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_liver_and_digestive_care_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Tired all the time, swelling in belly and legs",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "HEPATOCELLULAR CARCINOMA, MODERATELY DIFFERENTIATED (WHO grade 2), trabecular and pseudoglandular patterns.",
+        "page": 2,
+        "why": "Biopsy pathology diagnosing hepatocellular carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are diagnostic of hepatocellular carcinoma and exclude metastatic adenocarcinoma and cholangiocarcinoma.",
+        "page": 2,
+        "why": "Pathologist's comment confirms HCC diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "LI-RADS 5, no tumor in vein.",
+        "page": 3,
+        "why": "MRI diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP down from 388 to 296 but still elevated.",
+        "page": 3,
+        "why": "Elevated AFP documented",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "not a transplant candidate by size/criteria at this time, resection not advised given portal hypertension.",
+        "page": 3,
+        "why": "Shows disease not surgically treatable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Patient unable to return to",
+        "page": 3,
+        "why": "Treating physician says she cannot return to heavy labor (continues on next page)",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pinecrest Family Medicine records (request unanswered)",
+      "Actual MRI report 01/22/2026 from Huron Ridge",
+      "Imaging and AFP lab reports from 12/2025",
+      "Restaging MRI due 06/2026 and tumor board notes 02/18/2026",
+      "TACE procedure report 03/10/2026",
+      "Work history and earnings records to check SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.505367279052734,
+    "input_tokens": 4729,
+    "output_tokens": 1031
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "case_id": "x124",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:55+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - blood cancer, in the hospital for chemotherapy",
+        "quote": "Leukemia - blood cancer, in the hospital for chemotherapy",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Anemia, low blood counts",
+        "quote": "Anemia, low blood counts",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bleeding and bruising easily",
+        "quote": "Bleeding and bruising easily",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-14",
+        "quote": "Visit:\n05/14/2026 10:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-24",
+        "quote": "Arrival:\n06/24/2026 14:08",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_county_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as a housekeeper 06/22 because she could not finish her shift.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_county_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work 06/22/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: circulating blasts 71% on technologist manual differential in ED, suspected acute leukemia only; no bone marrow or pathologist-reviewed pathology",
+        "quote": "Blast count is by technologist manual differential; no pathologist smear review or flow cytometry done here.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_county_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: hospital diagnoses are suspected acute leukemia, type not determined; no tissue diagnosis",
+        "quote": "No bone marrow biopsy or tissue diagnosis was obtained at this facility.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_county_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: portal problem list lists AML but is a claimant-submitted printout, not a pathology report; pathology not displayed",
+        "quote": "Pathology reports are not displayed in this view. Contact your care team for copies.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: mother's handwritten note reporting AML from bone marrow test, secondhand, not a pathology report",
+        "quote": "Bone marrow test was done the first week. They said AML. She is on chemo now. - S. Chen",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: claimant form states AML per doctors, not a pathology report",
+        "quote": "Doctors told us it is acute myeloid leukemia.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Manual diff: blasts\n71%",
+        "page": 3,
+        "why": "Circulating blasts with WBC 87.4 K/uL strongly suggest acute leukemia, pending confirmation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings concerning for acute leukemia; definitive diagnosis requires bone marrow biopsy and flow cytometry.",
+        "page": 3,
+        "why": "ED physician concern for acute leukemia, with marrow workup planned",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The accepting team plans bone marrow aspirate and biopsy with flow cytometry and cytogenetics on arrival.",
+        "page": 5,
+        "why": "Confirmatory pathology was planned at the treating cancer center",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "- Acute myeloid leukemia",
+        "page": 6,
+        "why": "Treating center's active problem list names AML, with inpatient chemotherapy",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Piedmont Carolina Cancer Institute bone marrow aspirate/biopsy pathology report, flow cytometry and cytogenetics (request unanswered)",
+      "Piedmont inpatient hematology admission notes, discharge summary and chemotherapy records",
+      "Hematology/oncology diagnosis note from Dr. Pathak",
+      "Follow-up bone marrow biopsy result (scheduled 07/22/2026)",
+      "CBC with differential results from 07/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.473952054977417,
+    "input_tokens": 5983,
+    "output_tokens": 1274
+  }
+}

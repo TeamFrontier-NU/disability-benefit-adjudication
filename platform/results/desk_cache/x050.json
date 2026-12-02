@@ -1,0 +1,158 @@
+{
+  "case_id": "x050",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:11+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "gbm.pathology",
+        "value": "Neuropathology of right parietal tumor resection: glioblastoma, IDH-wildtype, CNS WHO grade 4",
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brightwater_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-07",
+        "quote": "Visit:\n04/07/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeshore_neuro_oncology_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-20",
+        "quote": "Exam date:\n01/20/2026 19:12",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brightwater_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She had a seizure at the salon on 01/20/2026 and has not worked since.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned\nto work as a hair stylist.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakeshore_neuro_oncology_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Brain tumor",
+        "quote": "Conditions (3.A): Brain tumor; Seizures; Weak left arm and hand",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Seizures",
+        "quote": "Conditions (3.A): Brain tumor; Seizures; Weak left arm and hand",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak left arm and hand",
+        "quote": "Conditions (3.A): Brain tumor; Seizures; Weak left arm and hand",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 3,
+        "why": "Neuropathology of resected tumor shows glioblastoma, WHO grade 4",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 (neuropathology BN26-00412, 02/02/2026). Right parietal, MGMT promoter methylated.",
+        "page": 4,
+        "why": "Treating neuro-oncologist confirms the diagnosis based on the neuropathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Small enhancing remnant along medial margin on\npost-op MRI 01/28.",
+        "page": 4,
+        "why": "Residual tumor after resection",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Strength: left deltoid 4/5, left grip 3/5, left finger abduction 3+/5, left LE 5/5, right\n5/5.",
+        "page": 4,
+        "why": "Documented left arm and hand weakness",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Disability paperwork: forms completed for patient, not able to work.",
+        "page": 5,
+        "why": "Treating physician states she cannot work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are most consistent with high-grade glioma.",
+        "page": 2,
+        "why": "MRI shows a mass with midline shift, consistent with the later pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Response from Dr. Okafor, Brightwater Family Medicine (requested 03/30/2026, no response)",
+      "Post-op MRI report of 01/28/2026",
+      "Operative report from the 01/27/2026 craniotomy",
+      "Post-RT MRI brain scheduled 04/28/2026",
+      "Radiation oncology treatment summary",
+      "EEG report from 01/2026",
+      "Records of seizure frequency and ongoing treatment",
+      "OT evaluation of left hand function",
+      "Work history and earnings information, including the SGA check"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.100995302200317,
+    "input_tokens": 5860,
+    "output_tokens": 1111
+  }
+}

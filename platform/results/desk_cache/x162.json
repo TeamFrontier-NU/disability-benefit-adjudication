@@ -1,0 +1,153 @@
+{
+  "case_id": "x162",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:33+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ISNCSCI examination on 08/20/2025, after resolution of spinal shock, showed neurological level T8 with no motor or sensory function below T8 and no sacral sparing, AIS A, complete.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northfield_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "No motor function in any lower extremity muscle group bilaterally.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northfield_rehabilitation_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Traumatic paraplegia, neurological level T8, AIS A (complete), injury date 08/16/2025.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northfield_rehabilitation_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2025-08-16",
+        "quote": "Fall from ladder, back pain, inability to move legs.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northfield_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-03-12",
+        "quote": "AIS A, unchanged since 08/20/2025.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northfield_rehabilitation_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northfield_rehabilitation_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "My last day at work was 08/15/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Paralyzed from the waist down - spinal cord injury from fall off ladder",
+        "quote": "Conditions (3.A): Paralyzed from the waist down - spinal cord injury from fall off ladder; Broken back (fusion surgery); Bladder problems",
+        "page": 4,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ISNCSCI examination on 08/20/2025, after resolution of spinal shock, showed neurological level T8 with no motor or sensory function below T8 and no sacral sparing, AIS A, complete.",
+        "page": 2,
+        "why": "Complete SCI documented after spinal shock resolved, about 4 days post injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lower extremity motor score 0/50.",
+        "page": 2,
+        "why": "No leg motor function at discharge",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No motor function in any lower extremity muscle group bilaterally.",
+        "page": 3,
+        "why": "Complete leg loss still present at 03/12/2026, about 7 months after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No motor or sensory recovery below the injury level at 7 months.",
+        "page": 3,
+        "why": "Shows duration well over 3 continuous months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prognosis for lower extremity motor recovery is poor. Neurologic status is considered permanent.",
+        "page": 3,
+        "why": "Treating physician expects permanence",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Spasms are involuntary and produce no purposeful movement.",
+        "page": 3,
+        "why": "Spasticity does not represent motor function",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Inpatient rehabilitation records from Northfield Rehabilitation Institute (admission to discharge 10/24/2025), including ISNCSCI exams",
+      "Records from Lakemont Family Medicine",
+      "Operative report and imaging reports (CT and MRI of the thoracic spine, 08/2025)",
+      "Work history and earnings records confirming no work since 08/15/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.707260370254517,
+    "input_tokens": 4304,
+    "output_tokens": 1051
+  }
+}

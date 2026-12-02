@@ -1,0 +1,166 @@
+{
+  "case_id": "x022",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:37+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, ACINAR PREDOMINANT (NON-SMALL CELL CARCINOMA), LUNG PRIMARY.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ozark_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Unresectable: multistation N2 disease, not a surgical candidate.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "METASTATIC ADENOCARCINOMA, CONSISTENT WITH LUNG PRIMARY.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ozark_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "METASTATIC CARCINOMA, FAVOR ADENOCARCINOMA.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ozark_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-05",
+        "quote": "Visit:\n10/05/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "07/06/2026 last day of work (roofer).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - stage 3, in the lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - stage 3, in the lymph nodes in my chest; COPD / emphysema; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT impression is imaging only, 'suspicious for primary lung malignancy', not pathology (pathology is separately in 1F)",
+        "quote": "FDG-avid 5.3 cm right upper lobe mass (SUVmax 14.2), suspicious for primary lung malignancy.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_pet_ct_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, ACINAR PREDOMINANT (NON-SMALL CELL CARCINOMA), LUNG PRIMARY.",
+        "page": 2,
+        "why": "Pathology confirms non-small cell lung carcinoma from bronchoscopic biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Unresectable: multistation N2 disease, not a surgical candidate.",
+        "page": 4,
+        "why": "Oncologist documents unresectable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Thoracic surgery (Dr. Ferreira, 08/24/2026) and tumor board (08/27/2026): unresectable, multistation N2 disease.",
+        "page": 4,
+        "why": "Surgeon and tumor board both found disease unresectable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "METASTATIC ADENOCARCINOMA, CONSISTENT WITH LUNG PRIMARY.",
+        "page": 2,
+        "why": "Nodal metastasis proven by EBUS-FNA, including hilar station 11R",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Non-small cell lung cancer, adenocarcinoma, RUL primary, stage IIIB (cT3 N2 M0, AJCC 8th).",
+        "page": 3,
+        "why": "Oncologist's stage IIIB diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "He is not able to return to roofing work.",
+        "page": 4,
+        "why": "Treating oncologist states he cannot do past work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cedar Bluff Family Medicine (Dr. Lindqvist) records, requested 10/06/2026, no response",
+      "Ozark Valley brain MRI 08/2026 report (the oncology note says no metastases), requested, no response",
+      "Thoracic surgery consult note 08/24/2026 (Dr. Ferreira) and tumor board record 08/27/2026",
+      "Official hospital PET/CT report 07/28/2026 from Ozark Valley (file has only a claimant-printed portal copy)",
+      "Pulmonary function test report 08/2026 (FEV1 52%) for COPD",
+      "Radiation oncology treatment summary and post-CRT restaging CT"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.8250041007995605,
+    "input_tokens": 5596,
+    "output_tokens": 1327
+  }
+}

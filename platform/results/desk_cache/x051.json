@@ -1,0 +1,182 @@
+{
+  "case_id": "x051",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:19+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - stage 3, spread to lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - stage 3, spread to lymph nodes in my chest; Coughing up blood, short of breath; COPD",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Coughing up blood, short of breath",
+        "quote": "Coughing up blood, short of breath",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "COPD",
+        "quote": "Conditions (3.A): Lung cancer - stage 3, spread to lymph nodes in my chest; Coughing up blood, short of breath; COPD",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-04",
+        "quote": "Exam date:\n08/04/2026 09:50",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pacific_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Date of\nprocedure:\n08/12/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pacific_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-26",
+        "quote": "Visit:\n08/26/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_ridge_pulmonary_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 06/2026 (pharmacy technician).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_ridge_pulmonary_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT imaging only, highly suspicious for lung carcinoma with ipsilateral mediastinal nodal involvement; tissue diagnosis required, no pathology",
+        "quote": "Highly suspicious for primary lung carcinoma with ipsilateral mediastinal nodal involvement. Tissue diagnosis is required for confirmation.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pacific_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: bronchoscopy/EBUS ROSE only suspicious for malignancy, cell type deferred, pathology pending",
+        "quote": "ROSE: adequate cellularity, suspicious for malignancy; definitive diagnosis and typing deferred to permanent sections.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pacific_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: clinical impression of stage III lung cancer, histology unavailable, cell type cannot be assigned",
+        "quote": "Clinical picture concerning for stage III lung cancer; histology not yet available to us. Cannot assign cell type or formal stage until pathology is back.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pacific_ridge_pulmonary_associates_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc/nsclc: claimant's own report of stage 3 lung cancer, final biopsy report not yet received",
+        "quote": "My doctors told me it is stage 3 lung cancer in the lymph nodes. I am still waiting on the final biopsy report.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FDG-avid 4.1 cm right upper lobe mass with FDG-avid right paratracheal, subcarinal and right hilar nodes.",
+        "page": 2,
+        "why": "Imaging shows lung mass with mediastinal and hilar nodal involvement, supports possible advanced lung cancer (not pathology)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Highly suspicious for primary lung carcinoma with ipsilateral mediastinal nodal involvement.",
+        "page": 2,
+        "why": "Suggests malignancy with nodal spread pending tissue confirmation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Clinical picture concerning for stage III lung cancer; histology not yet available to us.",
+        "page": 4,
+        "why": "Treating physician suspects stage III lung cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 06/2026 (pharmacy technician).",
+        "page": 4,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "DOE after one flight of stairs. Appetite poor, wt down ~20 lb since spring.",
+        "page": 4,
+        "why": "Documents functional symptoms and weight loss",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Final surgical pathology/cytology report from Sierra Diagnostic Pathology Group (EBUS-TBNA 08/12/2026, endobronchial biopsies, washings) with histologic type and IHC",
+      "Molecular testing results (EGFR, ALK, ROS1, KRAS, PD-L1)",
+      "Oncology, radiation oncology and thoracic surgery consultation notes, formal staging and tumor board decision on resectability",
+      "Brain MRI report 08/18/2026 from Coastal Imaging Center",
+      "CT chest 07/09/2026 report from Coastal Imaging Center",
+      "Alder Creek Family Medicine records",
+      "Spirometry report 06/30/2026 and thyroid ultrasound results"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.977344751358032,
+    "input_tokens": 5269,
+    "output_tokens": 1507
+  }
+}

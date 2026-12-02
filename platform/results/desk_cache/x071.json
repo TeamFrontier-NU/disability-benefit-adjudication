@@ -1,0 +1,169 @@
+{
+  "case_id": "x071",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:36+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "A. LEFT BREAST 2:00, CORE BIOPSY: INVASIVE DUCTAL CARCINOMA, Nottingham grade 2 (tubule 3, nuclear 3, mitoses 1; score 7/9).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "Liver segment 6 core biopsy 04/14/2026 (HC26-05290): METASTATIC CARCINOMA, consistent with breast primary (GATA3+, ER+, PR+, HER2 negative).",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "Stage IV (de novo) ER+/HER2-negative invasive ductal carcinoma of the left breast with biopsy-proven liver metastases.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "Not a candidate for curative-intent surgery; palliative systemic therapy intended.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-18",
+        "quote": "Visit: 03/18/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit: 08/12/2026 10:15",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/16/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer",
+        "quote": "Conditions (3.A): Breast cancer; Sugar diabetes; Back and rib pain",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan 03/12/2026 was indeterminate for osseous metastasis, not definitive; later CT/MRI confirmed bone lesions",
+        "quote": "Differential includes degenerative or post-traumatic change versus osseous metastasis; not specific.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_haw_creek_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: mammogram/ultrasound BI-RADS 5 is imaging only, not pathology (pathology is documented separately)",
+        "quote": "BI-RADS 5: highly suggestive of malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_haw_creek_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "B. LEFT AXILLARY LYMPH NODE, FNA: POSITIVE for metastatic carcinoma.",
+        "page": 4,
+        "why": "Cytology of the axillary node showing metastatic carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "A. LEFT BREAST 2:00, CORE BIOPSY: INVASIVE DUCTAL CARCINOMA, Nottingham grade 2 (tubule 3, nuclear 3, mitoses 1; score 7/9).",
+        "page": 4,
+        "why": "Biopsy-confirmed breast cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Liver segment 6 core biopsy 04/14/2026 (HC26-05290): METASTATIC CARCINOMA, consistent with breast primary (GATA3+, ER+, PR+, HER2 negative).",
+        "page": 7,
+        "why": "Biopsy-proven distant metastasis to the liver",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Osseous metastases at L3 and R 7th rib by CT/MRI.",
+        "page": 7,
+        "why": "Additional distant metastatic disease in bone",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not a candidate for curative-intent surgery; palliative systemic therapy intended.",
+        "page": 7,
+        "why": "Oncologist states disease is not curable by surgery (inoperable)",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Original pathology reports (HC26-03112 breast/axillary node and HC26-05290 liver biopsy); only the oncologist's summaries are in the file",
+      "CT chest/abdomen/pelvis reports of 04/02/2026 and 08/05/2026",
+      "MRI lumbar spine report of 04/21/2026 (Greystone Open MRI, request unanswered)",
+      "Harmon Family Medicine records (Dr. Nwosu), request unanswered",
+      "Tumor board note of 04/21/2026 and surgical oncology note (Dr. Tanaka)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.511968612670898,
+    "input_tokens": 9519,
+    "output_tokens": 1372
+  }
+}

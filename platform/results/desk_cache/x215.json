@@ -1,0 +1,169 @@
+{
+  "case_id": "x215",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:24+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "Invasive squamous cell carcinoma of the esophagus, 27-32 cm, on endoscopic biopsy (claimant-submitted portal printout, not an official record)",
+        "quote": "INVASIVE SQUAMOUS CELL CARCINOMA, MODERATELY DIFFERENTIATED.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-28",
+        "quote": "EXAM 1: ESOPHAGRAM / BARIUM SWALLOW (07/28/2026)",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_bay_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-03",
+        "quote": "EXAM 2: CT CHEST AND ABDOMEN WITH IV CONTRAST (08/03/2026)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_bay_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Procedure\ndate:\n08/12/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_bay_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Visit:\n09/02/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "63 y/o F welder (not working since 07/17/2026)",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Esophagus cancer - cannot swallow solid food",
+        "quote": "Conditions (3.A): Esophagus cancer - cannot swallow solid food; Weight loss; Acid reflux (GERD)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging and EGD show a suspicious esophageal lesion, but the EGD report says pathology was pending and gave no tissue diagnosis",
+        "quote": "PLAN: Pathology pending at the time of this report.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_bay_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: family medicine states the diagnosis is pending receipt of the biopsy report; the patient only reported being told it showed cancer",
+        "quote": "Diagnosis pending receipt of\nbiopsy report; requesting from Alder Bay Regional pathology.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harbor_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: CT is only suspicious for neoplasm and recommends tissue diagnosis",
+        "quote": "Circumferential mid esophageal wall thickening, 5.8 cm, with luminal narrowing, suspicious for esophageal neoplasm.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_bay_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE SQUAMOUS CELL CARCINOMA, MODERATELY DIFFERENTIATED.",
+        "page": 6,
+        "why": "Pathology result showing esophageal carcinoma, though it is a claimant-printed portal copy and not an official record",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings are concerning for neoplasm; endoscopic evaluation with biopsy is recommended.",
+        "page": 2,
+        "why": "Esophagram shows a mid esophageal stricture concerning for neoplasm",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "a circumferential, nodular, friable stricturing lesion that narrows the lumen to approximately 8 mm.",
+        "page": 4,
+        "why": "EGD shows an obstructing esophageal lesion that was biopsied",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt loss about 30 lb since spring.",
+        "page": 5,
+        "why": "Significant weight loss and dysphagia consistent with the alleged condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "63 y/o F welder (not working since 07/17/2026)",
+        "page": 5,
+        "why": "Work stopped before the alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Official signed surgical pathology report from Alder Bay Regional Department of Pathology (request unanswered)",
+      "Pacific Oncology Group records (Dr. Rastogi) with oncology staging and treatment plan (request unanswered)",
+      "Follow-up visit note from Dr. Okafor reviewing the biopsy results",
+      "Staging workup (PET/CT, EUS) to establish resectability and metastasis",
+      "Work history and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.859325408935547,
+    "input_tokens": 6204,
+    "output_tokens": 1318
+  }
+}

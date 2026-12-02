@@ -1,0 +1,169 @@
+{
+  "case_id": "x169",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:17+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "A. LYMPH NODE, STATION 7 (SUBCARINAL), EBUS-TBNA: POSITIVE FOR MALIGNANT CELLS - METASTATIC ADENOCARCINOMA (NON-SMALL CELL CARCINOMA), consistent with lung primary.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Tumor board 07/02/2026: not a candidate for surgical resection (bulky multistation N2 disease, FEV1 46% predicted); disease considered unresectable.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_prairie_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Non-small cell lung cancer, adenocarcinoma, RUL primary, with ipsilateral mediastinal (4R) and subcarinal (7) nodal metastases.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_prairie_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Visit:\n06/09/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_valley_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "Visit:\n07/08/2026 09:40",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_prairie_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-14",
+        "quote": "VISIT 09/14/2026 14:10",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_marlow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day worked was 05/15/2026.",
+        "page": 11,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tumor in right lung and lymph nodes - starting chemo and radiation",
+        "quote": "Conditions (3.A): Tumor in right lung and lymph nodes - starting chemo and radiation; COPD / emphysema, short of breath; Diabetes, high blood pressure",
+        "page": 11,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: PET/CT and EBUS ROSE only suggested carcinoma; final cytopathology shows adenocarcinoma and IHC excludes small cell differentiation",
+        "quote": "The profile supports pulmonary adenocarcinoma and excludes squamous and small cell differentiation.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_creek_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. LYMPH NODE, STATION 7 (SUBCARINAL), EBUS-TBNA: POSITIVE FOR MALIGNANT CELLS - METASTATIC ADENOCARCINOMA (NON-SMALL CELL CARCINOMA), consistent with lung primary.",
+        "page": 5,
+        "why": "Cytopathology confirms NSCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Tumor board 07/02/2026: not a candidate for surgical resection (bulky multistation N2 disease, FEV1 46% predicted); disease considered unresectable.",
+        "page": 8,
+        "why": "Tumor board finds disease unresectable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Clinical stage IIIA (cT2a cN2 cM0, AJCC 8th edition).",
+        "page": 8,
+        "why": "Nodal spread beyond the hilar nodes (N2 mediastinal)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to security work (standing/walking), advised not to work during treatment.",
+        "page": 8,
+        "why": "Oncologist documents inability to work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day worked was 05/15/2026.",
+        "page": 11,
+        "why": "Work stopped before alleged onset, so not engaging in work",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Prairie Oncology treatment records after 07/08/2026 (requested, not received)",
+      "Marlow Creek Urgent Care records (no response)",
+      "Formal CT chest report 05/05/2026 (not in the pulmonary chart)",
+      "Restaging imaging after chemoradiation and durvalumab start records",
+      "Statement of work activity or earnings since onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.215100288391113,
+    "input_tokens": 11913,
+    "output_tokens": 1289
+  }
+}

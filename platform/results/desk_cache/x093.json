@@ -1,0 +1,234 @@
+{
+  "case_id": "x093",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:38+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "stomach: gastric adenocarcinoma on surgical pathology",
+        "quote": "INVASIVE ADENOCARCINOMA, intestinal type (Lauren), moderately differentiated (G2).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer, spread to lymph nodes and liver - surgery removed most of stomach",
+        "quote": "Stomach cancer, spread to lymph nodes and liver - surgery removed most of stomach",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cannot keep food down, lost 20 lbs, sick after eating",
+        "quote": "Cannot keep food down, lost 20 lbs, sick after eating",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Anemia, weak, very tired",
+        "quote": "Anemia, weak, very tired",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: CT read nodal and liver metastasis as not excluded only; MRI later showed hemangioma and nodes were 0/22 positive, so no distant metastasis",
+        "quote": "9 mm gastrohepatic ligament / perigastric lymph node, indeterminate; nodal metastasis cannot be excluded.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_ct_report_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: liver lesion called possible metastasis on CT, later shown to be a benign hemangioma",
+        "quote": "8 mm hypodense lesion in hepatic segment 6, too small to characterize; metastasis cannot be excluded.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_ct_report_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: husband's handwritten claim of spread and stage 4, not a medical finding",
+        "quote": "Doctor told us it looks like it spread to the nodes and liver. STAGE 4. Please rush. - Daniel (husband)",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D05_ct_report_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: MRI shows the liver lesion is a benign hemangioma, not metastasis",
+        "quote": "the segment 6 lesion shows peripheral nodular enhancement with progressive fill-in and marked T2 hyperintensity, typical of a hemangioma; no suspicious hepatic lesions.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: surgical margins negative and no nodal involvement, so resectable and not metastatic by pathology",
+        "quote": "Margins: all surgical margins negative for carcinoma (R0). Closest margin: distal, 2.4 cm.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: lymph nodes negative for carcinoma",
+        "quote": "Lymph nodes: 0 of 22 examined lymph nodes positive for carcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: oncologist states no recurrence or metastasis",
+        "quote": "Stage IB (pT2 pN0 cM0) gastric adenocarcinoma, s/p R0 distal gastrectomy 12/09/2025; no evidence of recurrent or metastatic disease.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: surveillance CT shows no recurrence",
+        "quote": "No locoregional recurrence, no abnormal lymph nodes, no peritoneal nodularity or ascites.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-05",
+        "quote": "Procedure\ndate:\n11/05/2025 09:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-22",
+        "quote": "Visit:\n04/22/2026 10:20",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Visit:\n03/10/2026 14:00",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_laurel_run_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Work: remains off work for now (fatigue, anemia, 10 lb lifting limit through 03/2026 now lifted).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She has not been able to go back to work since 11/17/2025.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, intestinal type (Lauren), moderately differentiated (G2).",
+        "page": 3,
+        "why": "Pathology confirms gastric cancer, but staging is localized and resected",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Persistent iron deficiency anemia (poor oral absorption after gastrectomy), early dumping syndrome, weight loss about 8 kg from preop.",
+        "page": 6,
+        "why": "Documents ongoing functional impact for a regular disability analysis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work: remains off work for now (fatigue, anemia, 10 lb lifting limit through 03/2026 now lifted).",
+        "page": 6,
+        "why": "Oncologist states she is off work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "PET scan report from Valley Imaging Center (requested 04/07/2026, no response)",
+      "Any later imaging or pathology showing recurrence or distant metastasis (none in file)",
+      "Formal CT radiology report from 04/16/2026 (only summarized in oncology note)",
+      "Treating source statement or functional capacity assessment",
+      "Dietitian records and ongoing weight and lab follow-up",
+      "Work history and earnings records to address SGA",
+      "Biopsy pathology report S25-13118 from 11/05/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 10.765263795852661,
+    "input_tokens": 10188,
+    "output_tokens": 1773
+  }
+}

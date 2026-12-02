@@ -1,0 +1,141 @@
+{
+  "case_id": "x102",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:35+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Brain tumor - glioblastoma",
+        "quote": "Conditions (3.A): Brain tumor - glioblastoma; Seizures; Constant headaches, weakness in left hand",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-03",
+        "quote": "Visit: 09/03/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_desert_ridge_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-22",
+        "quote": "Arrival: 04/22/2026 11:18",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saguaro_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working, not driving.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_desert_ridge_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: imaging only, read as most consistent with high-grade glioma; differential includes metastasis, abscess, demyelination; no pathology",
+        "quote": "most consistent with high-grade glioma; differential includes solitary metastasis, abscess and tumefactive demyelination.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_saguaro_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: working impression of presumed high-grade glioma, no tissue diagnosis established",
+        "quote": "Working impression: presumed high-grade glioma. No tissue diagnosis has been established; histologic type and grade not confirmed.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_desert_ridge_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: biopsy pathology showed no viable neoplasm, nondiagnostic, so glioblastoma not confirmed",
+        "quote": "No viable neoplasm identified. NONDIAGNOSTIC for neoplasm; sampling likely nonrepresentative of the enhancing rim.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_desert_ridge_neurosurgery_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: claimant's own remark that biopsy did not give final answer",
+        "quote": "Surgeon says it is most likely glioblastoma but the biopsy did not give the final answer.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "R frontal rim-enhancing mass now 4.1 x 3.4 x 3.5 cm (was 3.6 cm 04/22), similar central necrosis",
+        "page": 5,
+        "why": "Enlarging necrotic mass suggestive of high-grade tumor, though not tissue-proven",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "3.6 cm rim-enhancing right frontal mass with central necrosis, hemorrhagic foci and vasogenic edema, most consistent with high-grade glioma",
+        "page": 4,
+        "why": "Imaging favors high-grade glioma; supports severity pending pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Repeat tissue sampling: craniotomy for maximal safe resection with intraoperative frozen section and navigation, scheduled 10/08/2026 at Saguaro Valley.",
+        "page": 5,
+        "why": "Definitive pathology is expected soon",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "L grip 4/5, finger extension 4+/5, remaining strength 5/5.",
+        "page": 5,
+        "why": "Persistent left hand weakness documents functional deficit",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report from the 10/08/2026 craniotomy/resection (neuropathology with WHO grade)",
+      "Response from Cholla Springs Neuro-Oncology Group (requested 09/10/2026, no response)",
+      "Formal MRI report dated 08/31/2026",
+      "Saguaro Valley pathology report MS26-07722 itself",
+      "Neurosurgery clinic note of 05/06/2026",
+      "Employer or work activity information"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.477956295013428,
+    "input_tokens": 5415,
+    "output_tokens": 1128
+  }
+}

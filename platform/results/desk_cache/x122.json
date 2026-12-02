@@ -1,0 +1,167 @@
+{
+  "case_id": "x122",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:47+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "gbm.pathology",
+        "value": "yes",
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "gbm.pathology",
+        "value": "yes",
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 (right temporal), MGMT promoter methylated (Lakemont Regional path S26-04418, 04/24/2026).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_tier_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Brain cancer - glioblastoma, had surgery",
+        "quote": "Conditions (3.A): Brain cancer - glioblastoma, had surgery; Seizures; Weak left hand and cannot see well on the left side",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-08",
+        "quote": "Visit:\n07/08/2026 10:20",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_tier_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She was last at work 04/11/2026 when she had the seizure at the store.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Patient is not able to return to work.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northern_tier_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: MRI impression only suggests high-grade glioma and recommends tissue sampling; imaging is not pathology",
+        "quote": "most consistent with high-grade glioma. Metastasis and abscess are considered less likely. Tissue sampling recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_claimant_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: frozen section only, high-grade glial neoplasm, not a final glioblastoma diagnosis (final pathology later confirmed in the neuropathology report)",
+        "quote": "Frozen section: high-grade glial neoplasm. Final pathology and molecular studies pending at the time of this dictation.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: the daughter's handwritten note reports the diagnosis secondhand and is not a pathology report",
+        "quote": "Dr. Okafor told us after surgery it is glioblastoma, grade 4.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_claimant_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 5,
+        "why": "Neuropathology of resected tumor, signed by a neuropathologist, shows glioblastoma WHO grade 4",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The integrated histologic and molecular findings meet the diagnostic criteria for glioblastoma, IDH-wildtype, CNS WHO grade 4 (WHO CNS5).",
+        "page": 5,
+        "why": "Pathology comment confirms the diagnostic criteria were met",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Right frontotemporal craniotomy with image-guided microsurgical resection of right temporal tumor",
+        "page": 3,
+        "why": "Surgical resection supplied the tissue for the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 (right temporal), MGMT promoter methylated (Lakemont Regional path S26-04418, 04/24/2026).",
+        "page": 6,
+        "why": "Treating neuro-oncologist confirms the diagnosis and cites the pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Patient is not able to return to work.",
+        "page": 7,
+        "why": "Treating oncologist states she cannot work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Adjuvant temozolomide 150 mg/m2 D1-5 q28d, C1D1 planned 07/21/2026, if ANC > 1.5 and Plt > 100.",
+        "page": 7,
+        "why": "Ongoing chemotherapy shows active treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Outpatient MRI records from Lakemont Imaging Associates (requested 06/12/2026, no response)",
+      "Lakemont Primary Care (Dr. P. Shah) records (requested 06/12/2026, no response)",
+      "Postoperative neurosurgery clinic notes and pathology review visit",
+      "Radiation oncology treatment summary",
+      "Full report of the 07/06/2026 post-chemoradiation MRI",
+      "Neuropsychology evaluation (referred)",
+      "Work and earnings information from the employer (she was a retail store manager)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.66136384010315,
+    "input_tokens": 8062,
+    "output_tokens": 1411
+  }
+}

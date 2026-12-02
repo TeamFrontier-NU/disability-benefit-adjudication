@@ -1,0 +1,114 @@
+{
+  "case_id": "x092",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:11:27+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "Ductal adenocarcinoma of the pancreas, moderately differentiated, on EUS-guided FNA and core biopsy",
+        "quote": "DUCTAL ADENOCARCINOMA OF THE PANCREAS, moderately differentiated.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "Pathologist states findings diagnostic; neuroendocrine tumor excluded",
+        "quote": "Findings are diagnostic of pancreatic ductal adenocarcinoma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Jaundice, stomach and back pain, weight loss; Thyroid problem",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; sister helps with groceries and driving.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_summit_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-21",
+        "quote": "Visit: 07/21/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_summit_oncology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "DUCTAL ADENOCARCINOMA OF THE PANCREAS, moderately differentiated.",
+        "page": 2,
+        "why": "Pathology confirms non-islet cell pancreatic adenocarcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are diagnostic of pancreatic ductal adenocarcinoma.",
+        "page": 2,
+        "why": "Pathologist's diagnostic statement, with neuroendocrine tumor excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Locally advanced (SMV abutment >180 deg), no distant mets on staging. cT3 N0 M0 per CT, unresectable at multidisciplinary tumor board 04/29/2026.",
+        "page": 3,
+        "why": "Oncologist documents unresectable disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 03/20/2026 (warehouse associate).",
+        "page": 3,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "05/05/2026 started mFOLFIRINOX q14d.",
+        "page": 3,
+        "why": "Ongoing chemotherapy shows severity of treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Tumor board note from 04/29/2026",
+      "CT reports from 04/10/2026 and 06/30/2026",
+      "Treating oncology notes before 07/21/2026 and after (cycles 1-6, C8 onward)",
+      "Records of ERCP and stent procedures",
+      "Work activity and earnings records after 03/20/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.4126880168914795,
+    "input_tokens": 4681,
+    "output_tokens": 849
+  }
+}

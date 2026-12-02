@@ -1,0 +1,136 @@
+{
+  "case_id": "x103",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:42+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Bone marrow aspirate, biopsy and flow cytometry final diagnosis: acute myeloid leukemia with mutated NPM1",
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pelican_bay_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Hematopathology states flow findings diagnostic of AML",
+        "quote": "Findings are diagnostic of acute myeloid leukemia.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pelican_bay_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Arrival: 04/14/2026 09:12",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pelican_bay_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - blood cancer, in the hospital getting chemo",
+        "quote": "Leukemia - blood cancer, in the hospital getting chemo",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Anemia, very tired, bruise easily",
+        "quote": "Anemia, very tired, bruise easily",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED note and portal printout of circulating blasts are only concerning for acute leukemia, not a pathology diagnosis (the bone marrow report separately meets the rule)",
+        "quote": "Marked leukocytosis with circulating blasts, anemia and thrombocytopenia, concerning for acute leukemia.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pelican_bay_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1.",
+        "page": 4,
+        "why": "Bone marrow pathology diagnosing AML, which is the key finding for the acute leukemia rule",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "FISH negative for PML::RARA (acute promyelocytic leukemia excluded).",
+        "page": 4,
+        "why": "Subtype clarified; confirms acute myeloid leukemia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Blasts (manual diff) 71 %",
+        "page": 2,
+        "why": "Circulating blasts at presentation support acute leukemia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Admitted to Hematology/Oncology, 5 North, telemetry. Condition guarded.",
+        "page": 3,
+        "why": "Hospital admission shows severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Chemo started in hospital 04/17.",
+        "page": 5,
+        "why": "Claimant reports chemotherapy started, consistent with active treatment",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Tri-County Hematology Oncology (Dr. Okafor) records: treatment plan, chemotherapy, response and follow-up (request unanswered)",
+      "Inpatient hospital records 04/14/2026 to discharge, including the chemotherapy administration record and discharge summary",
+      "Hematology consult notes from Dr. S. Patel",
+      "Work activity and earnings information (the file does not state whether the claimant is currently working)",
+      "PCP records from Calloway Family Medicine including the 04/13/2026 CBC"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.36077618598938,
+    "input_tokens": 5448,
+    "output_tokens": 1022
+  }
+}

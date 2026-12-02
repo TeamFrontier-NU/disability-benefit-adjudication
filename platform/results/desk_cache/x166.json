@@ -1,0 +1,119 @@
+{
+  "case_id": "x166",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:01+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit: 03/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_coast_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-02",
+        "quote": "Visit: 06/02/2026 08:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_springs_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad knees and hips, arthritis - can't stand or walk long, constant pain",
+        "quote": "Conditions (3.A): Bad knees and hips, arthritis - can't stand or walk long, constant pain; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Bad knees and hips, arthritis - can't stand or walk long, constant pain; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Reports he stopped work 03/14/2026 because he \"can't keep up with the line.\"",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_coast_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlow_springs_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Mild to moderate osteoarthritis of both knees and mild osteoarthritis of both hips.",
+        "page": 2,
+        "why": "Documented medically determinable impairment of knees and hips, though not a CAL condition.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work: recommend avoidance of prolonged standing and lifting over 25 lb; discussed job modification or sedentary duty.",
+        "page": 2,
+        "why": "Treating orthopedist recommends work restrictions.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Kellgren-Lawrence grade 2 right knee, grade 3 left knee.",
+        "page": 3,
+        "why": "Imaging objectively confirms knee osteoarthritis.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reports he stopped work 03/14/2026 because he \"can't keep up with the line.\"",
+        "page": 2,
+        "why": "Work stopped after alleged onset, supporting functional limitation.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Tarpon Urgent Care Center records (requested 05/04/2026, no response)",
+      "Left knee MRI from 04/2026 listed on SSA-3368 but not in file",
+      "Physical therapy records (5 of 8 sessions)",
+      "Work-status or medical source statement from treating providers",
+      "Employer and earnings records to confirm work end date and SGA",
+      "Follow-up orthopedic records after 03/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.163260459899902,
+    "input_tokens": 4896,
+    "output_tokens": 802
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "case_id": "x155",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:46+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Seizures, epilepsy",
+        "quote": "Conditions (3.A): Seizures, epilepsy; Migraine headaches",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Migraine headaches",
+        "quote": "Conditions (3.A): Seizures, epilepsy; Migraine headaches",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "I have epilepsy.",
+        "quote": "I have epilepsy. I cannot drive and cannot work around machines or heights.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Arrival: 03/12/2026 10:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tri_county_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-18",
+        "quote": "Visit: 08/18/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_neurology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not currently working; was let go in April because she could not commute without driving.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_neurology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Single generalized tonic-clonic seizure 03/12/2026 with normal EEG and normal MRI, family history of childhood seizures.",
+        "page": 5,
+        "why": "Documents a seizure disorder diagnosis by a neurologist, though it is not a listed fast-track condition.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not currently working; was let go in April because she could not commute without driving.",
+        "page": 4,
+        "why": "Work ended after onset because of the driving restriction.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Driving: not yet.",
+        "page": 5,
+        "why": "Ongoing driving restriction from the neurologist.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Millbrook Family Medicine primary care records (requested 07/14/2026, no response) including migraine care",
+      "Employer statement or earnings records documenting the April 2026 job separation",
+      "Seizure frequency logs or any records after 08/18/2026",
+      "Neurology visit notes from 03/30/2026 and 05/20/2026",
+      "Copies of the EEG 04/07/2026 and MRI 04/09/2026 reports"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 4.676281213760376,
+    "input_tokens": 4542,
+    "output_tokens": 683
+  }
+}

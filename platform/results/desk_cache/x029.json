@@ -1,0 +1,185 @@
+{
+  "case_id": "x029",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:32+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Glioblastoma - brain cancer",
+        "quote": "Conditions (3.A): Glioblastoma - brain cancer; Seizures; Headaches and memory problems",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "gbm.pathology",
+        "value": "claimant-submitted letter states GBM WHO grade 4 confirmed by pathology (no pathology report supports it)",
+        "quote": "He has been diagnosed with glioblastoma multiforme (GBM), WHO grade 4, a malignant primary brain tumor of the left temporal lobe.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_peachtree_neuro_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: imaging only favoring high-grade glioma, differential includes metastasis, abscess and demyelination; no tissue diagnosis",
+        "quote": "IMPRESSION: Ring-enhancing left temporal mass with vasogenic edema, most consistent with high-grade glioma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: presumed high-grade glioma pending tissue, no tissue diagnosis at that visit",
+        "quote": "Presumed high-grade glioma pending tissue.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: neuropathology of biopsy shows tumefactive demyelination, no glioblastoma or neoplasm",
+        "quote": "No evidence of glioma, glioblastoma or other neoplasm.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: neuropathology final diagnosis is demyelinating lesion, not tumor",
+        "quote": "Active demyelinating lesion (tumefactive demyelination), see comment.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: Peachtree Neuro-Oncology has no record of the patient, contradicting the claimant-submitted letter from Dr. Okafor",
+        "quote": "No patient registration, appointment, imaging, pathology or correspondence on file.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_peachtree_neuro_oncology_records_respons",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: treating neurosurgeon notes no outside records or pathology received and no tissue diagnosis as of the visit",
+        "quote": "No tissue diagnosis has been obtained.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-09",
+        "quote": "Arrival:\n12/09/2025 15:02",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-13",
+        "quote": "Visit:\n01/13/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work 12/09/2025, the day of the seizure at the restaurant.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not driven. Not working.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeway_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Seizure at work.",
+        "page": 3,
+        "why": "New-onset seizure at onset date with a left temporal lesion; shows real impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Presumed high-grade glioma pending tissue.",
+        "page": 5,
+        "why": "Neurosurgeon's working impression before biopsy; but superseded by pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Active demyelinating lesion (tumefactive demyelination), see comment.",
+        "page": 6,
+        "why": "Confirms a real brain lesion causing seizures, headaches and word-finding trouble, though not a CAL condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Mr. Coleman has seizures, headaches and difficulty with language and memory, and he is totally disabled and unable to perform any work.",
+        "page": 2,
+        "why": "Claimant-submitted statement of functional limits (provenance disputed)",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Response from Ashby Springs Family Medicine (PCP), requested 03/02/2026 and 03/23/2026, no response",
+      "Neurology and neurosurgery follow-up after 01/30/2026 biopsy result, including treatment and any MS work-up (spine MRI, CSF oligoclonal bands)",
+      "Clarification from Dr. Okafor and Peachtree Neuro-Oncology about the letter dated 01/22/2026, given no records found",
+      "Any other pathology report supporting glioblastoma (none; the only biopsy shows demyelination)",
+      "Records of seizure control, medication and functional limitations after 01/2026",
+      "Work history and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.454464197158813,
+    "input_tokens": 7456,
+    "output_tokens": 1422
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "case_id": "x059",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:20+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY COHESIVE (SIGNET RING CELL) TYPE, POORLY DIFFERENTIATED (GRADE 3).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "metastatic poorly differentiated adenocarcinoma with signet ring cells, immunoprofile CK7+, CK20 focal+, CDX2 focal+, HepPar-1 negative, consistent with metastasis from the known gastric primary.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Stage IV gastric adenocarcinoma with biopsy-proven liver metastases and peritoneal carcinomatosis, unresectable.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_michigan_cancer_institute_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Not a candidate for gastrectomy; port placed.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_michigan_cancer_institute_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "metastatic poorly differentiated adenocarcinoma with signet ring cells, immunoprofile CK7+, CK20 focal+, CDX2 focal+, HepPar-1 negative, consistent with metastasis from the known gastric primary.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-18",
+        "quote": "Visit:",
+        "page": 4,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_michigan_cancer_institute_recor",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "03/13/2026 last day of work (paralegal).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_northern_michigan_cancer_institute_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer - spread to my liver",
+        "quote": "Conditions (3.A): Stomach cancer - spread to my liver; Chemo side effects - numb hands and feet, nausea; Weight loss, weakness",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Chemo side effects - numb hands and feet, nausea",
+        "quote": "Conditions (3.A): Stomach cancer - spread to my liver; Chemo side effects - numb hands and feet, nausea; Weight loss, weakness",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY COHESIVE (SIGNET RING CELL) TYPE, POORLY DIFFERENTIATED (GRADE 3).",
+        "page": 2,
+        "why": "Gastric biopsy pathology showing adenocarcinoma.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "metastatic poorly differentiated adenocarcinoma with signet ring cells, immunoprofile CK7+, CK20 focal+, CDX2 focal+, HepPar-1 negative, consistent with metastasis from the known gastric primary.",
+        "page": 3,
+        "why": "Liver core biopsy confirms distant metastasis from gastric primary.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stage IV gastric adenocarcinoma with biopsy-proven liver metastases and peritoneal carcinomatosis, unresectable.",
+        "page": 4,
+        "why": "Oncologist documents stage IV, unresectable disease.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not a candidate for gastrectomy; port placed.",
+        "page": 4,
+        "why": "Surgical oncology laparoscopy found disease not resectable.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Goals of care discussed, incurable; wishes to continue.",
+        "page": 5,
+        "why": "Incurable disease on ongoing chemotherapy.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cachectic-appearing, fatigued, NAD.",
+        "page": 4,
+        "why": "Functional impact: cachexia, ECOG 2, neuropathy.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bayview Internal Medicine (Dr. Hollander) records - request unanswered",
+      "Diagnostic laparoscopy operative note and peritoneal washing cytology (Dr. Kessler)",
+      "CT chest/abdomen/pelvis reports from 03/18/2026 and 07/09/2026",
+      "Liver MRI report (03/2026) listed by claimant",
+      "Treating source functional assessment / RFC information",
+      "Records from 03/2026 to 08/2026 oncology visits (earlier cycles)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.059664487838745,
+    "input_tokens": 6120,
+    "output_tokens": 1384
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "case_id": "x083",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:44+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Leg injury - torn ligaments in right ankle, can't stand or walk",
+        "quote": "Leg injury - torn ligaments in right ankle, can't stand or walk",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Swelling and pain in right foot",
+        "quote": "Swelling and pain in right foot",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-17",
+        "quote": "Arrival:\n01/17/2026 18:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned to work; employer holding position.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: claimant alleges he can't stand or walk, but the orthopedic exam shows normal gait and 5/5 strength, so there is no complete loss of leg function",
+        "quote": "Strength: 5/5 ankle DF, PF, inversion, eversion, EHL.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: claimant states he is on crutches, but the orthopedic record says he walks without crutches",
+        "quote": "Walking without crutches or boot since about 02/10.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_orthopedics_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: ankle ligament injury with temporary limited weight bearing; no spinal cord injury and no complete loss of leg function",
+        "quote": "Inversion injury with lateral ligament sprain.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Right lateral ankle sprain, grade II, with partial ATFL tear, improving as expected.",
+        "page": 3,
+        "why": "Documents a real ankle ligament injury, though it is improving",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work note provided: off work through 01/24/2026.",
+        "page": 2,
+        "why": "Shows a short period of work restriction after the injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Occasional \"giving way\" feeling on uneven ground, no falls.",
+        "page": 3,
+        "why": "Documents some residual symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Hamilton Family Practice (Dr. Pruitt) records, requested 03/02/2026 with no response",
+      "Physical therapy records from Millbrook Rehab (8 visits)",
+      "Tri-County Orthopedics initial visit note of 01/24/2026",
+      "Tri-County Imaging MRI report of 02/20/2026",
+      "Follow-up orthopedic records after 03/12/2026 showing status at the 04/13/2026 expected full-duty date",
+      "Work history and employer statement on current work status and earnings"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.5064427852630615,
+    "input_tokens": 3843,
+    "output_tokens": 885
+  }
+}

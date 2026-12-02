@@ -1,0 +1,198 @@
+{
+  "case_id": "x291",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:26:25+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Young-onset Alzheimer's disease, mild-to-moderate dementia stage, symptom onset at approximately age 62-63.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Alzheimer's disease (young-onset, diagnosed 12/16/2025 at age 64), progressing",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 17/30. MMSE 21/30 (orientation 7/10, recall 0/3, attention 3/5).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "CDR (informant, wife)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rocky_basin_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 15/30 (was 17/30 on 12/16/2025). MMSE 18/30 (was 21/30).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 19/30 (visuospatial/executive 2/5, delayed recall 0/5, orientation 4/6).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-08-12",
+        "quote": "Visit:\n08/12/2025 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-16",
+        "quote": "Visit:\n12/16/2025 09:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-28",
+        "quote": "Visit:\n04/28/2026 10:15",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-18",
+        "quote": "Date of\nevaluation:\n11/18/2025",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rocky_basin_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "stopped work 09/12/2025 after a series of job errors.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_westbank_memory_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Memory loss",
+        "quote": "Conditions (3.A): Memory loss; Trouble thinking, gets lost when driving; High blood pressure",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Young-onset Alzheimer's disease, mild-to-moderate dementia stage, symptom onset at approximately age 62-63.",
+        "page": 4,
+        "why": "Neurologist diagnosis of Alzheimer's before age 65 with biomarker support",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Overall pattern is most consistent with a major neurocognitive disorder due to Alzheimer's disease, mild stage.",
+        "page": 3,
+        "why": "Neuropsychological testing supports Alzheimer's dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MoCA 17/30. MMSE 21/30 (orientation 7/10, recall 0/3, attention 3/5).",
+        "page": 4,
+        "why": "Cognitive test results documenting dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MoCA 15/30 (was 17/30 on 12/16/2025). MMSE 18/30 (was 21/30).",
+        "page": 5,
+        "why": "Documented progression of dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CSF Abeta42/40 ratio 0.043 (positive, cutoff < 0.069); p-tau181 82 pg/mL (elevated, cutoff > 56)",
+        "page": 4,
+        "why": "Positive CSF biomarkers support Alzheimer's",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cannot perform skilled work or manage complex tasks safely.",
+        "page": 4,
+        "why": "Functional limitation from neurologist",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Valley Sleep Center sleep study records (request unanswered)",
+      "MRI brain report from Westbank Radiology 12/02/2025 (only summarized in the consult note)",
+      "Lumbar puncture/CSF laboratory report",
+      "Any follow-up records after 04/28/2026",
+      "Work history and earnings records to confirm work stopped 09/12/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.708922624588013,
+    "input_tokens": 6579,
+    "output_tokens": 1308
+  }
+}

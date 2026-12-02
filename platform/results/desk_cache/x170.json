@@ -1,0 +1,169 @@
+{
+  "case_id": "x170",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:24+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Weak right hand, can't grip, muscle twitching in arms and legs",
+        "quote": "Weak right hand, can't grip, muscle twitching in arms and legs",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Doctor thinks it may be ALS (Lou Gehrig's disease), seeing a nerve specialist",
+        "quote": "Doctor thinks it may be ALS (Lou Gehrig's disease), seeing a nerve specialist",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-24",
+        "quote": "03/24/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-16",
+        "quote": "Visit:\n06/16/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_front_range_neuromuscular_portal_claiman",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as an assembler 12/2025 because he could not grip the torque driver.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped work 12/15/2025 because I could not hold my tools.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "ALS added to problem list at neuromuscular clinic visit (patient-printed portal summary, no clinician narrative)",
+        "quote": "Amyotrophic lateral sclerosis (G12.21), added 06/16/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_front_range_neuromuscular_portal_claiman",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "als: PCP lists motor neuron disease only in a differential, etiology not established; no EMG findings in file",
+        "quote": "Differential includes cervical radiculopathy/myelopathy, ulnar or median neuropathy, multifocal motor neuropathy, and motor neuron disease; cannot sort out by exam alone.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: EMG/NCS listed as done 06/02/2026 but no findings given; full report not in file",
+        "quote": "EMG / nerve conduction study (06/02/2026): full report available from your provider on request",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_front_range_neuromuscular_portal_claiman",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "als: claimant's own allegation of possible ALS, not a diagnosis",
+        "quote": "Doctor thinks it may be ALS (Lou Gehrig's disease), seeing a nerve specialist",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Mild atrophy of R first dorsal interosseous and thenar eminence. Visible fasciculations R forearm and bilat quadriceps.",
+        "page": 2,
+        "why": "Exam findings of atrophy and fasciculations compatible with motor neuron disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Amyotrophic lateral sclerosis (G12.21), added 06/16/2026",
+        "page": 4,
+        "why": "Problem list at neuromuscular clinic shows ALS, though it is a claimant-printed portal summary",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Riluzole 50 mg tablets: 1 tablet twice daily, 1 hour before or 2 hours after meals",
+        "page": 4,
+        "why": "ALS-specific medication started, supporting a clinician diagnosis",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Referral to ALS multidisciplinary clinic placed.",
+        "page": 4,
+        "why": "Specialist referral consistent with an ALS diagnosis",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "No significant disc bulge, canal or foraminal narrowing.",
+        "page": 3,
+        "why": "Cervical MRI shows no cord compression, making an alternative explanation less likely",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Full Front Range Neuromuscular Clinic records from Dr. Okafor, including the neurologist's consult note and ALS diagnosis (request unanswered as of 07/13/2026)",
+      "Full EMG/nerve conduction study report dated 06/02/2026 with findings",
+      "Neurologist's clinical notes documenting exam and diagnostic reasoning",
+      "Follow-up primary care records after 03/24/2026",
+      "Records of function and respiratory status, such as pulmonary function tests"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.815796852111816,
+    "input_tokens": 4879,
+    "output_tokens": 1308
+  }
+}

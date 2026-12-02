@@ -1,0 +1,173 @@
+{
+  "case_id": "x047",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:06:49+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - small cell",
+        "quote": "Conditions (3.A): Lung cancer - small cell; Lung surgery (right lung), short of breath, very tired; Emphysema",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "nsclc.pathology",
+        "value": "Invasive adenocarcinoma of lung (NSCLC type) on lobectomy pathology",
+        "quote": "INVASIVE ADENOCARCINOMA OF LUNG, acinar predominant (60%), with lepidic (20%) and papillary (20%) components, grade 2.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: claimant alleges small cell, but pathology shows adenocarcinoma with no small cell component",
+        "quote": "No small cell carcinoma component identified.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sclc: oncologist states the cancer is non-small cell adenocarcinoma, not small cell lung cancer",
+        "quote": "her cancer is lung adenocarcinoma (non-small cell type), not small cell lung cancer.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: tumor was resected with negative margins and negative nodes, so no advanced feature",
+        "quote": "Negative for metastatic carcinoma (0 of 14 nodes).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: surgeon judged the lesion resectable and resected it completely",
+        "quote": "She was felt to be an appropriate surgical candidate and the lesion resectable.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: surveillance CT shows no recurrence or metastasis",
+        "quote": "Surveillance CT chest: post-lobectomy changes, no evidence of recurrent or metastatic disease.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: CT mass only suspicious for malignancy, no small cell pathology",
+        "quote": "3.4 cm spiculated right upper lobe mass, highly suspicious for malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Visit:\n03/10/2026 09:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_falls_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-14",
+        "quote": "Exam date:\n11/14/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_cedar_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She last worked 11/21/2025.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Fatigue 2-3/10, back to light housework. DOE after 2 flights of stairs, improved since surgery.",
+        "page": 5,
+        "why": "Documents ongoing fatigue and exertional dyspnea after lung cancer surgery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Continue osimertinib 80 mg daily, planned 3 years.",
+        "page": 6,
+        "why": "Ongoing prolonged cancer treatment with side effects",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Emphysema with mild exertional dyspnea, post-lobectomy.",
+        "page": 6,
+        "why": "Additional respiratory impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She last worked 11/21/2025.",
+        "page": 7,
+        "why": "Work stopped near alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Northland Pulmonary Associates records (pulmonary function tests, emphysema treatment); request unanswered",
+      "Full PFT reports",
+      "Treating source statement of functional limitations",
+      "Medication side-effect documentation",
+      "Work history and earnings records to confirm no SGA after 11/21/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.350544452667236,
+    "input_tokens": 7127,
+    "output_tokens": 1171
+  }
+}

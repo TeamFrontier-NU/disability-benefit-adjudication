@@ -1,0 +1,190 @@
+{
+  "case_id": "x239",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:30+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia - doctors think it is blood cancer, waiting on a bone marrow test",
+        "quote": "Leukemia - doctors think it is blood cancer, waiting on a bone marrow test",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Very tired all the time, bruises easily, bleeding gums",
+        "quote": "Very tired all the time, bruises easily, bleeding gums",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Carpal tunnel in both hands",
+        "quote": "Carpal tunnel in both hands",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-28",
+        "quote": "Arrival:\n03/28/2026 10:12",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-09",
+        "quote": "Visit:\n07/09/2026 10:20",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Works as a machinist, stopped working last week because of fatigue.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/20.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I last worked 03/20/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED note only concerning for acute leukemia, no pathology diagnosis",
+        "quote": "Concerning for acute leukemia; DDx leukemoid reaction vs CML vs acute leukemia.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: bone marrow biopsy nondiagnostic, acute leukemia neither confirmed nor excluded",
+        "quote": "Acute leukemia is neither confirmed nor excluded on this specimen.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: hematologist states acute leukemia not excluded, no diagnostic tissue",
+        "quote": "acute leukemia not excluded. No diagnostic tissue or genetic result yet.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: treating hematologist states acute leukemia diagnosis not established",
+        "quote": "Diagnosis of acute leukemia has not been established.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: pathology nondiagnostic, blasts under 10% on limited count",
+        "quote": "NONDIAGNOSTIC. Hemodilute aspirate and inadequate core biopsy; blast percentage cannot be determined.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Marked leukocytosis with left-shifted granulocytic series, circulating blasts, anemia and thrombocytopenia, mild splenomegaly, elevated LDH and uric acid.",
+        "page": 2,
+        "why": "Abnormal findings suggesting a serious hematologic disorder, though not diagnostic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Persistent leukocytosis with left-shifted myeloid series, basophilia, circulating blasts 5%, splenomegaly, anemia and thrombocytopenia for >3 months without acute decompensation.",
+        "page": 5,
+        "why": "Persistent severe abnormalities and ongoing symptoms; work stopped since 03/20",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 03/20.",
+        "page": 5,
+        "why": "Documents work cessation after alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Repeat bone marrow biopsy/aspirate report (scheduled 08/05/2026) with flow cytometry, cytogenetics, FISH, myeloid NGS",
+      "Peripheral blood quantitative BCR::ABL1 and JAK2/CALR/MPL results",
+      "Tri-County Hematology records for visits 04/2026-06/2026 (request unanswered)",
+      "Primary care records from Dr. Sandra Whitfield (request unanswered), including 03/24/2026 CBC",
+      "Peripheral smear pathologist report from 03/28/2026",
+      "Hematology visit of 08/12/2026 with diagnosis",
+      "Wrist EMG report 11/2025 for carpal tunnel allegation"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.363269567489624,
+    "input_tokens": 6839,
+    "output_tokens": 1369
+  }
+}

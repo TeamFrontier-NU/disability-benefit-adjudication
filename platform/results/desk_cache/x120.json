@@ -1,0 +1,147 @@
+{
+  "case_id": "x120",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:32+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Bone marrow pathology diagnosing acute myeloid leukemia",
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1 (WHO 5th edition).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_river_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Pathologist states findings establish AML diagnosis",
+        "quote": "The morphologic, cytochemical, flow cytometric and molecular findings establish the diagnosis of acute myeloid leukemia.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_river_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-28",
+        "quote": "Arrival:",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashgrove_community_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit:",
+        "page": 8,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_river_cancer_institute_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote too short to check"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; reports he cannot return to salon work while counts are low and he is on chemotherapy.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_tri_river_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 05/27/2026.",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Leukemia",
+        "quote": "Conditions (3.A): Leukemia; Very tired, anemic; Gets infections easily, low immune system",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED smear review only, suggestive of acute leukemia, not a definitive diagnosis (superseded by marrow pathology)",
+        "quote": "Morphology suggestive of acute leukemia; flow cytometry and marrow evaluation recommended.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ashgrove_community_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ACUTE MYELOID LEUKEMIA WITH MUTATED NPM1 (WHO 5th edition).",
+        "page": 4,
+        "why": "Bone marrow pathology report diagnosing AML",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Myeloblasts 71% of nucleated marrow cells (aspirate differential, 500 cells).",
+        "page": 4,
+        "why": "Blast count above 20% supports acute leukemia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Acute myeloid leukemia with mutated NPM1, diagnosed on bone marrow biopsy 05/30/2026 (71% myeloblasts)",
+        "page": 6,
+        "why": "Discharge summary confirms the diagnosis and induction chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; reports he cannot return to salon work while counts are low and he is on chemotherapy.",
+        "page": 8,
+        "why": "Not working during intensive treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "patient is still receiving intensive chemotherapy and will remain off work through at least the end of consolidation (est. 11/2026).",
+        "page": 9,
+        "why": "Treating oncologist expects ongoing treatment and time off work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Post-induction bone marrow report from 07/02/2026",
+      "Day-14 marrow pathology report 06/15/2026",
+      "Records from Bellmont Family Medicine (Dr. Okonkwo), requests unanswered",
+      "Inpatient records for consolidation cycle 1 (07/20-07/26/2026) and cycle 2 (from 08/17/2026)",
+      "Statement of earnings or work activity after 05/28/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.135971784591675,
+    "input_tokens": 9940,
+    "output_tokens": 1072
+  }
+}

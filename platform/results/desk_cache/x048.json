@@ -1,0 +1,148 @@
+{
+  "case_id": "x048",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:06:56+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Multiple sclerosis",
+        "quote": "Conditions (3.A): Multiple sclerosis; Numbness in left leg and hand; Very tired all the time",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-17",
+        "quote": "Arrival:\n03/17/2026 08:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_prairie_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-19",
+        "quote": "Exam date:\n03/19/2026 15:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_prairie_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-03",
+        "quote": "Visit:\n06/03/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not returned to roofing; concerned about heat and heights.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: claimant reports an EMG of the legs at Lone Star Neurology 04/2026, but no EMG report or ALS diagnosis is in the file; the diagnosis is multiple sclerosis, which is not a listed fast-track condition",
+        "quote": "other: Nerve test (EMG) of legs at Lone Star Neurology 04/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: cervical cord demyelinating lesions from MS, not a spinal cord injury, with no loss of leg function",
+        "quote": "Eccentric T2 hyperintense lesions in the left dorsolateral cord at C3 (8 mm, enhancing) and the right lateral cord at C5-6 (non-enhancing).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_prairie_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: strength is full in all extremities, so there is no complete loss of leg function",
+        "quote": "Strength 5/5 in all four extremities.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_lone_star_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Relapsing-remitting multiple sclerosis (G35), stable after March 2026 relapse, EDSS 2.0.",
+        "page": 5,
+        "why": "Documented MS with a recent relapse, although MS is not a listed fast-track condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Active demyelinating disease consistent with the clinical history of multiple sclerosis: multiple supratentorial, infratentorial and cervical cord lesions",
+        "page": 4,
+        "why": "MRI shows active disease with new enhancing lesions",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has not returned to roofing; concerned about heat and heights.",
+        "page": 5,
+        "why": "Unable to return to past work as a roofer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue moderate, rests in afternoon.",
+        "page": 5,
+        "why": "Ongoing MS-related fatigue that may limit function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Tandem gait mildly unsteady for 2-3 steps.",
+        "page": 5,
+        "why": "Objective residual balance findings",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cedar Ridge Family Medicine (PCP) records, requested 05/20/2026 with no response",
+      "EMG/nerve conduction report from Lone Star Neurology 04/2026 mentioned on the claimant form",
+      "Neurology notes from 2021-2025, including the original MS diagnosis and prior MRI reports",
+      "Completed work-activity and function reports, and the neurologist's RFC or work-limitation forms",
+      "Employment and earnings records to confirm work stopped and check SGA",
+      "Infusion records for ocrelizumab and the 03/2026 steroid treatment"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.501058101654053,
+    "input_tokens": 5850,
+    "output_tokens": 1122
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "case_id": "x031",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:47+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "A. STATION 7 LYMPH NODE, FNA AND CELL BLOCK: MALIGNANT. SMALL CELL CARCINOMA.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_pathology_report_copy_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "Immunoprofile consistent with small cell carcinoma of lung origin.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_pathology_report_copy_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-22",
+        "quote": "Exam date:\n05/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_santiam_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Date:\n06/09/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last worked 05/18/2026 (letter carrier).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Small cell lung cancer",
+        "quote": "Conditions (3.A): Small cell lung cancer; COPD, short of breath; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: CT chest only, imaging highly suspicious for malignancy, no pathology in that report",
+        "quote": "4.1 cm right upper lobe perihilar mass with right hilar, right paratracheal and subcarinal adenopathy, highly suspicious for malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_santiam_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: provider's own bronchoscopy note gives no diagnosis, final pathology pending at the time",
+        "quote": "Final cytology and cell block results pending at time of this note.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. STATION 7 LYMPH NODE, FNA AND CELL BLOCK: MALIGNANT. SMALL CELL CARCINOMA.",
+        "page": 4,
+        "why": "Cytopathology report states small cell carcinoma (claimant portal copy, not certified)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Immunoprofile consistent with small cell carcinoma of lung origin.",
+        "page": 4,
+        "why": "Report states lung origin",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Positive: synaptophysin, INSM1, TTF-1; focal CD56.",
+        "page": 4,
+        "why": "Immunostains support small cell carcinoma",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Enlarged subcarinal node 2.4 cm short axis and right paratracheal node 1.7 cm.",
+        "page": 2,
+        "why": "Imaging shows mediastinal adenopathy",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Certified copy of the pathology report CY26-07318 directly from Pacific Northwest Pathology Group",
+      "Cascade Oncology Associates records (request unanswered), including diagnosis, staging and treatment plan",
+      "PET/CT and brain MRI reports",
+      "Follow-up pulmonary visit note after pathology results",
+      "Alder Falls Family Medicine records (BP, COPD, chest x-ray 05/2026)",
+      "Work history and earnings information since onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.373949289321899,
+    "input_tokens": 4655,
+    "output_tokens": 985
+  }
+}

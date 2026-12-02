@@ -1,0 +1,178 @@
+{
+  "case_id": "x112",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:13:37+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - asbestos cancer, fluid in right lung",
+        "quote": "Mesothelioma - asbestos cancer, fluid in right lung",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Asbestosis, scarring of lungs",
+        "quote": "Asbestosis, scarring of lungs",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "I believe I have mesothelioma",
+        "quote": "I worked around asbestos pipe insulation for 11 years and I believe I have mesothelioma.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: imaging only, malignant mesothelioma cannot be excluded, no pathology confirmation",
+        "quote": "A benign asbestos-related effusion is favored; malignant pleural mesothelioma cannot be excluded on imaging.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: cytology with atypical mesothelial cells favored reactive, insufficient for malignant mesothelioma",
+        "quote": "The findings are insufficient for a diagnosis of malignant mesothelioma",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: attorney letter asserts mesothelioma diagnosis, not supported by pathology",
+        "quote": "Mr. Kowalski has been diagnosed with malignant mesothelioma of the right pleura.",
+        "page": 7,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_kessler_ruiz_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "meso: surgical pathology of pleural biopsies negative for malignancy, no mesothelioma",
+        "quote": "No histologic evidence of malignant mesothelioma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "meso: treating pulmonologist states biopsy did not show mesothelioma; diagnosis is asbestosis",
+        "quote": "Final pathology negative for malignancy; diagnosis is asbestosis with benign asbestos-related pleural effusion.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_southwest_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-10",
+        "quote": "Visit: 09/10/2026 14:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_southwest_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-12",
+        "quote": "Visit: 11/12/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_southwest_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 08/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_southwest_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 08/04/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_southwest_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Asbestosis, biopsy-confirmed, with moderate restrictive impairment (FVC 66%, DLCO 51%) and exertional hypoxemia.",
+        "page": 6,
+        "why": "Documented severe lung impairment that may support a non-fast-track medical determination, though not mesothelioma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Ambulatory O2 qualification: nadir 88% - start 2 L/min with exertion.",
+        "page": 5,
+        "why": "Exertional hypoxemia requiring oxygen supports functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "6MWT: 312 m, SpO2 nadir 88% on RA, Borg 5.",
+        "page": 5,
+        "why": "Objective reduced exercise capacity",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Copper Basin Family Medicine (Dr. Valdez) - request unanswered",
+      "Thoracic surgery (Dr. Raman) operative note and records",
+      "PFT reports 09/04/2026 and 11/05/2026 full tracings",
+      "Pulmonary rehab and ongoing oxygen use records",
+      "Work history and earnings records for cashier job since 2005",
+      "Surveillance CT chest 05/2027 and follow-up pulmonary visits"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.357294321060181,
+    "input_tokens": 8888,
+    "output_tokens": 1221
+  }
+}

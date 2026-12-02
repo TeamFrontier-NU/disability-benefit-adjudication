@@ -1,0 +1,160 @@
+{
+  "case_id": "x014",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:02:39+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "Invasive ductal carcinoma, left breast (core biopsy 12/18/2025)",
+        "quote": "FINAL DIAGNOSIS: Invasive ductal carcinoma, left breast, Nottingham grade 2, ER positive, PR positive, HER2 negative.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_ozark_valley_cancer_center_portal_printo",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "breast.advanced",
+        "value": "PET/CT consistent with osseous metastatic disease",
+        "quote": "Findings are consistent with osseous metastatic disease.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_ozark_valley_cancer_center_portal_printo",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "breast.advanced",
+        "value": "Treating oncologist message: cancer has spread to bone",
+        "quote": "Your scans show the cancer has spread to bone.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_ozark_valley_cancer_center_portal_printo",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - spread to my bones",
+        "quote": "Conditions (3.A): Breast cancer - spread to my bones; Bone pain in back and hip; Very tired all the time",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-09",
+        "quote": "Exam date:\n12/09/2025",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gateway_womens_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-21",
+        "quote": "Exam date:\n01/21/2026 09:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rockbridge_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan alone indeterminate for metastases, not a pathology report or confirmed metastasis",
+        "quote": "Two foci of increased uptake, T9 vertebral body and right posterior iliac bone, indeterminate.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rockbridge_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: mammogram/ultrasound BI-RADS 5 imaging only, no tissue diagnosis in that report",
+        "quote": "No tissue diagnosis is available at the time of this report.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gateway_womens_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She last worked 12/15/2025; her kitchen manager let her go after she missed shifts for tests.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FINAL DIAGNOSIS: Invasive ductal carcinoma, left breast, Nottingham grade 2, ER positive, PR positive, HER2 negative.",
+        "page": 4,
+        "why": "Biopsy pathology confirming breast cancer (claimant-submitted portal copy)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Hypermetabolic sclerotic lesions in T9, right ilium and left femoral neck. Findings are consistent with osseous metastatic disease.",
+        "page": 4,
+        "why": "PET/CT showing bone metastases",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Your scans show the cancer has spread to bone.",
+        "page": 4,
+        "why": "Treating oncologist states distant spread",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Differential includes osseous metastases versus benign bone islands or degenerative/healing change.",
+        "page": 3,
+        "why": "Bone scan with suspicious foci supports the staging workup",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She last worked 12/15/2025; her kitchen manager let her go after she missed shifts for tests.",
+        "page": 5,
+        "why": "Work stopped, not currently working",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Official pathology report from Brightwater Surgical Associates / Ozark Valley Cancer Center for the 12/18/2025 core biopsy",
+      "Full PET/CT report of 01/30/2026 from the original facility",
+      "Ozark Valley Cancer Center (Dr. Okonkwo) treatment notes, oncology staging and bone metastasis confirmation (MRI or bone biopsy if done)",
+      "Cedar Hollow Family Medicine records",
+      "Brightwater Surgical Associates records (Dr. Weiss)",
+      "Labs from 01/2026 at Ozark Valley Cancer Center",
+      "Direct documentation of the claimant's work activity and earnings since 11/10/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.936947822570801,
+    "input_tokens": 4453,
+    "output_tokens": 1251
+  }
+}

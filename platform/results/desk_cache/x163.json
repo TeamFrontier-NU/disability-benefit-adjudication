@@ -1,0 +1,162 @@
+{
+  "case_id": "x163",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:40+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "A. RIGHT UPPER LOBE MASS, BIOPSY: INVASIVE SQUAMOUS CELL CARCINOMA, NON-SMALL CELL LUNG CARCINOMA (see comment).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "A. LUNG, RIGHT UPPER LOBE, LOBECTOMY: INVASIVE SQUAMOUS CELL CARCINOMA, KERATINIZING, MODERATELY DIFFERENTIATED (G2).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to lymph nodes, had part of lung removed",
+        "quote": "Conditions (3.A): Lung cancer - spread to lymph nodes, had part of lung removed; COPD - hard to breathe; High blood pressure",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT only suspected N2 nodal metastases, not confirmed by pathology",
+        "quote": "FDG-avid right paratracheal and subcarinal nodes, concerning for mediastinal nodal metastases (N2) versus reactive change.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: all sampled nodes negative, so no spread to or beyond hilar nodes",
+        "quote": "B. LYMPH NODES, STATIONS 2R, 4R, 7, 10R, 11R, 12R: NO CARCINOMA IDENTIFIED.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: tumor completely resected with negative margins, so not inoperable or unresectable",
+        "quote": "All surgical margins are negative for carcinoma (R0 resection).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_prairie_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: no recurrence on follow-up imaging",
+        "quote": "No evidence of recurrent or metastatic disease on 10/06/2026 CT.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-13",
+        "quote": "Visit: 10/13/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Pt has applied for disability and is not working as a home health aide",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day worked 05/02/2026, surgery was 05/05/2026.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. RIGHT UPPER LOBE MASS, BIOPSY: INVASIVE SQUAMOUS CELL CARCINOMA, NON-SMALL CELL LUNG CARCINOMA (see comment).",
+        "page": 3,
+        "why": "Pathology confirms NSCLC, though advanced-stage criterion is not shown",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Dyspnea and fatigue are most consistent with underlying COPD/emphysema plus post-thoracoscopy deconditioning rather than cancer progression.",
+        "page": 7,
+        "why": "Documents significant functional symptoms from COPD",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Consistent with moderate-severe COPD (GOLD 2-3).",
+        "page": 6,
+        "why": "Objective pulmonary impairment, relevant to regular adjudication",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day worked 05/02/2026, surgery was 05/05/2026.",
+        "page": 8,
+        "why": "Work stopped around onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Lakemont Family Medicine (Dr. Okafor), requested but not answered",
+      "Records from Mid-State Pulmonary Associates (Dr. Tran), including PFT reports, requested but not answered",
+      "Pulmonary rehabilitation records and updated PFTs",
+      "Treating-source functional capacity assessment for lifting and work activity",
+      "Employer and earnings records for 2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.683281183242798,
+    "input_tokens": 9189,
+    "output_tokens": 1298
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "case_id": "x057",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:04+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer",
+        "quote": "Conditions (3.A): Esophageal cancer; Acid reflux, trouble swallowing; Lost weight, weak",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 04/17/2026 because I could not lift clients and could not keep food down.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: claimant-submitted letter states biopsy-proven adenocarcinoma of the esophagus, but it is a letter, not a pathology report, and the actual pathology report shows no malignancy",
+        "quote": "She has biopsy-proven adenocarcinoma of the esophagus, diagnosed on endoscopy in May 2026.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_cumberland_digestive_health_letter_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: esophagram shows distal stricture; neoplasm cannot be excluded, imaging only, no pathology of carcinoma",
+        "quote": "Neoplasm cannot be excluded on this study; endoscopic evaluation with biopsy is recommended.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_rivers_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: pathology of esophageal biopsies negative for malignancy",
+        "quote": "No dysplasia or carcinoma is identified in any specimen submitted.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_rivers_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: endoscopy found no evidence of malignancy, benign peptic stricture",
+        "quote": "5. No endoscopic evidence of malignancy.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_rivers_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: the cited treating practice (Cumberland Digestive Health) has no records of the patient, conflicting with the letter",
+        "quote": "No records found for the dates of service requested.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cumberland_digestive_health_records_resp",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Exam date:",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_rivers_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-21",
+        "quote": "Procedure\ndate:",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_rivers_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "She has progressive difficulty swallowing, ongoing weight loss and marked weakness.",
+        "page": 2,
+        "why": "Claimant-submitted physician letter describing symptoms and asserting esophageal adenocarcinoma, though unsupported by pathology",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Distal esophageal stricture, smooth and tapered, most likely peptic in the setting of reflux and hiatal hernia.",
+        "page": 3,
+        "why": "Documents a distal esophageal stricture with dysphagia and weight loss (objective abnormality)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Barrett's esophagus, Prague C2M3, no visible lesion; biopsies taken.",
+        "page": 4,
+        "why": "Barrett's esophagus is a premalignant condition requiring surveillance",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report supporting the adenocarcinoma stated in Dr. Ellison's letter (none exists in file; Tri-Rivers pathology is negative)",
+      "The June 2026 CT chest/abdomen reported by claimant at Cumberland Digestive Health (no records found there)",
+      "Clarification of Dr. Ellison's letter and its source/identity (practice reports no records; claimant spelled name 'Elison')",
+      "Cedar Hollow Family Medicine (Dr. Hollins) records, request unanswered",
+      "Post-pathology clinic follow-up notes from Dr. Okafor at Tri-Rivers",
+      "Any repeat endoscopy or biopsy after 05/27/2026",
+      "Weight, labs and functional records from 04/2026 onward"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.65589451789856,
+    "input_tokens": 6003,
+    "output_tokens": 1187
+  }
+}

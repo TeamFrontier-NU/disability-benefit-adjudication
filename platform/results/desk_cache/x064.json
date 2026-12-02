@@ -1,0 +1,243 @@
+{
+  "case_id": "x064",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:58+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Early-onset Alzheimer's disease (dementia due to Alzheimer's disease, mild stage), symptom onset at about age 49.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "51 y/o M with early-onset Alzheimer's disease dx 05/2026, here with wife.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 19/30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_ridgeport_university_neuropsychology_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "IMPRESSION: 1. Major neurocognitive disorder (dementia), mild severity, amnestic multidomain presentation.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_ridgeport_university_neuropsychology_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 18/30 (delayed recall 0/5, orientation 4/6, visuospatial 2/5).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 16/30 (delayed recall 0/5, orientation 3/6, visuospatial 2/5, abstraction 1/2).",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 21/30 (visuospatial/executive 3/5",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookside_family_practice_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-10",
+        "quote": "Visit:\n10:20",
+        "page": 2,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookside_family_practice_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote not found on the cited page"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-28",
+        "quote": "Visit:\n05/28/2026 09:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-08",
+        "quote": "Visit:\n09/08/2026 10:00",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_ridgeport_university_memory_neurology_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day at work 11/14/2025; the restaurant let him go after repeated order mistakes and a burn.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early-onset Alzheimers - memory loss, gets confused, can't work",
+        "quote": "Conditions (3.A): Early-onset Alzheimers - memory loss, gets confused, can't work; Depression; High blood pressure",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Depression",
+        "quote": "Conditions (3.A): Early-onset Alzheimers - memory loss, gets confused, can't work; Depression; High blood pressure",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Early-onset Alzheimers - memory loss, gets confused, can't work; Depression; High blood pressure",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: PCP visit 02/10/2026 documented memory loss and MoCA but made no Alzheimer's diagnosis; later neurology diagnosis supersedes",
+        "quote": "Cannot exclude at this visit; no diagnosis made today.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookside_family_practice_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: MRI pattern only suggestive, not specific for Alzheimer's",
+        "quote": "This pattern can be seen in early Alzheimer's disease, but is not specific.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlan_falls_regional_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Early-onset Alzheimer's disease (dementia due to Alzheimer's disease, mild stage), symptom onset at about age 49.",
+        "page": 6,
+        "why": "Neurologist diagnosis of Alzheimer's at age 50, before 65",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "a CSF profile positive for Alzheimer's disease pathology (low Abeta42/40, elevated p-tau181 and t-tau)",
+        "page": 6,
+        "why": "Biomarker support for the diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Overall profile is most consistent with a major neurocognitive disorder, mild severity, of the Alzheimer type.",
+        "page": 4,
+        "why": "Neuropsychological testing documents dementia",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Progressive decline since diagnosis: MoCA 21/30 (02/10/2026) -> 16/30 today.",
+        "page": 8,
+        "why": "Documents progressive course",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to maintain competitive work.",
+        "page": 6,
+        "why": "Neurologist statement on work inability",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day at work 11/14/2025",
+        "page": 9,
+        "why": "Not working since alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Eastgate Behavioral Health counseling records (requests unanswered)",
+      "Sleep study report 07/2026",
+      "CSF lab report and LP procedure note 05/2026",
+      "Employer statement / work activity report",
+      "Neurology follow-up after 12/2026",
+      "Medication and function reports from wife (third-party function report)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.517717123031616,
+    "input_tokens": 8360,
+    "output_tokens": 1594
+  }
+}

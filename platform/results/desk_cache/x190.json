@@ -1,0 +1,167 @@
+{
+  "case_id": "x190",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:21:06+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer (hepatocellular carcinoma)",
+        "quote": "Conditions (3.A): Liver cancer (hepatocellular carcinoma); Cirrhosis of the liver; Hepatitis C",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "hcc.pathology",
+        "value": "yes",
+        "quote": "He has hepatocellular carcinoma, confirmed by liver biopsy in July 2026, with multifocal disease in a cirrhotic liver.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_coastal_bend_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP 12.4 ng/mL H 0.0-8.4",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP (06/23/2026) 9.6 ng/mL H 0.0-8.4",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: imaging read as LI-RADS LR-4 (probably HCC), not LR-5/diagnostic; no pathology",
+        "quote": "LI-RADS LR-4 (probably HCC).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: hepatologist states HCC not established, no tissue diagnosis, no LR-5 imaging",
+        "quote": "Diagnosis of hepatocellular carcinoma has NOT been established. No tissue diagnosis; no LR-5 imaging.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: treating hepatology chart has no biopsy or pathology and states cancer not yet confirmed",
+        "quote": "No biopsy, pathology or outside oncology records in our chart or in Care Everywhere.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: oncology practice reports no records for claimant, contradicting letter's claim of biopsy and oncology care",
+        "quote": "No records found for the dates of service requested.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_bend_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-16",
+        "quote": "Visit: 09/16/2026 14:10",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-23",
+        "quote": "Exam date: 06/23/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_plains_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 05/22/2026 when he could no longer climb.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "He has hepatocellular carcinoma, confirmed by liver biopsy in July 2026, with multifocal disease in a cirrhotic liver.",
+        "page": 2,
+        "why": "Oncologist letter asserting biopsy-confirmed HCC (claimant-submitted, no biopsy report in file)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "2.0 cm segment 6 LI-RADS 4 observation, probably HCC but not definitive.",
+        "page": 5,
+        "why": "Growing liver lesion probably HCC with rising AFP; workup ongoing",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day of work was 05/22/2026 when he could no longer climb.",
+        "page": 7,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Liver biopsy pathology report from July 2026 (and the identity of the performing facility/physician)",
+      "Verification of Dr. Villanueva's treating relationship; Coastal Bend Oncology reports no records, so check for a different name or location",
+      "Liver tumor board outcome of 09/24/2026 and any later biopsy or multiphase CT/MRI",
+      "Interval MRI report of 09/10/2026",
+      "Records from Port Alder Family Medicine (no response)",
+      "Follow-up hepatology notes and repeat AFP after 09/16/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.8825461864471436,
+    "input_tokens": 5721,
+    "output_tokens": 1221
+  }
+}

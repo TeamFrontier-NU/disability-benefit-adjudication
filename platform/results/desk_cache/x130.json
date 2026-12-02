@@ -1,0 +1,156 @@
+{
+  "case_id": "x130",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:15:37+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE (pleural), with invasion of chest wall skeletal muscle.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ohio_river_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE, involving pleura and subpleural fibroadipose tissue.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ohio_river_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "The morphologic and immunophenotypic findings are diagnostic of malignant mesothelioma, epithelioid type.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ohio_river_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Visit:\n09/02/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_brantford_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "04/17/2026 last day of work (school bus driver).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_brantford_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She is not able to return to work as a bus driver.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_brantford_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mesothelioma - cancer of the lining of the right lung",
+        "quote": "Conditions (3.A): Mesothelioma - cancer of the lining of the right lung; Fluid on the right lung, short of breath; Chest wall pain",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: pleural fluid cytology only, atypical mesothelial cells, cannot distinguish reactive from malignant, not a pathology diagnosis (tissue biopsy later confirmed)",
+        "quote": "Cannot distinguish reactive mesothelial proliferation from malignancy on this specimen.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE (pleural), with invasion of chest wall skeletal muscle.",
+        "page": 2,
+        "why": "Surgical pathology from VATS biopsy confirms malignant pleural mesothelioma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The morphologic and immunophenotypic findings are diagnostic of malignant mesothelioma, epithelioid type.",
+        "page": 2,
+        "why": "Pathologist states IHC and morphology are diagnostic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Malignant pleural mesothelioma, epithelioid, right, biopsy-proven (VATS pleural bx 05/22/2026, ORRMC case SP26-05184).",
+        "page": 4,
+        "why": "Treating oncologist confirms biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Thoracic surgery: pleurectomy/decortication not advised (FEV1 1.4 L, 58% pred, DLCO 52%). Systemic therapy recommended.",
+        "page": 4,
+        "why": "Shows disease treated with chemo/immunotherapy and surgery not advised",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to work as a bus driver.",
+        "page": 5,
+        "why": "Oncologist states she cannot return to past work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "04/17/2026 last day of work (school bus driver).",
+        "page": 4,
+        "why": "Work stopped near alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Brantford Family Medicine (Dr. Pruitt) records - request unanswered",
+      "Ohio River Regional Medical Center PET/CT 06/2026 report - request unanswered",
+      "CT chest reports 05/05/2026 and 08/28/2026",
+      "Thoracic surgery (Dr. Osei) consultation note",
+      "Pulmonary function test reports",
+      "Earnings/work records after alleged onset",
+      "Palliative care notes"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.2356531620025635,
+    "input_tokens": 6134,
+    "output_tokens": 1209
+  }
+}

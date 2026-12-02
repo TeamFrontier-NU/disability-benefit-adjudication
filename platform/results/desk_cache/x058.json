@@ -1,0 +1,200 @@
+{
+  "case_id": "x058",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:12+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer - spot on my liver",
+        "quote": "Conditions (3.A): Liver cancer - spot on my liver; Cirrhosis of the liver; Tired all the time, can't drive long routes",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cirrhosis of the liver",
+        "quote": "Conditions (3.A): Liver cancer - spot on my liver; Cirrhosis of the liver; Tired all the time, can't drive long routes",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: last day of work was 01/12/2026.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-29",
+        "quote": "Visit:\n01/29/2026 10:20",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit:\n05/12/2026 09:40",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 18.4 ng/mL, flagged high",
+        "quote": "AFP\n18.4 ng/mL\nH\n<8.1",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 16.9 ng/mL, flagged high",
+        "quote": "AFP 16.9, essentially unchanged and below any level that would change management on its own.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: MRI LR-3 observation, intermediate probability, not diagnostic of HCC, no pathology",
+        "quote": "1.5 cm segment 6 observation, LI-RADS LR-3 (intermediate probability of malignancy); not diagnostic of HCC.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound US-3 finding only, not diagnostic of malignancy",
+        "quote": "this ultrasound finding is not itself diagnostic of malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: follow-up MRI still LR-3, stable, no APHE or washout",
+        "quote": "Stable 1.5 cm segment 6 observation, remains LI-RADS LR-3 at 3 months",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: mildly elevated AFP without diagnostic imaging does not establish HCC",
+        "quote": "AFP 18.4 is mildly elevated, which is common in cirrhosis and does not establish HCC without diagnostic imaging.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: treating hepatologist states no HCC diagnosis has been made and no biopsy performed",
+        "quote": "No diagnosis of hepatocellular carcinoma has been made. Biopsy not performed;",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: hepatologist states the observation is not a cancer diagnosis",
+        "quote": "Counseled at length: observation is not a cancer diagnosis at this time.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_hepatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: claimant form lists a liver biopsy 03/2026, but hepatology records state no biopsy was performed and no pathology is in file",
+        "quote": "biopsy: Liver at Alder Creek Hepatology 03/2026",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Fatigue persists, naps 1-2 h most days, can walk about 2 blocks.",
+        "page": 7,
+        "why": "Documents functional limitation from cirrhosis, relevant to the regular (non-fast-track) evaluation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Compensated cirrhosis with small varices, on carvedilol.",
+        "page": 7,
+        "why": "Confirmed cirrhosis with portal hypertension, a medically determinable impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "HPI\n61 y/o M, delivery driver (last worked 01/12/2026)",
+        "page": 5,
+        "why": "Work stopped at alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Liver biopsy/pathology report (none performed per hepatology; claimant lists a biopsy 03/2026)",
+      "Dunmore Family Practice (Dr. Hale) records, request unanswered",
+      "Repeat multiphase MRI and AFP planned 07/2026",
+      "Tumor board review if the LI-RADS category upgrades",
+      "Sleep study results",
+      "EGD report 02/17/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.669067859649658,
+    "input_tokens": 8022,
+    "output_tokens": 1439
+  }
+}

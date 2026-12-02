@@ -1,0 +1,204 @@
+{
+  "case_id": "x208",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:22:54+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "Invasive adenocarcinoma of distal esophagus on endoscopic biopsies",
+        "quote": "INVASIVE ADENOCARCINOMA, moderately differentiated (G2), arising in a background of intestinal metaplasia (Barrett esophagus).",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_suncoast_pathology_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cancer of the esophagus",
+        "quote": "Cancer of the esophagus (food pipe), cannot swallow food",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes",
+        "quote": "Diabetes",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Kidney disease",
+        "quote": "Kidney disease",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "VISIT 01/22/2026 - SUBJECTIVE",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_coast_primary_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-05",
+        "quote": "VISIT 02/05/2026 - SUBJECTIVE",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_coast_primary_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-02",
+        "quote": "Arrival:",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayview_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "PROCEDURE: Esophagogastroduodenoscopy with cold forceps biopsy.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_suncoast_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-25",
+        "quote": "REASON FOR VISIT",
+        "page": 11,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_emerald_coast_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; wife drives him.",
+        "page": 11,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D06_emerald_coast_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 02/20/2026; I was too weak and could not keep food down.",
+        "page": 13,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging (esophagram, CT) only suspicious for neoplasm, no pathology at that point; later superseded by biopsy",
+        "quote": "Distal esophageal wall thickening with GE junction involvement and regional paraesophageal and left gastric lymphadenopathy, suspicious for esophageal malignancy.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayview_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: staging shows no distant metastasis, though this is not part of the esophageal rule",
+        "quote": "No definite distant metastasis on this exam.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bayview_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, moderately differentiated (G2), arising in a background of intestinal metaplasia (Barrett esophagus).",
+        "page": 10,
+        "why": "Biopsy pathology confirming esophageal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Diagnosis: Esophageal adenocarcinoma, distal/GEJ (Siewert type I), biopsy-proven 03/10/2026, clinical stage cT3 N1 M0 (AJCC 8th, stage III).",
+        "page": 11,
+        "why": "Oncologist confirms biopsy-proven esophageal cancer, stage III",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Patient has applied for SSDI; he is not able to return to work as a truck driver during treatment.",
+        "page": 12,
+        "why": "Treating oncologist states he cannot work during treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; wife drives him.",
+        "page": 11,
+        "why": "Not working currently",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neoadjuvant chemoradiation (CROSS): carboplatin AUC 2 + paclitaxel 50 mg/m2 weekly x 5 with 41.4 Gy in 23 fx.",
+        "page": 11,
+        "why": "Intensive cancer treatment documented",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Gulf Coast Nephrology Group records (request unanswered) for the kidney disease allegation",
+      "Surgical oncology/thoracic surgery consult and Ivor Lewis esophagectomy operative and pathology reports when available",
+      "Staging EUS 04/02/2026 and PET/CT 03/27/2026 reports",
+      "Oncology consult 03/24/2026",
+      "HER2/MMR/PD-L1 addendum to pathology",
+      "Earnings/employer records to confirm no work or earnings above SGA since 02/2026",
+      "Restaging CT 06/22/2026 full report"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.981046199798584,
+    "input_tokens": 14012,
+    "output_tokens": 1391
+  }
+}

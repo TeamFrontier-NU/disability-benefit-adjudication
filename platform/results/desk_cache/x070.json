@@ -1,0 +1,135 @@
+{
+  "case_id": "x070",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:28+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - tumor in right lung and lymph nodes in chest",
+        "quote": "Conditions (3.A): Lung cancer - tumor in right lung and lymph nodes in chest; Cough, coughing up blood, weight loss; Emphysema",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit:\n05/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlan_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-04",
+        "quote": "Visit:\n08/04/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_brookdale_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: PET/CT only, suspicious for primary bronchogenic carcinoma with nodal metastases; tissue sampling still required, no pathology",
+        "quote": "IMPRESSION: 1. FDG-avid 4.1 cm right upper lobe mass, highly suspicious for primary bronchogenic carcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: imaging suspicious for nodal metastases, not confirmed by pathology",
+        "quote": "FDG-avid right hilar, right lower paratracheal and subcarinal lymph nodes, suspicious for nodal metastases.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: final cytology of EBUS-TBNA shows no malignant cells and is nondiagnostic; no pathology of NSCLC",
+        "quote": "No malignant cells identified; specimen nondiagnostic.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_brookdale_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "nsclc: treating pulmonologist states tissue diagnosis has not been established",
+        "quote": "Tissue diagnosis has not been established. EBUS-TBNA nondiagnostic.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_brookdale_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "Works as graphic designer, mostly desk work.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harlan_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FDG-avid right hilar, right lower paratracheal and subcarinal lymph nodes, suspicious for nodal metastases.",
+        "page": 3,
+        "why": "Imaging suggests spread to hilar and mediastinal nodes, though not pathology-confirmed",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "RUL lung mass with FDG-avid ipsilateral hilar and mediastinal nodes, clinically suspicious for primary lung malignancy.",
+        "page": 4,
+        "why": "Treating pulmonologist suspects lung malignancy with nodal involvement",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CT-guided transthoracic core biopsy of RUL mass scheduled 08/21/2026 at Brookdale Regional Hospital IR",
+        "page": 4,
+        "why": "Biopsy pending, could provide the pathology needed",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology (CT-guided core biopsy of RUL mass, scheduled 08/21/2026) from Brookdale Regional Hospital",
+      "Brookdale Regional Hospital cytopathology/IR records (request unanswered)",
+      "Full final cytology report CY26-02217 (only a summary in clinic note)",
+      "CT chest with contrast report from Harlan Falls Hospital 05/20/2026",
+      "Brain MRI result",
+      "Oncology/thoracic tumor board notes and staging",
+      "Current work activity and earnings information (the PCP note says he works as a graphic designer; the 05/12/2026 letter gave 2 weeks off)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.594269037246704,
+    "input_tokens": 5471,
+    "output_tokens": 1146
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "x044",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:06:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "MRI 06/18/2026 LI-RADS LR-5 (definitely HCC), segment 8 4.2 cm",
+        "quote": "LI-RADS category: LR-5 (definitely HCC).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 1,284 ng/mL (ref < 8.3)",
+        "quote": "AFP 1,284 ng/mL (ref < 8.3), up from 37 ng/mL in 02/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rogue_basin_liver_and_digestive_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-09",
+        "quote": "Visit:\n07/09/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rogue_basin_liver_and_digestive_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-18",
+        "quote": "Exam date:\n06/18/2026 15:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-20",
+        "quote": "Exam date:\n05/20/2026 09:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work as hair stylist 06/01/2026 (cannot stand through a full shift).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rogue_basin_liver_and_digestive_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Tired all the time, belly bloating",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cirrhosis of the liver",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Tired all the time, belly bloating",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound only, US-3 positive lesion, no pathology (superseded by MRI)",
+        "quote": "US LI-RADS category US-3 (positive).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_fork_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: no pathology; diagnosis made by imaging and AFP, biopsy not planned",
+        "quote": "percutaneous biopsy not required for diagnosis and not planned.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_rogue_basin_liver_and_digestive_clinic_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "LI-RADS category: LR-5 (definitely HCC).",
+        "page": 3,
+        "why": "MRI diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP 1,284 ng/mL (ref < 8.3), up from 37 ng/mL in 02/2026.",
+        "page": 4,
+        "why": "markedly elevated AFP",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Hepatocellular carcinoma, segment 8, 4.2 cm, arising in cirrhosis.",
+        "page": 4,
+        "why": "treating hepatologist diagnosis of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work as hair stylist 06/01/2026 (cannot stand through a full shift).",
+        "page": 4,
+        "why": "work stopped due to symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Dated lab report of the AFP result (the value is only quoted in the clinic note)",
+      "Tumor board outcome 07/14/2026 and treatment plan",
+      "Staging chest CT result",
+      "Marlow Falls Family Medicine records (Dr. Okafor), request unanswered",
+      "Earlier AFP result 02/2026",
+      "Pathology if any biopsy or resection is later done",
+      "Follow-up hepatology notes after tumor board"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.010838747024536,
+    "input_tokens": 5078,
+    "output_tokens": 1093
+  }
+}

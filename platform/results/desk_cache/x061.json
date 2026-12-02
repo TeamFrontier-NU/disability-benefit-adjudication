@@ -1,0 +1,170 @@
+{
+  "case_id": "x061",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:36+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Young-onset Alzheimer's disease dementia, mild-to-moderate stage, with symptom onset at about age 56.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_valley_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 17/30 today (04/08/2025: 20/30; PCP 10/22/2024: 22/30). FAQ 19/30.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_valley_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "Neuropsychological evaluation (06/17/2025, Dr. T. Okafor, PhD): impaired delayed recall, executive function and visuospatial skills, consistent with an amnestic Alzheimer-type profile.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_valley_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "yes",
+        "quote": "MoCA 22/30 (lost points: delayed recall 1/5, serial 7s, cube copy, date).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-03",
+        "quote": "Visit:\n12/03/2025 09:40",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_valley_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2024-10-22",
+        "quote": "Visit:\n10/22/2024 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 05/30/2025.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cumberland_valley_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "she stopped work 05/30/2025 after her boss said the mistakes were too much.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Alzheimer's disease - early onset",
+        "quote": "Conditions (3.A): Alzheimer's disease - early onset; Memory loss, gets confused and lost; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Memory loss, gets confused and lost",
+        "quote": "Conditions (3.A): Alzheimer's disease - early onset; Memory loss, gets confused and lost; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Progressive decline over 15 months by serial MoCA (22, 20, 17), with functional dependence in finances, medication management, driving and some basic ADLs.",
+        "page": 3,
+        "why": "Documents progressive dementia with cognitive scores",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuropsychological testing, MRI and CSF biomarkers support the diagnosis (NIA-AA); vascular and metabolic contributors excluded as primary cause.",
+        "page": 3,
+        "why": "Neurologist's diagnosis supported by objective testing and biomarkers",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CSF (LP)\n07/15/2025",
+        "page": 3,
+        "why": "CSF biomarkers (low Abeta42/40, elevated p-tau) support Alzheimer's",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Young-onset Alzheimer's disease dementia, mild-to-moderate stage, with symptom onset at about age 56.",
+        "page": 3,
+        "why": "Diagnosis made at age 59, before 65",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work 05/30/2025.",
+        "page": 3,
+        "why": "Not working, consistent with severity",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pine Ridge Regional Hospital ED records (03/2025) - request unanswered",
+      "Neurology initial visit note 04/08/2025",
+      "Full neuropsychological report 06/17/2025 (Dr. Okafor)",
+      "MRI brain report 04/22/2025 and CSF lab report 07/15/2025",
+      "Employer statement / work activity and earnings records",
+      "Any neurology records after 12/03/2025"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.701529502868652,
+    "input_tokens": 4819,
+    "output_tokens": 1208
+  }
+}

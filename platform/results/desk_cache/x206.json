@@ -1,0 +1,160 @@
+{
+  "case_id": "x206",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:22:38+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.emg",
+        "value": "EMG/NCS consistent with motor neuron disease (ALS)",
+        "quote": "IMPRESSION: Widespread active and chronic denervation in the bulbar, cervical, thoracic",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.emg",
+        "value": "EMG impression consistent with amyotrophic lateral sclerosis",
+        "quote": "and lumbosacral regions, consistent with a motor neuron disease (amyotrophic lateral",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "Neurologist (neuromuscular) diagnoses ALS",
+        "quote": "Diagnosis: Amyotrophic lateral sclerosis (ALS), meeting Gold Coast criteria, with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_desert_ridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-04",
+        "quote": "Date of\nstudy:\n06/04/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-09",
+        "quote": "Visit:\n07/09/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work 06/12/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_neuroscience_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 06/12/2026 because I could no longer type or hold a pen.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease) - weakness in both hands and arms",
+        "quote": "Conditions (3.A): ALS (Lou Gehrig's disease) - weakness in both hands and arms; Slurred speech and trouble swallowing; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Diagnosis: Amyotrophic lateral sclerosis (ALS), meeting Gold Coast criteria, with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 4,
+        "why": "Neurologist's ALS diagnosis after exclusion of mimics",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "consistent with a motor neuron disease (amyotrophic lateral",
+        "page": 3,
+        "why": "EMG/NCS findings supporting ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Progressive upper and lower motor neuron findings with spread across regions, EMG evidence of widespread denervation, and exclusion of mimics",
+        "page": 4,
+        "why": "Clinical basis for diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Riluzole 50 mg BID started today; LFTs in 4 weeks.",
+        "page": 4,
+        "why": "Disease-specific treatment started",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work 06/12/2026.",
+        "page": 4,
+        "why": "Work stopped, functional decline",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Copper Basin Pulmonary Associates records (PFTs, NIV planning), requested 09/02/2026, not received",
+      "Initial neurology consult of 05/21/2026 at Sonoran Neuroscience Center",
+      "Genetic panel results (C9orf72, SOD1, TARDBP, FUS), pending",
+      "MRI C-spine report of 05/29/2026 and MRI brain report",
+      "Speech-language pathology swallow evaluation",
+      "Employer/payroll records to confirm work stop and earnings after onset",
+      "ALS Clinic multidisciplinary visit notes and follow-up ALSFRS-R/FVC"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.056699991226196,
+    "input_tokens": 5408,
+    "output_tokens": 1200
+  }
+}

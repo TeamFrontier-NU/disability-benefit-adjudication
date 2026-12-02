@@ -1,0 +1,171 @@
+{
+  "case_id": "x225",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:06+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "B. RIGHT UPPER LOBE, ENDOBRONCHIAL (FORCEPS) BIOPSY: HIGH-GRADE NEUROENDOCRINE CARCINOMA, SMALL CELL TYPE (ICD-O-3 8041/3).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harmon_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "The morphology and immunophenotype (below) fall within the thoracic high-grade NEC category (WHO Classification of Thoracic Tumours, 5th ed.) and are those of the pulmonary primary type.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harmon_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-03",
+        "quote": "Visit:\n08/03/2026 08:45",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_creek_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Visit:\n09/02/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_tri_rivers_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-10",
+        "quote": "Visit:\n11/10/2026 09:50",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_tri_rivers_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Reports fatigue 4/10, nausea days 2-4 controlled, cough improved, no hemoptysis since 09/20. Appetite fair. Wt stable. Walks 1/4\nmile slowly with rest. Wife drives him. Not working.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_tri_rivers_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 08/10/2026, the day I coughed up blood on my route.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to liver, getting chemo",
+        "quote": "Conditions (3.A): Lung cancer - spread to liver, getting chemo; Coughing up blood, short of breath; Diabetes, high blood pressure",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: the cancer is small cell type, not NSCLC, so the NSCLC pathology rule does not apply",
+        "quote": "HIGH-GRADE NEUROENDOCRINE CARCINOMA, SMALL CELL TYPE (ICD-O-3 8041/3).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harmon_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: liver lesions are metastases from lung primary, not hepatocellular carcinoma",
+        "quote": "FDG-avid liver (segments 6, 8) and right adrenal lesions, compatible with distant metastases.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_volunteer_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. LYMPH NODE, STATION 7, EBUS-TBNA: POSITIVE FOR MALIGNANCY. METASTATIC HIGH-GRADE NEUROENDOCRINE CARCINOMA, SMALL CELL TYPE (ICD-O-3 8041/3).",
+        "page": 3,
+        "why": "Pathology showing small cell carcinoma, lung biopsy and node",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Staging: ES-SCLC, cT3 N3 M1c (Stage IVB, AJCC 8th ed.). VALG: extensive.",
+        "page": 6,
+        "why": "Oncologist documents extensive-stage small cell lung cancer with metastases",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "FDG-avid liver (segments 6, 8) and right adrenal lesions, compatible with distant metastases.",
+        "page": 4,
+        "why": "Imaging of distant metastases",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt not able to continue driving route. Intent of therapy: palliative.",
+        "page": 6,
+        "why": "Unable to work; palliative intent",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working.",
+        "page": 7,
+        "why": "Not working currently, on chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Mid-State Urgent Care records (07/2026 visit and chest X-ray) - request unanswered",
+      "Brain MRI report 09/04/2026 (only mentioned in oncology note)",
+      "CT chest/abdomen/pelvis report 11/03/2026",
+      "Bronchoscopy/EBUS procedure note from Dr. Castellanos",
+      "Pulmonology records",
+      "Employer/earnings records to confirm work ended 08/10/2026",
+      "Oncology records after 11/10/2026, including 12/01/2026 visit"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.574972629547119,
+    "input_tokens": 8902,
+    "output_tokens": 1414
+  }
+}

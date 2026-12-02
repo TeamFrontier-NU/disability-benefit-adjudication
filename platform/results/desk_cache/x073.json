@@ -1,0 +1,137 @@
+{
+  "case_id": "x073",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:50+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Fibromyalgia - pain everywhere",
+        "quote": "Conditions (3.A): Fibromyalgia - pain everywhere; Depression; Can't sleep, tired all the time",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Depression",
+        "quote": "Conditions (3.A): Fibromyalgia - pain everywhere; Depression; Can't sleep, tired all the time",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Can't sleep, tired all the time",
+        "quote": "Conditions (3.A): Fibromyalgia - pain everywhere; Depression; Can't sleep, tired all the time",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-24",
+        "quote": "Visit:\n09/24/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_bay_harbor_rheumatology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-27",
+        "quote": "Visit:\n10/27/2026 08:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_county_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 03/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_county_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work was 03/09/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Pain \"everywhere\" for about 2 years, gradually worse; marked increase since 02/2026.",
+        "page": 2,
+        "why": "Chronic, worsening pain consistent with alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fibromyalgia (M79.7), meets 2016 ACR/AAPT criteria.",
+        "page": 3,
+        "why": "Rheumatologist diagnosis of the main alleged condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Depression, moderate (PHQ-9 11).",
+        "page": 4,
+        "why": "Documented depression with a moderate score",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reports he can walk about a block, sit 30 min before shifting.",
+        "page": 4,
+        "why": "Reported functional limits",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I quit because I could no longer lift or stand a full shift.",
+        "page": 5,
+        "why": "Claimant reports work stopped because of limits",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Lakeshore Urgent Care records (requested 11/10/2026, no response)",
+      "Lumbar MRI report from 2025",
+      "Sleep study results (scheduled 12/2026)",
+      "Work-status or functional capacity form from the treating physician",
+      "PT and behavioral health treatment records",
+      "Employer and earnings records for 2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.249018669128418,
+    "input_tokens": 4364,
+    "output_tokens": 816
+  }
+}

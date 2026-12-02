@@ -1,0 +1,126 @@
+{
+  "case_id": "x217",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:35+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "gbm.pathology",
+        "value": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 on surgical neuropathology (claimant-submitted portal copy)",
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_pathology_report_copy_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Brain cancer (glioblastoma) - had surgery May 2026",
+        "quote": "Conditions (3.A): Brain cancer (glioblastoma) - had surgery May 2026; Seizures; Weak left hand and arm",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-01",
+        "quote": "Visit:\n06/01/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: discharge summary and clinic note show only frozen section high-grade glial neoplasm, final diagnosis pending (as of 06/01/2026)",
+        "quote": "Intraoperative frozen section only: high-grade glial neoplasm.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: MRI impression of high-grade glioma is imaging only, no pathology",
+        "quote": "Impression: most consistent with high-grade glioma; metastasis and abscess considered less likely.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Work: remain off work;",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "GLIOBLASTOMA, IDH-WILDTYPE, CNS WHO GRADE 4.",
+        "page": 5,
+        "why": "Neuropathology report of resected tumor states glioblastoma, WHO grade 4 (claimant portal copy, not yet confirmed by official release)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings meet current WHO criteria for glioblastoma, IDH-wildtype.",
+        "page": 5,
+        "why": "Neuropathologist comment confirms diagnosis",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Right parietal craniotomy with image-guided resection of tumor, Dr. Hartwell.",
+        "page": 2,
+        "why": "Surgical resection of the tumor on 05/21/2026 matches the pathology specimen",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "4.1 x 3.6 cm ring-enhancing right parietal mass with central necrosis and extensive surrounding T2/FLAIR signal, 4 mm leftward midline shift.",
+        "page": 2,
+        "why": "Imaging consistent with high-grade glioma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "left hand function and seizure risk preclude assembly work for now.",
+        "page": 4,
+        "why": "Treating surgeon states he cannot do his work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Official surgical pathology report for case NS26-02207 released directly from Cascade Valley Pathology (request unanswered)",
+      "Evergreen Cancer Institute neuro-oncology records (Dr. Tran), including tumor board review and treatment plan (request unanswered)",
+      "Follow-up neurosurgery notes after 06/01/2026 reviewing the final pathology",
+      "Post-treatment imaging and radiation/chemotherapy records",
+      "Cedar Bluff Family Medicine records",
+      "Work history and earnings information to confirm not working above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.526975154876709,
+    "input_tokens": 5499,
+    "output_tokens": 1075
+  }
+}

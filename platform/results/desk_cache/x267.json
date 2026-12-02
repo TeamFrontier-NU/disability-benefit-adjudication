@@ -1,0 +1,202 @@
+{
+  "case_id": "x267",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:39+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "ALS diagnosed by neuromuscular neurologist",
+        "quote": "Amyotrophic lateral sclerosis (ALS), limb onset with bulbar involvement, diagnosed today.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_neuromuscular_clinic_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.emg",
+        "value": "EMG diagnostic of motor neuron disease consistent with ALS",
+        "quote": "Widespread active and chronic denervation in bulbar, cervical, thoracic and lumbosacral regions with normal sensory studies, diagnostic of a motor neuron disease process consistent with amyotrophic lateral sclerosis.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_neuromuscular_clinic_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit: 09/22/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_neuromuscular_clinic_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Study date: 08/11/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_calapooia_valley_neuromuscular_clinic_re",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-02",
+        "quote": "Visit: 06/02/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_calapooia_valley_medical_center_neurolog",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-14",
+        "quote": "Visit: 04/14/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "former long-haul driver (last worked 05/29/2026)",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_calapooia_valley_medical_center_neurolog",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 05/29/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS",
+        "quote": "ALS - Lou Gehrig's disease (told this fall)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "hand weakness",
+        "quote": "Weakness in both hands and arms, cannot grip or hold things",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "speech and swallowing",
+        "quote": "Slurred speech and trouble swallowing",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "als: early evaluation, motor neuron disease concern only, no diagnosis established",
+        "quote": "Right hand weakness with fasciculations, concerning for motor neuron disease; no diagnosis established at this visit.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: neurology consult, ALS neither confirmed nor excluded, no diagnosis made",
+        "quote": "ALS can be neither confirmed nor excluded on today's examination. No diagnosis made.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_calapooia_valley_medical_center_neurolog",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Amyotrophic lateral sclerosis (ALS), limb onset with bulbar involvement, diagnosed today.",
+        "page": 6,
+        "why": "Neurologist's definitive ALS diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "diagnostic of a motor neuron disease process consistent with amyotrophic lateral sclerosis.",
+        "page": 5,
+        "why": "EMG/NCS supports ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Combined upper and lower motor neuron signs in bulbar, cervical and lumbosacral regions with progression over 6 months; meets Gold Coast criteria.",
+        "page": 6,
+        "why": "Clinical criteria met",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Multifocal motor neuropathy and other mimics excluded by NCS and labs.",
+        "page": 6,
+        "why": "Mimics excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "she is no longer able to perform commercial driving or any work requiring hand use.",
+        "page": 6,
+        "why": "Functional loss, not working",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cervical MRI report (06/05/2026) and swallow study/video-fluoroscopy report from Calapooia Valley Radiology (requested, not received)",
+      "Hawthorne Physical Therapy records (no response)",
+      "Genetic testing results (C9orf72, SOD1, FUS, TARDBP)",
+      "Follow-up neuromuscular/ALS clinic notes after 09/22/2026 including FVC and ALSFRS-R",
+      "Work history/earnings records to confirm no work since 05/29/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.568950414657593,
+    "input_tokens": 8325,
+    "output_tokens": 1313
+  }
+}

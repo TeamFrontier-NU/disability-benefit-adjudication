@@ -1,0 +1,171 @@
+{
+  "case_id": "x138",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:39+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Diagnosis: amyotrophic lateral sclerosis, spinal onset (right upper limb), meeting Gold Coast criteria with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_neuromuscular_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.emg",
+        "value": "yes",
+        "quote": "IMPRESSION: Widespread active and chronic denervation in the bulbar, cervical, thoracic and lumbosacral regions, diagnostic of a motor neuron disease and consistent with amyotrophic lateral sclerosis.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_neuromuscular_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Amyotrophic lateral sclerosis (G12.21), diagnosed 04/22/2026 by Dr. Raman, Coastal Neuromuscular Institute, EMG-supported; progressing, ALSFRS-R 34/48 today.",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_saltmarsh_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-20",
+        "quote": "Visit:\n02/20/2026 10:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_pines_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-22",
+        "quote": "Visit:\n04/22/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_coastal_neuromuscular_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-19",
+        "quote": "Visit:\n08/19/2026 09:30",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_saltmarsh_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work as transit bus driver 02/13/2026, could not safely grip the wheel.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_pines_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She stopped work 02/13/2026 because she could not safely drive.",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak hands and arms, muscle twitching, cannot grip or hold things",
+        "quote": "Conditions (3.A): Weak hands and arms, muscle twitching, cannot grip or hold things; Slurred speech, getting worse; Type 2 diabetes; High blood pressure",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Slurred speech, getting worse",
+        "quote": "Conditions (3.A): Weak hands and arms, muscle twitching, cannot grip or hold things; Slurred speech, getting worse; Type 2 diabetes; High blood pressure",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Diagnosis: amyotrophic lateral sclerosis, spinal onset (right upper limb), meeting Gold Coast criteria with upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions.",
+        "page": 7,
+        "why": "Neurologist's ALS diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "IMPRESSION: Widespread active and chronic denervation in the bulbar, cervical, thoracic and lumbosacral regions, diagnostic of a motor neuron disease and consistent with amyotrophic lateral sclerosis.",
+        "page": 5,
+        "why": "EMG/NCS findings supporting ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Amyotrophic lateral sclerosis (G12.21), diagnosed 04/22/2026 by Dr. Raman, Coastal Neuromuscular Institute, EMG-supported; progressing, ALSFRS-R 34/48 today.",
+        "page": 9,
+        "why": "ALS clinic confirms diagnosis, progression",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work as transit bus driver 02/13/2026, could not safely grip the wheel.",
+        "page": 2,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Total 34/48 (41/48 on 05/2026 intake).",
+        "page": 8,
+        "why": "Documented functional decline",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bayside Pulmonary Associates breathing test (requested, no response)",
+      "Records of the 03/11/2026 first neurology visit and the 05/2026 ALS clinic intake",
+      "Genetic testing results (C9orf72, SOD1) sent 04/22/2026",
+      "MBS swallow study results",
+      "Spinal tap (lumbar puncture) results mentioned on SSA-3368",
+      "Haverton Imaging Center MRI reports 03/2026",
+      "Speech-language pathology and PT/OT reports"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.393339157104492,
+    "input_tokens": 10228,
+    "output_tokens": 1426
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "case_id": "x035",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:05:18+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer",
+        "quote": "Conditions (3.A): Stomach cancer; Bleeding ulcer, anemia; Back pain",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: pathology nondiagnostic, no malignancy identified; malignancy only suspected on endoscopy/CT",
+        "quote": "NO MALIGNANCY IDENTIFIED IN THE TISSUE SUBMITTED.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_bluff_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: no tissue diagnosis of malignancy obtained; metastasis not established (nodes possibly reactive, liver lesion indeterminate)",
+        "quote": "No tissue diagnosis of malignancy has been obtained to date.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gulf_plains_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: pathology does not show gastric cancer; sampling inadequate, repeat biopsy recommended",
+        "quote": "NONDIAGNOSTIC; SAMPLING INADEQUATE TO EXCLUDE CARCINOMA.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_bluff_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: no definite distant metastasis on imaging",
+        "quote": "no definite hepatic metastasis",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_bluff_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-30",
+        "quote": "Visit:\n06/30/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gulf_plains_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "His last day at work was 04/20/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Ulcerated gastric body mass, 5 cm, malignancy suspected on endoscopic and CT appearance",
+        "page": 4,
+        "why": "Treating GI suspects gastric malignancy, though unconfirmed",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Possible perigastric lymphadenopathy, reactive versus metastatic.",
+        "page": 4,
+        "why": "Possible nodal spread, not established",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CEA 6.8 ng/mL (H, ref < 3.8 in smokers < 5.0).",
+        "page": 2,
+        "why": "Elevated tumor marker, nonspecific",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Weight loss continues.",
+        "page": 4,
+        "why": "Ongoing weight loss and symptoms support severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "His last day at work was 04/20/2026.",
+        "page": 5,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Repeat EGD with deeper biopsies and EUS pathology (scheduled 07/22/2026)",
+      "Staging imaging (PET/CT or MRI liver) results",
+      "Surgical oncology evaluation",
+      "Mesquite Creek Family Medicine records (Dr. Delgado, no response)",
+      "GI visit note of 05/12/2026",
+      "Evaluation of the 9 mm liver hypodensity"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.672731876373291,
+    "input_tokens": 5777,
+    "output_tokens": 950
+  }
+}

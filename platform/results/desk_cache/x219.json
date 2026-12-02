@@ -1,0 +1,164 @@
+{
+  "case_id": "x219",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:42+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - mass in right lung, ER doctor said it may be the small cell kind",
+        "quote": "Lung cancer - mass in right lung, ER doctor said it may be the small cell kind",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Coughing up blood, short of breath",
+        "quote": "Coughing up blood, short of breath",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-05",
+        "quote": "Visit:\n06/05/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_creek_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-22",
+        "quote": "Exam date:\n06/22/2026 17:48",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-04",
+        "quote": "Visit:\n08/04/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cascade_chest_and_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Still not working.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cascade_chest_and_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: imaging and clinical suspicion only, no final pathology; histologic type cannot be determined by imaging",
+        "quote": "Histologic type cannot be determined by imaging.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: clinician concern for small cell only; final histology pending and non-small cell not excluded",
+        "quote": "raises concern for small cell lung carcinoma, but non-small cell carcinoma has not been excluded.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cascade_chest_and_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: preliminary ROSE shows malignant cells only, typing deferred; not a final pathology diagnosis",
+        "quote": "preliminary \"malignant cells present, typing deferred to final\"",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cascade_chest_and_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "nsclc: nodal enlargement on CT suspicious for metastases but no pathology of NSCLC",
+        "quote": "Right paratracheal and subcarinal adenopathy, suspicious for nodal metastases.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "4.4 cm right hilar mass with right upper lobe bronchial narrowing and post-obstructive consolidation, highly suspicious for malignancy, most likely primary bronchogenic carcinoma.",
+        "page": 3,
+        "why": "Imaging suggests lung cancer, though not pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Right paratracheal and subcarinal adenopathy, suspicious for nodal metastases.",
+        "page": 3,
+        "why": "Possible nodal spread beyond the hilum",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "preliminary \"malignant cells present, typing deferred to final\"",
+        "page": 4,
+        "why": "Preliminary cytology shows malignancy, final typing pending",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Still not working.",
+        "page": 4,
+        "why": "Not working since onset, supports severity",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Final EVMC pathology report for EBUS-TBNA and endobronchial biopsy of 07/21/2026 (histologic type)",
+      "PET/CT and staging imaging",
+      "MRI brain",
+      "Oncology consultation and treatment records",
+      "Formal radiology read of 06/05/2026 chest X-ray",
+      "Records of ED visit 06/22/2026",
+      "Repeat BMP and follow-up pulmonary notes after 08/04/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.8203277587890625,
+    "input_tokens": 5228,
+    "output_tokens": 1073
+  }
+}

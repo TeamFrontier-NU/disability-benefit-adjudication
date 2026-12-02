@@ -1,0 +1,173 @@
+{
+  "case_id": "x213",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:23:16+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Acute leukemia - blood cancer, white blood count extremely high",
+        "quote": "Acute leukemia - blood cancer, white blood count extremely high",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Constant tiredness and night sweats",
+        "quote": "Constant tiredness and night sweats",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Asthma",
+        "quote": "Conditions (3.A): Acute leukemia - blood cancer, white blood count extremely high; Constant tiredness and night sweats; Asthma",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Arrival:\n03/12/2026 14:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-23",
+        "quote": "Visit:\n04/23/2026 10:20",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED impression of possible acute leukemia pending work-up; later pathology showed CLL, not acute leukemia",
+        "quote": "Marked leukocytosis with circulating blast-like cells, concerning for acute leukemia. Final classification pending smear review, flow cytometry and bone marrow.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: claimant portal printout and margin note say acute leukemia, but the final pathology shows CLL",
+        "quote": "Your white blood cell count was very high. Possible acute leukemia.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: hematopathology states no evidence of acute leukemia; diagnosis is CLL/SLL",
+        "quote": "NO EVIDENCE OF ACUTE LEUKEMIA: CD34-positive blasts less than 1% by flow cytometry; 1% by manual 500-cell differential.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: treating hematologist states chronic, not acute leukemia",
+        "quote": "This is a chronic leukemia, not acute leukemia; no leukemia-directed treatment is indicated.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "acute_leuk: pathology diagnosis is CLL/SLL with no increase in myeloblasts or lymphoblasts",
+        "quote": "There are no myeloblasts or lymphoblasts in increased number.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 03/12.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tri_county_hematology_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Chronic lymphocytic leukemia (CLL), Rai stage 0 (lymphocytosis only), Binet A.",
+        "page": 6,
+        "why": "Documents a real leukemia diagnosis (chronic), though not the acute leukemia the rule requires.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has not worked since 03/12.",
+        "page": 6,
+        "why": "Supports work stoppage at the alleged onset date.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue 2-3/10 most days, occasional night sweats (about 1 per week, not drenching).",
+        "page": 6,
+        "why": "Documents ongoing symptoms the claimant alleges.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "WBC\n74.9 K/uL",
+        "page": 6,
+        "why": "Persistently markedly elevated white count on 04/23/2026.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Maple Ridge Family Medicine (Dr. Whitfield) records, requested with no response",
+      "Hematology follow-up after 07/2026 with repeat CBC to show progression or treatment",
+      "Functional or work-capacity information on fatigue and asthma limitations",
+      "Employer or work history information for the warehouse job and earnings since 03/12/2026",
+      "Pulmonary function testing or asthma records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.280876636505127,
+    "input_tokens": 8247,
+    "output_tokens": 1241
+  }
+}

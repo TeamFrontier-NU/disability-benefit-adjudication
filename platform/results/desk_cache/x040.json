@@ -1,0 +1,200 @@
+{
+  "case_id": "x040",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:06:00+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED (GRADE 3), with poorly cohesive (signet ring cell) features, approximately 40% of tumor.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_osage_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "Findings are those of primary gastric adenocarcinoma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_osage_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "metastatic adenocarcinoma, poorly differentiated with signet ring cell features, immunoprofile (CK7+, CK20 focal, CDX2 focal, HepPar-1 neg, Glypican-3 neg) consistent with metastasis from gastric primary.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Given biopsy-proven hepatic metastases and peritoneal disease, this gastric adenocarcinoma is unresectable; there is no role for gastrectomy with curative intent.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Biopsy-proven stage IV gastric adenocarcinoma with liver and peritoneal metastases.",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_oncology_group_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-03",
+        "quote": "Visit: 09/03/2026 10:30",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-10",
+        "quote": "Visit: 11/10/2026 09:20",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_oncology_group_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 08/02/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not been able to work since 08/02/2026.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_oncology_group_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tumor in stomach, bleeding, bad pain, can't eat",
+        "quote": "Conditions (3.A): Tumor in stomach, bleeding, bad pain, can't eat; Low blood count, weak and dizzy; Sugar (diabetes)",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: liver lesions are metastases from gastric primary; biopsy HepPar-1 and Glypican-3 negative, AFP normal, not hepatocellular carcinoma",
+        "quote": "AFP 3.1 ng/mL <8.3",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: liver biopsy shows metastatic gastric adenocarcinoma, not HCC",
+        "quote": "HepPar-1 neg, Glypican-3 neg",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_gateway_cancer_and_surgical_associates_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED (GRADE 3), with poorly cohesive (signet ring cell) features, approximately 40% of tumor.",
+        "page": 4,
+        "why": "Gastric biopsy pathology confirms gastric adenocarcinoma.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "metastatic adenocarcinoma, poorly differentiated with signet ring cell features, immunoprofile (CK7+, CK20 focal, CDX2 focal, HepPar-1 neg, Glypican-3 neg) consistent with metastasis from gastric primary.",
+        "page": 7,
+        "why": "Liver biopsy shows distant metastasis from the gastric primary.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "this gastric adenocarcinoma is unresectable; there is no role for gastrectomy with curative intent.",
+        "page": 7,
+        "why": "Surgical oncologist states the cancer is unresectable.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Biopsy-proven stage IV gastric adenocarcinoma with liver and peritoneal metastases.",
+        "page": 9,
+        "why": "Oncologist confirms stage IV disease on chemotherapy.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Goals of care: palliative intent therapy, disease not curable.",
+        "page": 9,
+        "why": "Treating oncologist documents the disease is not curable.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "He is not able to work.",
+        "page": 9,
+        "why": "Treating oncologist states he cannot work.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cedar Bluff Family Medicine (Dr. Nwosu) records, requests unanswered",
+      "Cedar Bluff Urgent Care records (07/21/2026)",
+      "Liver biopsy pathology report MS26-07712 itself (only described in the consult note)",
+      "11/03/2026 restaging CT report",
+      "Germline testing results",
+      "Palliative care records",
+      "Work and earnings history, since the claimant was a home health aide"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.830189228057861,
+    "input_tokens": 12297,
+    "output_tokens": 1514
+  }
+}

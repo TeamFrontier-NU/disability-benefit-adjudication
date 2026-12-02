@@ -1,0 +1,188 @@
+{
+  "case_id": "x030",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:04:41+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "meso.pathology",
+        "value": "yes",
+        "quote": "A. PLEURA, RIGHT PARIETAL, THORACOSCOPIC BIOPSIES: MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_pines_medical_center_surgical_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Fluid around right lung, trouble breathing",
+        "quote": "Fluid around right lung, trouble breathing",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Possible mesothelioma - asbestos cancer of the lung lining",
+        "quote": "Possible mesothelioma - asbestos cancer of the lung lining",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Right chest pain, tired all the time",
+        "quote": "Right chest pain, tired all the time",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_heron_bay_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work 11/07/2025; she could not go back after she got sick the week after.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-18",
+        "quote": "Visit: 12/18/2025 09:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_suncoast_pulmonary_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-03",
+        "quote": "Visit: 03/03/2026 10:10",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_heron_bay_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: pleural fluid cytology only showed atypical mesothelial cells, negative for definitive malignancy (superseded by later biopsy pathology)",
+        "quote": "ATYPICAL MESOTHELIAL CELLS PRESENT. Negative for definitive evidence of malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: CT imaging only, concerning for mesothelioma, no pathology",
+        "quote": "concerning for malignant pleural mesothelioma",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "meso: frozen section favoring mesothelioma, final diagnosis deferred to permanent sections",
+        "quote": "malignant neoplasm, favor mesothelioma, final diagnosis deferred to permanent sections with immunohistochemistry",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_gulf_pines_medical_center_surgical_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "MALIGNANT MESOTHELIOMA, EPITHELIOID TYPE.",
+        "page": 6,
+        "why": "Biopsy pathology confirms malignant mesothelioma, the key finding for the rule",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Epithelioid malignant pleural mesothelioma, biopsy-proven (VATS pleural bx, GPMC SP26-00731, 01/16/2026).",
+        "page": 7,
+        "why": "Treating oncologist confirms the biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Unlike the benign reactive mesothelial proliferation, there is unequivocal stromal invasion.",
+        "page": 6,
+        "why": "Pathology rules out a reactive process",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "02/10/2026 C1D1 cisplatin 75 mg/m2 / pemetrexed 500 mg/m2 / pembrolizumab 200 mg q21d.",
+        "page": 7,
+        "why": "Active chemotherapy for the malignancy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to her work as a mechanic.",
+        "page": 8,
+        "why": "Oncologist states she cannot do her past work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day of work 11/07/2025; she could not go back after she got sick the week after.",
+        "page": 9,
+        "why": "Work stopped at about the alleged onset, so no substantial work activity",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Primary care records from Palmetto Shores Primary Care (A. Boyd, MD) - requests unanswered",
+      "PET/CT report of 01/22/2026 from Coastal Imaging Center - requests unanswered",
+      "Restaging CT chest/abdomen after cycle 3 (~03/31/2026)",
+      "Oncology notes after 03/03/2026, including the 03/24/2026 C3D1 visit",
+      "Earnings record or employer statement confirming no work since onset",
+      "Full PFT report and any functional assessment from treating sources"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.467078447341919,
+    "input_tokens": 10070,
+    "output_tokens": 1366
+  }
+}

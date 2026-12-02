@@ -1,0 +1,203 @@
+{
+  "case_id": "x250",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:00+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.emg",
+        "value": "yes",
+        "quote": "Widespread active and chronic denervation in bulbar, cervical, thoracic and lumbosacral regions, with fasciculation potentials; findings are consistent with amyotrophic lateral sclerosis.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Amyotrophic lateral sclerosis (ALS), clinically definite by revised El Escorial criteria, with UMN and LMN signs in bulbar, cervical and lumbosacral regions.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "62-year-old R-handed F with definite ALS, spinal and bulbar onset-pattern with R hand predominance, progressing",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-15",
+        "quote": "VISIT 09/15/2025 09:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oakridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-10",
+        "quote": "VISIT 11/10/2025 14:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_oakridge_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-09",
+        "quote": "Study date:",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-24",
+        "quote": "Visit:\n02/24/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-18",
+        "quote": "Visit:\n11/18/2025",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_heartland_patient_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work as cashier 11/2025.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_heartland_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Cut to 3 shifts a week in 09/2025; last day worked 11/14/2025.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease)",
+        "quote": "Conditions (3.A): ALS (Lou Gehrig's disease); Weak hands, trouble swallowing and talking; High blood pressure",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak hands, trouble swallowing and talking",
+        "quote": "Weak hands, trouble swallowing and talking",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Amyotrophic lateral sclerosis (ALS), clinically definite by revised El Escorial criteria, with UMN and LMN signs in bulbar, cervical and lumbosacral regions.",
+        "page": 5,
+        "why": "Neurologist diagnosis of definite ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Widespread active and chronic denervation in bulbar, cervical, thoracic and lumbosacral regions, with fasciculation potentials; findings are consistent with amyotrophic lateral sclerosis.",
+        "page": 4,
+        "why": "EMG/NCS findings consistent with ALS",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Workup negative for mimics: TSH 2.1, B12 612, HbA1c 5.6%, SPEP/IFE neg, ANA neg, anti-GM1 neg, Lyme neg.",
+        "page": 5,
+        "why": "Mimics excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "MRI C-spine and brain 11/2025 (Heartland Imaging) reviewed: mild C5-6 and C6-7 spondylosis without cord compression or T2 signal change; brain normal.",
+        "page": 5,
+        "why": "Neurologist reviewed imaging, no alternative cause",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not a candidate for return to work.",
+        "page": 5,
+        "why": "Neurologist opinion on work incapacity; work stopped",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Heartland Regional Imaging MRI cervical spine and brain report 11/2025 (request unanswered)",
+      "Neurology initial visit note 11/18/2025 from Heartland",
+      "Swallow study / SLP evaluation results",
+      "Genetic testing results (C9orf72, SOD1) pending",
+      "Pulmonary function testing and ALSFRS-R flowsheet",
+      "Payroll or earnings records confirming work end date"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.08113956451416,
+    "input_tokens": 7134,
+    "output_tokens": 1375
+  }
+}

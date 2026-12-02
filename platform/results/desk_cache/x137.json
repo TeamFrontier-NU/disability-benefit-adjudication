@@ -1,0 +1,192 @@
+{
+  "case_id": "x137",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:31+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "Esophageal biopsy pathology shows invasive adenocarcinoma of the distal esophagus, arising in Barrett's esophagus",
+        "quote": "INVASIVE ADENOCARCINOMA, moderately differentiated (grade 2), arising in Barrett's esophagus.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_laurel_gap_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "esoph.pathology",
+        "value": "Pathologist states findings diagnostic of invasive adenocarcinoma on esophageal mass biopsy",
+        "quote": "Findings are\ndiagnostic of invasive adenocarcinoma.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_laurel_gap_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-10",
+        "quote": "Visit:\n12/10/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-14",
+        "quote": "Visit:\n01/14/2026 14:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_susquehanna_ridge_gastroenterology_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Procedure\ndate:\n01/22/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_laurel_gap_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day at work as a security guard was 12/05, says she got lightheaded and weak on shift and \"could not keep up with the stairs.\"",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Trouble swallowing, doctors say possible cancer of the esophagus",
+        "quote": "Trouble swallowing, doctors say possible cancer of the esophagus",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Acid reflux",
+        "quote": "Acid reflux",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging only (barium esophagram), neoplasm not excluded, no pathology at that point",
+        "quote": "which may represent a peptic stricture versus a neoplasm.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_laurel_gap_regional_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: CT concerning for malignancy, tissue diagnosis recommended, no pathology on imaging",
+        "quote": "Distal esophageal wall thickening, approximately 4.5 cm, concerning for esophageal malignancy.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_laurel_gap_regional_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: endoscopy impression highly suspicious, pathology pending at time of EGD (since resulted on 01/27/2026)",
+        "quote": "highly suspicious for esophageal carcinoma. Biopsies obtained; pathology\npending.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_laurel_gap_regional_medical_center_recor",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, moderately differentiated (grade 2), arising in Barrett's esophagus.",
+        "page": 7,
+        "why": "Surgical pathology from esophageal biopsy confirms esophageal carcinoma (adenocarcinoma)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Within the Barrett's segment, from\n34 to 38 cm from the incisors, there is a 4 cm circumferential, ulcerated, friable,\nnodular mass that narrows the lumen.",
+        "page": 6,
+        "why": "Endoscopic finding of obstructing esophageal mass corresponding to the biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Distal esophageal wall thickening, approximately 4.5 cm, concerning for esophageal malignancy.",
+        "page": 4,
+        "why": "CT supports an esophageal tumor and shows severity of disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Unintentional wt loss, scale at home down ~15 lb since summer.",
+        "page": 2,
+        "why": "Documents functional impact and weight loss",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last day at work as a security guard was 12/05, says she got lightheaded and weak on shift and \"could not keep up with the stairs.\"",
+        "page": 2,
+        "why": "Work stopped near alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cumberland Valley Medical Oncology records (Dr. Okafor), requests 04/20/2026 and 05/12/2026 unanswered",
+      "PET/CT and EUS staging reports",
+      "Any surgical or thoracic surgery evaluation of resectability",
+      "Oncology treatment plan and treatment records (chemo/radiation)",
+      "Current work and earnings information confirming no work since 12/2025",
+      "Records after 01/27/2026 from the GI practice regarding results discussion"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.227765321731567,
+    "input_tokens": 8686,
+    "output_tokens": 1436
+  }
+}

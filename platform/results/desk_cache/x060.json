@@ -1,0 +1,210 @@
+{
+  "case_id": "x060",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.pathology",
+        "value": "Hepatocellular carcinoma, moderately differentiated, on liver core biopsy",
+        "quote": "HEPATOCELLULAR CARCINOMA, moderately differentiated (WHO grade 2).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_aspen_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.pathology",
+        "value": "Pathology states findings diagnostic of HCC",
+        "quote": "Findings are diagnostic of hepatocellular carcinoma and exclude cholangiocarcinoma and metastatic carcinoma in this sample.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_aspen_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.pathology",
+        "value": "Oncology note confirms biopsy-proven HCC",
+        "quote": "Hepatocellular carcinoma, biopsy-proven (Aspen Ridge SP26-03318, 04/14/2026), segment 6, in HCV cirrhosis (SVR 2019).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_mesa_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 38.5 ng/mL, flagged high (ref <10.0), 10/22/2026",
+        "quote": "AFP 38.5 ng/mL H <10.0",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_mesa_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "AFP 11.2 ng/mL flagged high on 03/05/2026, described by the clinician as only borderline",
+        "quote": "AFP 11.2, only borderline.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_clearwater_liver_and_gi_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: MRI 03/19/2026 is LR-4 (probably HCC), not diagnostic imaging (LR-5)",
+        "quote": "LI-RADS LR-4 (probably HCC).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mountain_view_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound screening finding only, suspicious and not diagnostic",
+        "quote": "Suspicious for hepatocellular carcinoma; this is a screening ultrasound finding and is not diagnostic.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_mountain_view_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: new segment 8 observation LR-4 vs LR-5 on 10/21/2026 MRI, not read as diagnostic",
+        "quote": "new 1.2 cm segment 8 observation with arterial phase hyperenhancement and nonperipheral washout, LR-4 vs LR-5, new since 08/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_mesa_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-05",
+        "quote": "Visit: 03/05/2026 10:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_clearwater_liver_and_gi_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-27",
+        "quote": "Visit: 10/27/2026 14:00",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_mesa_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 04/17/2026 (assembler).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_mesa_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She kept working through the tests and stopped on 04/17/2026 after the biopsy.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Tired all the time, pain on right side",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "HEPATOCELLULAR CARCINOMA, moderately differentiated (WHO grade 2).",
+        "page": 5,
+        "why": "Biopsy pathology diagnoses HCC, meeting the pathology route.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Hepatocellular carcinoma, biopsy-proven (Aspen Ridge SP26-03318, 04/14/2026), segment 6, in HCV cirrhosis (SVR 2019).",
+        "page": 6,
+        "why": "Treating oncologist confirms biopsy-proven HCC.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP 38.5 ng/mL H <10.0",
+        "page": 6,
+        "why": "Rising elevated AFP with a possible recurrence.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "concerning for intrahepatic recurrence/new primary.",
+        "page": 6,
+        "why": "Possible recurrence after ablation.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to assembly work due to fatigue and pain and ongoing treatment.",
+        "page": 7,
+        "why": "Oncologist states she cannot return to work.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 04/17/2026 (assembler).",
+        "page": 6,
+        "why": "She has stopped work.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "CT abdomen 04/2026 radiology report from Aspen Ridge (request unanswered)",
+      "Silver Mesa Family Medicine (Dr. Okafor) records (request unanswered)",
+      "Tumor board note 11/03/2026 and outcome of the segment 8 observation (LR-5 on review or biopsy)",
+      "MRI reports 08/18/2026 and 10/21/2026",
+      "Ablation procedure report 05/12/2026",
+      "Earnings and work records to confirm work stopped 04/17/2026 and earnings after onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.933425188064575,
+    "input_tokens": 8010,
+    "output_tokens": 1598
+  }
+}

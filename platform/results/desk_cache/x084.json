@@ -1,0 +1,119 @@
+{
+  "case_id": "x084",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:49+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (see comment).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "Findings are diagnostic of adenocarcinoma arising in the setting of Barrett's esophagus.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Esophageal cancer - trouble swallowing, losing weight",
+        "quote": "Conditions (3.A): Esophageal cancer - trouble swallowing, losing weight; Acid reflux; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-10",
+        "quote": "Procedure\ndate:\n02/10/2026 09:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brandywine_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 12/2025 due to swallowing difficulty and fatigue.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_keystone_cancer_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (see comment).",
+        "page": 3,
+        "why": "Biopsy pathology from esophagoscopy showing esophageal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Esophageal adenocarcinoma, distal, cT3 N1 M0 (AJCC 8th, stage III), locally advanced.",
+        "page": 4,
+        "why": "Oncologist confirms esophageal cancer, locally advanced",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 12/2025 due to swallowing difficulty and fatigue.",
+        "page": 4,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work during treatment.",
+        "page": 4,
+        "why": "Treating oncologist states inability to work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Response from Harlan Ridge Family Practice (Dr. Pasqual), requested 03/04/2026 with no response",
+      "Staging EUS report 02/27/2026 and PET/CT report 03/03/2026",
+      "Radiation oncology notes and chemoradiation treatment records",
+      "Barium swallow report 01/26/2026",
+      "Post-treatment restaging and surgical records",
+      "Earnings/work history verification"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 4.392610788345337,
+    "input_tokens": 4729,
+    "output_tokens": 800
+  }
+}

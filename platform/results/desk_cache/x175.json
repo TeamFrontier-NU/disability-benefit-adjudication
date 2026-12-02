@@ -1,0 +1,191 @@
+{
+  "case_id": "x175",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:54+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Lower extremity motor 0/5 in all key muscle groups bilaterally.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "T8 burst fracture with retropulsion and complete spinal cord injury, neurological level T8, ASIA Impairment Scale A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Repeat ISNCSCI on 02/12/2026 was unchanged: no motor or sensory function below T8, no sacral sparing.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_rehabilitation_hospital_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "LEMS 0/50: no motor function in any lower extremity muscle group bilaterally.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_evergreen_rehabilitation_sci_clinic_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2025-12-20",
+        "quote": "She was alert on arrival, complaining of mid-back pain, and could not move or feel her legs.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-06-10",
+        "quote": "AIS A (complete), unchanged since the 12/27/2025 examination.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_evergreen_rehabilitation_sci_clinic_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Visit: 06/10/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_evergreen_rehabilitation_sci_clinic_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-27",
+        "quote": "The formal ISNCSCI examination on 12/27/2025 showed neurological level T8, no motor or sensory function below T8 and no sacral sparing, AIS A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_harbor_pines_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-12",
+        "quote": "Repeat ISNCSCI on 02/12/2026 was unchanged",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_evergreen_rehabilitation_hospital_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - paralyzed from the waist down after car accident",
+        "quote": "Conditions (3.A): Spinal cord injury - paralyzed from the waist down after car accident; Broken ribs and collapsed lung; Bladder and bowel do not work",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken ribs and collapsed lung",
+        "quote": "Conditions (3.A): Spinal cord injury - paralyzed from the waist down after car accident; Broken ribs and collapsed lung; Bladder and bowel do not work",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bladder and bowel do not work",
+        "quote": "Conditions (3.A): Spinal cord injury - paralyzed from the waist down after car accident; Broken ribs and collapsed lung; Bladder and bowel do not work",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Lower extremity motor 0/5 in all key muscle groups bilaterally.",
+        "page": 2,
+        "why": "Complete motor loss in both legs at hospital discharge, AIS A",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Repeat ISNCSCI on 02/12/2026 was unchanged: no motor or sensory function below T8, no sacral sparing.",
+        "page": 3,
+        "why": "Complete loss persisted through rehab, more than 1 month after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Traumatic paraplegia T8 AIS A, complete, 12/20/2025. No motor or sensory recovery below T8.",
+        "page": 4,
+        "why": "Complete loss still present 06/10/2026, over 5 months after injury (3+ continuous months)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prognosis for recovery of lower extremity motor function is poor.",
+        "page": 3,
+        "why": "Poor prognosis for recovery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No functional walking and none expected.",
+        "page": 4,
+        "why": "No functional leg use",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Alder Falls Family Medicine (Dr. Hossain), requested and not answered",
+      "Kestrel Bay Home Health records, requested and not answered",
+      "Nerve conduction test of legs at Evergreen Rehabilitation Hospital 03/2026 listed by claimant, not in file",
+      "Interim SCI exam records between 02/13/2026 and 06/10/2026",
+      "Work activity and earnings information"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.103650093078613,
+    "input_tokens": 6464,
+    "output_tokens": 1374
+  }
+}

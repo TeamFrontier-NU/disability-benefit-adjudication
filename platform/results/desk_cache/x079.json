@@ -1,0 +1,162 @@
+{
+  "case_id": "x079",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:18+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "SMALL CELL CARCINOMA, consistent with lung primary.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_lone_pine_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "RUL ENDOBRONCHIAL BRUSHINGS: POSITIVE FOR MALIGNANCY, small cell carcinoma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_lone_pine_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Enlarged right paratracheal node (1.9 cm short axis) and subcarinal node (2.3 cm). Right hilar adenopathy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-02",
+        "quote": "Visit:\n10/02/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-28",
+        "quote": "Exam date:\n08/28/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last worked 08/17/2026 (school custodian).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - small cell type",
+        "quote": "Conditions (3.A): Lung cancer - small cell type; Coughing up blood, short of breath; COPD",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: CT shows mass highly suspicious for malignancy, imaging only, no pathology in this report",
+        "quote": "4.1 cm right upper lobe perihilar mass with ipsilateral mediastinal and hilar adenopathy, highly suspicious for malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: treating pulmonologist's 10/02 note says tissue diagnosis pending, cell type not determined; the positive pathology is only a claimant-printed portal copy, not a certified record",
+        "quote": "Cell type has not been determined from the records available to this office.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harlow_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: portal printout is not a certified medical record",
+        "quote": "(Portal copy. Patient-viewable results are not a certified medical record.)",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_lone_pine_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "SMALL CELL CARCINOMA, consistent with lung primary.",
+        "page": 4,
+        "why": "Cytopathology (portal copy) reports small cell carcinoma of lung origin",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Tumor cells are positive for synaptophysin, INSM1 and TTF-1; negative for p40. Ki-67 approximately 85%.",
+        "page": 4,
+        "why": "Immunostains support small cell neuroendocrine carcinoma",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Enlarged right paratracheal node (1.9 cm short axis) and subcarinal node (2.3 cm). Right hilar adenopathy.",
+        "page": 2,
+        "why": "Imaging shows nodal spread beyond the primary mass",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last worked 08/17/2026 (school custodian).",
+        "page": 3,
+        "why": "Work stopped at the alleged onset date",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Certified final cytology/pathology report for EBUS-TBNA 09/22/2026 (Case CY26-03318) from Lone Pine Regional Medical Center, request unanswered",
+      "PET/CT and brain MRI results (scheduled 10/09/2026)",
+      "Oncology consultation and staging notes",
+      "Tumor board or treatment plan records",
+      "Pulmonary follow-up notes after 10/02/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.323939085006714,
+    "input_tokens": 4715,
+    "output_tokens": 1154
+  }
+}

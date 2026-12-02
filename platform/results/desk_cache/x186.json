@@ -1,0 +1,153 @@
+{
+  "case_id": "x186",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:20:44+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "gbm.pathology",
+        "value": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 listed on a claimant-submitted portal problem list; not a pathology report",
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right frontal lobe",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_prairie_neuro_oncology_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Glioblastoma brain cancer - had surgery, now radiation",
+        "quote": "Glioblastoma brain cancer - had surgery, now radiation",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Seizures",
+        "quote": "Seizures",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weak left arm and memory problems",
+        "quote": "Weak left arm and memory problems",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-11",
+        "quote": "Visit:\n08/11/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_prairie_neuro_oncology_portal_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "retail manager, who had a witnessed generalized tonic-clonic seizure at work on 06/22/2026",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: MRI only, most consistent with high-grade glioma with metastasis in the differential; no pathology report",
+        "quote": "most consistent with high-grade glioma. Differential includes solitary metastasis; abscess considered less likely. Tissue sampling recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: intraoperative frozen section read only, final pathology pending",
+        "quote": "the intraoperative read was a high-grade glial neoplasm, deferred to permanent sections",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: surgical pathology final report not in the file, pending at discharge",
+        "quote": "Surgical pathology: final report pending at the time of dictation, including molecular studies, to be issued separately by Pathology.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lone_pine_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right frontal lobe",
+        "page": 5,
+        "why": "Treating neuro-oncology problem list names glioblastoma WHO grade 4 (claimant-submitted, not the pathology report)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "4.1 cm right frontal ring-enhancing mass with central necrosis and marked vasogenic edema, most consistent with high-grade glioma.",
+        "page": 2,
+        "why": "Imaging is consistent with high-grade glioma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "right frontal craniotomy for resection 06/26/2026",
+        "page": 3,
+        "why": "Tumor was resected and tissue sent to pathology (S26-07412)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Radiation starts 08/17/2026 at the Cedar Hollow radiation center, 5 days a week for 6 weeks.",
+        "page": 5,
+        "why": "Radiation and temozolomide treatment fit glioblastoma care",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Surgical pathology report, accession S26-07412, 06/26/2026 with molecular studies (requested, not received)",
+      "Prairie Neuro-Oncology office records 07/2026 to present",
+      "Neurosurgery follow-up note reviewing final pathology",
+      "Operative report and postoperative MRI 06/27/2026",
+      "PET scan and MRI 08/2026 reports",
+      "Radiation oncology records",
+      "Work and earnings information since onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.517159461975098,
+    "input_tokens": 5247,
+    "output_tokens": 1128
+  }
+}

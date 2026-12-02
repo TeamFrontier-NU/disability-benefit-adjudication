@@ -1,0 +1,148 @@
+{
+  "case_id": "x156",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:17:51+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Spine injury - back and leg pain, can't stand long or walk far",
+        "quote": "Conditions (3.A): Spine injury - back and leg pain, can't stand long or walk far; High blood pressure; Type 2 diabetes",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "I hurt my back at work lifting a stock pot; it's a spine injury",
+        "quote": "It's a spine injury.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Off work since 11/2025.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Visit:\n01/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-11-18",
+        "quote": "VISIT 11/18/2025",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-26",
+        "quote": "Visit:\n02/26/2026 14:00",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_buckeye_spine_and_pain_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: 'Spine injury' allegation and lumbar disc disease with radiculopathy, but no spinal cord injury and no complete loss of leg function",
+        "quote": "No spinal cord or conus abnormality.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_ridgeline_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: strength is full in both legs, contradicting complete loss of function in both legs",
+        "quote": "Strength 5/5 in all lower extremity muscle groups bilaterally.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_buckeye_spine_and_pain_clinic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: normal strength and normal gait, no motor deficit",
+        "quote": "Lumbar DDD L4-S1 with right L5 radiculopathy, no motor deficit.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: walks without assistive device, with normal gait",
+        "quote": "Gait: normal, walks without assistive device, heel and toe walk intact.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Pain 6/10 low back, shoots down R posterior thigh to calf, worse standing > 10-15 min and with bending.",
+        "page": 2,
+        "why": "Documents symptom limits on standing, though this is not a fast-track condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Right L5-S1 transforaminal epidural steroid injection, schedule within 2-3 weeks.",
+        "page": 5,
+        "why": "Ongoing treatment of a documented radiculopathy; may support a regular claim",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Northside Urgent Care records (Dr. Patel) including 11/05/2025 X-ray; request unanswered",
+      "Any records of spinal cord injury or neurological deficit (none found)",
+      "Physical therapy and epidural injection outcome records",
+      "Work history and earnings information, and an employer statement",
+      "Follow-up spine or surgical consult notes if symptoms progress"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.603192090988159,
+    "input_tokens": 5045,
+    "output_tokens": 936
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "case_id": "x101",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "pancreas",
+        "quote": "A. PANCREAS, HEAD MASS, EUS-FNA: ADENOCARCINOMA, PANCREATIC DUCTAL TYPE.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "pancreas",
+        "quote": "Pancreatic ductal adenocarcinoma of the head, biopsy-proven by EUS-FNA (Pinewood CY26-02417, final 06/09/2026), cT3 N0 M0 clinically, borderline resectable on SMV abutment.",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-12",
+        "quote": "Visit:\n05/12/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_lake_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-04",
+        "quote": "Procedure\ndate:\n06/04/2026 08:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-16",
+        "quote": "Visit:\n06/16/2026 14:00",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-27",
+        "quote": "Visit:\n10/27/2026 09:30",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 05/11/2026 because a client noticed her eyes.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cedar_lake_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working. Husband drives her to infusion.",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_lakeland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I worked until 05/11/2026 when my skin and eyes turned yellow.",
+        "page": 12,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Mass on my pancreas, blocked bile duct (stent), on chemotherapy",
+        "quote": "Conditions (3.A): Mass on my pancreas, blocked bile duct (stent), on chemotherapy; Type 2 diabetes, now on insulin; Weight loss, weakness, tired all the time",
+        "page": 12,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: ERCP brushing cytology only atypical/suspicious, not diagnostic (superseded by later final FNA diagnosis)",
+        "quote": "Brush cytology of the stricture: atypical cells, suspicious for malignancy, not diagnostic.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT imaging only, highly suspicious, no tissue diagnosis",
+        "quote": "IMPRESSION:\npancreatic head mass with biliary obstruction, highly suspicious for pancreatic adenocarcinoma; tissue sampling recommended.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_pinewood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. PANCREAS, HEAD MASS, EUS-FNA: ADENOCARCINOMA, PANCREATIC DUCTAL TYPE.",
+        "page": 7,
+        "why": "Final cytopathology diagnosing pancreatic ductal adenocarcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuroendocrine markers negative (excludes pancreatic neuroendocrine tumor).",
+        "page": 7,
+        "why": "Excludes islet cell/neuroendocrine type",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to return to work during active neoadjuvant treatment and perioperative period.",
+        "page": 11,
+        "why": "Oncologist states inability to work during treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 05/11/2026 because a client noticed her eyes.",
+        "page": 2,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "54 y/o F with pancreatic head adenocarcinoma on neoadjuvant mFOLFIRINOX since 06/23/2026, here for C10D1.",
+        "page": 10,
+        "why": "Ongoing chemotherapy for the cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Harlan Ridge Imaging Center MRI abdomen (request unanswered; claimant says it may not exist)",
+      "Staging CT reports (08/18/2026 and 10/14/2026) and the 06/10/2026 CT chest",
+      "Records after 10/27/2026 (C11/C12, restaging, tumor board and surgery outcome)",
+      "Formal pathology report copy of ERCP brushing CY26-02101",
+      "Treating source statement of functional limitations; HPB surgery notes (Dr. Hanrahan)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.518777847290039,
+    "input_tokens": 13580,
+    "output_tokens": 1435
+  }
+}

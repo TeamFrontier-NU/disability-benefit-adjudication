@@ -1,0 +1,144 @@
+{
+  "case_id": "x233",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:14+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "PANCREAS, HEAD MASS, EUS-FNA: POSITIVE FOR MALIGNANT CELLS. ADENOCARCINOMA, CONSISTENT WITH PANCREATIC DUCTAL ORIGIN.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_great_lakes_digestive_institute_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "Findings are diagnostic of ductal adenocarcinoma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_great_lakes_digestive_institute_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Yellow jaundice - bile duct stent; Diabetes (new)",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-20",
+        "quote": "Visit:\n05/20/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: ERCP brush cytology non-diagnostic, no malignancy established by that specimen",
+        "quote": "The ERCP brush cytology from 04/01 was non-diagnostic per Northport lab call 04/09 (scant cellularity).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: treating GI notes imaging and marker suspicious only; tissue diagnosis not documented in the GI chart (the EUS-FNA report is in the file as a claimant-submitted copy)",
+        "quote": "Tissue diagnosis is not documented in this office's records pending the outside EUS report.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tamarack_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "The patient is a 47-year-old male office manager",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northport_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "PANCREAS, HEAD MASS, EUS-FNA: POSITIVE FOR MALIGNANT CELLS. ADENOCARCINOMA, CONSISTENT WITH PANCREATIC DUCTAL ORIGIN.",
+        "page": 5,
+        "why": "Cytology reports pancreatic ductal adenocarcinoma, the diagnosis the pancreas rule needs (claimant-submitted copy).",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings are diagnostic of ductal adenocarcinoma.",
+        "page": 5,
+        "why": "Pathologist states the findings are diagnostic; neuroendocrine markers negative, so not islet cell.",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "chromogranin and synaptophysin negative (not a neuroendocrine tumor)",
+        "page": 5,
+        "why": "Excludes islet cell/neuroendocrine tumor.",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Imaging and marker highly suspicious for pancreatic malignancy.",
+        "page": 4,
+        "why": "Treating gastroenterologist's assessment supports malignancy clinically.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CA 19-9 2,140",
+        "page": 4,
+        "why": "Rising tumor marker is consistent with progressive pancreatic malignancy.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Cancer-related pain - continue low-dose oxycodone.",
+        "page": 4,
+        "why": "Documents ongoing symptoms and treatment from the cancer.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Direct copy of the EUS-FNA cytology report from Great Lakes Digestive Institute (requests 06/02 and 06/23 unanswered); the file copy is claimant-submitted",
+      "Lakeshore Oncology Partners records (oncology evaluation, staging, treatment plan), request pending",
+      "Staging imaging (CT chest/abdomen/pelvis or PET) after diagnosis",
+      "EUS procedure report from R. Menon, MD",
+      "Work and earnings information to confirm the claimant is not working above SGA (he was an office manager)",
+      "Primary care records for diabetes and weight loss"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.087803363800049,
+    "input_tokens": 5382,
+    "output_tokens": 1244
+  }
+}

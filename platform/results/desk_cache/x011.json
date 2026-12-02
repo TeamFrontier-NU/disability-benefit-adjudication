@@ -1,0 +1,89 @@
+{
+  "case_id": "x011",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:02:17+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Bad knees and hips, arthritis",
+        "quote": "Conditions (3.A): Bad knees and hips, arthritis; High blood pressure; Diabetes",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Visit:\n01/22/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_valle_verde_orthopedic_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 14:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_harbor_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has\nnot worked since 08/2025 when she left office manager job, says she could not stand and walk through the day.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_harbor_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Impression: Primary osteoarthritis of both knees and both hips, moderate; no inflammatory arthritis.",
+        "page": 2,
+        "why": "Documents moderate bilateral knee and hip osteoarthritis, though it is not a listed fast-track condition",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has\nnot worked since 08/2025 when she left office manager job, says she could not stand and walk through the day.",
+        "page": 4,
+        "why": "Documents work stopped at the alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Gait: mildly antalgic, ambulates with a single-point cane at times; walked in clinic without it.",
+        "page": 4,
+        "why": "Shows some functional limitation in walking",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Desert Sun Physical Therapy records (requested, no response)",
+      "Right knee MRI at Coastline Imaging 02/2026 listed on SSA-3368 but not in file",
+      "Orthopedic follow-up note from 04/2026",
+      "Any pathology or imaging for a CAL condition (none alleged or documented)",
+      "Functional capacity or work history details"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 4.56809139251709,
+    "input_tokens": 5048,
+    "output_tokens": 600
+  }
+}

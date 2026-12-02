@@ -1,0 +1,170 @@
+{
+  "case_id": "x119",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:14:26+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Yellow jaundice, stomach and back pain; Weight loss, cannot eat",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-07",
+        "quote": "Visit:\n04/07/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Visit:\n06/09/2026 09:40",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_piedmont_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working at Pinecrest 03/09.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She last worked 03/09/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: imaging only, concerning for adenocarcinoma, tissue sampling recommended, no pathology",
+        "quote": "concerning for pancreatic adenocarcinoma. Differential includes mass-forming pancreatitis (including autoimmune), neuroendocrine tumor, and lymphoma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_foothills_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: ERCP brushings atypical cells, insufficient to diagnose malignancy; tissue diagnosis pending",
+        "quote": "Pancreatic head mass, 3.1 cm, suspicious for pancreatic adenocarcinoma, not yet confirmed.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_foothills_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: EUS-FNA nondiagnostic, malignancy not established",
+        "quote": "Final cytology: NONDIAGNOSTIC - scant cellularity, benign ductal epithelium and blood; atypical cells cannot be excluded.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_piedmont_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: treating GI states tissue diagnosis of malignancy has not been established",
+        "quote": "Tissue diagnosis of malignancy has not been established.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_piedmont_gastroenterology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: PCP will not label as cancer until pathology is back",
+        "quote": "Will not label as cancer until path back.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Ill-defined hypoattenuating mass in the pancreatic head/uncinate process measuring 3.1 x 2.6 cm.",
+        "page": 2,
+        "why": "Pancreatic mass on CT with double duct sign, concerning for adenocarcinoma (imaging only)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Imaging and CA 19-9 are suspicious for pancreatic adenocarcinoma, but two sampling attempts (ERCP brushings, EUS-FNA) were nondiagnostic.",
+        "page": 6,
+        "why": "Specialist suspicion of cancer; repeat biopsy scheduled",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Repeat EUS with fine-needle biopsy (FNB, Franseen needle) scheduled 07/14/2026 at Foothills",
+        "page": 6,
+        "why": "Pathology may soon be obtained",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CA 19-9 410 U/mL (H)",
+        "page": 6,
+        "why": "Elevated tumor marker after decompression, supportive but not pathology",
+        "verified": false,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt down another 7 lb.",
+        "page": 6,
+        "why": "Ongoing weight loss and functional decline",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Final cytology report for ERCP brushings 03/24/2026 from Foothills pathology",
+      "Formal cytology/pathology report for EUS-FNA 05/12/2026 (request unanswered)",
+      "Results of repeat EUS-FNB scheduled 07/14/2026",
+      "Oncology staging and treatment records",
+      "MRI/MRCP or pancreatic-protocol staging imaging",
+      "Updated primary care records after 04/07/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.852472305297852,
+    "input_tokens": 7772,
+    "output_tokens": 1265
+  }
+}

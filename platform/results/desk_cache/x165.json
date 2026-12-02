@@ -1,0 +1,143 @@
+{
+  "case_id": "x165",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:56+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Amyotrophic lateral sclerosis, bulbar and limb onset, with combined upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions; meets Gold Coast criteria.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_gulf_plains_neurology_consult_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "als.emg",
+        "value": "yes",
+        "quote": "Findings are consistent with a diffuse motor neuron disorder (anterior horn cell disease), in this clinical context amyotrophic lateral sclerosis.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_gulf_plains_neurology_emg_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-03",
+        "quote": "Visit: 02/03/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-28",
+        "quote": "Visit: 04/28/2026 08:50",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-04-23",
+        "quote": "Visit: 04/23/2026 14:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_gulf_plains_neurology_consult_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease) - weak hands and arms, muscle twitching",
+        "quote": "Conditions (3.A): ALS (Lou Gehrig's disease) - weak hands and arms, muscle twitching; Cramps and weakness in both legs; Trouble swallowing sometimes",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Laid off from roofing 01/16/2026 because he could not keep up on ladders.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brazos_bend_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Amyotrophic lateral sclerosis, bulbar and limb onset, with combined upper and lower motor neuron signs in the bulbar, cervical and lumbosacral regions; meets Gold Coast criteria.",
+        "page": 4,
+        "why": "Neurologist diagnosis of ALS (claimant-submitted copy; source weight decided separately)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings are consistent with a diffuse motor neuron disorder (anterior horn cell disease), in this clinical context amyotrophic lateral sclerosis.",
+        "page": 5,
+        "why": "EMG/NCS interpretation consistent with ALS",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Active and chronic denervation in bulbar (tongue), cervical, thoracic and lumbosacral regions.",
+        "page": 4,
+        "why": "Neurologist summarizes widespread denervation supporting ALS",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Pt reports weakness is worse, now affecting both arms and legs; stumbled twice on stairs.",
+        "page": 3,
+        "why": "Progressive weakness documented by treating primary care",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Progressive weakness with atrophy and fasciculations, workup in progress by neurology.",
+        "page": 3,
+        "why": "Independent PCP findings of atrophy and fasciculations consistent with motor neuron disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Laid off from roofing 01/16/2026 because he could not keep up on ladders.",
+        "page": 2,
+        "why": "Work stopped due to weakness",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Neurology consultation notes and EMG/NCS report sent directly from Gulf Plains Neurology (Dr. Okafor); the DDS request is unanswered and only claimant-uploaded portal copies are in file",
+      "Cervical MRI report from Cedar Hollow Imaging Center (04/20/2026); request unanswered",
+      "Records from the multidisciplinary ALS clinic, speech-language pathology, and respiratory testing (FVC)",
+      "Any primary care records after 04/28/2026 showing progression and treatment (riluzole)",
+      "Work activity and earnings information since 12/01/2025 to confirm no substantial gainful activity"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.229802370071411,
+    "input_tokens": 6600,
+    "output_tokens": 1224
+  }
+}

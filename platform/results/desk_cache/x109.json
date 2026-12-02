@@ -1,0 +1,180 @@
+{
+  "case_id": "x109",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:13:13+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ISNCSCI examination on 01/14/2026 after resolution of spinal shock: neurological level T8, no motor or sensory function below T8, no sacral sparing, AIS A.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "LE motor: 0/5 in all key muscles bilaterally (hip flexors, knee extensors, ankle DF, EHL, ankle PF); LEMS 0/50.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "LEMS 0/50: hip flexion, knee extension, ankle dorsiflexion, great toe extension and ankle plantarflexion 0/5 bilaterally on repeated testing.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-01-10",
+        "quote": "Traumatic paraplegia, T8 AIS A, injury date 01/10/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-03-26",
+        "quote": "Traumatic paraplegia, neurological level T8. AIS A (complete), injury date 01/10/2026. No motor or sensory recovery below the injury level.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-14",
+        "quote": "ISNCSCI examination on 01/14/2026 after resolution of spinal shock",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-24",
+        "quote": "Admitted:\n01/24/2026 15:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-26",
+        "quote": "Date:\n03/26/2026 08:40",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harpeth_rehabilitation_institute_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was Friday 01/09/2026.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Paralyzed from the waist down - spinal cord injury from car accident",
+        "quote": "Conditions (3.A): Paralyzed from the waist down - spinal cord injury from car accident; Broken left thigh bone (rod put in); Broken ribs, collapsed lung",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: MRI 01/10/2026 describes severe cord injury but cord continuity indeterminate; imaging alone, superseded by later clinical exams showing AIS A",
+        "quote": "complete cord transection cannot be excluded on this study",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "no motor or sensory function below T8, no sacral sparing, AIS A.",
+        "page": 3,
+        "why": "Complete injury on ISNCSCI exam after spinal shock resolved (01/14/2026)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "LE motor: 0/5 in all key muscles bilaterally (hip flexors, knee extensors, ankle DF, EHL, ankle PF); LEMS 0/50.",
+        "page": 4,
+        "why": "Rehab admission exam 01/24/2026 shows no lower-extremity motor function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No motor or sensory recovery below the injury level.",
+        "page": 5,
+        "why": "Complete loss persists at 03/26/2026, over 2 months after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prognosis for lower extremity motor recovery poor given AIS A at 10 weeks.",
+        "page": 6,
+        "why": "Treating physician gives poor prognosis for recovery",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "no voluntary movement visible or palpable on request.",
+        "page": 5,
+        "why": "Confirms no voluntary leg movement on 03/26/2026",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Harpeth Rehabilitation Institute records after 03/26/2026 (discharge summary, exam showing status at or beyond 3 months post-injury, i.e. on or after 04/10/2026)",
+      "Outpatient SCI clinic follow-up exam after discharge",
+      "Millbrook Family Medicine (Dr. Okafor) records, no response to request",
+      "Orthopedic follow-up for femur fracture",
+      "Bladder study report from 02/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.367404699325562,
+    "input_tokens": 8200,
+    "output_tokens": 1363
+  }
+}

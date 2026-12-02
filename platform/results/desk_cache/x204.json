@@ -1,0 +1,132 @@
+{
+  "case_id": "x204",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:22:31+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - doctor says it may be small cell",
+        "quote": "Conditions (3.A): Lung cancer - doctor says it may be small cell; Cough and trouble breathing; Tired all the time, weight loss",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: imaging only, CT highly suspicious for malignancy; histologic type cannot be determined",
+        "quote": "Highly suspicious for malignancy (primary bronchogenic carcinoma); tissue sampling recommended. Histologic type cannot be determined by imaging.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: cytology nondiagnostic; small cell carcinoma only in differential, no stains possible",
+        "quote": "The differential includes a small round blue cell neoplasm, including small cell carcinoma, versus crushed lymphocytes.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_pinecrest_regional_medical_center_record",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sclc: treating pulmonologist states small cell lung cancer is not established and there is no tissue diagnosis",
+        "quote": "Diagnosis of small cell lung cancer is NOT established; no tissue diagnosis yet.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: clinical suspicion and raised NSE only, not tissue-confirmed",
+        "quote": "Clinical suspicion for small cell lung cancer (central location, bulky nodes, heavy smoker, hyponatremia possibly SIADH, raised NSE) but NOT tissue-confirmed.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-18",
+        "quote": "Visit: 11/18/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work at the bank 08/10/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_bluegrass_pulmonary_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "3.9 cm right hilar mass with right paratracheal and subcarinal lymphadenopathy.",
+        "page": 2,
+        "why": "Imaging shows a large hilar mass with nodal disease, supporting a serious lung malignancy (not pathology).",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Clinical suspicion for small cell lung cancer (central location, bulky nodes, heavy smoker, hyponatremia possibly SIADH, raised NSE)",
+        "page": 4,
+        "why": "Treating physician has clinical suspicion of small cell lung cancer; biopsy is scheduled.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work at the bank 08/10/2026.",
+        "page": 4,
+        "why": "Work stopped at alleged onset.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Thin, mildly dyspneic with speech.",
+        "page": 4,
+        "why": "Documents functional symptoms.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "CT-guided core needle biopsy pathology of the right hilar mass (scheduled 12/03/2026)",
+      "PET/CT results",
+      "MRI brain results",
+      "Oncology evaluation and staging",
+      "Laurel Ridge Family Medicine records (request unanswered)",
+      "Pulmonary visit note of 10/22/2026",
+      "Repeat PFTs",
+      "Follow-up visit 12/10/2026 note"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.881945371627808,
+    "input_tokens": 5779,
+    "output_tokens": 1043
+  }
+}

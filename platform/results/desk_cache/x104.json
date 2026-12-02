@@ -1,0 +1,166 @@
+{
+  "case_id": "x104",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:12:48+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (grade 2), arising in Barrett's esophagus.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "esoph.pathology",
+        "value": "yes",
+        "quote": "These findings are diagnostic of esophageal adenocarcinoma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-06",
+        "quote": "Visit:\n07/06/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sonoran_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Exam date:\n07/14/2026 09:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-28",
+        "quote": "Date of\nprocedure:\n07/28/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as store manager 06/15/2026, \"kept choking at work and too weak to lift stock.\"",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_sonoran_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped working 06/15/2026 because I kept choking and was too weak.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Can't swallow, tumor",
+        "quote": "Conditions (3.A): Can't swallow, tumor; Lost a lot of weight; Acid reflux for many years",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "I have a tumor in my food pipe and cannot swallow.",
+        "quote": "I have a tumor in my food pipe and cannot swallow.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: barium esophagram imaging only, suspicious for neoplasm, no pathology",
+        "quote": "Findings are suspicious for an esophageal neoplasm; endoscopy with biopsy is recommended.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: EGD mass seen, biopsies taken, pathology pending at time of report",
+        "quote": "Biopsies taken; pathology pending.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_sonoran_valley_regional_medical_center_r",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, MODERATELY DIFFERENTIATED (grade 2), arising in Barrett's esophagus.",
+        "page": 5,
+        "why": "Biopsy pathology from esophagoscopy showing esophageal carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Beginning at 34 cm from the incisors and extending to 39 cm there is a circumferential, friable, ulcerated and nodular mass narrowing the lumen to approximately 9 mm.",
+        "page": 4,
+        "why": "Endoscopic confirmation of esophageal mass",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working as store manager 06/15/2026, \"kept choking at work and too weak to lift stock.\"",
+        "page": 2,
+        "why": "Work stopped at alleged onset due to symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Canyon Oncology Associates records (requested 10/20/2026, no response), including staging CT chest/abdomen/pelvis",
+      "Staging results and EUS",
+      "Addendum with HER2, MMR and PD-L1 results",
+      "Follow-up primary care and GI notes after 07/31/2026",
+      "Oncology treatment plan and current work/functional status records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.9000084400177,
+    "input_tokens": 6068,
+    "output_tokens": 1093
+  }
+}

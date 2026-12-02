@@ -1,0 +1,148 @@
+{
+  "case_id": "x192",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:21:14+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "acute_leuk.pathology",
+        "value": "Bone marrow pathology: acute myeloid leukemia with NPM1 mutation, 68% myeloblasts",
+        "quote": "BONE MARROW, LEFT POSTERIOR ILIAC CREST, ASPIRATE AND CORE BIOPSY: ACUTE MYELOID LEUKEMIA WITH NPM1",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_laurel_ridge_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-18",
+        "quote": "Arrival:\n09/18/2026 16:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_laurel_ridge_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-10",
+        "quote": "Visit:\n11/10/2026 10:30",
+        "page": 11,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_susquehanna_valley_cancer_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit:\n08/12/2026 08:40",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; school district FMLA paperwork completed.",
+        "page": 11,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_susquehanna_valley_cancer_institute_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She stopped teaching 09/16/2026 (felt sick since 09/14).",
+        "page": 13,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Blood cancer, in the hospital getting chemo",
+        "quote": "Conditions (3.A): Blood cancer, in the hospital getting chemo; Diabetes; Thyroid and high blood pressure",
+        "page": 13,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "acute_leuk: ED note only suspects acute leukemia from smear, no pathology yet (superseded by the marrow report)",
+        "quote": "Picture is concerning for acute leukemia.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_laurel_ridge_regional_medical_center_rec",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "BONE MARROW, LEFT POSTERIOR ILIAC CREST, ASPIRATE AND CORE BIOPSY: ACUTE MYELOID LEUKEMIA WITH NPM1",
+        "page": 7,
+        "why": "Hematopathology report diagnosing AML, the key finding for the acute leukemia rule",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Blast count is well above the 20% threshold.",
+        "page": 7,
+        "why": "Confirms the AML diagnostic blast threshold is met",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Patient not able to return to teaching during consolidation treatment; she will be immunosuppressed and require frequent hospitalizations.",
+        "page": 12,
+        "why": "Oncologist states she cannot work during consolidation treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working; school district FMLA paperwork completed.",
+        "page": 11,
+        "why": "Not working since onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Induction chemotherapy with cytarabine 100 mg/m2 continuous infusion days 1-7 and daunorubicin 60 mg/m2 days 1-3",
+        "page": 8,
+        "why": "Intensive chemotherapy for AML began 09/22/2026, with a 32-day hospital stay",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bellwood Urgent Care records (09/14/2026 visit and chest X-ray); request unanswered",
+      "Day 28-35 marrow report of 10/27/2026 (only summarized in the oncology note)",
+      "Myeloid NGS addendum report",
+      "Consolidation cycle hospital records from 11/12/2026 onward",
+      "Earnings or work records from the school district to confirm no work and no earnings above SGA",
+      "Functional or work-capacity statement from treating oncologist"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.325226545333862,
+    "input_tokens": 14157,
+    "output_tokens": 1120
+  }
+}

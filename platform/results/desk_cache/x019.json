@@ -1,0 +1,163 @@
+{
+  "case_id": "x019",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:12+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Cancer of the esophagus (food pipe)",
+        "quote": "Conditions (3.A): Cancer of the esophagus (food pipe); Can't swallow solid food, lost about 40 pounds; Acid reflux",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Has not worked since 04/17/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "4.C: Last day of work was 04/17/2026, the day after the ER visit when food got stuck.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-26",
+        "quote": "Visit: 05/26/2026 09:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Procedure date: 07/14/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: imaging only (esophagram and CT) suspicious for malignancy, no pathology diagnosis",
+        "quote": "Tissue diagnosis by endoscopic biopsy is needed; no diagnosis can be established on imaging.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_red_mesa_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: EGD impression suspicious for malignancy versus peptic stricture, biopsies pending at that time",
+        "quote": "Circumferential friable ulcerated stenotic lesion of the distal esophagus, suspicious for malignancy versus severe peptic stricture.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "esoph: claimant/sister statement that imaging looks like cancer, not pathology",
+        "quote": "The doctors told us the swallow X-ray and CT scan look like cancer of the esophagus.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: biopsy pathology shows no carcinoma and is nondiagnostic, so no pathology-confirmed esophageal carcinoma",
+        "quote": "NO DYSPLASIA OR CARCINOMA IDENTIFIED IN THE TISSUE SUBMITTED.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "esoph: pathologist calls specimen nondiagnostic; repeat biopsies recommended",
+        "quote": "the specimen is nondiagnostic for the clinical and radiologic findings. Repeat deeper biopsies are recommended.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cottonwood_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "The appearance is concerning for malignancy.",
+        "page": 2,
+        "why": "Esophagram suggests possible esophageal cancer, though not diagnostic",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "This result does not exclude an underlying malignancy",
+        "page": 6,
+        "why": "Negative biopsy is nondiagnostic; cancer is still possible pending repeat biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Wt down from about 186 lb to 148 lb.",
+        "page": 4,
+        "why": "Significant weight loss and progressive dysphagia support severity",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Has not worked since 04/17/2026.",
+        "page": 4,
+        "why": "Not working since alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Repeat EGD/EUS with deeper biopsies and pathology report (requested from Cottonwood Digestive Health, not received)",
+      "Any pathology confirming esophageal carcinoma (squamous or adenocarcinoma)",
+      "Oncology/staging records, including EUS and PET if done",
+      "Red Mesa Family Medicine records (Dr. Marlowe), no response to requests",
+      "ED records from 04/16/2026 food impaction visit",
+      "Employer or work records confirming work stopped"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.855336904525757,
+    "input_tokens": 7572,
+    "output_tokens": 1181
+  }
+}

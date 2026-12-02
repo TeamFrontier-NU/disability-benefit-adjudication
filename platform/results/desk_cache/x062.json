@@ -1,0 +1,145 @@
+{
+  "case_id": "x062",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:08:43+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Weak hands, cannot type or hold things, muscles twitching",
+        "quote": "Conditions (3.A): Weak hands, cannot type or hold things, muscles twitching; Possible ALS - doctors are testing for it; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Possible ALS - doctors are testing for it",
+        "quote": "Possible ALS - doctors are testing for it",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-14",
+        "quote": "Visit: 01/14/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-19",
+        "quote": "Visit: 05/19/2026 09:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hudson_crossing_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working 12/19/2025 because he could no longer keep up with typing quotas.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 12/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hudson_crossing_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: neurologist lists motor neuron disease only as possible; no ALS diagnosis and no EMG/NCS done yet",
+        "quote": "Motor neuron disease, possible; not established on current findings.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hudson_crossing_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: neurologist explicitly states no ALS diagnosis made",
+        "quote": "No diagnosis of ALS has been made; EMG/NCS is required and is scheduled for 07/08/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_hudson_crossing_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "als: PCP differential only, not diagnosed",
+        "quote": "Differential includes cervical radiculopathy/myelopathy vs peripheral neuropathy vs motor neuron disease. Not diagnosed today.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_ridgemont_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Mild atrophy of both first dorsal interosseous and thenar muscles, R > L. Grip R 4-/5, L 4/5.",
+        "page": 4,
+        "why": "Objective progressive hand weakness and atrophy, consistent with a motor neuron or other serious neuromuscular process",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fasciculations present in R forearm, both biceps and L quadriceps.",
+        "page": 4,
+        "why": "Diffuse fasciculations support an ongoing work-up for motor neuron disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped working 12/19/2025 because he could no longer keep up with typing quotas.",
+        "page": 2,
+        "why": "Work stopped due to impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "EMG/NCS report (scheduled 07/08/2026; request to Hudson Crossing Neurology unanswered)",
+      "Neurologist follow-up visit after EMG with a definitive diagnosis",
+      "Results of 05/19/2026 labs (CK, SPEP, anti-GM1, Lyme, HIV, ANA, ESR, B12/MMA, TSH)",
+      "Spirometry/FVC results",
+      "Updated treatment notes since 01/14/2026 from Ridgemont Family Medicine",
+      "Employer/earnings information to confirm work stop and earnings"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.718595504760742,
+    "input_tokens": 5621,
+    "output_tokens": 1036
+  }
+}

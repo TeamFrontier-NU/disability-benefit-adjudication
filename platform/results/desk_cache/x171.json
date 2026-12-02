@@ -1,0 +1,149 @@
+{
+  "case_id": "x171",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:31+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "yes",
+        "quote": "3.4 cm segment 6 observation. LI-RADS 5 (LR-5): definite hepatocellular carcinoma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_falls_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP 386.2 ng/mL on 07/14/2026 (ref < 8.1), 912.4 ng/mL today.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "Alpha-fetoprotein (AFP), ng/mL",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-14",
+        "quote": "Exam date:\nMRI",
+        "page": 2,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D02_alder_falls_imaging_center_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote not found on the cited page"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-20",
+        "quote": "Visit:\n10/20/2026 10:30",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working; sister drives him to appointments.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Diabetes",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: pathology not present; diagnosis made noninvasively by LR-5 MRI plus elevated AFP (biopsy not performed), which fits the imaging+AFP route rather than pathology",
+        "quote": "Diagnosis of HCC established noninvasively: LR-5 on multiphase MRI 07/14/2026 plus elevated AFP; biopsy not required.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cascade_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "3.4 cm segment 6 observation. LI-RADS 5 (LR-5): definite hepatocellular carcinoma.",
+        "page": 2,
+        "why": "MRI read as diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP 386.2 ng/mL on 07/14/2026 (ref < 8.1), 912.4 ng/mL today.",
+        "page": 3,
+        "why": "Elevated AFP, rising",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Diagnosis of HCC established noninvasively: LR-5 on multiphase MRI 07/14/2026 plus elevated AFP; biopsy not required.",
+        "page": 3,
+        "why": "Treating hepatologist confirms HCC diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Underwent TACE (segment 6 branch) 09/03/2026 without complication.",
+        "page": 3,
+        "why": "Active cancer treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work status: not able to perform duties of housekeeper (lifting, prolonged standing).",
+        "page": 3,
+        "why": "Functional limitation from treating physician",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Restaging multiphase MRI 10/27/2026 report",
+      "Tumor board 08/12/2026 note",
+      "Pineview Family Medicine PCP records (request unanswered)",
+      "EGD 08/2026 report",
+      "TACE procedure report 09/03/2026",
+      "Any biopsy/pathology report if performed",
+      "Work history and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.548426389694214,
+    "input_tokens": 5746,
+    "output_tokens": 1024
+  }
+}

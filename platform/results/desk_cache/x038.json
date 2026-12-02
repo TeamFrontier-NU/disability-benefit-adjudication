@@ -1,0 +1,179 @@
+{
+  "case_id": "x038",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:05:40+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer - doctors found a tumor on my pancreas",
+        "quote": "Pancreatic cancer - doctors found a tumor on my pancreas",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Jaundice, weight loss, belly and back pain",
+        "quote": "Jaundice (yellow skin), weight loss, belly and back pain",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "New diabetes",
+        "quote": "New diabetes",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: CT imaging only, highly suspicious for adenocarcinoma, tissue sampling recommended, no pathology",
+        "quote": "Findings highly suspicious for pancreatic adenocarcinoma; tissue sampling recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tamarack_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: adenocarcinoma only suspected at discharge, tissue diagnosis pending",
+        "quote": "Obstructive jaundice secondary to pancreatic head mass, etiology not yet established; adenocarcinoma suspected. Tissue diagnosis pending.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tamarack_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: verbal report of cancer from patient and husband, no pathology report in file",
+        "quote": "Pt and husband report she had EUS with needle biopsy at Heartland Digestive Institute (Dr. Okafor) on 10/16 and that they were told \"it is cancer.\"",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_elmcrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: PCP states adenocarcinoma suspected on imaging, tissue diagnosis not available",
+        "quote": "Adenocarcinoma suspected on imaging; tissue diagnosis not available to this office.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_elmcrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-26",
+        "quote": "Visit: 10/26/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_elmcrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-27",
+        "quote": "Exam date: 09/27/2026 08:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_tamarack_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day in the classroom was 09/22/2026, sent home sick, jaundiced.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not able to work at present.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_elmcrest_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Ill-defined hypoattenuating mass in the pancreatic head/uncinate process measuring 3.1 x 2.8 cm.",
+        "page": 2,
+        "why": "Imaging shows a pancreatic head mass with double duct sign, supporting a likely pancreatic malignancy (not pathology).",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "CA 19-9 1,482 U/mL (ref < 35; may be falsely elevated with biliary obstruction).",
+        "page": 3,
+        "why": "Markedly elevated tumor marker consistent with pancreatic cancer, though not diagnostic.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt and husband report she had EUS with needle biopsy at Heartland Digestive Institute (Dr. Okafor) on 10/16 and that they were told \"it is cancer.\"",
+        "page": 4,
+        "why": "Indicates a biopsy was done and reportedly positive; report needs to be obtained.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Tissue diagnosis is to be obtained by endoscopic ultrasound with fine needle aspiration as an outpatient with Dr. Okafor at Heartland Digestive Institute, scheduled 10/16/2026.",
+        "page": 3,
+        "why": "Shows the biopsy was planned and the pathology likely exists.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work at present.",
+        "page": 4,
+        "why": "Treating physician notes inability to work.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "EUS-FNA report and cytology/pathology from Heartland Digestive Institute (Dr. Okafor), requested twice with no response",
+      "Buckeye Valley Oncology records, including staging and treatment plan (requests unanswered)",
+      "Staging imaging (CT chest or PET) and resectability assessment",
+      "Updated treatment and follow-up notes after 10/26/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.952577352523804,
+    "input_tokens": 5944,
+    "output_tokens": 1368
+  }
+}

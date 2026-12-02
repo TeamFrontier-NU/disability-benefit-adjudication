@@ -1,0 +1,152 @@
+{
+  "case_id": "x080",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:10:24+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Glioblastoma - brain cancer, had brain surgery",
+        "quote": "Glioblastoma - brain cancer, had brain surgery",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Seizures",
+        "quote": "Seizures",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Trouble finding words, headaches, tired all the time",
+        "quote": "Trouble finding words, headaches, tired all the time",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "gbm: MRI read as most consistent with high-grade glioma, imaging only, tissue diagnosis recommended",
+        "quote": "most consistent with high-grade glioma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: final neuropathology shows meningioma WHO grade 1, with no evidence of glioma",
+        "quote": "MENINGIOMA, MENINGOTHELIAL TYPE, CNS WHO GRADE 1.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: neuropathology states no glioma",
+        "quote": "No histologic or immunophenotypic evidence of glioma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_great_lakes_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "gbm: treating neurosurgeon states the tumor is not a glioma or glioblastoma",
+        "quote": "Pathology reviewed with patient and wife today: meningioma, WHO grade 1; not a glioma or glioblastoma.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_neurosurgery_associates_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-08",
+        "quote": "Visit: 10/08/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_neurosurgery_associates_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "May begin graded return to desk work with a reduced schedule; will complete employer forms.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_great_lakes_neurosurgery_associates_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Mild postoperative expressive language difficulty, improving.",
+        "page": 5,
+        "why": "Ongoing postoperative word-finding difficulty",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Symptomatic seizure, resolved with surgery, continue levetiracetam.",
+        "page": 5,
+        "why": "Seizure disorder on medication",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No driving until 6 months seizure-free (02/2027) per state guidance.",
+        "page": 5,
+        "why": "Functional restriction after seizure",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue by mid-afternoon.",
+        "page": 5,
+        "why": "Ongoing fatigue limiting work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Brenton Cancer and Radiation Oncology (Dr. Okafor), not answered",
+      "EEG records from Brenton Neurology Group, not answered",
+      "Records from Kessler Family Medicine (hypertension, thyroid, migraine)",
+      "Speech-language pathology evaluation",
+      "Employer forms and work activity or earnings information",
+      "6-month surveillance MRI (04/2027)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.477628231048584,
+    "input_tokens": 7166,
+    "output_tokens": 945
+  }
+}

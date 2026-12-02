@@ -1,0 +1,152 @@
+{
+  "case_id": "x056",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:07:56+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "FINAL DIAGNOSIS: STOMACH, ANTRUM, BIOPSIES: INVASIVE POORLY COHESIVE CARCINOMA WITH SIGNET RING CELL FEATURES (GASTRIC ADENOCARCINOMA).",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_northern_tier_cancer_institute_portal_cl",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Findings consistent with stage IV (M1) disease; not a candidate for curative surgery.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_northern_tier_cancer_institute_portal_cl",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Two FDG-avid hepatic lesions (segments 6 and 8). Mild FDG-avid peritoneal nodularity in the right paracolic gutter.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_northern_tier_cancer_institute_portal_cl",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-07-22",
+        "quote": "Procedure\ndate:\n07/22/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cayuga_basin_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit:\n08/12/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cayuga_basin_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped working as a software tester in 06/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cayuga_basin_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer - stage 4, spread to liver",
+        "quote": "Conditions (3.A): Stomach cancer - stage 4, spread to liver; Anemia; Cannot eat, weight loss, severe stomach pain",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: EGD report only says mass suspicious for malignancy, pathology pending (not a pathology report)",
+        "quote": "Ulcerated gastric antral mass, suspicious for malignancy. Pathology pending at time of this report.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cayuga_basin_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: CT shows indeterminate hepatic hypodensities, not diagnostic of metastases, no pathology",
+        "quote": "Findings concerning for gastric neoplasm; indeterminate hepatic hypodensities.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cayuga_basin_digestive_health_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "FINAL DIAGNOSIS: STOMACH, ANTRUM, BIOPSIES: INVASIVE POORLY COHESIVE CARCINOMA WITH SIGNET RING CELL FEATURES (GASTRIC ADENOCARCINOMA).",
+        "page": 4,
+        "why": "Biopsy pathology showing gastric adenocarcinoma (claimant-submitted portal printout)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Findings consistent with stage IV (M1) disease; not a candidate for curative surgery.",
+        "page": 4,
+        "why": "Oncologist states metastatic stage IV and non-surgical disease",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Two FDG-avid hepatic lesions (segments 6 and 8). Mild FDG-avid peritoneal nodularity in the right paracolic gutter.",
+        "page": 4,
+        "why": "PET findings of distant spread to liver and peritoneum",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Stopped working as a software tester in 06/2026.",
+        "page": 3,
+        "why": "Work stopped around alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Official Lakeland Reference Pathology report LRP-26-55120 (final)",
+      "Northern Tier Cancer Institute treatment records from Dr. Nair (requested, no response)",
+      "Liver MRI report",
+      "Marlowe Radiology Associates CT abdomen/pelvis report and PET report",
+      "Marlowe Primary Care records (Dr. Ostrander)",
+      "Chemotherapy start/treatment records and EUS/staging notes"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.45605731010437,
+    "input_tokens": 4936,
+    "output_tokens": 1210
+  }
+}

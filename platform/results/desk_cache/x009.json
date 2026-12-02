@@ -1,0 +1,199 @@
+{
+  "case_id": "x009",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:45+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "yoad.diagnosis_before_65",
+        "value": "yes",
+        "quote": "Clinical diagnosis: dementia due to Alzheimer's disease, biomarker-supported (CSF and amyloid PET), onset before age 65.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 13/30 on 08/18/2026, progressive decline",
+        "quote": "MoCA 13/30 today (18/30 on 12/04/2025; 21/30 at PCP 09/09/2025)",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 21/30 on 09/09/2025",
+        "quote": "MoCA: 21/30 (visuospatial/executive 3/5, naming 3/3, attention 4/6, language 2/3, abstraction 1/2, delayed recall 1/5, orientation 5/6).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_hollow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "Neuropsychological testing 01/2026 meeting criteria for major neurocognitive disorder",
+        "quote": "Findings meet criteria for major neurocognitive disorder, mild-to-moderate severity, with functional dependence in finances and medication management.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D05_rocky_basin_neuropsychology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "yoad.cognitive_testing",
+        "value": "MoCA 18/30 on 12/04/2025",
+        "quote": "MoCA 18/30 (delayed recall 0/5 with minimal benefit from cues, orientation 4/6, executive/visuospatial 2/5, attention 4/6).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-18",
+        "quote": "Visit:\n08/18/2026 14:15",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-04",
+        "quote": "Visit:\n12/04/2025 13:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-09-09",
+        "quote": "Visit:\n09/09/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_hollow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Employer let him go 08/29/2025 after an error on a gas line install.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_hollow_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Early Alzheimer's",
+        "quote": "Early Alzheimer's - memory loss, gets lost, can't work",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Early Alzheimer's - memory loss, gets lost, can't work; High blood pressure; Depression",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "yoad: earlier note only suspicious for Alzheimer's, diagnosis not yet established (superseded by 08/2026 diagnosis)",
+        "quote": "Diagnosis NOT yet established; biomarkers pending.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_pike_valley_cognitive_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Clinical diagnosis: dementia due to Alzheimer's disease, biomarker-supported (CSF and amyloid PET), onset before age 65.",
+        "page": 5,
+        "why": "Neurologist diagnosis of Alzheimer's before age 65 with biomarker support",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Progressive decline documented on serial MoCA (21 -> 18 -> 13 over 11 months) and by functional history.",
+        "page": 5,
+        "why": "Documents progressive dementia with cognitive test results",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings meet criteria for major neurocognitive disorder, mild-to-moderate severity, with functional dependence in finances and medication management.",
+        "page": 6,
+        "why": "Neuropsychological testing confirms dementia with valid effort",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Amyloid PET (F-18)",
+        "page": 5,
+        "why": "Positive amyloid PET and CSF biomarkers support Alzheimer's etiology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Symptom onset about age 56-57 (late 2023), current age 59.",
+        "page": 5,
+        "why": "Onset and diagnosis clearly under age 65",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Bilateral hippocampal and mild parietal/posterior cingulate volume loss, more than expected for age.",
+        "page": 3,
+        "why": "MRI pattern consistent with neurodegenerative process",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cedar Ridge Urgent Care records (07/2025 visit), requested, no response",
+      "Larkin Springs Nuclear Medicine amyloid PET report, requested, no response",
+      "Actual CSF biomarker lab reports (02/11/2026)",
+      "Pike Valley results visit note from 03/2026",
+      "Pike Valley notes after 08/18/2026 and any records between visits",
+      "Employer or work records confirming no current work and no earnings above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.502283096313477,
+    "input_tokens": 8454,
+    "output_tokens": 1541
+  }
+}

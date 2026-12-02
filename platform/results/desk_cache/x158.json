@@ -1,0 +1,156 @@
+{
+  "case_id": "x158",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:18:09+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer - stage 4, spread to my liver",
+        "quote": "Stomach cancer - stage 4, spread to my liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad knees (arthritis)",
+        "quote": "Bad knees (arthritis)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "Oncologist letter (claimant-submitted) states stage IV, liver metastases, unresectable",
+        "quote": "She has stage IV gastric adenocarcinoma with metastases to the liver. Her cancer is unresectable and surgery is not an option.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_front_range_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: claimant-submitted oncologist letter states gastric adenocarcinoma, but no pathology report supports it",
+        "quote": "She has stage IV gastric adenocarcinoma with metastases to the liver.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_front_range_oncology_letter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "stomach: endoscopic ulcer suspicious for neoplasm, malignancy not excluded, no pathology of cancer",
+        "quote": "Endoscopic appearance not definitive; malignancy not excluded pending histology.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_platte_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: pathology of antral ulcer biopsy negative for malignancy",
+        "quote": "NEGATIVE FOR DYSPLASIA AND MALIGNANCY.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_platte_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: CT 01/12/2026 shows no liver lesion or adenopathy, against claimed liver metastases",
+        "quote": "No suspicious hepatic lesion.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_platte_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "stomach: oncology practice has no records of the patient, contradicting letter's treating relationship",
+        "quote": "No records found for the dates of service requested.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_front_range_oncology_records_response",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-20",
+        "quote": "Procedure date: 01/20/2026 09:40",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_platte_valley_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "She has stage IV gastric adenocarcinoma with metastases to the liver. Her cancer is unresectable and surgery is not an option.",
+        "page": 2,
+        "why": "Treating oncologist letter states metastatic, unresectable gastric cancer (claimant-submitted, no pathology)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Antral ulcer, 2.5 cm, irregular margins, biopsied. Endoscopic appearance not definitive; malignancy not excluded pending histology.",
+        "page": 3,
+        "why": "Irregular gastric lesion, malignancy not excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Because ulcer biopsies may under-sample an underlying lesion, follow-up endoscopy with re-biopsy after treatment is advisable, as already recommended by the endoscopist.",
+        "page": 4,
+        "why": "Pathologist notes biopsy may under-sample an underlying lesion",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report confirming gastric adenocarcinoma (repeat EGD with re-biopsy)",
+      "Oncology records, PET scan and staging imaging showing liver metastases (Front Range reports no records; verify provider name spelling Vance/Vanse and location)",
+      "Verification of Dr. Vance's letter and treatment relationship",
+      "Records from Alder Creek Family Medicine (Dr. Hutchins), no response yet",
+      "Imaging after 01/12/2026 CT, including PET scan from February 2026",
+      "Chemotherapy treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.262627601623535,
+    "input_tokens": 5326,
+    "output_tokens": 1203
+  }
+}

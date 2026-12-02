@@ -1,0 +1,165 @@
+{
+  "case_id": "x275",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:55+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer - may have spread to my bones",
+        "quote": "Conditions (3.A): Breast cancer - may have spread to my bones; Back and rib pain; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back and rib pain",
+        "quote": "Conditions (3.A): Breast cancer - may have spread to my bones; Back and rib pain; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "Conditions (3.A): Breast cancer - may have spread to my bones; Back and rib pain; High blood pressure",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-18",
+        "quote": "Exam date:\nDiagnostic Mammogram",
+        "page": 2,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D02_brightwater_breast_imaging_records",
+        "counts_for_rules": false,
+        "drop_reason": "quote not found on the cited page"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-10",
+        "quote": "Visit:\n02/10/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Stopped work at the furniture plant 12/2025 because she could not stand through shifts.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: imaging only (BI-RADS 5, highly suggestive of malignancy), no pathology report in file",
+        "quote": "BI-RADS 5: highly suggestive of malignancy.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brightwater_breast_imaging_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: claimant's report of biopsy result by phone, no pathology report in file",
+        "quote": "Per the patient, his office phoned her afterward and told her it was cancer.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: bone scan indeterminate for metastasis, not confirmed distant metastatic disease",
+        "quote": "Findings are indeterminate; osseous metastatic disease is not excluded.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_marlowe_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: PCP states diagnosis not confirmed in records",
+        "quote": "Diagnosis not confirmed in our records; awaiting surgeon's/oncology records.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_cedar_falls_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "2.6 cm irregular spiculated mass with an associated area of architectural distortion at 10 o'clock",
+        "page": 2,
+        "why": "Imaging highly suspicious breast mass with abnormal axillary node, though not pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Per the patient, his office phoned her afterward and told her it was cancer.",
+        "page": 4,
+        "why": "Reports biopsy done and cancer result relayed; pathology report still needed",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Findings are indeterminate; osseous metastatic disease is not excluded.",
+        "page": 3,
+        "why": "Possible bone metastasis, pending MRI/CT",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work at the furniture plant 12/2025 because she could not stand through shifts.",
+        "page": 4,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Breast core biopsy pathology report (Carolina Surgical Oncology Associates, Dr. Whitfield), including receptor status",
+      "Axillary node biopsy result",
+      "Surgical oncology consult notes",
+      "Marlowe Cancer Center (Dr. Lindqvist) oncology records and treatment plan",
+      "Staging CT chest/abdomen/pelvis results",
+      "Thoracic spine MRI results",
+      "Any bone biopsy or confirmatory imaging for metastasis",
+      "Work and earnings records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.32813024520874,
+    "input_tokens": 5395,
+    "output_tokens": 1136
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "case_id": "x018",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:03:05+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "als.neurologist_diagnosis",
+        "value": "yes",
+        "quote": "Amyotrophic lateral sclerosis with upper and lower motor neuron signs in bulbar, cervical and lumbosacral regions; meets Gold Coast criteria.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_laurel_ridge_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "als.emg",
+        "value": "yes",
+        "quote": "IMPRESSION: Widespread active and chronic denervation in bulbar, cervical, thoracic and lumbosacral regions, with normal sensory studies.",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_laurel_ridge_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2025-12-04",
+        "quote": "Visit:\n12/04/2025 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookhaven_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-31",
+        "quote": "Visit:\n03/31/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookhaven_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Visit:\n03/10/2026 09:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D03_laurel_ridge_neurology_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day of work 02/27/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_brookhaven_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day worked 02/27/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "ALS (Lou Gehrig's disease) - diagnosed March 2026",
+        "quote": "Conditions (3.A): ALS (Lou Gehrig's disease) - diagnosed March 2026; Weak hands, cannot do nursing work; Slurred speech and trouble swallowing",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Amyotrophic lateral sclerosis with upper and lower motor neuron signs in bulbar, cervical and lumbosacral regions; meets Gold Coast criteria.",
+        "page": 4,
+        "why": "Neurologist diagnoses ALS (claimant-submitted copy; source to be verified)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "IMPRESSION: Widespread active and chronic denervation in bulbar, cervical, thoracic and lumbosacral regions, with normal sensory studies.",
+        "page": 4,
+        "why": "EMG/NCS findings of widespread denervation supporting motor neuron disease",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Progressive bilateral hand weakness with atrophy, fasciculations, hyperreflexia and early speech/swallow symptoms. C-spine MRI does not explain the findings.",
+        "page": 3,
+        "why": "Independent PCP findings consistent with the neurologic picture; alternative cervical cause excluded",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Riluzole 50 mg BID started today, LFT monitoring.",
+        "page": 4,
+        "why": "Disease-specific treatment started",
+        "verified": true,
+        "source_type": "third_party"
+      }
+    ],
+    "missing_evidence": [
+      "Laurel Ridge Neurology records requested directly by DDS (initial consult 02/24/2026, 03/10/2026 note, full EMG/NCS report 03/03/2026); request unanswered as of 05/01/2026",
+      "Original signed EMG/NCS report with waveform data",
+      "Multidisciplinary ALS clinic, SLP swallow evaluation and PFT records",
+      "Pharmacy record confirming riluzole prescription",
+      "Brookhaven Family Medicine records for 01/2026-03/2026 interval and neurology records received after 03/31/2026",
+      "Employer/work activity information for light duty from 01/2026 and earnings"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.441892862319946,
+    "input_tokens": 5512,
+    "output_tokens": 1105
+  }
+}

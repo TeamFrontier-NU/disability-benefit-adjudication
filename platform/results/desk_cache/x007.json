@@ -1,0 +1,176 @@
+{
+  "case_id": "x007",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:29+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "stomach.pathology",
+        "value": "yes",
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (approx. 60% signet ring cells).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_bluff_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Liver segment 6 core biopsy 06/16/2026 (S26-08812) shows metastatic adenocarcinoma consistent with gastric primary.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_bluff_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Surgical oncology (Dr. Ostrander) evaluated 06/18/2026: unresectable stage IV disease, not a surgical candidate.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cedar_bluff_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "stomach.advanced",
+        "value": "yes",
+        "quote": "Treatment remains palliative; no curative or surgical option.",
+        "page": 11,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-20",
+        "quote": "Visit:\n05/20/2026 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_riverside_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-26",
+        "quote": "Visit:\n06/26/2026 09:20",
+        "page": 8,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-08",
+        "quote": "Visit:\n10/08/2026 08:50",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_heartland_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "His last day of work was 05/15/2026 because of the stomach pain.",
+        "page": 12,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Stomach cancer - on chemo",
+        "quote": "Conditions (3.A): Stomach cancer - on chemo; Sugar diabetes; Kidney problems",
+        "page": 12,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "INVASIVE ADENOCARCINOMA, POORLY DIFFERENTIATED, WITH SIGNET RING CELL FEATURES (approx. 60% signet ring cells).",
+        "page": 5,
+        "why": "Gastric biopsy pathology confirming gastric cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Liver segment 6 core biopsy 06/16/2026 (S26-08812) shows metastatic adenocarcinoma consistent with gastric primary.",
+        "page": 7,
+        "why": "Biopsy-proven distant (liver) metastasis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Surgical oncology (Dr. Ostrander) evaluated 06/18/2026: unresectable stage IV disease, not a surgical candidate.",
+        "page": 7,
+        "why": "Unresectable stage IV disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Consensus: stage IV (cT3-4 N+ M1), no role for surgery, systemic therapy recommended.",
+        "page": 9,
+        "why": "Tumor board confirms metastatic, non-surgical disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Treatment remains palliative; no curative or surgical option.",
+        "page": 11,
+        "why": "Disease still advanced and inoperable at 10/08/2026, about 4 months after onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "6. Disability paperwork: pt remains unable to work due to metastatic cancer and chemotherapy.",
+        "page": 11,
+        "why": "Treating oncologist states he cannot work",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Northgate Urgent Care records (Dr. Pham), requested 09/03/2026 and not answered; includes 05/09/2026 visit and chest x-ray",
+      "Liver biopsy pathology report S26-08812 (only summarized in the discharge summary and oncology notes)",
+      "CT report of 06/14/2026 and 09/22/2026 (radiology reports themselves)",
+      "Records of oncology visits and chemotherapy cycles between 06/26/2026 and 10/08/2026",
+      "Work and earnings records since 05/15/2026 to confirm no earnings above SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.895873546600342,
+    "input_tokens": 14057,
+    "output_tokens": 1285
+  }
+}

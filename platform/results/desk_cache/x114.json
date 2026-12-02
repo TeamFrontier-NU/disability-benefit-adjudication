@@ -1,0 +1,158 @@
+{
+  "case_id": "x114",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:13:44+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "nsclc.pathology",
+        "value": "yes",
+        "quote": "A. LUNG, RIGHT UPPER LOBE MASS, FNA AND BIOPSY: INVASIVE ADENOCARCINOMA, NON-SMALL CELL LUNG CARCINOMA (acinar and solid patterns).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Given N2 (stations 4R and 7) disease, the tumor is unresectable and not a candidate for upfront surgical resection.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Metastatic involvement of ipsilateral mediastinal stations 4R and 7 is present.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "nsclc.advanced",
+        "value": "yes",
+        "quote": "Lung adenocarcinoma, RUL (C34.11), cT3 N2 M0, stage IIIB, unresectable.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_summit_plains_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-10",
+        "quote": "Visit: 06/10/2026 10:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_aspen_creek_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit: 08/12/2026 14:00",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_summit_plains_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_summit_plains_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I last worked 05/01/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - spread to lymph nodes in my chest",
+        "quote": "Conditions (3.A): Lung cancer - spread to lymph nodes in my chest; COPD - short of breath; Underactive thyroid",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "A. LUNG, RIGHT UPPER LOBE MASS, FNA AND BIOPSY: INVASIVE ADENOCARCINOMA, NON-SMALL CELL LUNG CARCINOMA (acinar and solid patterns).",
+        "page": 2,
+        "why": "Pathology confirms NSCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "B. LYMPH NODE, STATION 4R, EBUS-TBNA: POSITIVE FOR METASTATIC NON-SMALL CELL CARCINOMA, ADENOCARCINOMA.",
+        "page": 2,
+        "why": "Nodal spread on biopsy",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Given N2 (stations 4R and 7) disease, the tumor is unresectable and not a candidate for upfront surgical resection.",
+        "page": 3,
+        "why": "Surgeon states unresectable",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "cT3 N2 M0, clinical stage IIIB (AJCC 8th ed.).",
+        "page": 3,
+        "why": "Stage IIIB with mediastinal nodes",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt has applied for SSDI/SSI; she is not able to work during treatment.",
+        "page": 4,
+        "why": "Oncologist states unable to work during treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Brightwater Family Medicine (Dr. Lindqvist) records, requested 07/20/2026, no response",
+      "Restaging CT chest due 08/25/2026 and consolidation immunotherapy records",
+      "Rapid Care Urgent Clinic chest x-ray and records (04/2026)",
+      "PET/CT 05/27/2026 and MRI brain reports",
+      "Radiation oncology treatment records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.611825942993164,
+    "input_tokens": 5362,
+    "output_tokens": 1144
+  }
+}

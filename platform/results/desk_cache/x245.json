@@ -1,0 +1,148 @@
+{
+  "case_id": "x245",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:24:52+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "PANCREAS, HEAD MASS, EUS-GUIDED FNA: ADENOCARCINOMA, consistent with pancreatic ductal adenocarcinoma.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "yes",
+        "quote": "The negative neuroendocrine markers argue against a pancreatic neuroendocrine tumor (islet cell tumor)",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cumberland_ridge_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-12",
+        "quote": "Visit:\n08/12/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_volunteer_cancer_care_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-20",
+        "quote": "Visit:\n05/20/2026 14:00",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Sister drives him to infusion. Not working.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_volunteer_cancer_care_associates_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I stopped work 05/18/2026 because of the yellow skin and pain.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Tumor on pancreas",
+        "quote": "Conditions (3.A): Tumor on pancreas; Yellow skin and eyes, bile duct stent; New diabetes, weight loss",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Doctors say the tumor on my pancreas is cancer and I am getting chemo.",
+        "quote": "Doctors say the tumor on my pancreas is cancer and I am getting chemo.",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "PANCREAS, HEAD MASS, EUS-GUIDED FNA: ADENOCARCINOMA, consistent with pancreatic ductal adenocarcinoma.",
+        "page": 4,
+        "why": "Cytopathology confirms pancreatic ductal adenocarcinoma, not islet cell",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The negative neuroendocrine markers argue against a pancreatic neuroendocrine tumor (islet cell tumor)",
+        "page": 4,
+        "why": "Excludes the islet cell exclusion in the rule",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "cT4 N1 M0, stage III by AJCC 8th, locally advanced (SMA involvement >180 deg), not resectable at presentation.",
+        "page": 5,
+        "why": "Oncologist documents unresectable locally advanced disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Stopped work 05/18/2026 (home health aide).",
+        "page": 5,
+        "why": "Work stopped at alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to work during treatment.",
+        "page": 6,
+        "why": "Treating oncologist states inability to work during chemotherapy",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Tri-County Imaging Center MRI report (requested 07/22/2026, no response)",
+      "Restaging CT after cycle 6 (~09/2026) and multidisciplinary resectability re-review",
+      "Surgical oncology note from 06/24/2026",
+      "Oncology notes from 06/16/2026 consult and later visits (08/26/2026 onward)",
+      "Full cytopathology cell block report/immunostain details if available",
+      "Work history and earnings records to confirm no SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 5.729114770889282,
+    "input_tokens": 7781,
+    "output_tokens": 1052
+  }
+}

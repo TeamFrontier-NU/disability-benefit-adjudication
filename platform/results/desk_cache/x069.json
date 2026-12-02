@@ -1,0 +1,197 @@
+{
+  "case_id": "x069",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:09:22+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "neurological level T11, no motor function in any lower extremity muscle group (LEMS 0/50), sensation absent below T11 including S4-5, AIS A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-03-14",
+        "quote": "AIS A on initial examination during spinal shock; AIS C on examination of 03/26/2026.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-03-16",
+        "quote": "ISNCSCI examination on 03/16/2026 (hospital day 3, off sedation, in spinal shock, bulbocavernosus reflex absent)",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-30",
+        "quote": "Visit: 09/30/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cypress_landing_rehabilitation_hospital_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-06",
+        "quote": "DISCHARGE EXAM (ISNCSCI 05/06/2026): Neurological level T12. AIS C.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cypress_landing_rehabilitation_hospital_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Her last day of work was Friday 03/13/2026.",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - can't walk, uses a wheelchair",
+        "quote": "Conditions (3.A): Spinal cord injury - can't walk, uses a wheelchair;",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken back (T11) with rods and screws",
+        "quote": "Broken back (T11) with rods and screws",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bladder doesn't work right - uses a catheter",
+        "quote": "Bladder doesn't work right - uses a catheter",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: complete loss (AIS A) documented only during spinal shock on 03/16/2026, lasting days, not 3 continuous months; improved to AIS B on 03/23 and AIS C by 03/26",
+        "quote": "Repeat examination 03/23/2026: bulbocavernosus reflex returned, light touch and deep anal pressure present at S4-5 bilaterally, AIS B.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_gulf_harbor_regional_medical_center_reco",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: daughter's statement says injury was complete, but it is a lay statement and later exams show incomplete injury",
+        "quote": "The doctors at Gulf Harbor told us in the first week that the spinal cord injury was \"complete\" and that she might never walk again.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_statement_from_daughter_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: rehab discharge exam shows voluntary movement in all key leg muscle groups, motor incomplete, not complete loss",
+        "quote": "Voluntary movement present in all five key muscle groups of each leg, graded 1/5 to 3/5.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cypress_landing_rehabilitation_hospital_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: 6-month exam shows incomplete injury AIS D with walking ability, no complete loss at 3 months or later",
+        "quote": "Incomplete traumatic spinal cord injury, neurological level T12, AIS D (motor incomplete), injury date 03/14/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_cypress_landing_rehabilitation_hospital_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "neurological level T11, no motor function in any lower extremity muscle group (LEMS 0/50), sensation absent below T11 including S4-5, AIS A.",
+        "page": 2,
+        "why": "Complete loss of leg motor function documented on 03/16/2026, but only in spinal shock and briefly.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Voluntary movement is present in every key muscle group of both legs, LEMS 36/50 (R 19, L 17).",
+        "page": 4,
+        "why": "Documents continued significant impairment (walker, braces, wheelchair for distance), relevant to a regular disability determination.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Ambulates 150 ft in the clinic hallway with a rolling walker and bilateral AFOs, contact guard, slow step-through pattern with mild left foot drop.",
+        "page": 4,
+        "why": "Severe ongoing mobility limitation despite recovery.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neurogenic bladder, on intermittent catheterization.",
+        "page": 2,
+        "why": "Additional documented impairment.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Dr. Imani Rosales, Harbor Family Medicine (requested, no response)",
+      "Port Calloway Home Health PT/OT records (requested, no response)",
+      "EMG/nerve conduction report from Cypress Landing 07/2026 listed on SSA-3368",
+      "Urodynamics results",
+      "Serial ISNCSCI exams between 03/26/2026 and 05/06/2026 and after 05/06/2026",
+      "Outpatient PT records",
+      "Employer/work history information for earnings and return-to-work status"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.989038944244385,
+    "input_tokens": 7292,
+    "output_tokens": 1584
+  }
+}

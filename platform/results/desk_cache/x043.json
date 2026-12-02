@@ -1,0 +1,177 @@
+{
+  "case_id": "x043",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:06:23+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "hcc.diagnostic_imaging",
+        "value": "yes",
+        "quote": "LI-RADS category: LR-5 (definitely hepatocellular carcinoma).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_mesa_ridge_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP 46.2 ng/mL H < 8.1",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "hcc.elevated_afp",
+        "value": "yes",
+        "quote": "AFP was 46.2 ng/mL on 03/26/2026 (reference < 8.1) and 58.9 on 04/16/2026, falling to 22.4 after ablation.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-26",
+        "quote": "Visit: 03/26/2026 10:20",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-13",
+        "quote": "Visit: 08/13/2026 09:40",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "He stopped working 03/12/2026, the day of the ultrasound, because of the pain and tiredness",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Liver cancer",
+        "quote": "Conditions (3.A): Liver cancer; Cirrhosis of the liver; Hepatitis C (cured 2018)",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: ultrasound only, US-3 suspicious for HCC, no pathology",
+        "quote": "suspicious for hepatocellular carcinoma. US LI-RADS category US-3 (positive).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_mesa_ridge_imaging_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "hcc: 03/26/2026 note says concerning for HCC, rule out HCC, not yet characterized",
+        "quote": "Concerning for HCC; rule out HCC. Not yet characterized.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_copper_basin_liver_and_digestive_center_",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "hcc: claimant form reports a liver biopsy 05/2026, but the hepatology note says no biopsy required and treatment was ablation; no pathology report in file",
+        "quote": "biopsy: Liver at Copper Basin Medical Center 05/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "LI-RADS category: LR-5 (definitely hepatocellular carcinoma).",
+        "page": 5,
+        "why": "MRI read as diagnostic of HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AFP 46.2 ng/mL",
+        "page": 2,
+        "why": "Elevated AFP, reference <8.1, paired with imaging",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Hepatocellular carcinoma, segment 6, diagnosed by multiphase MRI (LR-5, 04/02/2026) with elevated AFP; no biopsy required.",
+        "page": 3,
+        "why": "Treating hepatologist diagnoses HCC by imaging and AFP",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "05/12/2026 CT-guided percutaneous microwave ablation, segment 6",
+        "page": 3,
+        "why": "Treatment of the HCC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Persistent fatigue, naps 2 h most days, tires with 10 min of yard work.",
+        "page": 3,
+        "why": "Ongoing functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "New 0.8 cm arterial-enhancing observation segment 8 without washout or capsule, LR-3, too small to characterize; follow in 3 months.",
+        "page": 3,
+        "why": "Possible new lesion, recurrence surveillance",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Copper Basin Medical Center interventional radiology records (ablation procedure note, any biopsy or pathology)",
+      "Saguaro Springs Family Medicine records (Dr. Whitlock)",
+      "Liver tumor board note 04/16/2026",
+      "Original 08/05/2026 MRI report and 04/16/2026 AFP lab report",
+      "Pathology report if a biopsy was done in 05/2026 (claimant lists one)",
+      "Work history and earnings records to confirm work stopped and SGA"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.6872334480285645,
+    "input_tokens": 6856,
+    "output_tokens": 1298
+  }
+}

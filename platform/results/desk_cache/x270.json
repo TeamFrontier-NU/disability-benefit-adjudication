@@ -1,0 +1,147 @@
+{
+  "case_id": "x270",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:25:47+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "pancreas.pathology",
+        "value": "adenocarcinoma, ductal type of pancreatic head, EUS-FNA",
+        "quote": "PANCREATIC HEAD MASS, EUS-FNA: ADENOCARCINOMA, DUCTAL TYPE (pancreatic ductal adenocarcinoma), moderately differentiated.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_northern_lakes_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "pancreas.pathology",
+        "value": "oncology note cites biopsy-proven pancreatic ductal adenocarcinoma",
+        "quote": "Pancreatic ductal adenocarcinoma of the head, biopsy-proven (EUS-FNA, Northern Lakes cytology NC26-02217, 08/10/2026).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harmon_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-21",
+        "quote": "10/21/2026 10:20",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harmon_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 08/01/2026.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_harmon_cancer_care_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last day at work was 08/01/2026; he had cut back hours starting 07/20/2026 when the yellow skin and belly pain began.",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer",
+        "quote": "Conditions (3.A): Pancreatic cancer; Yellow skin and eyes, weight loss, belly and back pain; Diabetes (new)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: portal CT printout is imaging only, suspicious for neoplasm, no pathology",
+        "quote": "Findings are suspicious for pancreatic neoplasm. Recommend tissue sampling.",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_ct_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: wife's handwritten note on claimant-submitted printout, not a pathology report",
+        "quote": "\"This is the scan that found it. Doctors said it is pancreatic cancer. - Renata (wife)\"",
+        "page": 6,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_patient_portal_ct_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ADENOCARCINOMA, DUCTAL TYPE (pancreatic ductal adenocarcinoma), moderately differentiated.",
+        "page": 2,
+        "why": "Cytopathology report diagnosing ductal adenocarcinoma of the pancreas",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "negative for synaptophysin, chromogranin and CD56 (no neuroendocrine differentiation)",
+        "page": 2,
+        "why": "Not an islet cell/neuroendocrine tumor",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pancreatic ductal adenocarcinoma of the head, biopsy-proven (EUS-FNA, Northern Lakes cytology NC26-02217, 08/10/2026).",
+        "page": 4,
+        "why": "Treating oncologist confirms biopsy-proven diagnosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "tolerating neoadjuvant mFOLFIRINOX C4 with falling CA 19-9.",
+        "page": 5,
+        "why": "Ongoing chemotherapy for the cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not working since 08/01/2026.",
+        "page": 4,
+        "why": "Not working",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Birchwood Family Medicine records (request unanswered)",
+      "Pancreas-protocol CT report of 08/14/2026 and MRI liver report of 08/18/2026",
+      "Restaging CT after cycle 6 and tumor board outcome",
+      "Chemotherapy treatment records and pain/function documentation",
+      "Employer or earnings information to confirm work stopped and earnings"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.727487802505493,
+    "input_tokens": 6010,
+    "output_tokens": 1172
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "x115",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:13:52+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Lower extremity motor score 0/50, no motor function in any lower extremity muscle group bilaterally.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_cumberland_rehabilitation_hospital_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ISNCSCI: neurological level T8, AIS A (complete).",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_cumberland_rehabilitation_hospital_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2025-10-18",
+        "quote": "Traumatic paraplegia, neurological level T8, AIS A, secondary to T8 burst fracture with spinal cord injury, date of injury 10/18/2025.",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_cumberland_rehabilitation_hospital_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2025-12-16",
+        "quote": "ISNCSCI EXAMINATION 11/07/2025 (repeated 12/16/2025, unchanged)",
+        "page": 5,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_cumberland_rehabilitation_hospital_claim",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-22",
+        "quote": "Visit: 01/22/2026 10:30",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working since 10/2025.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - paralyzed from the waist down after a fall",
+        "quote": "Spinal cord injury - paralyzed from the waist down after a fall",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bladder and bowel problems from the injury",
+        "quote": "Bladder and bowel problems from the injury",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: acute hospital exam showed no antigravity movement but AIS grade not assigned, ISNCSCI not performed, sensation inconsistent",
+        "quote": "Severity of injury (AIS grade) not yet assigned.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dogwood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: PCP note relies on patient/sister report of complete injury; unverified, no lower extremity exam done",
+        "quote": "Per pt and sister, complete injury per rehab; unable to verify, rehab records pending.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_millbrook_family_medicine_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: MRI shows cord injury but cannot determine degree of impairment",
+        "quote": "Imaging cannot determine the degree of neurologic impairment; clinical correlation required.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_dogwood_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Lower extremity motor score 0/50, no motor function in any lower extremity muscle group bilaterally.",
+        "page": 5,
+        "why": "Rehab ISNCSCI exam documents complete loss of motor function in both legs",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "ISNCSCI: neurological level T8, AIS A (complete).",
+        "page": 5,
+        "why": "AIS A complete classification, unchanged on repeat 12/16/2025 (about 2 months after injury)",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "Prognosis for lower extremity motor recovery poor.",
+        "page": 5,
+        "why": "Supports persistence of the loss",
+        "verified": true,
+        "source_type": "third_party"
+      },
+      {
+        "quote": "T8 spinal cord injury s/p T6-T10 fusion 10/2025, paraplegia, wheelchair user.",
+        "page": 4,
+        "why": "PCP in January 2026 confirms paraplegia and wheelchair use, though no exam was done",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Bilateral lower leg atrophy, no edema, no calf tenderness.",
+        "page": 4,
+        "why": "Exam finding consistent with long-standing leg paralysis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Acute T8 burst fracture with retropulsion causing severe central canal stenosis and cord compression.",
+        "page": 3,
+        "why": "Imaging confirms structural spinal cord injury",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Cumberland Rehabilitation Hospital records requested directly (full chart with ISNCSCI worksheets); request unanswered, only claimant-submitted copy on file",
+      "Outpatient SCI clinic (Dr. Qasim) notes with a formal ISNCSCI/lower extremity motor exam after 12/2025 to show complete loss lasting at least 3 continuous months",
+      "Neurosurgery follow-up notes (Dr. Halloran) after 6 weeks",
+      "Any exam dated on or after 01/18/2026 documenting persistent complete loss",
+      "Recent PCP or SCI clinic lower extremity motor and sensory exam"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.715050220489502,
+    "input_tokens": 6764,
+    "output_tokens": 1413
+  }
+}

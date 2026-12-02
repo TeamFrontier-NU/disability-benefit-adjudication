@@ -1,0 +1,166 @@
+{
+  "case_id": "x174",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:19:46+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "Small cell carcinoma, lung primary, on EBUS-FNA of station 7 node",
+        "quote": "POSITIVE FOR MALIGNANCY: SMALL CELL CARCINOMA, consistent with lung primary.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tideflat_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "Small cell carcinoma on bronchial biopsy",
+        "quote": "RIGHT LOWER LOBE BRONCHUS, BIOPSY: Small cell carcinoma, with crush artifact and necrosis.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tideflat_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "Pathologist states findings diagnostic of small cell carcinoma",
+        "quote": "Findings are diagnostic of small cell carcinoma, high-grade neuroendocrine carcinoma, small cell type.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tideflat_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-09",
+        "quote": "Visit: 06/09/2026 10:30",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northwest_thoracic_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-10",
+        "quote": "Exam date: 03/10/2026 09:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tideflat_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working. Sister drives him.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_northwest_thoracic_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - small cell",
+        "quote": "Conditions (3.A): Lung cancer - small cell; Short of breath, bad cough; Chemo and radiation, very tired",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: CT imaging only, highly suspicious for malignancy, no tissue diagnosis in that report (pathology separately in file)",
+        "quote": "4.1 cm right lower lobe perihilar mass with right hilar and subcarinal adenopathy, highly suspicious for malignancy.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_tideflat_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: claimant's handwritten note reporting what the doctor said, not a pathology report",
+        "quote": "Biopsy done 3/18. Dr. Okafor told me it is small cell lung cancer.",
+        "page": 2,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D02_patient_portal_printout_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "POSITIVE FOR MALIGNANCY: SMALL CELL CARCINOMA, consistent with lung primary.",
+        "page": 4,
+        "why": "Pathology from EBUS-FNA of the subcarinal node shows small cell carcinoma of lung origin",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Limited-stage small cell lung cancer, biopsy-proven (EBUS-FNA station 7, Tideflat SP26-05218, 03/23/2026).",
+        "page": 5,
+        "why": "Treating oncologist confirms biopsy-proven SCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "04/14/2026 started cisplatin 75 mg/m2 D1 / etoposide 100 mg/m2 D1-3 q21d. C3D1 05/26/2026.",
+        "page": 5,
+        "why": "Ongoing chemotherapy for SCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "04/21/2026-06/03/2026 concurrent thoracic RT, 60 Gy / 30 fx, completed.",
+        "page": 5,
+        "why": "Concurrent chest radiation completed",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Pt unable to work through the course of treatment.",
+        "page": 6,
+        "why": "Treating oncologist states claimant cannot work during treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue 5/10, rests most afternoons.",
+        "page": 5,
+        "why": "Documented treatment-related symptoms and functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Bayview Family Medicine (Dr. Lindqvist) records, requested 05/05/2026 and 05/27/2026 with no response",
+      "PET/CT report 04/01/2026 and MRI brain report 04/03/2026 (only summarized in oncology note)",
+      "Pulmonology (Dr. Okafor) records of the EBUS procedure and consultation",
+      "Radiation oncology treatment summary",
+      "Chemotherapy infusion records and restaging CT after cycle 4",
+      "Work history or earnings records to confirm no work above SGA since onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.248146533966064,
+    "input_tokens": 6425,
+    "output_tokens": 1355
+  }
+}

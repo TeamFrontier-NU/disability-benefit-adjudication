@@ -1,0 +1,148 @@
+{
+  "case_id": "x142",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:16:55+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Severe migraines - headaches almost every day",
+        "quote": "Severe migraines - headaches almost every day",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Memory problems and brain fog",
+        "quote": "Memory problems and brain fog",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Nausea, light and sound sensitivity",
+        "quote": "Nausea, light and sound sensitivity",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-12",
+        "quote": "Visit:\n03/12/2026 10:30",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-20",
+        "quote": "Visit:\n08/20/2026 14:00",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-03-20",
+        "quote": "Exam date:\n03/20/2026 08:50",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_alder_creek_medical_center_mri",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "She last worked 01/30/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "yoad: MoCA 29/30 with no evidence of dementia or mild cognitive impairment; claimant is 62 and has no Alzheimer's diagnosis",
+        "quote": "MoCA 29/30 today, no evidence of dementia or mild cognitive impairment.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_cascade_neurology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Chronic migraine without aura (G43.709): ICHD-3 criteria met, with >15 headache days/month for >3 months; probable medication overuse component.",
+        "page": 2,
+        "why": "Neurologist-diagnosed chronic migraine with near-daily headaches (not a fast-track condition, but supports severity)",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Still has 1-2 attacks/week requiring lying down in a dark room, 4-8 h.",
+        "page": 3,
+        "why": "Ongoing attacks that force her to lie down for hours",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Says she cannot be around loud machinery during an attack.",
+        "page": 3,
+        "why": "Functional limitation relevant to her machinist work",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Reports 2 episodes at work in 01/2026 where she left the floor early; last day worked 01/30/2026.",
+        "page": 2,
+        "why": "Work stopped shortly before the alleged onset, attributed to headaches",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "3 failed oral preventives",
+        "page": 2,
+        "why": "Treatment-resistant migraine",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Treatment notes from Harlan Springs Family Medicine (Dr. Tran); the request was unanswered",
+      "Records of onabotulinumtoxinA treatment after 08/20/2026, including the 10/01/2026 injection",
+      "Headache diary",
+      "Employer or work-attempt information and earnings records since 02/01/2026",
+      "Statement or opinion from the treating neurologist on functional limits (she offered to complete forms)",
+      "EEG results, if any were done (claimant lists one; the neurology note says it was cancelled)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.821831703186035,
+    "input_tokens": 5195,
+    "output_tokens": 982
+  }
+}

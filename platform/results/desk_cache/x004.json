@@ -1,0 +1,213 @@
+{
+  "case_id": "x004",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:01:04+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Pancreatic cancer - tumor on my pancreas that spread to my liver",
+        "quote": "Pancreatic cancer - tumor on my pancreas that spread to my liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Severe stomach pain, nausea, weight loss",
+        "quote": "Severe stomach pain, nausea, weight loss",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Underactive thyroid",
+        "quote": "Underactive thyroid",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01_fast_track_screen_and_evidence_list",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "My doctor's office told me it is a pancreas tumor and it is also in my liver. I call it pancreatic cancer.",
+        "quote": "My doctor's office told me it is a pancreas tumor and it is also in my liver. I call it pancreatic cancer.",
+        "page": 9,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-16",
+        "quote": "Arrival:\n05/16/2026 14:08",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-02",
+        "quote": "Procedure\ndate:\n06/02/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-08",
+        "quote": "Visit:\n06/08/2026",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_marlow_family_medicine_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-02",
+        "quote": "Visit:\n09/02/2026 10:20",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_hudson_gate_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: pathology shows well-differentiated pancreatic neuroendocrine tumor (islet cell tumor), not adenocarcinoma; rule excludes islet cell",
+        "quote": "WELL-DIFFERENTIATED PANCREATIC NEUROENDOCRINE TUMOR (ISLET CELL TUMOR), WHO GRADE 2.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: pathology states no ductal adenocarcinoma identified",
+        "quote": "No ductal adenocarcinoma is identified.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "pancreas: treating oncologist states this is not pancreatic ductal adenocarcinoma",
+        "quote": "This is not pancreatic ductal adenocarcinoma.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_hudson_gate_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: imaging differential of adenocarcinoma with metastases only, no pathology; later superseded by PanNET pathology",
+        "quote": "Differential includes pancreatic neuroendocrine tumor versus adenocarcinoma with metastases; EUS with tissue sampling recommended.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_lakemont_regional_medical_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "pancreas: claimant-submitted portal printout lists pancreatic malignancy code while biopsy pending; not pathology",
+        "quote": "Biopsy result is pending as of today.",
+        "page": 8,
+        "verified": true,
+        "source_type": "third_party",
+        "doc_id": "D04_marlow_family_medicine_claimant",
+        "counts_for_rules": false,
+        "drop_reason": "not from an acceptable medical source (source rule)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Last worked 05/29/2026 (software QA).",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_hudson_gate_oncology_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "WELL-DIFFERENTIATED PANCREATIC NEUROENDOCRINE TUMOR (ISLET CELL TUMOR), WHO GRADE 2.",
+        "page": 5,
+        "why": "Biopsy-proven malignant neuroendocrine tumor, though not the CAL adenocarcinoma; may support disability on other grounds",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "with probable hepatic metastases (2 lesions)",
+        "page": 6,
+        "why": "Probable liver metastases indicate advanced disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Fatigue 3/10, needs a rest in the afternoon.",
+        "page": 6,
+        "why": "Documents functional symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Intermittent epigastric ache 3-4/10, mostly postprandial.",
+        "page": 6,
+        "why": "Ongoing pain symptoms",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Last worked 05/29/2026 (software QA).",
+        "page": 6,
+        "why": "Work stopped shortly after alleged onset",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Valley Nuclear Imaging Ga-68 DOTATATE PET/CT report (07/14/2026), request unanswered",
+      "Marlow Family Medicine treatment records from Dr. Tran, request unanswered",
+      "Liver lesion biopsy or MRI liver (planned 10/2026) to confirm metastases",
+      "Tumor board outcome (09/24/2026) and restaging CT 12/2026",
+      "Work history and earnings records, functional/RFC evidence"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.72827410697937,
+    "input_tokens": 8154,
+    "output_tokens": 1486
+  }
+}

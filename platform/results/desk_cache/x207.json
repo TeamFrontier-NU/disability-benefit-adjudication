@@ -1,0 +1,158 @@
+{
+  "case_id": "x207",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T11:22:46+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "A. BONE, RIGHT ILIAC WING, CORE BIOPSY:\n- METASTATIC CARCINOMA, CONSISTENT WITH METASTASIS FROM THE PATIENT'S KNOWN BREAST PRIMARY (invasive ductal carcinoma, ER-positive).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.pathology",
+        "value": "yes",
+        "quote": "A. LEFT BREAST, LUMPECTOMY: INVASIVE DUCTAL CARCINOMA, NO SPECIAL TYPE, NOTTINGHAM GRADE 2",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "Recurrent metastatic breast cancer (stage IV), ER+/HER2-low, biopsy-proven bone metastases (right iliac, MRRH SP26-12406).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_buckeye_valley_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "breast.advanced",
+        "value": "yes",
+        "quote": "Incurable but treatable; treatment is ongoing and not curative in intent.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_buckeye_valley_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-22",
+        "quote": "Visit:\n09/22/2026 10:20",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_buckeye_valley_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "06/2026: Onset low back / R hip pain. Stopped working 07/10/2026.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_buckeye_valley_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working. Sister helps with groceries and driving.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_buckeye_valley_cancer_center_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Breast cancer came back",
+        "quote": "Conditions (3.A): Breast cancer came back; Bad pain in my back and right hip; Tired all the time, can't lift",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D99_ssa3368",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "breast: CT/bone scan 07/16/2026 only 'concerning for osseous metastases' with tissue sampling recommended; imaging alone, superseded by the later biopsy",
+        "quote": "Lytic/sclerotic lesions right iliac bone and L3, plus T11 sclerotic focus, concerning for osseous metastases in this patient with known breast carcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_maple_ridge_regional_hospital_records",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "METASTATIC CARCINOMA, CONSISTENT WITH METASTASIS FROM THE PATIENT'S KNOWN BREAST PRIMARY (invasive ductal carcinoma, ER-positive).",
+        "page": 4,
+        "why": "Biopsy confirms distant metastasis from breast cancer",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Recurrent metastatic breast cancer (stage IV), ER+/HER2-low, biopsy-proven bone metastases (right iliac, MRRH SP26-12406).",
+        "page": 5,
+        "why": "Oncologist documents recurrent stage IV disease",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Incurable but treatable; treatment is ongoing and not curative in intent.",
+        "page": 6,
+        "why": "Palliative-intent ongoing treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Not able to return to forklift work (lifting, vibration).",
+        "page": 6,
+        "why": "Treating oncologist states functional limitation",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "A. LEFT BREAST, LUMPECTOMY: INVASIVE DUCTAL CARCINOMA, NO SPECIAL TYPE, NOTTINGHAM GRADE 2",
+        "page": 2,
+        "why": "Original 2023 breast cancer pathology",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Lakeside Imaging Center mammogram records (requested, no response)",
+      "Northgate Family Medicine (Dr. Okafor) records (requested, no response)",
+      "Restaging CT/bone scan after cycle 3 of palbociclib",
+      "Oncology notes from first visit 08/05/2026 and radiation therapy records",
+      "Employer or earnings information to confirm work stopped 07/10/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.7393798828125,
+    "input_tokens": 6780,
+    "output_tokens": 1307
+  }
+}
