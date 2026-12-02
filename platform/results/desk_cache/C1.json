@@ -1,0 +1,159 @@
+{
+  "case_id": "C1",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:57:16+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Right leg injury - torn ligaments, can't stand or walk",
+        "quote": "Right leg injury - torn ligaments, can't stand or walk",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Diabetes",
+        "quote": "Diabetes",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Knee pain both knees",
+        "quote": "Knee pain both knees",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-20",
+        "quote": "Arrival:\n10/20/2026 17:48",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-03",
+        "quote": "Visit date:\nVisit date:\n11/03/2026",
+        "page": 3,
+        "verified": false,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": false,
+        "drop_reason": "quote not found on the cited page"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: claimant alleges she can't stand or walk from a right leg injury, but records show a grade II right ankle sprain with intact neurovascular status and no spinal cord injury",
+        "quote": "Clinical picture c/w lateral ankle sprain, grade II (partial ATFL tear).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: motor function is preserved in the legs, not complete loss in both legs",
+        "quote": "Neurovasc: DP/PT 2+, cap refill < 2 s, sensation intact, toes wiggle, EHL 5/5.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: claimant walks and can heel walk and toe walk, contradicting complete loss of leg function",
+        "quote": "Gait: mildly antalgic in brace, able to heel walk and toe walk with mild discomfort on the right.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "I was told to apply for disability by my sister because I can't do my job right now.",
+        "page": 17,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "earnings_above_sga",
+        "value": "no",
+        "quote": "Return to work at light duty now, no lifting over 20 pounds and no patient transfers for 2 weeks, then full duty expected by about 12/01/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Work note: off work 10/20-11/02/2026, then light duty as tolerated.",
+        "page": 2,
+        "why": "Documents a short period off work after the injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Monofilament sensation diminished at the toes bilaterally.",
+        "page": 3,
+        "why": "Shows early diabetic neuropathy, a possible non-fast-track impairment",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Riverside Community Health (Dr. Patel) PCP records, requested 11/03/2026 and 11/10/2026 with no response",
+      "Physical therapy records after the 11/03/2026 orthopedic visit",
+      "Orthopedic follow-up documenting recovery and return to full duty",
+      "Diabetes records: A1c and neuropathy testing",
+      "Work and earnings records from Comfort Keepers Home Care after 10/20/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.392304182052612,
+    "input_tokens": 26124,
+    "output_tokens": 1003
+  }
+}

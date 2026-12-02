@@ -1,0 +1,190 @@
+{
+  "case_id": "C5",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:57:52+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ISNCSCI examination on 10/08/2026 after resolution of spinal shock showed neurological level T5, no motor or sensory function below T6 and no sacral sparing, AIS A.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Traumatic paraplegia, neurological level T5, AIS A (complete), injury date 10/05/2026. No motor or sensory recovery below the injury level.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Increased tone bilateral LE, MAS 1+; 2 beats clonus bilateral ankles. Involuntary flexor spasms bilateral legs, no voluntary movement.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-10-05",
+        "quote": "unable to move or feel his legs",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-11-13",
+        "quote": "AIS A, unchanged since 10/08/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-16",
+        "quote": "ADMISSION DATE: 10/05/2026 DISCHARGE DATE: 10/16/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-11-13",
+        "quote": "Day 28 of acute inpatient rehab after T6 fracture-dislocation with T5 AIS A SCI from MCC 10/05/2026, s/p T3-T9 PSF.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "He can't do any part of his welding job.",
+        "page": 12,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "earnings_above_sga",
+        "value": "no",
+        "quote": "Item 22(a): Vacation pay for 09/26-10/09/2026, $2,320.00.",
+        "page": 23,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D05",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Paralyzed from chest down - spinal cord injury from motorcycle accident",
+        "quote": "Paralyzed from chest down - spinal cord injury from motorcycle accident",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken right wrist (plate)",
+        "quote": "Broken right wrist (plate)",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken ribs, bruised lungs",
+        "quote": "Broken ribs, bruised lungs",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "ISNCSCI examination on 10/08/2026 after resolution of spinal shock showed neurological level T5, no motor or sensory function below T6 and no sacral sparing, AIS A.",
+        "page": 2,
+        "why": "Complete SCI with no lower-extremity function documented after spinal shock resolved",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Lower extremity motor score 0/50. Sensation absent below T6 including S4-5. AIS A, unchanged.",
+        "page": 2,
+        "why": "Discharge exam shows complete loss of leg motor function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Neuro: UEMS 48/50 (R wrist ext and grip 4/5). LEMS 0/50.",
+        "page": 3,
+        "why": "Lower extremity motor score 0/50 on 11/13/2026, more than 4 weeks after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AIS A, unchanged since 10/08/2026.",
+        "page": 3,
+        "why": "Complete loss persisting from 10/08 through 11/13",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Prognosis for lower extremity motor recovery poor given AIS A at 4+ weeks.",
+        "page": 3,
+        "why": "Poor recovery prognosis supports expected continuation",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records after 11/13/2026 (rehab discharge about 11/25/2026, outpatient SCI clinic follow-up) showing complete loss continuing to at least 3 continuous months from 10/05/2026 (on or after 01/05/2027)",
+      "Repeat ISNCSCI/AIS exam at or after 3 months",
+      "Imaging reports (CT/MRI of spine) and operative report from neurosurgery (Dr. Iyer)",
+      "Employer statement confirming last day worked and any earnings after onset"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 7.647907018661499,
+    "input_tokens": 26652,
+    "output_tokens": 1392
+  }
+}
