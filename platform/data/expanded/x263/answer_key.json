@@ -1,0 +1,36 @@
+{
+ "case_id": "x263",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The biopsy proves gastric adenocarcinoma, and the staging laparoscopy pathology shows the same tumor in the omentum and pelvic peritoneum with positive washings. The oncologist's cM1 (P1, CY1), stage IVB, C78.6 is the technical way of saying the cancer has spread beyond the stomach. All of this came from the providers, and no waiting period applies, so the claim goes to fast-track.",
+ "key_pages": [
+  3,
+  6,
+  7
+ ],
+ "profile": "Gastric adenocarcinoma (poorly cohesive/signet-ring cell type) with distant (peritoneal) metastasis: cM1 (P1, CY1), AJCC 8 clinical stage IVB, proven by omental/peritoneal biopsy and positive washings",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Biopsy pathology shows gastric adenocarcinoma (LP26-02377); the staging laparoscopy pathology addendum shows omentum/pelvic peritoneum involved by the same carcinoma with positive washings (CY1), and the oncologist records cM1 (P1, CY1), stage IVB, C78.6. This is gastric cancer with distant metastasis, stated in staging and ICD shorthand only."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, CT, operative report and oncology note were all obtained directly from the providers (ERE and Health IT). Nothing decisive comes from the claimant."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to stomach cancer under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Gastric adenocarcinoma is confirmed by surgical pathology LP26-02377 (Exhibit 1F, obtained by DDS through Electronic Records Express). Distant metastasis is confirmed by pathology from the staging laparoscopy: the omental and peritoneal biopsies and the washings are positive (CY1), the stage is cM1, and the surgeon notes 'No R0 resection pathway.' These are in Exhibit 2F, received by DDS through Health IT. Oncology (Exhibit 3F) confirms stage IVB with non-curative intent. All key findings come from records the agency obtained directly; the unanswered PCP request is not needed. The condition requires no waiting period."
+ }
+}

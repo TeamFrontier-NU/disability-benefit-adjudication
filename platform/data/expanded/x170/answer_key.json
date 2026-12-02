@@ -1,0 +1,35 @@
+{
+ "case_id": "x170",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The agency-obtained records point toward motor neuron disease but only list it as a possibility, and the neurologist's note and EMG/NCS have not arrived. The only statement that the claimant has ALS is on a portal printout the claimant submitted, which is reference only. Until the neuromuscular clinic answers the DDS request, the claim goes to regular review.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Agency-obtained records show progressive right hand weakness with atrophy and fasciculations, mildly elevated CK and a mildly degenerative cervical MRI without cord compression; the differential is open and no neurologist's diagnosis or EMG/NCS result has been received.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The primary care note documents weakness and fasciculations with motor neuron disease only as one item on the differential; no neurologist diagnosis of ALS and no EMG/NCS results are in the agency-obtained records."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only mention of an ALS diagnosis is on a claimant-submitted portal printout (reference only). The DDS request to Front Range Neuromuscular Clinic, the source that would confirm it, is still unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "ALS has no waiting period, but the condition has not been confirmed by agency-obtained records, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only ALS diagnosis in the file is a problem-list entry and a riluzole prescription. Both appear in a patient-portal after-visit summary that the claimant uploaded (Exhibit 3F), which counts as reference only. The EMG/NCS report is not in the file. The records the agency obtained do not confirm ALS. The family medicine note (1F) lists motor neuron disease only as one item in a differential. The cervical MRI (2F) shows mild degenerative change and no cord compromise. The DDS request to Front Range Neuromuscular Clinic (Dr. Okafor) is still unanswered, so there is no agency-obtained neurologist diagnosis supported by EMG/NCS. ALS has no duration requirement, but the condition and source checks fail, so the claim goes to regular review. Regular review is not a denial. The claim could be reconsidered once the clinic answers the request."
+ }
+}

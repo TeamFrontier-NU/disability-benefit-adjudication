@@ -1,0 +1,96 @@
+{
+ "case_id": "x101",
+ "title": "Pancreatic ductal adenocarcinoma confirmed by EUS-FNA cytopathology (final report 06/09/2026), buried in a long hospital and oncology record set; claim not flagged by CAL or QDD",
+ "claim_type": "ssdi",
+ "filing_date": "2026-08-02",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Cedar Lake Family Medicine",
+  "Pinewood Regional Medical Center",
+  "Lakeland Cancer Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_cedar_lake_family_medicine_records",
+   "title": "Cedar Lake Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cedar Lake Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_cedar_lake_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_pinewood_regional_medical_center_records",
+   "title": "Pinewood Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "PINEWOOD REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D03_pinewood_regional_medical_center_records.md",
+   "page_numbers": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_lakeland_cancer_center_records",
+   "title": "Lakeland Cancer Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Lakeland Cancer Center",
+   "doc_date": "",
+   "file": "docs/D04_lakeland_cancer_center_records.md",
+   "page_numbers": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "08/02/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    12
+   ]
+  }
+ ]
+}

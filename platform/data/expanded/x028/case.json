@@ -1,0 +1,108 @@
+{
+ "case_id": "x028",
+ "title": "Glioblastoma: early imaging only 'most consistent with high-grade glioma', neuropathology 02/23/2026 confirms GBM IDH-wildtype, CNS WHO grade 4",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-07",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Palmetto Bay Regional Medical Center",
+  "Suncoast Neurosurgery Associates",
+  "Coastal Neuro-Oncology Institute",
+  "Seabright Urgent Care"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_palmetto_bay_regional_medical_center_rec",
+   "title": "Palmetto Bay Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Palmetto Bay Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_palmetto_bay_regional_medical_center_rec.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_suncoast_neurosurgery_records",
+   "title": "Suncoast Neurosurgery records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Suncoast Neurosurgery Associates",
+   "doc_date": "",
+   "file": "docs/D03_suncoast_neurosurgery_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_palmetto_bay_regional_medical_center_pat",
+   "title": "Palmetto Bay Regional Medical Center pathology",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "PALMETTO BAY REGIONAL MEDICAL CENTER - DEPARTMENT OF PATHOLOGY",
+   "doc_date": "",
+   "file": "docs/D04_palmetto_bay_regional_medical_center_pat.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_coastal_neuro_oncology_records",
+   "title": "Coastal Neuro-Oncology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Coastal Neuro-Oncology Institute",
+   "doc_date": "",
+   "file": "docs/D05_coastal_neuro_oncology_records.md",
+   "page_numbers": [
+    7,
+    8
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/07/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

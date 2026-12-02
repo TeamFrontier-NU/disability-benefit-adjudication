@@ -1,0 +1,34 @@
+{
+ "case_id": "x061",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The agency-obtained neurology note documents a cognitive neurologist's diagnosis of Alzheimer's disease dementia with onset before 65, progressive decline, neuropsychological testing and supportive MRI and CSF biomarkers. The claimant's own printout and the sister's note are reference only, but they do not matter because the DDS-obtained records already confirm the condition. No waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  3
+ ],
+ "profile": "Young-onset Alzheimer's disease: dementia due to Alzheimer's disease diagnosed by a cognitive neurologist at age 59 with symptom onset at about 56, progressive decline on serial MoCA, neuropsychological testing, MRI hippocampal atrophy and abnormal CSF biomarkers.",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neurology note 12/03/2025 diagnoses young-onset Alzheimer's disease dementia, onset before 65, documents progressive decline (MoCA 22, 20, 17) and neuropsychological test results, with MRI and CSF support."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neurology note was obtained by DDS through Electronic Records Express (exhibit 2F) and the PCP note by fax (1F); the claimant's portal printout (3F) is only supplementary and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to Young-Onset Alzheimer's disease once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Exhibit 2F is a neurology note from Cumberland Valley Neurology that DDS obtained directly through Electronic Records Express. It diagnoses young-onset Alzheimer's disease in a 59-year-old (DOB 12/04/1966), well before age 65. It documents progressive dementia with serial MoCA scores of 22, 20 and 17, an FAQ of 19/30 and functional dependence. The diagnosis is supported by neuropsychological testing, MRI showing hippocampal atrophy and CSF biomarkers. Reversible causes were excluded, and depression screening was negative. The claimant-submitted portal printout (3F) was not relied on. The unanswered ED request is not needed. No duration requirement applies to this CAL condition."
+ }
+}

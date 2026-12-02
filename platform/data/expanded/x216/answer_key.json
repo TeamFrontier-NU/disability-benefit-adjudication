@@ -1,0 +1,35 @@
+{
+ "case_id": "x216",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The agency-obtained records establish recurrent moderate major depressive disorder with improvement on treatment. Depression is not on the fast-track list, and the screen flag came only from the claimant's wording. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Major depressive disorder, recurrent, moderate, with panic attacks, partial response to outpatient treatment (sertraline, CBT). No psychiatric hospitalization, no psychosis. 'Nervous breakdown' is the claimant's own wording for a 04/06/2026 panic episode and job loss.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained psychiatry and primary care records diagnose recurrent moderate major depressive disorder, which is not one of the thirteen rule card v2 conditions (and not spinal cord injury)."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records came directly from Maple Ridge and Whitfield via ERE and fax, but they do not confirm a listed condition, so source does not decide the answer."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No listed condition is established, so no duration test applies."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The claim goes to regular review. The records the agency obtained directly (Maple Ridge psychiatry via Electronic Records Express and Whitfield Family Medicine via fax) diagnose major depressive disorder, recurrent, moderate, with panic attacks and insomnia. These records also show the claimant is partially improving on treatment. Depression is named on the rule card as not on the fast-track list, and none of the 13 listed conditions is documented. The QDD selection reflects only the claimant's own description of his conditions and is not a finding. Because the condition requirement fails, the source and duration checks do not apply."
+ }
+}

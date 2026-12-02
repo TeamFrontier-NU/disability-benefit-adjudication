@@ -1,0 +1,34 @@
+{
+ "case_id": "x155",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "A seizure disorder is a real condition but is not on the fast-track list, so the claim goes to regular review regardless of the automated flag. The neurologist documents no seizures since 03/12/2026 on levetiracetam, a normal EEG and MRI, and no work restrictions beyond heights, machinery and driving. Regular review does not deny benefits.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Seizure disorder (single generalized tonic-clonic seizure 03/12/2026), well controlled on levetiracetam with normal EEG and MRI; no seizures since onset; not a fast-track condition",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Epilepsy/seizure disorder is not one of the thirteen conditions on rule card v2. Agency-obtained records show it is controlled on medication with a normal neurologic exam."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records came from the hospital and neurology office through Health IT and ERE, but the condition fails first, so source does not change the answer."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to any other condition; the condition itself is not a listed one."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F ED via Health IT, 2F neurology via ERE) confirm a seizure disorder and migraine. Neither appears among the 13 fast-track conditions. The neurologist documents no seizures since 03/12/2026, a normal EEG and MRI, and no work restrictions beyond seizure precautions. The QDD selection reflects only the claimant's allegation and is not a finding. The condition check fails, so the claim goes to regular review."
+ }
+}

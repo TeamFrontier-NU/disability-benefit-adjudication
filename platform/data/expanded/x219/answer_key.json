@@ -1,0 +1,35 @@
+{
+ "case_id": "x219",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The file strongly suggests lung cancer and the claimant says it may be small cell, but no pathology has been received. The DDS requested the EBUS pathology from the hospital and the request is still unanswered, so small cell carcinoma is not confirmed by agency-obtained records and the claim goes to regular review (not a denial). If the pathology arrives and shows small cell carcinoma, the answer would change.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Right hilar mass with mediastinal adenopathy, highly suspicious for malignancy on CT; EBUS-TBNA and endobronchial biopsy done 07/21/2026 but the final histology is not in any agency-obtained record. Small cell carcinoma is suspected, not confirmed.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology or cytopathology report diagnosing small cell carcinoma is in the file. CT says 'highly suspicious for malignancy' and 'histologic type cannot be determined by imaging'; the pulmonologist says final pathology is not available and non-small cell carcinoma has not been excluded."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only record that could confirm the key finding (EVMC pathology for the 07/21/2026 EBUS) was requested by the DDS on 08/20/2026, followed up 09/10/2026, and is still unanswered; the 'small cell' wording appears only in the claimant's own allegations and remarks."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for small cell lung cancer, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 2 (Small-Cell Lung Cancer) requires pathology showing small cell carcinoma of lung origin. None of the agency-obtained records (1F, 2F, 3F) contains that pathology. The CT read says 'Histologic type cannot be determined by imaging.' The on-site EBUS evaluation showed malignant cells, but typing was deferred to the final report. The pulmonologist states that small cell is a concern but that non-small cell carcinoma has not been excluded. Because the histologic type is unknown, the claim also cannot qualify under the NSCLC rule. The EVMC pathology request has gone unanswered since 08/20/2026, and the key finding depends on it, so it goes to regular review. The CAL flag reflects only the claimant's allegation and is not a finding. Duration is not applicable because no confirmed condition exists to time."
+ }
+}

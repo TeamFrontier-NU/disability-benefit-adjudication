@@ -1,0 +1,35 @@
+{
+ "case_id": "x127",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The agency-obtained records show high-grade DCIS (stage 0, no invasive carcinoma) removed with negative margins, followed by radiation and tamoxifen. The scary-sounding BI-RADS 5 and indeterminate bone scan were followed by MRI and CT that showed a benign hemangioma and a healing rib fracture, and the oncologist documents no metastasis or recurrence. Breast cancer fast-track needs invasive cancer with distant spread, inoperable disease or recurrence, so the claim goes to regular review.",
+ "key_pages": [
+  3,
+  6
+ ],
+ "profile": "Pure high-grade ductal carcinoma in situ (stage 0, pTis) of the right breast, treated with lumpectomy, negative final margins, radiation and tamoxifen; no invasive carcinoma, no distant metastasis, no recurrence. Indeterminate bone scan foci proved benign (L3 hemangioma, healing rib fracture).",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "DCIS is non-invasive and fully excised with negative margins; the rule requires biopsy-confirmed breast cancer with distant metastases, inoperable disease or recurrence, and none is documented."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology, imaging and oncology records were obtained directly by the DDS (HIT and ERE) and are reliable, but they do not establish a qualifying condition. The claimant's 'stage 4' statement appears only in claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to breast cancer, and the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation of stage 4 breast cancer with spread to bone. The agency-obtained pathology (Exhibit 1F) shows DCIS, pTis, with no invasive carcinoma and negative final margins. The bone scan foci were worked up: MRI showed a benign L3 hemangioma, and CT showed a healing rib fracture. The 07/14/2026 oncology note (Exhibit 2F) confirms there is no invasive carcinoma, no distant metastasis and no recurrence. DCIS treated with curative intent is listed under 'does not confirm.' The claimant's portal note claiming stage 4 is reference only and is contradicted by the records. The claim goes to regular review."
+ }
+}

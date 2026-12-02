@@ -1,0 +1,36 @@
+{
+ "case_id": "x215",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The suspicious stricture and the biopsy are in agency-obtained records, but the pathology result that would confirm esophageal carcinoma is only in a copy the claimant printed from her portal, which is reference only. The agency's own records say pathology was pending or not in the chart, and the request to the pathology department is unanswered, so the claim goes to regular review until the report is obtained directly.",
+ "key_pages": [
+  4,
+  5,
+  6
+ ],
+ "profile": "Agency-obtained records show a mid esophageal stricturing, friable lesion (barium swallow, CT wall thickening, EGD) with biopsies taken and pathology pending; no agency-obtained pathology report. Squamous cell carcinoma appears only in a claimant-submitted portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only a stricture / wall thickening suspicious for neoplasm and an EGD with biopsies; none contains a pathology diagnosis of carcinoma."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The biopsy diagnosis of squamous cell carcinoma appears only in the claimant-submitted portal printout (reference only); the request to the hospital pathology department is unanswered and the PCP says the path report is not in the chart."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for esophageal cancer; condition not established from agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "For esophageal cancer, the rule card requires pathology from an esophagoscopy biopsy showing esophageal carcinoma. The agency-obtained records do not include that pathology. The esophagram and CT (1F) describe a stricture and wall thickening that are only 'suspicious for neoplasm.' The EGD report (1F) documents biopsies with pathology still pending. The PCP note (2F) says the diagnosis is pending receipt of the biopsy report. The only pathology showing invasive squamous cell carcinoma is Exhibit 3F, a portal printout the claimant submitted. That is reference only, and the printout itself says it is not an official record. The DDS requests to ARMC Pathology and to Pacific Oncology are still unanswered. The key finding therefore depends on unconfirmed material, so the source requirement fails. No duration requirement applies to this condition. The CAL flag comes from the claimant's allegation and is not a finding. Result: regular review."
+ }
+}

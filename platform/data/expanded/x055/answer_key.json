@@ -1,0 +1,36 @@
+{
+ "case_id": "x055",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The records establish a real gastric adenocarcinoma, but it is a T1a intramucosal cancer that was completely removed endoscopically with negative margins, with benign node sampling, no metastases on CT and EUS, and no recurrence at the 05/21/2026 follow-up. Rule card v2 requires distant metastases, unresectable disease, positive margins or recurrence, and none of these is present. The claim goes to regular review, which is not a denial.",
+ "key_pages": [
+  3,
+  4,
+  6
+ ],
+ "profile": "Early gastric adenocarcinoma, intramucosal (pT1a), removed en bloc by endoscopic submucosal dissection on 03/12/2026 with negative margins (R0), no lymphovascular invasion, node FNA benign, no distant metastases, no recurrence; not unresectable, not metastatic, not recurrent.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Pathology confirms gastric adenocarcinoma, but the cancer is early (pT1a), completely removed with negative margins, with no distant metastases (CT, EUS with benign node FNA) and no recurrence. The rule card lists early gastric cancer completely removed with negative margins as not confirming the condition."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All key records (EGD, CT, ESD note, pathology, follow-up) were obtained by the agency through Health IT and Electronic Records Express, so the source is acceptable; it does not help because the records themselves do not show the qualifying features."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Stomach cancer has no waiting period, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Agency-obtained pathology (Exhibit 2F, Health IT) confirms gastric adenocarcinoma. However, the cancer was early (pT1a) and removed en bloc by ESD with negative margins (R0). The staging CT showed no distant metastases, and the EUS FNA of the borderline node was benign. The 05/21/2026 GI note (Exhibit 1F) states there is no evidence of residual, recurrent or metastatic disease. This is early gastric cancer completely removed with negative margins, so the CAL condition (distant metastases, inoperable or unresectable disease, positive margins, or recurrence) is not met. The CAL flag reflects only the claimant's allegation. The unanswered family medicine request would not supply the required finding. Regular review."
+ }
+}

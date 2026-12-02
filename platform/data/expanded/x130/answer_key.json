@@ -1,0 +1,35 @@
+{
+ "case_id": "x130",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The claimant's own cytology printout is only suggestive and should be treated as reference. The DDS obtained the VATS pleural biopsy report directly from the hospital, and it diagnoses epithelioid malignant mesothelioma with IHC support, so condition and source are met and no duration rule applies. Fast track.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Malignant pleural mesothelioma, epithelioid type, confirmed on VATS pleural biopsy with immunohistochemistry (calretinin, WT1, CK5/6, D2-40 positive; BAP1 loss), with chest wall invasion; on chemo-immunotherapy.",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the right parietal and diaphragmatic pleura diagnoses malignant mesothelioma, epithelioid type, with supporting IHC; the oncology note repeats the biopsy-proven diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report came directly from the hospital via Health IT and the oncology note via Electronic Records Express, both in response to DDS requests. The claimant's portal printout is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Mesothelioma has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule card condition 11 requires biopsy pathology confirming malignant mesothelioma. The surgical pathology report (Exhibit 1F) on the 05/22/2026 VATS pleural biopsy diagnoses malignant mesothelioma, epithelioid type, with confirming immunohistochemistry. The report was received through Health IT in answer to a DDS request, so it is agency-obtained evidence. The Exhibit 2F oncology note, received through Electronic Records Express on a DDS request, corroborates the diagnosis. The claimant-submitted portal cytology (3F) shows only nondiagnostic atypical cells, but it is reference only and the decision does not rest on it. The unanswered PET/CT and PCP requests are not needed. No waiting period applies to mesothelioma."
+ }
+}

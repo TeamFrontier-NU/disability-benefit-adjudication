@@ -1,0 +1,36 @@
+{
+ "case_id": "x115",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The injury is real and serious, and the rehab discharge copy would confirm a complete T8 injury, but the exam showing AIS A and no leg function appears only in material the claimant submitted. Agency-obtained records show a cord injury on MRI and paraplegia by history, with the formal classification deferred and leg exams not documented, and the Cumberland request is unanswered. Under the source rule the claim goes to regular review until the agency obtains the rehab or SCI clinic exam directly; regular review does not deny benefits.",
+ "key_pages": [
+  2,
+  4,
+  5
+ ],
+ "profile": "T8 burst fracture with traumatic spinal cord injury. The agency-obtained records document cord injury and paraplegia but no completed ISNCSCI classification; AIS A with LEMS 0/50 appears only in a claimant-submitted copy of the rehab discharge summary.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records (Dogwood trauma discharge summary, MRI, PCP note) show a T8 cord injury on imaging with no antigravity leg movement at discharge, but no sacral testing and no AIS grade; the trauma hospital deferred ISNCSCI classification to rehab and the PCP did not examine the legs. Complete loss of function in both legs is not confirmed in agency-obtained records."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document stating AIS A, LEMS 0/50 and no sacral sparing is the rehab discharge summary copy handed in by the claimant at the field office (exhibit 3F). The DDS request to Cumberland Rehabilitation Hospital is unanswered, so nothing agency-obtained confirms it."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established from agency-obtained records, so the 3-month duration cannot be assessed (injury 10/18/2025; latest agency-obtained record 01/22/2026 does not document leg function)."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 4,
+  "rationale": "The rule card asks for records showing complete loss of function in both legs from a spinal cord injury (for example AIS A) lasting at least 3 continuous months, and the key finding must come from agency-obtained records. The Dogwood records (1F, Health IT) confirm a traumatic T8 cord injury but do not establish a complete injury. They say 'Severity of injury (AIS grade) not yet assigned.' They also say sensation was 'inconsistent on repeat testing,' sacral testing was not documented, spinal shock status was not documented, and 'Formal ISNCSCI classification deferred to rehabilitation.' The MRI states that imaging cannot determine the degree of neurologic impairment. The Millbrook Family Medicine note (2F, ERE) did not test lower-extremity motor or sensory function, and it records the complete injury only as the patient's and sister's report, which the physician could not verify. The only record documenting AIS A with lower extremity motor score 0/50 is the Cumberland rehab discharge summary (3F). That copy was submitted by the claimant and is reference only. The DDS request to Cumberland has had no response as of 04/19/2026. Because the key finding of complete loss, and its 3-month duration from 10/18/2025, rests only on claimant-submitted material, the source requirement is not met and the claim goes to regular review. The CAL/QDD flag is not a finding."
+ }
+}

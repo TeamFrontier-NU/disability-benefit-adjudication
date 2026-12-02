@@ -1,0 +1,36 @@
+{
+ "case_id": "x001",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The only place gastric adenocarcinoma and liver metastases appear is the portal printout the family submitted, which is reference only. The records the DDS obtained show an ulcerated gastric mass with pathology pending and a PCP who had not received the pathology or oncology records. Until Front Range Cancer Care answers the request, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records establish only an ulcerated gastric body/antral mass on EGD (01/14/2026) with pathology pending and later PCP note without pathology; gastric adenocarcinoma with liver metastases is documented only in a claimant-submitted portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In records obtained by the agency, the mass is 'suspicious for malignancy' with no pathology, no staging result and no surgeon's note on resectability."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The pathology (adenocarcinoma, liver metastasis) appears only in the claimant-submitted portal printout (3F); the request to Front Range Cancer Care is unanswered, so nothing agency-obtained confirms the key finding."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to stomach cancer, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Only the portal printout (Exhibit 3F) shows gastric adenocarcinoma pathology and a liver biopsy with metastatic gastric adenocarcinoma. The claimant submitted it, so it is reference only. The agency-obtained records do not confirm the condition. Sawtooth Valley (1F) documents a mass 'suspicious for malignancy' with pathology pending. Larkspur Family Medicine (2F) states the final diagnosis is not available and that the claimant's report of spread is hearsay. The DDS request to Front Range Cancer Care is unanswered. The key finding depends only on claimant-submitted material and the unanswered request, so the claim goes to regular review. No waiting period applies to stomach cancer."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "x252",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The early records (CT, brush cytology, ROSE) only suspect pancreatic cancer, and each says tissue confirmation is needed. The EUS-guided biopsy pathology that the hospital sent to the agency diagnoses invasive pancreatic ductal adenocarcinoma, and the oncologist's note repeats the biopsy-proven diagnosis. Condition and source are met and pancreatic cancer has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma of the pancreatic head, diagnosed by EUS-guided fine-needle biopsy pathology (SP26-07318, 04/06/2026), with neuroendocrine tumor excluded by IHC; borderline resectable, on neoadjuvant mFOLFIRINOX.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology from the EUS-FNB shows invasive adenocarcinoma, pancreatic ductal type (doc 04, LSUMC pathology). The oncologist confirms biopsy-proven ductal adenocarcinoma (doc 05). This is non-islet-cell adenocarcinoma as DI 23022.265 requires."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report arrived directly from the hospital pathology department through Health IT (exhibit 3F), and the oncology confirmation came through Electronic Records Express (exhibit 4F). The key finding does not depend on anything the claimant submitted."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Pancreatic cancer has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition is confirmed. The surgical pathology report from the EUS-FNB (LSUMC SP26-07318) diagnoses invasive adenocarcinoma, pancreatic ductal type. Immunohistochemistry excludes neuroendocrine (islet cell) tumor and acinar cell carcinoma. This is the pathology Condition 4 asks for: non-islet cell adenocarcinoma of the pancreas. The source check is met because the report is Exhibit 3F, which DDS obtained directly from the hospital through Health IT in answer to its own request. No waiting period applies to this condition. Several points do not change the outcome: the disease is borderline resectable, the planned surgery and the CAL 'No match' flag are not findings, and the PCP and imaging center requests remain unanswered. The earlier CT and brush cytology alone would not have been enough, but the pathology report is."
+ }
+}

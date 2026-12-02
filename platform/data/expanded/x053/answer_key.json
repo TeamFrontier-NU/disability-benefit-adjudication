@@ -1,0 +1,35 @@
+{
+ "case_id": "x053",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "Everything points toward mesothelioma, but under rule card v2 the condition needs biopsy pathology diagnosing it. The agency-obtained cytology is explicitly non-diagnostic and the pulmonologist says the diagnosis is not yet established, with the pleural biopsy still scheduled. The claim goes to regular review, which does not deny benefits, and can be revisited when biopsy pathology arrives.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Right pleural effusion with nodular pleural thickening, FDG-avid on PET/CT, atypical mesothelial cells on pleural fluid cytology that is non-diagnostic for malignancy; asbestos exposure history; mesothelioma suspected but not confirmed. Pleural biopsy (VATS) scheduled 06/23/2026, after the screen print date.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology in the agency-obtained records diagnoses malignant mesothelioma. The only cytology is non-diagnostic for malignancy, and the pulmonologist states tissue diagnosis has not been established. The confirming pleural biopsy is only planned."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The agency-obtained records contain no confirming finding. The portal message and handwritten note are claimant-submitted and also only say the diagnosis is suspected. The request to the thoracic surgeon is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Mesothelioma has no waiting period, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule card row 11 requires biopsy pathology confirming malignant mesothelioma. Two agency-obtained records bear on this. The CT (1F) only raises concern and states that tissue sampling is required. The pleural fluid cytology (1F, p2) is atypical and non-diagnostic for malignancy, and the card lists that pattern as not confirming. The 05/28/2026 pulmonology note (2F) states that a tissue diagnosis has not been established. A raised mesothelin level and PET uptake do not substitute for pathology. The VATS biopsy is scheduled for 06/23/2026, and the request to Volunteer Thoracic Surgery is unanswered. The claimant's portal printout and her handwritten note that 'Dr. says it is mesothelioma' are reference only, and the portal message itself says the fluid test could not tell for sure whether the cells are cancer. The CAL flag rests only on the claimant's allegation. The condition is not confirmed, so the claim goes to regular review. It could be reconsidered once the biopsy pathology is received."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x199",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The agency-obtained neuropathology report states glioblastoma, IDH-wildtype, CNS WHO grade 4, which is the listed condition even though no plain-language word for cancer appears. The source is met because the hospital and cancer center records came directly to DDS, and no waiting period applies. The MRI wording and the claimant's own 'tumor' description would not have been enough alone.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, diagnosed on neuropathology of a craniotomy resection specimen (06/16/2026, reported 06/22/2026); treated with resection and chemoradiation",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuropathology report NP26-0412 gives the integrated diagnosis glioblastoma, IDH-wildtype, CNS WHO grade 4 (ICD-O 9440/3), with the molecular profile; the neuro-oncology note repeats it as 'GBM, IDH-wt, CNS WHO G4 (C71.2)'. The wording is technical only; the reader has to recognize it as the listed glioblastoma."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neuropathology report, MRI and hospital records came from Sierra Vista Regional Medical Center via Health IT, and the neuro-oncology note came from Bayview Cancer Center via ERE, both on DDS request. The claimant portal printout is reference only and not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen returned no match because the claimant described a 'tumor in my head', but the rule card says a claim with no flag can still qualify. The neuropathology report on the 06/16/2026 resection specimen (Exhibit 2F) diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4, which is the confirming evidence for glioblastoma multiforme. The agency obtained this report directly from Sierra Vista via Health IT at DDS request, so it can be used. The Bayview neuro-oncology note, also agency-obtained, agrees with the diagnosis. The claimant's portal printout is reference only and was not relied on. GBM has no duration requirement, and the claimant's age (63) does not affect this condition. All checks are met, so the claim goes to fast-track review."
+ }
+}

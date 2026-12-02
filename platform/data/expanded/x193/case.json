@@ -1,0 +1,92 @@
+{
+ "case_id": "x193",
+ "title": "Young-onset Alzheimer's disease, documented only in staging and biomarker shorthand (ICD G30.0, A+T+N+, Clinical Stage 4), onset age 48",
+ "claim_type": "concurrent",
+ "filing_date": "2026-05-08",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Palmetto Family Medicine",
+  "Suncoast Neuroscience Institute",
+  "Bayview Sleep Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_palmetto_family_medicine_records",
+   "title": "Palmetto Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Palmetto Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_palmetto_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D03_gulf_bay_diagnostic_imaging_records",
+   "title": "Gulf Bay Diagnostic Imaging records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Gulf Bay Diagnostic Imaging",
+   "doc_date": "",
+   "file": "docs/D03_gulf_bay_diagnostic_imaging_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_suncoast_neuroscience_institute_records",
+   "title": "Suncoast Neuroscience Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SUNCOAST NEUROSCIENCE INSTITUTE",
+   "doc_date": "",
+   "file": "docs/D04_suncoast_neuroscience_institute_records.md",
+   "page_numbers": [
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/08/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

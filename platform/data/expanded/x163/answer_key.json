@@ -1,0 +1,35 @@
+{
+ "case_id": "x163",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The records confirm a real lung cancer (squamous NSCLC) but it was stage IB, completely removed with negative margins, and all 16 lymph nodes were free of tumor; the oncologist found no recurrence. The pre-surgical PET suggestion of nodal spread did not hold up on biopsy or surgery. None of the rule card's NSCLC qualifiers (inoperable, unresectable, recurrent, or nodal spread) is present, so this goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Non-small cell lung cancer (squamous cell carcinoma, RUL), pathologic stage IB (pT2a pN0), completely resected by lobectomy with negative margins (R0), 0/16 lymph nodes involved, no recurrence on 10/06/2026 CT. Not inoperable, unresectable, recurrent, or node-positive.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Pathology confirms NSCLC, but DI 23022.245 requires inoperable/unresectable disease (positive margins or incomplete removal), recurrence, or spread to or beyond the hilar nodes. Surgical pathology shows negative margins and no nodal involvement; the oncologist documents no recurrence. The PET-avid mediastinal nodes were benign on EBUS and at surgery."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, surgical and oncology records were all obtained by the DDS (Health IT and ERE), so they can be used. This does not change the outcome because the condition fails."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to NSCLC; the claim fails on the condition check."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency obtained records from Prairie Lakes through Health IT, and these contain pathology confirming NSCLC (squamous cell carcinoma). The source requirement is therefore met. However, rule 3 also requires the cancer to be inoperable, unresectable, recurrent, or spread to or beyond the hilar nodes. The lobectomy pathology shows R0 resection with negative margins and 0 of 16 nodes involved, including the hilar stations 10R, 11R and 12R. EBUS sampling of the PET-avid nodes was also negative. The 10/13/2026 oncology note and the 10/06/2026 CT show no recurrence or metastasis. The claimant's allegation of nodal spread and the CAL flag are not supported by the medical records. COPD and hypertension are not on the fast-track list. The claim goes to regular review."
+ }
+}

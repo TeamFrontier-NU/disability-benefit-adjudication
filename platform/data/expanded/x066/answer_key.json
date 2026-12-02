@@ -1,0 +1,35 @@
+{
+ "case_id": "x066",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The biopsy pathology from the hospital shows gastric adenocarcinoma, and the oncologist's note documents liver and peritoneal metastases with an unresectable determination. All of this came to DDS directly from the providers, and no waiting period applies, so the claim qualifies for fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Gastric adenocarcinoma (poorly differentiated, signet ring features) proven by endoscopic biopsy pathology, stage IV with liver metastases and peritoneal carcinomatosis, deemed unresectable by surgical oncology.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology confirms invasive gastric adenocarcinoma, and the oncology record documents distant metastases (liver biopsy-proven, peritoneal) and an unresectable determination."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and oncology records were obtained directly by DDS from Keystone Valley Hospital (Health IT) and Tri-County Cancer Care (Electronic Records Express)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Stomach cancer with distant metastases has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule 12 asks for pathology of gastric cancer plus distant metastases or a surgeon's finding of unresectable disease. Both are met. The Keystone Valley Hospital surgical pathology report (Exhibit 1F, obtained by Health IT at DDS request) shows invasive gastric adenocarcinoma, poorly differentiated with signet ring features, on endoscopic biopsy. The Tri-County Cancer Care oncology note (Exhibit 2F, obtained by Electronic Records Express at DDS request) documents stage IV M1 disease with hepatic metastases and peritoneal carcinomatosis. It also records a liver biopsy showing metastatic adenocarcinoma consistent with a gastric primary, and a surgical oncology finding that the disease is unresectable. Both sources are agency-obtained, so the source check is met. The unanswered Millbrook Family Medicine request is not needed. No duration requirement applies to this CAL condition."
+ }
+}

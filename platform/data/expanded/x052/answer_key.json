@@ -1,0 +1,36 @@
+{
+ "case_id": "x052",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The agency-obtained records show a suspicious pleural process but stop short of a tissue diagnosis: CT is imaging only and the pleural fluid cytology says malignancy is neither confirmed nor excluded. The pleural biopsy pathology that would confirm mesothelioma was requested by the DDS and has not arrived, and the only statement of 'malignant mesothelioma' is in a claimant-submitted portal printout, which is reference only. The claim goes to regular review; regular review does not deny benefits, and the biopsy report can change the answer once received.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Right pleural effusion with nodular pleural thickening and atypical mesothelial cells on fluid cytology; suspected malignant pleural mesothelioma. No agency-obtained pleural biopsy pathology confirms it.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "CT shows pleural thickening and effusion 'concerning for' malignant pleural disease, and fluid cytology shows only atypical mesothelial cells with malignancy neither confirmed nor excluded. No biopsy pathology with immunohistochemistry diagnosing mesothelioma is in the agency-obtained records."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The VATS pleural biopsy pathology (10/08/2026) was requested from Port Alder Regional Hospital and has not been answered (screen sheet, requests not answered). The word 'mesothelioma' as a diagnosis appears only in the claimant-submitted portal printout, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Mesothelioma has no waiting period, but the condition is not yet established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 11 requires biopsy pathology confirming malignant mesothelioma. The agency-obtained records do not provide this. The CT (1F) is only 'concerning for' malignant pleural disease. The pleural fluid cytology (1F) shows atypical mesothelial cells and states malignancy 'can be neither confirmed nor excluded', which is nondiagnostic cytology. The pulmonologist (2F) notes the surgical pathology has not been received. The only statement of 'Malignant mesothelioma, epithelioid type' is in the claimant-submitted portal message (3F), which is reference only. The DDS requests to Port Alder HIM/Pathology and to Dr. Okafor are unanswered. No waiting period applies to this condition, but the condition and source checks fail. The claim goes to regular review; the CAL flag is not a finding."
+ }
+}

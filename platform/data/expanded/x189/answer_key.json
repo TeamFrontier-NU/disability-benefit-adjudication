@@ -1,0 +1,34 @@
+{
+ "case_id": "x189",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The early hospital records only suspect high-grade glioma and say pathology is pending. The neuropathology report, obtained directly from the pathology group, confirms glioblastoma, IDH-wildtype, CNS WHO grade 4, and the oncology note agrees. Condition and source are met and there is no duration requirement, so the claim goes to fast-track review.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right frontoparietal, confirmed by neuropathology of the 01/20/2026 resection (reported 01/27/2026, molecular addendum 02/03/2026).",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuropathology report of the resected specimen states glioblastoma, IDH-wildtype, CNS WHO grade 4 (doc 03). The oncology note repeats the biopsy-proven diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neuropathology report came directly from Fernhill Pathology Associates via Electronic Records Express on DDS request; the hospital and oncology records also came via HIT/ERE. No claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The rule card requires neuropathology of a biopsy or surgical specimen showing glioblastoma. The neuropathology report on the 01/20/2026 resection specimen gives the final diagnosis of glioblastoma, IDH-wildtype, CNS WHO grade 4. The 02/03/2026 molecular addendum confirms it (TERT promoter mutation, EGFR amplification, gain of chromosome 7 and loss of 10, IDH wild-type). The report states that metastatic carcinoma and abscess are not supported. The DDS obtained this report directly from Fernhill Pathology Associates through Electronic Records Express in answer to its own request (Exhibit 2F), so it counts as confirming evidence. The hospital and neuro-oncology records the DDS also obtained are consistent with it. For this condition there is no waiting period. The two unanswered requests are not needed. The CAL flag on the screen sheet was not relied on."
+ }
+}

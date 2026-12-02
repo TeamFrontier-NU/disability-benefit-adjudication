@@ -1,0 +1,35 @@
+{
+ "case_id": "x198",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The claimant called it a 'spot on my lung', so the automated screen missed it, but the agency-obtained pathology shows lung adenocarcinoma with metastatic nodes at stations 7 and 4R, and the oncologist records that the tumor board judged it unresectable. That meets the NSCLC rule with no waiting period, so the claim belongs in fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Non-small cell lung cancer (adenocarcinoma), stage IIIB cT3 N2 M0, biopsy-proven with pathologic mediastinal nodal metastases (stations 7 and 4R) and declared unresectable by tumor board",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology shows adenocarcinoma (NSCLC) of the right upper lobe with metastatic adenocarcinoma in stations 7 and 4R lymph nodes (spread beyond the hilar nodes, N2), and the oncologist documents the disease as unresectable."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and PET/CT were obtained by DDS from Prairie Lakes Regional Hospital through Health IT; the oncology note came from Tri-County Cancer Institute through Electronic Records Express."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to NSCLC under rule card v2 once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Under rule 3, NSCLC confirms the condition when pathology shows NSCLC and the cancer is inoperable/unresectable or has spread to or beyond the hilar nodes. Both parts are met here. Pathology in Exhibit 1F (SP26-05218), obtained by Health IT on a DDS request, shows acinar-predominant adenocarcinoma (non-small cell lung carcinoma) of the right upper lobe. The same report shows metastatic adenocarcinoma in the station 7 and 4R mediastinal nodes, which is spread beyond the hilar nodes. Separately, the oncology note in Exhibit 2F, obtained by Electronic Records Express on a DDS request, documents a tumor board finding of unresectable stage IIIB disease, not a surgical candidate. All evidence is agency-obtained. No waiting period applies to NSCLC. The CAL 'No match' screen result reflects only the claimant's wording and is not a finding."
+ }
+}

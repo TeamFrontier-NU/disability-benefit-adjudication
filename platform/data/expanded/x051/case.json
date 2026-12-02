@@ -1,0 +1,75 @@
+{
+ "case_id": "x051",
+ "title": "Suspected stage III NSCLC (PET/CT lung mass with avid mediastinal nodes); EBUS pathology requested from reference lab, not received",
+ "claim_type": "concurrent",
+ "filing_date": "2026-08-21",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Pacific Ridge Medical Center",
+  "Pacific Ridge Pulmonary Associates",
+  "Alder Creek Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_pacific_ridge_medical_center_records",
+   "title": "Pacific Ridge Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Pacific Ridge Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_pacific_ridge_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_pacific_ridge_pulmonary_associates_recor",
+   "title": "Pacific Ridge Pulmonary Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Pacific Ridge Pulmonary Associates",
+   "doc_date": "",
+   "file": "docs/D03_pacific_ridge_pulmonary_associates_recor.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "08/21/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

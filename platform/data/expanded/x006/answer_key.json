@@ -1,0 +1,35 @@
+{
+ "case_id": "x006",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The records are real and serious but show an IPMN under surveillance, not pancreatic cancer. The only tissue sampling, EUS-FNA cytology, shows low-grade atypia and is negative for high-grade dysplasia and malignancy, and the gastroenterologist writes that no adenocarcinoma has been diagnosed. The raised CA 19-9 and the CT wording are only suggestive, so the claim goes to regular review.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Mixed-type intraductal papillary mucinous neoplasm (IPMN) of the pancreatic head, a premalignant cystic neoplasm under surveillance; EUS-FNA cytology shows low-grade atypia and is negative for high-grade dysplasia and malignancy. No pancreatic adenocarcinoma diagnosed.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology of pancreatic ductal adenocarcinoma. EUS-FNA cytology: IPMN with low-grade atypia, negative for high-grade dysplasia and malignancy, no adenocarcinoma identified; GI states it is not pancreatic cancer at this time. IPMN under surveillance is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The cytology, EUS, hospital and clinic records were obtained directly by the DDS (HIT, ERE), but they do not confirm the alleged cancer. The claimant's portal printout calling it cancer is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; pancreatic cancer has no waiting period, so duration is not the reason for the answer."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule card item 4 requires pathology showing non-islet cell adenocarcinoma of the pancreas. The agency-obtained EUS-FNA cytology (Exhibit 2F) is consistent with IPMN and is \"NEGATIVE for high-grade dysplasia and for malignancy\". The treating GI note states this is not pancreatic cancer. The imaging cyst and the CA 19-9 elevation during pancreatitis are listed as non-confirming, and CA 19-9 has since returned to normal. The claimant's portal note claiming cancer is reference only. The unanswered requests to the PCP and Rogue Basin Imaging would not supply pathology, and the MRI was already summarized as showing no mass. The condition is not confirmed, so the claim goes to regular review. Regular review does not deny benefits."
+ }
+}

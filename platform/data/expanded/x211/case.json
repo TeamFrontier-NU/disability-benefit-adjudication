@@ -1,0 +1,75 @@
+{
+ "case_id": "x211",
+ "title": "Hepatocellular carcinoma alleged; LR-5 MRI report is claimant-submitted only, agency records show cirrhosis, a US-detected lesion and raised AFP",
+ "claim_type": "ssdi",
+ "filing_date": "2026-02-24",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Northern Lakes Medical Center",
+  "Lakeshore Imaging Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_northern_lakes_medical_center_records",
+   "title": "Northern Lakes Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Northern Lakes Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_northern_lakes_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT / ERE)"
+  },
+  {
+   "doc_id": "D03_lakeshore_imaging_portal_claimant",
+   "title": "Lakeshore Imaging portal claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Lakeshore Imaging Center - MyLakeshore Patient Portal",
+   "doc_date": "",
+   "file": "docs/D03_lakeshore_imaging_portal_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/24/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

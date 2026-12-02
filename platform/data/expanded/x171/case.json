@@ -1,0 +1,89 @@
+{
+ "case_id": "x171",
+ "title": "Hepatocellular carcinoma: LI-RADS 5 MRI plus elevated AFP in agency-obtained records; claimant also submitted an ultrasound printout",
+ "claim_type": "ssdi",
+ "filing_date": "2026-10-01",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Cascade Ridge Medical Center - Liver Clinic",
+  "Pineview Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_alder_falls_imaging_center_records",
+   "title": "Alder Falls Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Falls Imaging Center",
+   "doc_date": "",
+   "file": "docs/D02_alder_falls_imaging_center_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_cascade_ridge_medical_center_records",
+   "title": "Cascade Ridge Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cascade Ridge Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_cascade_ridge_medical_center_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_pineview_portal_printout_claimant",
+   "title": "Pineview portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Pineview Family Medicine Patient Portal",
+   "doc_date": "",
+   "file": "docs/D04_pineview_portal_printout_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "10/01/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

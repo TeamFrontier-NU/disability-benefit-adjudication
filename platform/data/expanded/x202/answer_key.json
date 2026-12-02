@@ -1,0 +1,35 @@
+{
+ "case_id": "x202",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The only document that diagnoses Alzheimer's disease and gives the testing and biomarkers is a copy the sister brought to the field office, and claimant-submitted material is reference only. The agency-obtained primary care and MRI records show a progressive decline but no diagnosis, and the neurology request is still unanswered, so the claim goes to regular review until Highland's records arrive.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Progressive cognitive decline in a 54-year-old with MoCA 22/30 then 18/30 and nonspecific MRI atrophy; Alzheimer's disease is not diagnosed in any agency-obtained record",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show progressive memory decline, abnormal MoCA and nonspecific volume loss on MRI, with etiology left to neurology. They contain no neurologist's diagnosis of Alzheimer's disease and no neuropsychological or biomarker results."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The Alzheimer's diagnosis, neuropsychological testing, CSF and PET results appear only in a copy of the neurology consult note submitted by the claimant's sister. The DDS request to Highland is unanswered, and the PCP's second-hand mention of the sister's account is not a confirming record."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to young-onset Alzheimer's disease, and the condition is not established from agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only diagnosis of early-onset Alzheimer's disease, made at age 54 with CSF and amyloid PET support, is in the Highland neurology consult (Exhibit 3F). That copy was submitted by the claimant's sister at the field office, so it is reference only. The DDS request to Highland (06/16/2026, follow-up 07/10/2026) has not been answered. The agency-obtained records do not establish the diagnosis: the PCP records (1F) describe progressive cognitive decline with MoCA 22 and then 18, call the etiology undetermined, and defer the diagnosis to neurology. The MRI (2F) shows only nonspecific volume loss. The key finding therefore appears only in claimant-submitted material, and the claim goes to regular review. Duration does not apply to this CAL condition."
+ }
+}

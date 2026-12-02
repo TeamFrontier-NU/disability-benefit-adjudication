@@ -1,0 +1,75 @@
+{
+ "case_id": "x100",
+ "title": "Chronic kidney disease stage 3b (eGFR 36-38), not on dialysis; not a fast-track condition",
+ "claim_type": "concurrent",
+ "filing_date": "2026-10-21",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Desert Vista Nephrology Associates",
+  "Casa Verde Family Medicine",
+  "Palo Alto Springs Urgent Care"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_desert_vista_nephrology_records",
+   "title": "Desert Vista Nephrology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Desert Vista Nephrology Associates",
+   "doc_date": "",
+   "file": "docs/D02_desert_vista_nephrology_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_casa_verde_family_medicine_records",
+   "title": "Casa Verde Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Casa Verde Family Medicine",
+   "doc_date": "",
+   "file": "docs/D03_casa_verde_family_medicine_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "10/21/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

@@ -199,6 +199,17 @@ if last:
     if last["arm"] == "blind":
         st.info(f"The AI proposed **{'fast track' if last['ai_route'] == 'fast_track' else 'regular review'}**: "
                 + ("you agreed." if agree else "you decided differently. Both answers are kept for the audit."))
+    if e and e.reference and e.source in ("expanded", "simulated"):
+        ref_ft = bool(e.reference.get("fast_track"))
+        with st.expander("Reference answer for this simulated case", expanded=False):
+            st.markdown(f"**{'Fast track' if ref_ft else 'Regular review'}**"
+                        + (" (matches your decision)" if ref_ft == (last["decision"] == "fast_track") else " (differs from your decision)"))
+            for k in ("basis",):
+                if e.reference.get(k):
+                    st.markdown(html.escape(str(e.reference[k])))
+            summ = library.case_summary(cid) if e.source == "expanded" else ""
+            if summ:
+                st.caption(f"What this case was built to test: {summ}")
     c1, c2 = st.columns(2)
     if c1.button("Write the claimant notice", type="primary"):
         st.switch_page("desk_views/notice.py")

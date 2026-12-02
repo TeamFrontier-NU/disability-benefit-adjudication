@@ -1,0 +1,34 @@
+{
+ "case_id": "x175",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "Agency-obtained hospital, rehab and SCI clinic records document a complete T8 injury (AIS A, LEMS 0/50) that was unchanged at the 06/10/2026 exam, about 5 months 3 weeks after the 12/20/2025 injury. That meets the condition, source and 3-month duration requirements. The claimant's MRI printout adds nothing the agency records do not already prove, so it does not weaken the claim.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T8, AIS A, with no motor or sensory function below T8 and LEMS 0/50, from a motor vehicle collision on 12/20/2025",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Agency-obtained trauma, rehab and SCI clinic records document ISNCSCI exams with AIS A, no voluntary movement of either leg, LEMS 0/50, and no sacral sparing."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The key exams come from Harbor Pines and Evergreen Rehabilitation records obtained by the DDS through Health IT and Electronic Records Express. The claimant's MRI printout is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Loss began 12/20/2025; the latest agency-obtained exam on 06/10/2026 shows AIS A unchanged, about 5 months 3 weeks of continuous complete loss, more than 3 months."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The records the agency obtained confirm a complete spinal cord injury with complete loss of function in both legs. Harbor Pines (1F, Health IT) documents T8 AIS A on the formal ISNCSCI exam of 12/27/2025, with lower-extremity motor 0/5 bilaterally. Evergreen inpatient rehab (2F, Health IT) shows LEMS 0/50 and no voluntary leg movement through 02/13/2026. The latest record is the SCI clinic visit of 06/10/2026 (3F, Electronic Records Express, DDS request). It shows LEMS 0/50 with no motor function in any lower-extremity muscle group, AIS A unchanged. That is about 5.5 to 6 months of continuous complete loss, which exceeds the 3-month requirement. The leg movement noted is limited to spasms, clonus and therapist-moved standing frame or treadmill sessions, which are not voluntary function. The claimant-submitted MRI portal printout (4F) is not needed. The CAL flag was not relied on."
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "case_id": "x165",
+ "title": "Possible ALS: neurologist diagnosis and EMG appear only in claimant-submitted copies; agency-obtained PCP records show hand weakness and fasciculations with a neurology referral",
+ "claim_type": "ssdi",
+ "filing_date": "2026-05-16",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Brazos Bend Family Medicine",
+  "Gulf Plains Neurology"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_brazos_bend_family_medicine_records",
+   "title": "Brazos Bend Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Brazos Bend Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_brazos_bend_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_gulf_plains_neurology_consult_claimant",
+   "title": "Gulf Plains Neurology consult claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Gulf Plains Neurology and Neuromuscular Center",
+   "doc_date": "",
+   "file": "docs/D03_gulf_plains_neurology_consult_claimant.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D04_gulf_plains_neurology_emg_claimant",
+   "title": "Gulf Plains Neurology EMG claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "GULF PLAINS NEUROLOGY AND NEUROMUSCULAR CENTER",
+   "doc_date": "",
+   "file": "docs/D04_gulf_plains_neurology_emg_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/16/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

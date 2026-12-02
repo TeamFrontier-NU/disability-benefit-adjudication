@@ -1,0 +1,35 @@
+{
+ "case_id": "x037",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The agency-obtained records show a worrying blood count with circulating blasts, but no bone marrow or blood pathology diagnoses AML or ALL: the first marrow and peripheral flow were nondiagnostic, and the repeat marrow result has not arrived. Suspicion plus treatment is not confirmation under rule card v2, so the claim goes to regular review (which does not deny benefits) and can be re-screened when the repeat marrow report is obtained.",
+ "key_pages": [
+  4,
+  8
+ ],
+ "profile": "Marked leukocytosis with circulating blasts (24-26%), suspected but unconfirmed acute leukemia; first marrow biopsy and peripheral flow cytometry nondiagnostic, BCR::ABL1 negative, repeat marrow scheduled but no result in the file",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology diagnoses AML or ALL. The ED smear review says only 'concerning for acute leukemia', the 09/01 marrow is nondiagnostic (dry tap, crush artifact, blasts cannot be determined), peripheral flow is nondiagnostic, and the hematologist states acute leukemia has not been established."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained by the DDS (HIT, ERE), but they do not contain a confirming finding; the repeat marrow result is in a pending request."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to acute leukemia, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Acute leukemia requires bone marrow or blood pathology diagnosing AML or ALL. The agency-obtained records (1F via Health IT, 2F via ERE) show only peripheral blasts 'concerning for' acute leukemia. The first marrow (H26-2207) was nondiagnostic and the peripheral flow was nondiagnostic. The treating hematologist (09/15) states acute leukemia has not been established, with CMML and other myeloid neoplasms still on the differential. The repeat marrow results depend on an unanswered DDS request. The CAL flag reflects only the claimant's allegation. The condition is not confirmed, so the claim goes to regular review; duration does not apply to this condition."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": "x090",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "Rule card v2 needs biopsy-confirmed breast cancer plus distant metastases, inoperable disease or recurrence, shown in records the agency obtained. The agency's own records contain only a suspicious mammogram, an indeterminate bone scan later explained as a hemangioma, and a surgeon who documents that no biopsy has been done. The stage IV claim rests on a claimant-submitted letter that the named oncology office cannot back up, so the claim goes to regular review.",
+ "key_pages": [
+  2,
+  5,
+  6
+ ],
+ "profile": "Agency-obtained records show only a BI-RADS 5 right breast mass with no biopsy or pathology, and an indeterminate T11 bone scan focus that spine MRI later read as a benign hemangioma. Breast carcinoma and distant metastasis are not established; stage IV disease appears only in the claimant-submitted letter.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology of breast cancer exists in agency records; the surgeon states no biopsy has been done and no pathology is available, and MRI found no osseous metastatic disease."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only statement of biopsy-confirmed stage IV breast cancer with bone metastases is the claimant-submitted oncology letter; Lakeshore Oncology answered the DDS request with 'No records found'."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to breast cancer, but the condition is not established so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Under the rule card, breast cancer requires both biopsy-confirmed breast cancer and distant metastases, inoperable disease or recurrence. The agency-obtained records do not show either. Northgate imaging (2F) is BI-RADS 5 and imaging only, with no tissue diagnosis. The bone scan (3F) found an indeterminate T11 focus. The surgical consultation (4F, 03/04/2026) states she has had no biopsy, and the MRI reviewed there showed a benign T11 hemangioma with no osseous metastatic disease. The only statement of biopsy-confirmed stage IV disease is the claimant-submitted letter (1F), which is reference only. Lakeshore Oncology's direct response to the DDS request (5F) found no records for this patient. The condition is therefore not confirmed by agency-obtained evidence, and the claim goes to regular review."
+ }
+}

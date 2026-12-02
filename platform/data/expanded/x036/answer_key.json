@@ -1,0 +1,34 @@
+{
+ "case_id": "x036",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "Agency-obtained records confirm real heart failure with LVEF 30%, but it is stable on treatment and heart failure is not on the version 2 fast-track list. The QDD flag came from the claimant's wording and is not a finding. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Chronic heart failure with reduced ejection fraction (nonischemic dilated cardiomyopathy, LVEF 30%), NYHA class II, stable on guideline-directed medical therapy, no transplant or LVAD indication. Real condition, but not on the fast-track list.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Heart failure is not one of the thirteen listed conditions; records show stable HFrEF, not a listed condition."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were obtained by the DDS from the hospital and cardiology clinic, but source does not matter because the condition is not on the list."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Only the spinal cord injury rule has a waiting period; the condition fails first."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency obtained records directly: the Gateway Prairie discharge summary and echo via Health IT, and the Osage Cardiology note via Electronic Records Express. Both confirm heart failure with reduced ejection fraction from nonischemic cardiomyopathy, plus hypertension and type 2 diabetes. The rule card names heart failure and diabetes as conditions that are not on the fast-track list, and none of the 13 listed conditions is alleged or documented. The QDD selection reflects the claimant's own allegation and is not a finding. The unanswered request to Hartwell Family Medicine is a primary-care source and would not change the condition category. Source and duration checks do not apply because no listed condition is present. The claim goes to regular review, which does not deny benefits."
+ }
+}

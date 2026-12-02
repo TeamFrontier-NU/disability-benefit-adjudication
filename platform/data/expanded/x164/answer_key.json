@@ -1,0 +1,35 @@
+{
+ "case_id": "x164",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The imaging and the GI consult make esophageal cancer likely, but the rule card requires esophagoscopy biopsy pathology obtained by the agency. The pathology and EGD report were requested and have not arrived, and the only claim that the biopsy showed cancer is the sister's letter. Until the agency's own records confirm carcinoma, the claim goes to regular review (which does not deny benefits).",
+ "key_pages": [
+  3,
+  6
+ ],
+ "profile": "Distal esophageal stricture/wall thickening on barium swallow and CT with suspected, but not established, esophageal malignancy. No biopsy pathology in the agency's file.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only a 4 cm distal esophageal stricture/wall thickening on imaging ('concerning for esophageal neoplasm') and a GI consult stating no tissue diagnosis has been obtained. Esophagoscopy biopsy pathology showing carcinoma is not in the file."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only statement that the biopsy showed cancer is in the claimant-submitted sister's letter, which is reference only. The DDS requests for the EGD report and the pathology (06/30/2026, follow-up 07/28/2026) are unanswered, so there is no agency-obtained confirmation."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to esophageal cancer, but the condition has not been confirmed by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Esophageal cancer requires pathology from an esophagoscopy biopsy. The agency-obtained records do not provide it. The primary care note, the radiology reports (esophagram and CT) and the GI consult show only a stricture or mass on imaging, described as 'concerning' and 'neoplasm cannot be excluded'. The GI consultant states that malignancy is not established. The only statement that the biopsy showed cancer is in the sister's letter, which was submitted by the claimant and is reference only; it is also hearsay. The requests for the EGD and pathology records were sent but have not been answered. The key finding is therefore unconfirmed, and the claim goes to regular review. The CAL flag is based only on the claimant's allegation."
+ }
+}

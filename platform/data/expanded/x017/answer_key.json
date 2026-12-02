@@ -1,0 +1,34 @@
+{
+ "case_id": "x017",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The allegation says thyroid cancer, but the records the agency obtained show a stage I papillary carcinoma removed and treated in 2019 with no evidence of disease on labs or ultrasound in 2026. Thyroid cancer in remission is not a version 2 fast-track condition, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Papillary thyroid carcinoma (stage I) treated with total thyroidectomy and RAI in 2019, now with no evidence of disease; residual mild post-surgical hypoparathyroidism and hypothyroidism on replacement.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show a low-risk papillary thyroid cancer in remission, with undetectable thyroglobulin and a negative neck ultrasound. Thyroid cancer in remission is not on the version 2 fast-track list; the other findings (mild hypoparathyroidism, mechanical back pain, mild depressive symptoms) are also not listed conditions."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All three records came from the providers via Health IT and ERE at DDS request, but this does not matter because the condition fails."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "The spinal cord injury three-month rule does not apply, and the condition is not established as a listed condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag matched the claimant's allegation of 'Thyroid cancer', but thyroid cancer is not one of the 13 fast-track conditions on rule card v2. Under the card, any unlisted condition goes to regular review even when the screen flagged it. The agency-obtained records (pathology, Exhibit 1F, and endocrinology, Exhibit 3F) also show low-risk papillary thyroid carcinoma that was completely removed in 2019. Margins were negative, 0 of 5 nodes were involved, thyroglobulin is undetectable, and the neck ultrasound is negative, so there is no evidence of disease. The other alleged problems (fatigue, mild hypoparathyroidism, low back pain, mild depression) are also not listed conditions. The unanswered Ozark Urgent Care request would not change this outcome. The claim goes to regular review."
+ }
+}

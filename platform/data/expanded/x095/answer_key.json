@@ -1,0 +1,35 @@
+{
+ "case_id": "x095",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "The imaging and endoscopy strongly suggest an esophageal problem, but rule card v2 needs biopsy pathology showing esophageal carcinoma. The only agency-obtained statement about pathology says it is pending, and the DDS request for the pathology report has not been answered, so the claim goes to regular review until the report arrives.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Suspected esophageal neoplasm: 4 cm irregular distal esophageal stricture with wall thickening on barium swallow, CT and EGD, but no biopsy pathology result; biopsies taken 02/12/2026 are pending. Benign peptic stricture is still in the differential.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Rule card v2 requires pathology from esophagoscopy biopsy showing esophageal carcinoma. Agency-obtained records show only imaging and endoscopic appearance suspicious for cancer; the EGD note says pathology pending and no tissue diagnosis has been established."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained directly by DDS from the hospital and GI clinic (HIT, ERE), but they do not contain a confirming finding. The pathology request is unanswered, so there is nothing to use yet."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to esophageal cancer once confirmed; the condition itself is not confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Esophageal cancer needs pathology from an esophagoscopy biopsy showing esophageal carcinoma. The agency-obtained records (esophagram, CT, GI consultation, EGD report) show only a stricture that is suspicious for neoplasm. The endoscopist states malignancy cannot be excluded and that pathology is pending. The DDS request to Tri-Hollow pathology for the 02/12/2026 biopsies has not been answered, so the key finding depends on an unanswered request. The CAL flag reflects only the claimant's allegation. The case goes to regular review."
+ }
+}

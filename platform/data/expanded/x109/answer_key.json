@@ -1,0 +1,35 @@
+{
+ "case_id": "x109",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The records confirm a complete T8 spinal cord injury (AIS A, LEMS 0/50) from agency-obtained sources, but the loss began 01/10/2026 and the latest agency-obtained exam is 03/26/2026, about 2.5 months later. The study rule requires at least 3 continuous months shown by the latest agency-obtained record, so the claim goes to regular review even though the injury is severe and the screen was printed later. Regular review does not deny benefits.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T8, AIS A, LEMS 0/50, with complete loss of motor and sensory function in both legs; injury 01/10/2026 (MVC).",
+ "scenario": "N_duration",
+ "difficulty": "hard",
+ "failed_check": "duration",
+ "condition_check": {
+  "status": "met",
+  "reason": "Agency-obtained discharge summary (01/14/2026 ISNCSCI) and rehab exams (01/24 and 03/26/2026) document AIS A with no motor or sensory function below T8 and LEMS 0/50."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All exam findings are in records obtained by DDS directly from the hospital and the rehabilitation institute (Health IT and Electronic Records Express)."
+ },
+ "duration_check": {
+  "status": "not_met",
+  "reason": "Loss began 01/10/2026. The latest agency-obtained record is the 03/26/2026 rehab exam, about 2.5 months (75 days) later, short of 3 continuous months (04/10/2026). The update request for later records is still pending, and the screen print date (05/01/2026) is not the date of the latest exam."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Agency-obtained records confirm a complete spinal cord injury: the CVMC discharge summary (Health IT) and the Harpeth Rehab notes (ERE) both document T8 AIS A, LEMS 0/50, and no sacral sparing. Condition and source are met. Loss of function began 01/10/2026, so three continuous months would be reached on 04/10/2026. The latest agency-obtained record is dated 03/26/2026, about 10.5 weeks after injury, so it does not show the required 3 months. The Harpeth update requested for after 03/26/2026 has not been received. The duration requirement is not met, so the claim goes to regular review. The CAL/QDD flag is not a finding."
+ }
+}

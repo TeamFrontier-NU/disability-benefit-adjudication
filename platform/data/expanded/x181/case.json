@@ -1,0 +1,108 @@
+{
+ "case_id": "x181",
+ "title": "Pleural mesothelioma: early records only suspicious (CT, cytology, 'rule out'); later agency-obtained VATS pleural biopsy with IHC confirms epithelioid malignant mesothelioma",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-24",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Rainier Crest Family Medicine",
+  "Evergreen Chest Clinic",
+  "Puget Bay Regional Medical Center",
+  "Cascade Oncology Associates"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_rainier_crest_family_medicine_records",
+   "title": "Rainier Crest Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Rainier Crest Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_rainier_crest_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_evergreen_chest_clinic_records",
+   "title": "Evergreen Chest Clinic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Evergreen Chest Clinic",
+   "doc_date": "",
+   "file": "docs/D03_evergreen_chest_clinic_records.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_puget_bay_regional_medical_center_record",
+   "title": "Puget Bay Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Puget Bay Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D04_puget_bay_regional_medical_center_record.md",
+   "page_numbers": [
+    4,
+    5,
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_cascade_oncology_associates_records",
+   "title": "Cascade Oncology Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cascade Oncology Associates",
+   "doc_date": "",
+   "file": "docs/D05_cascade_oncology_associates_records.md",
+   "page_numbers": [
+    7,
+    8
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/24/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

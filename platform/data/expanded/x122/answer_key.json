@@ -1,0 +1,35 @@
+{
+ "case_id": "x122",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The claim qualifies because agency-obtained neuropathology of the resected specimen diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4, and the oncologist's note agrees. The claimant's own MRI printout only suggests a high-grade glioma, but it does not matter because the agency records independently confirm the condition. No waiting period applies to this condition.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, right temporal lobe, confirmed by neuropathology of a craniotomy resection specimen (04/14/2026, reported 04/24/2026), s/p gross total resection and chemoradiation",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuropathology report S26-04418 gives the final diagnosis glioblastoma, IDH-wildtype, CNS WHO grade 4, from a surgical specimen; the oncologist's note restates it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report and discharge summary came from Lakemont Regional via Health IT, and the oncology note via ERE, both on DDS request. The claimant's portal printout is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The Lakemont Regional surgical neuropathology report on the 04/14/2026 resection specimen gives a final diagnosis of glioblastoma, IDH-wildtype, CNS WHO grade 4. This is the confirming evidence the rule card requires for condition 7. The DDS obtained the report directly via Health IT in answer to its request (Exhibit 2F), so the source requirement is met. The claimant-submitted portal MRI and the daughter's note (1F) are reference only and are not relied on. The Northern Tier neuro-oncology note, also agency-obtained, corroborates the diagnosis. Glioblastoma has no waiting period. The unanswered requests to the outpatient imaging center and primary care are not needed."
+ }
+}

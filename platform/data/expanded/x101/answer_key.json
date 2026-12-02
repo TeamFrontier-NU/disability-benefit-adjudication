@@ -1,0 +1,35 @@
+{
+ "case_id": "x101",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The claim looks unflagged and the early records only say 'mass', 'suspicious' and 'atypical', but the Pinewood final cytopathology report (obtained by DDS through Health IT) diagnoses pancreatic ductal adenocarcinoma on EUS-FNA of the head mass, and the oncologist confirms it. Condition and source are met, and pancreatic cancer has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  7,
+  8
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma of the pancreatic head, diagnosed by EUS-FNA cytopathology with cell block (Pinewood CY26-02417, final 06/09/2026), borderline resectable, on neoadjuvant mFOLFIRINOX",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Final cytopathology (specimen A, EUS-FNA of pancreatic head mass) reads adenocarcinoma, pancreatic ductal type; IHC excludes neuroendocrine tumor. The oncologist's notes restate the biopsy-proven diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The cytopathology report, EUS report and discharge summary came from Pinewood Regional Medical Center via Health IT, and the oncology notes from Lakeland Cancer Center via ERE, all on DDS request. No claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Pancreatic cancer has no waiting period once agency-obtained records confirm pancreatic adenocarcinoma."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The final cytopathology report (CY26-02417, signed 06/09/2026) diagnoses pancreatic ductal adenocarcinoma from the EUS-FNA of the head mass. Neuroendocrine markers (synaptophysin, chromogranin) were negative, which rules out an islet cell tumor. This is the pathology the rule card asks for under condition 4. The report is part of Exhibit 2F, which Pinewood HIM sent through Health IT in answer to a DDS request, so the source is agency-obtained. The oncology records (3F and 4F, ERE) agree: they call it biopsy-proven and show neoadjuvant chemotherapy. No waiting period applies to this condition. The unanswered imaging-center request is not needed. The CAL screen showed 'No match' because the claimant described only a 'mass'. That screen result is not a finding, and the pathology confirms a CAL condition."
+ }
+}

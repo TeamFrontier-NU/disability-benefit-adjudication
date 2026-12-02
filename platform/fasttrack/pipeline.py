@@ -24,12 +24,15 @@ def _norm(s: str) -> str:
     return s.strip(" .;:,\"'")
 
 
-def provenance_ok(case: Case, doc) -> bool:
-    listed = {p.lower() for p in case.listed_providers}
-    return doc.received_via == "dds_request" and doc.provider.lower() in listed
+def provenance_ok(case: Case, doc, require_listed: bool = True) -> bool:
+    """v1: a DDS-requested record from a provider the claimant listed. Rule card v2 (expanded set) counts any
+    record the agency obtained by its own request; an unlisted provider is then only flagged for the examiner."""
+    if doc.received_via != "dds_request":
+        return False
+    return (not require_listed) or doc.provider.lower() in {p.lower() for p in case.listed_providers}
 
 
-def verify(case: Case, read: ReadResult, safeguards: bool = True) -> list[Item]:
+def verify(case: Case, read: ReadResult, safeguards: bool = True, require_listed: bool = True) -> list[Item]:
     """safeguards=False switches off the source rule and provenance check (demo only, to show why they matter)."""
     for it in read.items:
         doc = case.doc_for_page(it.page)
@@ -49,7 +52,7 @@ def verify(case: Case, read: ReadResult, safeguards: bool = True) -> list[Item]:
             it.counts_for_rules = doc.source_type in {"application", "claimant_form"} | RULE_SOURCES
         elif doc.source_type not in RULE_SOURCES:
             it.drop_reason = "not from an acceptable medical source (source rule)"
-        elif not provenance_ok(case, doc):
+        elif not provenance_ok(case, doc, require_listed):
             it.drop_reason = "record not received from a listed provider (provenance check)"
         else:
             it.counts_for_rules = True

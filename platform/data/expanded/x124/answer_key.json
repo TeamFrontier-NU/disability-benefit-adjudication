@@ -1,0 +1,35 @@
+{
+ "case_id": "x124",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The agency-obtained records point strongly toward acute leukemia but never confirm AML or ALL; the ED itself says a bone marrow biopsy and flow cytometry are required. The only statements of AML are in claimant-submitted material, and the DDS request to the cancer institute for the marrow pathology is unanswered, so the claim goes to regular review until those records arrive.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Agency-obtained records show leukocytosis with 71% circulating blasts and a suspected, untyped acute leukemia; no bone marrow or blood pathology diagnosing AML or ALL is in the agency-obtained records.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "ED and transfer records say only 'concerning for acute leukemia' / 'suspected acute leukemia, type not determined'. No bone marrow aspirate/biopsy or flow cytometry result establishes AML or ALL."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The word 'acute myeloid leukemia' appears only in the claimant-submitted portal printout and the mother's handwritten note (reference only). The Piedmont Carolina Cancer Institute request, which would hold the bone marrow pathology, was sent 08/12/2026, followed up 08/31/2026, and is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for acute leukemia, and the condition is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Acute leukemia requires bone marrow or blood pathology diagnosing AML or ALL. The agency-obtained records only describe a suspected disease. The ED note (2F) says the blasts were counted by technologist manual differential, with no pathologist review or flow cytometry. The transfer summary lists 'Suspected acute leukemia, type not determined' and confirms no marrow biopsy or flow cytometry was done there. The AML diagnosis appears only in the claimant-submitted portal printout and the mother's note (3F), which are reference only. The cancer institute request for bone marrow pathology is unanswered. Duration is not required for this condition, but the condition and source checks fail, so the claim goes to regular review."
+ }
+}

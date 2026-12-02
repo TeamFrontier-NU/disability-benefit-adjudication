@@ -1,0 +1,90 @@
+{
+ "case_id": "x156",
+ "title": "Lumbar degenerative disc disease with radiculopathy; flagged on the wording 'spine injury', not a complete spinal cord injury",
+ "claim_type": "concurrent",
+ "filing_date": "2026-02-10",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Lakemont Family Medicine",
+  "Buckeye Spine and Pain Clinic",
+  "Northside Urgent Care"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_lakemont_family_medicine_records",
+   "title": "Lakemont Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Lakemont Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_lakemont_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_ridgeline_imaging_center_records",
+   "title": "Ridgeline Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "RIDGELINE IMAGING CENTER",
+   "doc_date": "",
+   "file": "docs/D03_ridgeline_imaging_center_records.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_buckeye_spine_and_pain_clinic_records",
+   "title": "Buckeye Spine and Pain Clinic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Buckeye Spine and Pain Clinic",
+   "doc_date": "",
+   "file": "docs/D04_buckeye_spine_and_pain_clinic_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/10/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

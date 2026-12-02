@@ -1,0 +1,37 @@
+{
+ "case_id": "x116",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The only place glioblastoma is stated, with the right pathology terms, is a letter the claimant submitted, and the practice named in that letter has no records of him. The hospital records the DDS obtained show an MRI that only suggests high-grade glioma and a biopsy that did not identify a tumor, with the neurosurgeon stating that no tissue diagnosis exists yet. The claim goes to regular review; it can be revisited once resection pathology is received.",
+ "key_pages": [
+  2,
+  4,
+  5,
+  6
+ ],
+ "profile": "Right temporal ring-enhancing lesion of undetermined cause; stereotactic biopsy was non-diagnostic (reactive gliosis, no tumor identified); no neuropathology diagnosis of glioblastoma exists in agency-obtained records",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained MRI says only 'most consistent with high-grade glioma' with a differential, and the only pathology (05/20/2026) found no diagnostic tumor; the neurosurgeon states no tissue diagnosis exists. Glioblastoma, IDH-wildtype, WHO grade 4 on neuropathology is not documented."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The statement of biopsy-proven glioblastoma appears only in a claimant-submitted letter (1F). The named source, Southeast Neuro-Oncology Group, answered the DDS request with 'No records found'. The agency-obtained hospital records contradict the letter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to glioblastoma, and the condition is not established, so duration is not relevant."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 7 requires neuropathology of a biopsy or surgical specimen showing glioblastoma. The agency-obtained MRI (2F) shows only a mass 'most consistent with high-grade glioma', which is imaging alone. The agency-obtained stereotactic biopsy (3F, S26-04127) shows reactive gliosis with chronic inflammation and no diagnostic tumor. The neurosurgeon's 06/03/2026 note confirms that no tissue diagnosis of glioblastoma exists, and craniotomy is scheduled for 06/23/2026. The only statement of 'biopsy-proven glioblastoma' is in the claimant-submitted letter (1F), which is reference only. That letter is contradicted by the record: the first tissue sampling was 05/20/2026, after the letter's date. The named practice also replied to the DDS request that it has no records for this patient. The CAL flag reflects only the allegation. Since the condition is not confirmed, no waiting period applies, and the claim goes to regular review."
+ }
+}

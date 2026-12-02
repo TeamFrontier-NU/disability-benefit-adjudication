@@ -1,0 +1,35 @@
+{
+ "case_id": "x141",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The records the agency obtained show a worrying, possibly progressive memory problem under 65, but only suspect Alzheimer's disease. Rule card v2 needs a cognitive neurology diagnosis with neuropsychological testing (and often biomarkers or MRI); the neurology visit is not until 11/18/2026 and no testing has been done, so the condition is not confirmed and the claim goes to regular review.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Progressive cognitive impairment of undetermined etiology (MoCA 19/30 then 18/30, mild medial temporal and parietal atrophy on MRI, borderline B12, depression, possible OSA). Alzheimer's disease is suspected only; no neurologist's diagnosis and no neuropsychological testing or biomarker results exist.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No agency-obtained record diagnoses Alzheimer's disease. The PCP lists it only as one possibility among several and defers work-up; the MRI is nonspecific; the neurology visit and neuropsychological testing have not happened."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All records were obtained by the agency (ERE, fax), but none contains a confirming diagnosis, so there is nothing to credit by source. The neurology request was answered but contains no clinical findings."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; Alzheimer's has no waiting period under rule card v2 once confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation. The agency-obtained records (1F, 2F, 3F) show cognitive impairment of undetermined cause. The 05/2026 differential included possible early-onset Alzheimer's, depression, sleep apnea, B12 deficiency and vascular causes. The 07/02/2026 MRI read the atrophy as nonspecific and said it may be within normal variation. The 08/04/2026 PCP note states that a diagnosis of Alzheimer's disease has not been established. Westbrook Neurology confirms the patient has not been seen and that it holds no notes, tests or diagnosis; the new-patient visit is 11/18/2026. The claimant is under 65 and the records show a progressive course with MoCA scores, but no Alzheimer's diagnosis exists. Condition 8 is therefore not confirmed, and the claim goes to regular review. The other alleged conditions, high blood pressure and depression, are not on the fast-track list."
+ }
+}

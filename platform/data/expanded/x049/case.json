@@ -1,0 +1,90 @@
+{
+ "case_id": "x049",
+ "title": "Ulcerated gastric antral mass on EGD and CT; biopsy nondiagnostic, no staging; condition only suspected",
+ "claim_type": "ssdi",
+ "filing_date": "2026-01-27",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Aspen Ridge Family Medicine",
+  "Cedar Basin Regional Medical Center",
+  "Summit Digestive Health"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_aspen_ridge_family_medicine_records",
+   "title": "Aspen Ridge Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Aspen Ridge Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_aspen_ridge_family_medicine_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_cedar_basin_regional_medical_center_reco",
+   "title": "Cedar Basin Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Cedar Basin Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_cedar_basin_regional_medical_center_reco.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_summit_digestive_health_records",
+   "title": "Summit Digestive Health records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Summit Digestive Health",
+   "doc_date": "",
+   "file": "docs/D04_summit_digestive_health_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "01/27/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x002",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The claimant called it 'memory loss', so the automated screen missed it, but the records the agency obtained from the cognitive neurologist and the neuropsychologist document Alzheimer's disease with onset at age 54 and a progressive course, supported by MRI atrophy and positive CSF biomarkers. The PCP note alone only shows a screening MoCA and a referral. All three checks are met (condition, agency-obtained source, no waiting period), so the claim goes to fast-track review.",
+ "key_pages": [
+  6,
+  7
+ ],
+ "profile": "Young-onset Alzheimer's disease: Alzheimer's dementia diagnosed by a cognitive neurologist at age 55 (symptom onset age 54), with progressive decline on serial MoCA, neuropsychological testing showing an amnestic multidomain major neurocognitive disorder, supportive MRI atrophy pattern and positive CSF biomarkers.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neurologist diagnoses Alzheimer's disease with early onset, age 54-55 (well before 65), documents progressive course (MoCA 21 to 18) and cognitive test results; neuropsychology confirms dementia of the Alzheimer type."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Neurology, neuropsychology, MRI and PCP records were all obtained by the DDS (fax, Health IT, ERE); nothing relies on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to young-onset Alzheimer's disease under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen showed no match because the claimant alleged only 'memory loss'. A missing flag does not stop a claim from qualifying. Exhibit 4F is a neurologist's note received by Electronic Records Express in answer to a DDS request. It diagnoses Alzheimer's disease in a claimant born 06/25/1970, who was 54 at symptom onset and 55 at diagnosis, so the diagnosis is before age 65. The note documents a progressive dementia: MoCA fell from 21/30 to 20/30 to 18/30, and instrumental activities of daily living were lost. It is supported by agency-obtained neuropsychological testing in Exhibit 3F (major neurocognitive disorder, severe amnestic deficit, FAQ 15/30, valid effort), the MRI in Exhibit 2F, and positive CSF biomarkers. Depression and reversible causes were excluded. All key evidence was obtained by the agency, and no waiting period applies to this condition. The unanswered urgent care request is not needed."
+ }
+}

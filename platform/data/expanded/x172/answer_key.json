@@ -1,0 +1,35 @@
+{
+ "case_id": "x172",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The claim was flagged only because 'brain tumor' resembles the glioblastoma CAL entry. The agency-obtained neuropathology shows a benign WHO grade 1 meningioma that was completely resected, with no recurrence on follow-up MRI, so the condition requirement for glioblastoma is not met. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Benign, completely resected WHO grade 1 meningothelial meningioma (Simpson grade I) with residual post-craniotomy headaches and one provoked seizure. No glioblastoma or other malignant brain tumor.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Neuropathology from the surgical specimen shows a CNS WHO grade 1 meningioma (GFAP negative, Ki-67 1-2%), which is not glioblastoma. Rule card item 7 lists meningioma as not confirming the condition. MRI 09/10/2026 shows no residual or recurrent tumor."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, discharge summary and clinic note were all obtained by DDS directly from the hospital and neurosurgery office (Health IT, ERE), but the records establish a condition that is not on the list."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition is not on the fast-track list; duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL match on 'Brain tumor' rests only on the claimant's allegation. The agency-obtained neuropathology report (Exhibit 1F, Health IT) diagnoses a benign WHO grade 1 meningioma. It is GFAP negative and the report states it 'does not represent a glioma.' Meningioma is expressly listed as not confirming glioblastoma. The 09/2026 neurosurgery follow-up (Exhibit 2F) shows complete resection and no recurrence. No other fast-track condition is shown. Headaches and a single provoked seizure are not on the list. Claim goes to regular review."
+ }
+}

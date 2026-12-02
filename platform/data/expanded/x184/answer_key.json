@@ -1,0 +1,35 @@
+{
+ "case_id": "x184",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "Breast carcinoma is biopsy-proven and the right iliac bone biopsy shows the same carcinoma, staged pM1(OSS), C79.51 and stage IV by the oncologist: distant metastasis to bone confirmed in agency-obtained records. No waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Invasive ductal carcinoma of the right breast (ER+/PR+/HER2-low), biopsy-proven, with a biopsy-proven osseous lesion of the right iliac wing (and L3 on imaging) of mammary phenotype, i.e. stage IV (cM1(OSS)) breast cancer with distant metastasis to bone.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Breast core biopsy shows invasive ductal carcinoma NST, grade 2. A separate right iliac bone biopsy shows carcinoma of mammary phenotype identical to the breast primary, staged pM1(OSS) with ICD-10 C79.51. The oncologist states AJCC 8th cT2 cN1 cM1(OSS), clinical stage IV. Distant metastasis is conveyed only through staging notation and codes."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and oncology notes were obtained directly by DDS from the hospital (HIT) and cancer institute (ERE). The portal printout is claimant-submitted and only supplementary."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to breast cancer with distant metastases once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The breast core biopsy (SP26-04112, Exhibit 1F p.3) confirms invasive ductal carcinoma. The CT-guided biopsy of the right iliac wing (SP26-04867, Exhibit 1F p.4) shows metastatic carcinoma of mammary phenotype, staged pM1(OSS). That is distant metastasis to bone. The bone scan alone was indeterminate, but the bone pathology settles it. The oncology note (Exhibit 2F) agrees: de novo stage IV disease, palliative intent. Both exhibits came straight from the providers in answer to DDS requests (Health IT and ERE), so the source requirement is met. The claimant's portal printout (Exhibit 3F) is reference only and was not relied on. No waiting period applies to this CAL condition."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x156",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The claim was flagged because 'spine injury' matched a keyword, but the agency-obtained records show degenerative disc disease with right L5 radiculopathy, full 5/5 leg strength, and normal gait. There is no complete spinal cord injury, so the condition check fails and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Lumbar degenerative disc disease L4-S1 with right L5 radiculopathy; no spinal cord injury, no loss of leg function",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Records show disc degeneration with a nerve root contacted at L5-S1 and a normal conus. Leg strength is 5/5 and gait is normal without a device. This is not a complete spinal cord injury and degenerative disc disease is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The records were obtained by the agency, but the condition fails first."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; the spinal cord injury 3-month rule does not apply."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag came from the claimant's allegation of a 'spine injury.' The agency-obtained records (1F, 2F, 3F) instead show lumbar degenerative disc disease with right L5 radiculopathy. Strength is 5/5 in both legs, gait is normal with no assistive device, and the MRI shows no spinal cord or conus abnormality. This is a back and disc condition with intact leg function, not a complete spinal cord injury with loss of function in both legs, so the condition is not confirmed. Because it is not confirmed, the duration check does not apply. The unanswered Northside Urgent Care request would not change this. The claim goes to regular review."
+ }
+}

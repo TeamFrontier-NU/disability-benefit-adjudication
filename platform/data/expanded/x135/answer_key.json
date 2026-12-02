@@ -1,0 +1,35 @@
+{
+ "case_id": "x135",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The look-alike is a benign hepatic hemangioma in a hepatitis B carrier under cancer surveillance. The ultrasound only suggested a lesion; the agency-obtained multiphase MRI is LR-1 and diagnostic of hemangioma, and the hepatologist states there is no evidence of HCC and no biopsy is needed, so the condition is not confirmed. The claimant's own belief and the portal printout do not change this, so the claim goes to regular review.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Benign hepatic cavernous hemangioma (3.3 cm, segment 6), MRI LI-RADS LR-1, in a patient with chronic hepatitis B (inactive carrier); no hepatocellular carcinoma. AFP only borderline elevated (9.1-9.6), later normal (8.0).",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained multiphase MRI reads the lesion as LR-1, diagnostic of cavernous hemangioma, with no arterial hyperenhancement/washout/capsule, and hepatology states there is no evidence of HCC and no biopsy is indicated. No pathology of HCC, and no LR-5 imaging, so the pathology route and the imaging-plus-AFP route are both unmet."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The imaging and hepatology records were obtained by the DDS (HIT, ERE), but they do not confirm HCC. The only text that suggests cancer is the claimant-submitted portal printout (US-3, 'cannot exclude HCC'), which is reference only and predates the MRI."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; HCC has no waiting period, so duration is not relevant."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes only from the claimant's allegation. HCC needs pathology, or CT/MRI read as diagnostic of HCC together with an elevated AFP. The agency-obtained multiphase MRI (Exhibit 2F, Health IT) reads the lesion as a definitely benign cavernous hemangioma (LR-1) with no imaging evidence of HCC. Hepatology (3F) found no HCC, said biopsy is not indicated, and called the mildly elevated AFP nonspecific. The PCP (4F) notes AFP is now normal. The only support for 'probable liver cancer' is the claimant's handwritten note on a portal printout she submitted (1F), which is reference only and is in any case an US-3 indeterminate screen. Condition not confirmed, so the claim goes to regular review."
+ }
+}

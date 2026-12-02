@@ -1,0 +1,35 @@
+{
+ "case_id": "x046",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The MRI only suggested high-grade glioma, but the agency-obtained hospital discharge summary reports the final neuropathology of the resected tumor as glioblastoma, IDH-wildtype, CNS WHO grade 4, and the oncology record agrees. Pathology confirms the condition, it came from agency-obtained records, and glioblastoma has no waiting period, so the claim qualifies for fast-track review even though the screen showed no flag.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4 of the left frontal lobe, confirmed by neuropathology of the 08/14/2026 resection specimen, in a patient now treated with chemoradiation.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "The final neuropathology (NP26-0381, 08/20/2026) reported in the hospital discharge summary diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4, from the resection specimen; the neuro-oncology note repeats it. The MRI alone ('most consistent with high-grade glioma') would not suffice, but the pathology does."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology result is in records the DDS obtained directly from the hospital (Health IT, exhibit 1F) and is repeated in the oncologist's records obtained via ERE (2F). Nothing depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen returned no match, but that flag only reflects the claimant's own words and is not a finding. The Tri-County discharge summary (Exhibit 1F) reports neuropathology of the 08/14/2026 surgical resection specimen showing glioblastoma, IDH-wildtype, CNS WHO grade 4. This is the confirming evidence for condition 7. DDS obtained this record directly from the hospital via Health IT in answer to its own request, so the source requirement is met. The neuro-oncology record (Exhibit 2F, Electronic Records Express) gives the same diagnosis. The unanswered Dunmore Imaging request is not needed. There is no waiting period for GBM. The claim goes to fast-track review."
+ }
+}

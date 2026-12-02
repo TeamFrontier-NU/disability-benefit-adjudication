@@ -1,0 +1,35 @@
+{
+ "case_id": "x192",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The marrow pathology from the hospital, which DDS obtained directly, diagnoses acute myeloid leukemia with 68% blasts and a myeloid flow phenotype. Acute leukemia has no waiting period, and remission after induction does not remove the diagnosis. The ED note and consult only suspected acute leukemia, so the reviewer had to read to the later pages to find the confirming sentence.",
+ "key_pages": [
+  7,
+  8
+ ],
+ "profile": "Acute myeloid leukemia with NPM1 mutation, diagnosed by bone marrow aspirate and core biopsy pathology with flow cytometry (68% myeloblasts, myeloid immunophenotype), confirmed in hospital pathology records obtained by DDS; now in first remission after induction.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Marrow pathology LR26-H-3310 (09/21/2026) diagnoses acute myeloid leukemia with NPM1 mutation, 68% blasts, myeloid flow phenotype; PML-RARA negative; lymphoid markers negative. The diagnosis is on the second page of the pathology report after the aspirate, flow, core, cytogenetic and molecular sections."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The marrow pathology, hospital course and oncology follow-up were all obtained directly by DDS from Laurel Ridge Regional Medical Center (Health IT) and Susquehanna Valley Cancer Institute (ERE). Nothing decisive depends on claimant-submitted material or on the unanswered urgent care request."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Acute leukemia has no waiting period once agency-obtained pathology confirms it; remission after treatment does not undo the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The bone marrow hematopathology report diagnoses acute myeloid leukemia with 68% myeloblasts and a myeloid immunophenotype. This report is in Exhibit 1F, which the DDS obtained directly from Laurel Ridge via Health IT, so the source requirement is met. Remission after induction (shown in the SVCI note, 3F) does not undo the condition. Acute leukemia has no waiting period, so duration is not required. The CAL screen showed 'No match' because the claimant wrote 'blood cancer,' but the screen flag is not a finding. The unanswered Bellwood Urgent Care request is not needed to confirm the condition."
+ }
+}

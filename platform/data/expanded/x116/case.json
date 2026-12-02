@@ -1,0 +1,91 @@
+{
+ "case_id": "x116",
+ "title": "Glioblastoma asserted only in claimant-submitted letter; agency-obtained records show non-diagnostic biopsy and the named neuro-oncology source has no records",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-14",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Oakridge Regional Medical Center",
+  "Southeast Neuro-Oncology Group",
+  "Ashford Springs Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_southeast_neuro_oncology_letter_claimant",
+   "title": "Southeast Neuro-Oncology letter claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "SOUTHEAST NEURO-ONCOLOGY GROUP",
+   "doc_date": "",
+   "file": "docs/D02_southeast_neuro_oncology_letter_claimant.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D03_oakridge_regional_medical_center_records",
+   "title": "Oakridge Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Oakridge Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_oakridge_regional_medical_center_records.md",
+   "page_numbers": [
+    3,
+    4,
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_southeast_neuro_oncology_records_respons",
+   "title": "Southeast Neuro-Oncology records response",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "SOUTHEAST NEURO-ONCOLOGY GROUP",
+   "doc_date": "",
+   "file": "docs/D04_southeast_neuro_oncology_records_respons.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/14/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

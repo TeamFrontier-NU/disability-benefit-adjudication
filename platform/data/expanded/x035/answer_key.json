@@ -1,0 +1,35 @@
+{
+ "case_id": "x035",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The agency records show a worrying ulcerated gastric mass, but the only pathology was nondiagnostic and the repeat biopsy has not happened. Without pathology of gastric cancer plus metastases, unresectability, positive margins or recurrence, the condition is not confirmed, so the claim goes to regular review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Ulcerated 5 cm gastric body mass with suspected malignancy; the only biopsies were nondiagnostic and repeat biopsy/EUS is still pending. No pathology of gastric cancer, no distant metastasis, and no unresectability finding.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records only suspect gastric cancer (EGD appearance, CT wall thickening, nodes, raised CEA). Biopsy was nondiagnostic and no pathology showing gastric adenocarcinoma exists; no distant metastases, unresectability or recurrence is documented."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were obtained by the DDS (HIT, ERE), but they do not contain a confirming finding; the condition check fails first."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to stomach cancer, but the condition is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 12 needs pathology showing gastric cancer, plus distant metastases, inoperability, positive margins or recurrence. The 04/24/2026 biopsy was nondiagnostic: 'NO MALIGNANCY IDENTIFIED IN THE TISSUE SUBMITTED.' The GI note of 06/30/2026 says no tissue diagnosis of malignancy has been obtained, and repeat biopsy is not scheduled until 07/22/2026. The liver lesion is indeterminate and the nodes may be reactive, so no distant metastasis is documented. Both records were obtained by the agency, so the source check is met, but the condition is not confirmed. The CAL flag reflects only the claimant's allegation. Regular review."
+ }
+}

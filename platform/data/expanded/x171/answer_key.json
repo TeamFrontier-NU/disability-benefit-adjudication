@@ -1,0 +1,35 @@
+{
+ "case_id": "x171",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The ultrasound the claimant sent only suggests a lesion, but the agency-obtained MRI is read as LI-RADS 5 (definite HCC) and the agency-obtained AFP is markedly elevated, which confirms hepatocellular carcinoma under rule card v2 without biopsy. The claimant's own material does not undermine a claim that the agency's records establish independently. No duration requirement applies, so this goes to fast-track review.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Hepatocellular carcinoma, 3.4 cm segment 6 observation in a cirrhotic liver, diagnosed noninvasively: multiphase MRI read as LI-RADS 5 plus markedly elevated AFP, both in agency-obtained records.",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Multiphase MRI 07/14/2026 is read as LI-RADS 5, definite HCC, and AFP is 386.2 then 912.4 ng/mL (ref < 8.1). Diagnostic imaging plus elevated AFP meets rule card v2 row 10 without a biopsy."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The MRI report came from Alder Falls Imaging Center by Health IT, and the hepatology note and AFP lab report from Cascade Ridge Medical Center by Electronic Records Express, all on DDS request. The claimant's ultrasound printout is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for hepatocellular carcinoma once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule 10 accepts CT/MRI read as diagnostic of HCC together with an elevated AFP. The multiphase liver MRI of 07/14/2026 (Exhibit 1F) reads the 3.4 cm segment 6 lesion as LR-5, definite HCC. The agency obtained it directly through Health IT. The Cascade Ridge lab report (Exhibit 2F) shows AFP 386.2 ng/mL on 07/14/2026 and 912.4 ng/mL on 10/20/2026 (reference < 8.1). It was obtained by DDS request through Electronic Records Express. The hepatologist's note records that the HCC diagnosis was established noninvasively. The claimant-submitted portal printout (US-3 ultrasound) is reference only and is not relied on. The unanswered PCP request is not needed. No duration requirement applies to HCC. The CAL flag was not treated as a finding; the conclusion rests on the agency-obtained records."
+ }
+}

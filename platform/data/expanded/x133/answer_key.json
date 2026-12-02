@@ -1,0 +1,35 @@
+{
+ "case_id": "x133",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "Agency-obtained rehab and SCI clinic exams document a complete (AIS A) T10 injury with LEMS 0/50 and no recovery, and the 09/10/2026 exam is about 6 months after the 03/14/2026 injury. Condition, source and duration are all met, so the claim goes to fast-track review even though the automated screen missed the claimant's lay wording.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Complete traumatic spinal cord injury, neurological level T10, AIS A, with no motor or sensory function below the level and LEMS 0/50, from a rollover collision on 03/14/2026.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Rehab admission and discharge ISNCSCI exams and the 09/10/2026 SCI clinic exam document AIS A with no voluntary motor function in any lower extremity muscle group bilaterally (LEMS 0/50)."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Trauma, rehab and SCI clinic records were all obtained by the DDS through Health IT and Electronic Records Express; nothing key depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Loss began 03/14/2026 and the latest agency-obtained exam on 09/10/2026 shows it unchanged, about 6 months, above the 3 continuous months required."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition is met. Agency-obtained records document complete loss of function in both legs from a traumatic spinal cord injury: AIS A at neurological level T10, LEMS 0/50, no voluntary motor function in any lower-extremity muscle group, and no sacral sparing. The leg movements seen are described as involuntary spasms. The source is met: exhibits 1F and 2F came by Health IT and 3F by Electronic Records Express, all in answer to DDS requests. The unanswered requests to urgent care and home health are not needed. The duration is met. The trauma record shows no voluntary leg movement from 03/14/2026 onward. AIS A was confirmed on 03/27/2026 and 05/07/2026 and was still unchanged at the latest agency-obtained record on 09/10/2026. That is about 6 months of continuous complete loss, more than the 3 months required. The CAL screen showed 'No match', but this does not count against the claim because the flag is not a finding."
+ }
+}

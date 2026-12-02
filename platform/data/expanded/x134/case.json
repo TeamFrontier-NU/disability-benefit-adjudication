@@ -1,0 +1,94 @@
+{
+ "case_id": "x134",
+ "title": "Young-onset Alzheimer's disease (age 60): diagnosis buried in the late pages of the memory-clinic notes; PCP notes alone show only memory complaints and a MoCA score",
+ "claim_type": "concurrent",
+ "filing_date": "2026-06-14",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Prairie Family Medicine",
+  "Fox Valley Memory and Neurology Clinic",
+  "Heartland Urgent Care"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_prairie_family_medicine_records",
+   "title": "Prairie Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Prairie Family Medicine",
+   "doc_date": "",
+   "file": "docs/D02_prairie_family_medicine_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D03_riverside_regional_hospital_records",
+   "title": "Riverside Regional Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "RIVERSIDE REGIONAL HOSPITAL",
+   "doc_date": "",
+   "file": "docs/D03_riverside_regional_hospital_records.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_fox_valley_memory_and_neurology_clinic_r",
+   "title": "Fox Valley Memory and Neurology Clinic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Fox Valley Memory & Neurology Clinic",
+   "doc_date": "",
+   "file": "docs/D04_fox_valley_memory_and_neurology_clinic_r.md",
+   "page_numbers": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "06/14/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    10
+   ]
+  }
+ ]
+}

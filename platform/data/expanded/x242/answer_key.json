@@ -1,0 +1,35 @@
+{
+ "case_id": "x242",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The ED raised the possibility of acute leukemia, but the hospital's bone marrow report, with cytogenetics and PCR, shows Philadelphia-positive chronic myeloid leukemia in chronic phase with only 4% blasts, and the hematologist treats it with imatinib and documents a molecular response. Chronic leukemia is not on the fast-track list, and the 'acute leukemia' wording appears only in the claimant's allegation and a claimant-submitted letter. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Chronic myeloid leukemia, BCR::ABL1-positive (Philadelphia chromosome), chronic phase, marrow blasts 4%, treated with imatinib and in molecular response; not acute leukemia (AML/ALL).",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The bone marrow pathology obtained from the hospital diagnoses chronic phase CML with 4% blasts and states there is no evidence of acute leukemia. Chronic leukemia (CML in chronic phase) is on the card's 'does not confirm' list. The ED note's 'concerning for acute leukemia' was a suspicion that the marrow did not confirm."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The marrow pathology, ED note and oncology records were all obtained by DDS from the providers (HIT, ERE), but they establish CML, not acute leukemia. The only document calling it acute leukemia is the claimant-submitted PCP letter, which is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition is not established; no waiting period applies to acute leukemia anyway."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests on the claimant's allegation of acute leukemia. The agency-obtained bone marrow pathology (Exhibit 1F, Health IT) diagnoses CML in chronic phase with 4% blasts and states 'No evidence of acute leukemia.' The hematologist's records (Exhibit 2F) say the initial concern for acute leukemia was not confirmed and show no accelerated or blast phase as of 09/2026. The rule card lists CML in chronic phase as not confirming Acute Leukemia. Only the claimant-submitted PCP letter (3F) says acute leukemia, and it is reference only and contradicted by the pathology. The condition is not met, so the claim goes to regular review."
+ }
+}

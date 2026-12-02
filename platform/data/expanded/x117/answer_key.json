@@ -1,0 +1,35 @@
+{
+ "case_id": "x117",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The ED visit and the admission H&P only suspected acute leukemia, but the bone marrow pathology the agency obtained from Bayshore Cancer Institute diagnoses AML with 78% blasts, and the later clinic note confirms it. Acute leukemia has no waiting period, and remission does not remove the diagnosis. The claim qualifies for fast-track review.",
+ "key_pages": [
+  6,
+  8
+ ],
+ "profile": "Acute myeloid leukemia with mutated NPM1 (FLT3-ITD positive), confirmed by bone marrow aspirate/core biopsy with flow cytometry showing 78% myeloblasts, collected 05/20/2026; now in first complete remission after induction and consolidation.",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Hematopathology report HP26-04417 (bone marrow aspirate, core, flow cytometry) diagnoses acute myeloid leukemia with 78% blasts, above the 20% threshold. The ED note and admission H&P only suspect acute leukemia, but the later marrow pathology confirms it."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The marrow pathology, admission H&P and oncology clinic note were all obtained by DDS directly from Bayshore Cancer Institute via Health IT (2F) and Electronic Records Express (3F); the ED note came via HIT from Sierra Pines (1F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for acute leukemia once agency-obtained records confirm the diagnosis; remission after treatment does not undo it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Exhibit 2F contains the bone marrow pathology report (HP26-04417), signed by a hematopathologist. It diagnoses acute myeloid leukemia from the aspirate, core biopsy and flow cytometry, which meets the rule card's requirement of bone marrow pathology. The agency obtained this record directly from Bayshore Cancer Institute through Health IT in answer to a DDS request, so the source requirement is met. The ED note only says 'suspected' leukemia, but the pathology supersedes it. The later remission (CR1, MRD negative) does not undo the diagnosis. Acute leukemia has no waiting period. The unanswered requests to the PCP and the imaging center are not needed."
+ }
+}

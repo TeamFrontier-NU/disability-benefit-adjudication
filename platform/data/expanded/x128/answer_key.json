@@ -1,0 +1,35 @@
+{
+ "case_id": "x128",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The claimant has a real lung adenocarcinoma, but it was found at stage IA, removed completely with negative margins, and every sampled node was negative. The PET nodal avidity that suggested N2 disease was reactive and disproved by EBUS and the lobectomy nodal dissection, and the latest agency-obtained CT shows no recurrence. The rule card needs inoperable, unresectable, positive-margin, recurrent or nodal/metastatic NSCLC, so the claim goes to regular review (which does not deny benefits).",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Stage IA2 (pT1b pN0) lung adenocarcinoma, completely resected by lobectomy with negative margins (R0) and 0/14 nodes positive; EBUS and surgical nodal sampling negative; no recurrence at 5 months. This is NSCLC, but not the inoperable, unresectable, recurrent, nodal or metastatic form the rule card requires.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "NSCLC is pathology-confirmed, but the rule requires inoperable/unresectable disease, positive margins, recurrence, or spread to or beyond the hilar nodes. The records show R0 resection, pN0 (0 of 14 nodes), negative EBUS at 4R, 7, 10R, 11R, and no recurrence on CT 08/18/2026."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology, surgery and oncology records were obtained directly by DDS (HIT, ERE), but they show a resected early-stage tumor. Only the claimant-submitted PET printout (cN2?) suggests nodal disease, and it is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "NSCLC has no waiting period, but the condition is not established as a qualifying form."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained surgical pathology (1F, Health IT) confirms NSCLC (adenocarcinoma). However, the tumor was completely resected with negative margins (R0), and 0 of 14 hilar and mediastinal nodes were positive (pN0). The EBUS cytology also found all sampled nodes negative. The oncology note of 08/20/2026 shows no recurrence or metastasis. Under rule 3, resected NSCLC with negative margins and no nodal spread does not confirm the CAL condition. The nodal spread claim appears only in the claimant-submitted PET printout with the mother's handwritten note (4F), which is reference only. That PET also recommended tissue sampling, and the sampling was negative. The CAL flag reflects the allegation only. The claim goes to regular review."
+ }
+}

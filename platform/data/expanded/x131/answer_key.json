@@ -1,0 +1,35 @@
+{
+ "case_id": "x131",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "Early records (mammogram BI-RADS 5, indeterminate bone scan) only suspect cancer and spread, but the later agency-obtained pathology and imaging in exhibit 2F confirm invasive ductal breast carcinoma with a biopsy-proven liver metastasis, and the oncologist documents stage IV disease. Source is met because the records came directly from the hospital and oncology office. Breast cancer with distant metastases has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  6,
+  7
+ ],
+ "profile": "Biopsy-proven invasive ductal carcinoma of the left breast (ER+/PR+/HER2-low) with biopsy-proven liver metastases and PET/CT-confirmed bone metastases, stage IV de novo metastatic disease, on first-line systemic therapy",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Breast core biopsy shows invasive ductal carcinoma (doc 03, 04/10/2026); liver core biopsy shows metastatic carcinoma consistent with the breast primary (HS26-05204, 05/11/2026); PET/CT reads hepatic and osseous metastases; oncologist documents stage IV, not a surgical candidate."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and PET/CT came directly from Huron Valley Medical Center via Health IT, and the oncology note came from Great Lakes Cancer Care via Electronic Records Express. No decisive finding depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for breast cancer with distant metastases under rule card v2."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The left breast core biopsy (HS26-03871, Exhibit 2F) confirms invasive ductal carcinoma. The liver core biopsy (HS26-05204, Exhibit 2F p.3) shows metastatic carcinoma matching the breast primary. That is a distant metastasis, and the PET/CT adds osseous metastases. The oncology note (3F) records stage IV disease, not a surgical candidate, palliative treatment. All of these records came to DDS directly through Health IT or Electronic Records Express in answer to DDS requests. Breast cancer has no waiting period. The unanswered requests (PCP, breast MRI) are not needed. The CAL flag is not relied on; the agency-obtained records independently confirm the condition."
+ }
+}

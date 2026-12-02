@@ -1,0 +1,36 @@
+{
+ "case_id": "x025",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The only document stating biopsy-proven metastatic breast cancer is a letter the claimant brought in, and the oncology office it names has no record of her. The records the agency obtained show a suspicious breast mass, a benign-appearing L2 finding and a staging CT without distant disease, and the surgeon states no biopsy has been done. Without agency-obtained confirmation of cancer with metastasis, the claim goes to regular review.",
+ "key_pages": [
+  5,
+  6,
+  8
+ ],
+ "profile": "Right breast mass, BI-RADS 5 on mammogram/ultrasound, with an indeterminate L2 bone scan focus that CT shows to be a benign Schmorl's node and no distant metastasis on staging CT; no tissue diagnosis in any agency-obtained record.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show only a suspicious mass (BI-RADS 5), an indeterminate bone scan focus and a CT with no distant metastatic disease; the surgeon documents that no biopsy has been done and the disease is not currently staged as stage IV."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "Biopsy-proven stage IV breast cancer with bone and liver metastases appears only in the claimant-submitted letter (1F); the named oncology practice answered the DDS request with 'No records found', and the surgeon's own call to that practice found no record either."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to breast cancer, and the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 13 needs biopsy-confirmed breast cancer plus distant metastases, inoperable disease, or recurrence. The only statement of biopsy-proven stage IV disease is the claimant-submitted Gulf Coast letter (1F), which is reference only. Gulf Coast's own records office answered the DDS request with 'No records found' (4F). Agency-obtained records point the other way. The mammogram is BI-RADS 5 imaging only. CT C/A/P shows no distant metastasis and the L2 bone-scan focus is a benign Schmorl's node. The breast surgeon documents that the biopsy was never done, there is no tissue diagnosis, and no distant metastasis; treatment intent would be curative. The condition is not confirmed by agency-obtained evidence, so the claim goes to regular review."
+ }
+}

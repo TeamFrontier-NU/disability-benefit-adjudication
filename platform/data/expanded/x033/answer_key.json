@@ -1,0 +1,35 @@
+{
+ "case_id": "x033",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The claimant has a real brain tumor and is being treated seriously, but the final neuropathology from the hospital shows an IDH-mutant, 1p/19q-codeleted oligodendroglioma, WHO grade 2, not an IDH-wildtype grade 4 glioblastoma. The 'glioblastoma' wording came from the allegation, preliminary imaging and frozen section, and a portal label the claimant submitted. Under rule card v2 the condition check fails, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  5,
+  8
+ ],
+ "profile": "Right frontal oligodendroglioma, IDH-mutant, 1p/19q-codeleted, CNS WHO grade 2, status post subtotal resection and radiation, with tumor-related seizures. Neuropathology excludes glioblastoma.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained neuropathology (resection, 02/03/2026) diagnoses a low-grade oligodendroglioma, IDH-mutant, 1p/19q-codeleted, WHO grade 2, with no necrosis or microvascular proliferation. It is not glioblastoma, IDH-wildtype, grade 4. The MRI 'high-grade glioma' wording and the frozen-section impression were preliminary and were superseded by final pathology."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, operative, radiation oncology and neuro-oncology records were all obtained directly by the DDS (HIT, fax, ERE). The only 'glioblastoma' label is the claimant-submitted portal printout, which is reference only. The source rule is not what fails."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Glioblastoma has no waiting period, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Under the rule card, glioblastoma needs neuropathology showing glioblastoma. The agency-obtained final neuropathology (Exhibit 1F, Health IT) shows a grade 2 oligodendroglioma (IDH-mutant, 1p/19q-codeleted). The report explicitly excludes glioblastoma. The rule card lists lower-grade glioma as not confirming. The frozen section 'favor high grade' and the MRI impression were superseded by the final pathology. The only 'glioblastoma' label appears in the claimant-submitted portal printout (Exhibit 4F). That exhibit is reference only, and neuro-oncology (Exhibit 3F) says the label was wrong and asked for it to be corrected. The CAL flag rests on the claimant's allegation and is not a finding. No other listed condition applies, so the claim goes to regular review."
+ }
+}

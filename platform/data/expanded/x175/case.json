@@ -1,0 +1,104 @@
+{
+ "case_id": "x175",
+ "title": "Complete T8 spinal cord injury (AIS A) from 12/20/2025; agency-obtained SCI clinic exam 06/10/2026 shows no change; claimant also submitted an MRI printout",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-23",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Harbor Pines Medical Center",
+  "Evergreen Rehabilitation Hospital",
+  "Alder Falls Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_harbor_pines_medical_center_records",
+   "title": "Harbor Pines Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "HARBOR PINES MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_harbor_pines_medical_center_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_evergreen_rehabilitation_hospital_record",
+   "title": "Evergreen Rehabilitation Hospital records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "EVERGREEN REHABILITATION HOSPITAL",
+   "doc_date": "",
+   "file": "docs/D03_evergreen_rehabilitation_hospital_record.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_evergreen_rehabilitation_sci_clinic_reco",
+   "title": "Evergreen Rehabilitation SCI clinic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Evergreen Rehabilitation Hospital",
+   "doc_date": "",
+   "file": "docs/D04_evergreen_rehabilitation_sci_clinic_reco.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D05_harbor_pines_portal_printout_claimant",
+   "title": "Harbor Pines portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Harbor Pines Medical Center - MyHarborHealth Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_harbor_pines_portal_printout_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/23/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

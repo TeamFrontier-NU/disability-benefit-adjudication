@@ -1,0 +1,36 @@
+{
+ "case_id": "x008",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The community hospital records show blasts in the blood and say acute leukemia is likely, but they stop short of a diagnosis and defer marrow and flow cytometry to the cancer center. The only place AML is stated is the claimant's own printout, and the cancer center's records have been requested and not received. With no agency-obtained pathology, the claim goes to regular review until those records arrive.",
+ "key_pages": [
+  4,
+  5,
+  6
+ ],
+ "profile": "Suspected acute leukemia: ED/hospital blood counts show WBC 94.2 K/uL with 71% circulating blasts, severe anemia and thrombocytopenia, read as 'concerning for acute leukemia' with lineage not assigned. No bone marrow or blood pathology/flow cytometry diagnosis of AML or ALL is in the agency-obtained records.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records only say 'concerning for acute leukemia'; marrow was not done at Ridgemont Regional and peripheral flow cytometry was pending at transfer. No pathology diagnosing AML or ALL is in the file."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document naming AML is the claimant-submitted portal printout (reference only). The bone marrow pathology and treating oncologist's records were requested from Carolina Highlands Cancer Institute on 06/26/2026 and remain unanswered after two follow-ups, so there is nothing agency-obtained to confirm the diagnosis."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Acute leukemia has no waiting period, but the condition has not been confirmed, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 4,
+  "rationale": "The rule card requires bone marrow or blood pathology diagnosing AML or ALL. The agency-obtained Ridgemont records (Exhibit 1F, Health IT) show 71% circulating blasts. The pathologist's smear review only says the findings are 'concerning for acute leukemia' and that lineage cannot be assigned. Flow cytometry was still pending, and no bone marrow biopsy was done there. The only document naming AML is a portal After Visit Summary the claimant submitted (Exhibit 2F), which is reference only. The request to Carolina Highlands for marrow pathology and flow cytometry has not been answered. Duration is not required for this condition, but the condition is not confirmed by an agency-obtained source. The claim goes to regular review."
+ }
+}

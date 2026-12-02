@@ -1,0 +1,37 @@
+{
+ "case_id": "x193",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The neurologist's 01/22/2026 assessment is written in codes and staging shorthand, but G30.0/F02.A0 with positive amyloid PET and CSF biomarkers and an onset at age 48 is Alzheimer's disease before age 65 with progressive dementia and cognitive test results. All of it came from agency-obtained records, and no waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "profile": "Early-onset Alzheimer's disease (ICD G30.0 with dementia F02.A0), symptom onset age 48, biomarker-confirmed (amyloid PET positive, CSF Abeta42/40 low and p-tau181 high), with neuropsychological testing showing amnestic multidomain major neurocognitive disorder and progressive decline on serial MoCA/MMSE/CDR",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "A neurologist's note states G30.0 / F02.A0, Clinical Stage 4 with Core 1 biomarkers A+ T+ N+ (amyloid PET and CSF concordant), age at symptom onset 48, i.e. Alzheimer's disease before age 65. Neuropsychology documents major NCD, amnestic multidomain, with impaired recall, FAQ and cognitive scores; follow-up shows decline (MoCA 17 to 14, CDR-SB 6.0 to 8.5). The diagnosis is expressed only in codes and staging shorthand."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The neurology, neuropsychology and imaging records were all obtained by DDS from the providers (ERE and Health IT). Nothing decisive rests on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Young-onset Alzheimer's disease has no waiting period under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "On 01/22/2026 the treating neurologist, Dr. Raman, diagnosed Alzheimer's disease (G30.0, early onset) in a 49-year-old whose symptoms began at age 48, well before 65. Concordant amyloid PET and CSF biomarkers support the diagnosis. The 12/09/2025 neuropsychological evaluation documented major neurocognitive disorder with valid effort, not explained by mood. Progressive dementia is shown by serial testing: MoCA fell from 22 to 19 to 17 to 14, MMSE from 22 to 19, and CDR-SB from 6.0 to 8.5, with worsening function despite donepezil. These are cognitive and functional test results in clinical records, as the rule requires. All confirming records (Exhibits 2F and 3F) came to DDS through Health IT or ERE in answer to DDS requests. The only unanswered request is the sleep study, which is not needed for the key finding. This condition has no waiting period. The CAL flag was not relied on."
+ }
+}

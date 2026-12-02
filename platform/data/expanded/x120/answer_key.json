@@ -1,0 +1,34 @@
+{
+ "case_id": "x120",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The claimant's lay wording missed the automated screen, but the marrow pathology obtained by the DDS from Tri-River diagnoses acute myeloid leukemia with 71% blasts. Pathology is agency-obtained, and acute leukemia has no waiting period, so the claim qualifies for fast-track review. The later complete remission and the ED note's cautious wording do not change that.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Acute myeloid leukemia with mutated NPM1 (WHO 5th edition), diagnosed by bone marrow aspirate and biopsy with flow cytometry on 05/30/2026, 71% myeloblasts; in MRD-negative first complete remission after induction (07/02/2026).",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Hematopathology report HP26-02871 (Tri-River Regional Medical Center) diagnoses acute myeloid leukemia with 71% marrow blasts, supported by flow cytometry, normal karyotype and NPM1 mutation. The inpatient and oncology records restate the diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The marrow pathology, discharge summary and oncology note were obtained directly by the DDS from the hospital (Health IT) and the cancer institute (Electronic Records Express). The ED note also came through Health IT. Nothing depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Acute leukemia has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The bone marrow pathology report (Exhibit 2F) is a final hematopathology diagnosis of acute myeloid leukemia with 71% myeloblasts, supported by flow cytometry and molecular studies. This meets the rule card's requirement of bone marrow pathology diagnosing AML. The report was obtained by DDS request through Health IT, so it is an agency-obtained record. The later remission (MRD negative, CR1) does not undo the diagnosis under the rule card. Acute leukemia has no waiting period. The CAL screen showing 'No match' does not control the outcome, and the unanswered request to the PCP is not needed. The claim qualifies for fast-track review."
+ }
+}

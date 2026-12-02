@@ -20,7 +20,8 @@ steps = [
                     "folder's own exhibit stamps, never from the AI."),
     ("2 · Read", "The AI fills a fixed checklist. Every finding must quote the file word for word and give the page."),
     ("3 · Verify", "Code checks each quote on its page. A finding counts only if it is in a medical record the DDS "
-                   "requested from a provider the claimant listed."),
+                   "obtained by its own request (v1 also requires a provider the claimant listed). Claimant copies "
+                   "are reference only."),
     ("4 · Rule", "SSA's own criteria, written as code. Rule card v2: 12 Compassionate Allowances conditions (evidence "
                  "from their POMS sections) plus complete spinal cord injury for 3 months. The earlier simulated cases "
                  "use the locked v1 rules (Listings 11.08, 13.14, 6.03, grid)."),

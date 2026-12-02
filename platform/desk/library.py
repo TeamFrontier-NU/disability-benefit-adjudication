@@ -82,8 +82,9 @@ def entries() -> list[Entry]:
     if root:
         conn = LocalFolderConnector(root)
         for c in conn.list_cases():
-            out.append(Entry(c["case_id"], c["title"] or c["case_id"], "expanded", c.get("case_set") or "expanded",
-                             conn.answer_key(c["case_id"])))
+            # The generator's title describes the answer, so the desk shows the claimant's name instead.
+            out.append(Entry(c["case_id"], _expanded_name(root, c["case_id"]), "expanded",
+                             c.get("case_set") or "expanded", conn.answer_key(c["case_id"])))
     if IMPORTS.is_dir():
         for d in sorted(IMPORTS.iterdir()):
             m = d / "meta.json"
@@ -119,6 +120,31 @@ def _imported_built(cid: str) -> BuiltCase:
     return b
 
 
+_NAME = re.compile(r"^Name:\s*(.+?)\s*$", re.M)
+
+
+@lru_cache(maxsize=512)
+def _expanded_name(root: Path, cid: str) -> str:
+    """Claimant name from the SSA-3368 extract, never the generator's spoiler title."""
+    try:
+        for f in sorted((root / cid / "docs").glob("*3368*")):
+            m = _NAME.search(f.read_text(encoding="utf-8"))
+            if m:
+                return m.group(1)
+    except Exception:
+        pass
+    return f"Claimant {cid}"
+
+
+def case_summary(cid: str) -> str:
+    """The generator's description of an expanded case (shown only after a signed decision)."""
+    root = expanded_root()
+    try:
+        return json.loads((root / cid / "case.json").read_text(encoding="utf-8")).get("title", "") if root else ""
+    except Exception:
+        return ""
+
+
 def load(entry_or_id) -> BuiltCase:
     """A BuiltCase for any source (simulated cases get an empty screen and no warnings)."""
     cid = entry_or_id.case_id if isinstance(entry_or_id, Entry) else entry_or_id
@@ -130,6 +156,8 @@ def load(entry_or_id) -> BuiltCase:
     for root in [SIMULATED, expanded_root()]:
         if root and (root / cid / "case.json").exists():
             case = LocalFolderConnector(root).load_case(cid)
+            if root != SIMULATED:
+                case.title = _expanded_name(root, cid)
             return BuiltCase(case, None, [], {d.doc_id: ("record" if d.source_type in {"ams_record", "ce_report"}
                                                          else "form") for d in case.documents}, {})
     raise KeyError(f"Unknown case {cid}")

@@ -1,0 +1,121 @@
+{
+ "case_id": "x236",
+ "title": "ALS alleged; neurologist letter is claimant-submitted only, named clinic has no records, agency-obtained neurology/EMG show ulnar neuropathy and C8 radiculopathy, not ALS",
+ "claim_type": "concurrent",
+ "filing_date": "2026-01-23",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Gateway Neurology",
+  "Heartland Family Medicine",
+  "Ozark Neurology Clinic"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_gateway_neurology_letter",
+   "title": "Gateway Neurology letter",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "GATEWAY NEUROLOGY",
+   "doc_date": "",
+   "file": "docs/D02_gateway_neurology_letter.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D03_heartland_family_medicine_records",
+   "title": "Heartland Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Heartland Family Medicine",
+   "doc_date": "",
+   "file": "docs/D03_heartland_family_medicine_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_ozark_regional_medical_center_records",
+   "title": "Ozark Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Ozark Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D04_ozark_regional_medical_center_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_gateway_neurology_records_response",
+   "title": "Gateway Neurology records response",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "GATEWAY NEUROLOGY",
+   "doc_date": "",
+   "file": "docs/D05_gateway_neurology_records_response.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D06_ozark_neurology_clinic_records",
+   "title": "Ozark Neurology Clinic records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Ozark Neurology Clinic",
+   "doc_date": "",
+   "file": "docs/D06_ozark_neurology_clinic_records.md",
+   "page_numbers": [
+    7,
+    8
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "01/23/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

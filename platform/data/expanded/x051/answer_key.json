@@ -1,0 +1,35 @@
+{
+ "case_id": "x051",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "Everything points toward stage III lung cancer, but the file contains no pathology: the reference lab's report was requested by DDS and has not arrived, and the clinicians themselves say type and stage cannot be assigned. The 'stage 3' wording is the claimant's. With the confirming record pending, the claim goes to regular review, which does not deny benefits; it can be reconsidered once the pathology is received.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Right upper lobe lung mass with FDG-avid ipsilateral mediastinal and hilar nodes on PET/CT, EBUS-TBNA performed 08/12/2026; no pathology report in the agency's file, so NSCLC (cell type and nodal spread) is not confirmed.",
+ "scenario": "N_pending",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Records only suggest lung cancer (PET/CT 'highly suspicious'; ROSE 'suspicious for malignancy'). No pathology of NSCLC is in the file, and the pulmonologist states the cell type and formal stage cannot be assigned yet."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The confirming record, the pathology from Sierra Diagnostic Pathology Group, was requested by DDS 09/18/2026 and followed up 10/05/2026, and has not arrived (screen: requests not answered). The 'stage 3, spread to lymph nodes' wording comes only from the claimant's own forms."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "NSCLC has no waiting period, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Non-small cell lung cancer requires pathology showing NSCLC plus inoperable, recurrent, or nodal-spread disease. The agency-obtained records contain only PET/CT imaging ('highly suspicious... tissue diagnosis is required') and a bronchoscopy note with rapid on-site evaluation reading 'suspicious for malignancy', with typing deferred. The 08/26 pulmonology note says no histology or cell type is available. The Sierra Diagnostic Pathology request is unanswered. The key finding therefore depends on an outstanding request, so the claim goes to regular review. The CAL flag reflects only the claimant's allegation."
+ }
+}

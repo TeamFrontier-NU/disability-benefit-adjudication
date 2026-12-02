@@ -1,0 +1,35 @@
+{
+ "case_id": "x018",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "ALS is a listed condition with no waiting period, but the confirming evidence (a neurologist's diagnosis supported by EMG) must come from records the agency obtained. Here it appears only in a copy the claimant brought in, while the agency-obtained PCP notes show suggestive findings and a referral, and the neurology request is still pending. The claim goes to regular review, which does not deny benefits, and can be reconsidered once the neurology records arrive.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "The agency-obtained primary care records show progressive bilateral hand weakness with thenar wasting, fasciculations and hyperreflexia, with a normal-for-explanation cervical MRI and a neurology referral; they do not contain a diagnosis of ALS. The neurologist's ALS diagnosis and the EMG/NCS findings appear only in a copy of a neurology note the claimant submitted.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No agency-obtained record contains a neurologist's diagnosis of ALS or EMG/NCS results; the PCP states the diagnosis is 'per neurology; not confirmed in our chart' and records etiology as undetermined."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The ALS diagnosis, upper and lower motor neuron findings and EMG results are only in the claimant-submitted copy (1F); the DDS request to Laurel Ridge Neurology is unanswered, and the PCP never received the neurology records."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "ALS has no waiting period, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only record confirming ALS is the Laurel Ridge neuromuscular note of 03/10/2026 (Exhibit 1F). It gives a neurologist's diagnosis with UMN/LMN findings, widespread denervation on EMG/NCS and Gold Coast criteria, but the claimant submitted it and the FO scanned it, so it is reference only. The agency-obtained records (2F, Brookhaven Family Medicine via ERE) show progressive weakness, atrophy and fasciculations, with a differential diagnosis. The PCP explicitly states the diagnosis is not confirmed in their chart. The DDS request to Laurel Ridge Neurology is unanswered as of 05/01/2026. No waiting period applies to ALS, but the source requirement is not met, so the claim goes to regular review. The CAL flag reflects the allegation only."
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "case_id": "x244",
+ "title": "Hepatocellular carcinoma shown only in jargon: multiphase MRI LI-RADS LR-5 plus AFP 1,284.6 ng/mL, no biopsy",
+ "claim_type": "ssdi",
+ "filing_date": "2026-05-03",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Sierra Pacific Liver Institute",
+  "Mission Vale Family Medicine",
+  "Mission Vale Regional Medical Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_pacific_ridge_imaging_records",
+   "title": "Pacific Ridge Imaging records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Pacific Ridge Imaging Center",
+   "doc_date": "",
+   "file": "docs/D02_pacific_ridge_imaging_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_sierra_pacific_liver_institute_records",
+   "title": "Sierra Pacific Liver Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Sierra Pacific Liver Institute",
+   "doc_date": "",
+   "file": "docs/D03_sierra_pacific_liver_institute_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_pacific_coast_reference_laboratory_recor",
+   "title": "Pacific Coast Reference Laboratory records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "PACIFIC COAST REFERENCE LABORATORY",
+   "doc_date": "",
+   "file": "docs/D04_pacific_coast_reference_laboratory_recor.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D05_mission_vale_regional_medical_center_rec",
+   "title": "Mission Vale Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Mission Vale Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D05_mission_vale_regional_medical_center_rec.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D06_patient_portal_printout_claimant",
+   "title": "Patient portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "MyValleyHealth Patient Portal",
+   "doc_date": "",
+   "file": "docs/D06_patient_portal_printout_claimant.md",
+   "page_numbers": [
+    7
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "05/03/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

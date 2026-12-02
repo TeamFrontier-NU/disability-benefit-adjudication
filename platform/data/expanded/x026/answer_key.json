@@ -1,0 +1,36 @@
+{
+ "case_id": "x026",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The letter claiming stage III NSCLC came from the claimant, and the oncology practice named in it has no patient chart. The records the DDS obtained from the hospital and pulmonologist show the lung mass and mediastinal nodes were histoplasmosis, with biopsies negative for malignancy and improvement on antifungal treatment. Without agency-obtained confirmation of NSCLC, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  5,
+  6
+ ],
+ "profile": "No lung cancer is established in agency-obtained records. The RUL mass and FDG-avid mediastinal nodes were biopsied and showed necrotizing granulomas with Histoplasma capsulatum (pulmonary histoplasmosis), negative for malignancy; the mass and nodes shrank on itraconazole. The claimed stage IIIA NSCLC appears only in a claimant-submitted letter.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Pathology of the lung mass and both sampled mediastinal nodes (4R, 7) is negative for malignancy and shows Histoplasma capsulatum; the treating pulmonologist finds no evidence of malignancy. No NSCLC pathology exists in the file."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "NSCLC with N2 spread and unresectability is stated only in a letter the claimant submitted at the field office. The named oncology practice answered the DDS request with 'No records found' (only an unscheduled referral order). Agency-obtained records contradict the letter."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to NSCLC, but the condition is not established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests on the claimant's allegation. The only document describing unresectable stage IIIA NSCLC is the 1F oncology letter, which the claimant submitted, so it is reference only. Bluegrass Thoracic Oncology's own records response (3F) states that no records were found and no chart was opened. Agency-obtained pathology (2F) found no malignancy: the RUL mass biopsy showed Histoplasma, and both mediastinal nodes showed granulomatous inflammation with no malignant cells. The culture addendum confirmed Histoplasma capsulatum. The 10/20/2026 pulmonary note (4F) confirms histoplasmosis improving on treatment, with no evidence of malignancy. Mild COPD is not a listed condition. No NSCLC pathology exists from an agency-obtained source, so the claim goes to regular review."
+ }
+}

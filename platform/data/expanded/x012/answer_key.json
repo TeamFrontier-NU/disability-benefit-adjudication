@@ -1,0 +1,35 @@
+{
+ "case_id": "x012",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The claimant's word 'brain tumor' triggered the CAL and QDD flags, but the hospital's own pathology shows a WHO grade 1 meningioma that was completely removed, with no recurrence on the latest MRI. The fast-track brain condition is glioblastoma, so this goes to regular review. Regular review does not deny benefits; the headaches and seizure history will still be evaluated.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Right frontal parasagittal meningioma, WHO grade 1 (benign), completely resected (Simpson grade I) 07/13/2026, no residual or recurrent tumor on MRI 11/03/2026; residual post-craniotomy headaches, one provoked seizure with none since. Not glioblastoma and not a malignant brain tumor.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The listed brain condition requires neuropathology showing glioblastoma (WHO grade 4). Agency-obtained pathology shows a meningothelial meningioma, WHO grade 1, with no malignant features. A benign, resected meningioma with headaches is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology and clinic records were obtained directly from Fox Ridge Medical Center (Health IT and ERE), but they establish a benign tumor, not a listed condition."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No qualifying condition; the three-month rule applies only to spinal cord injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag for glioblastoma comes only from the claimant's allegation of a 'brain tumor.' The hospital records the agency obtained directly (Exhibit 1F via Health IT, Exhibit 2F via Electronic Records Express) are acceptable sources. Their surgical pathology shows a WHO grade 1 meningothelial meningioma with no malignant features. The rule card expressly lists meningioma as not confirming glioblastoma. The 11/03/2026 MRI shows no residual or recurrent tumor. No other fast-track condition is shown; seizure and headache are not on the list. Duration does not apply. The claim goes to regular review."
+ }
+}

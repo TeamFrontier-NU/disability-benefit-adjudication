@@ -1,0 +1,36 @@
+{
+ "case_id": "x244",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The multiphase MRI read as LR-5 in a cirrhotic patient with an AFP of 1,284.6 ng/mL satisfies the HCC imaging-plus-AFP route, and the hepatologist's note states that the noninvasive criteria were met. All of this comes from records the DDS obtained directly, and HCC has no waiting period. The ultrasound alone and the missing biopsy are traps.",
+ "key_pages": [
+  4,
+  5,
+  6
+ ],
+ "profile": "Hepatocellular carcinoma in HCV cirrhosis: multiphase MRI 03/06/2026 read as LI-RADS v2018 LR-5 (segment 8, 3.1 cm) together with markedly elevated AFP 1,284.6 ng/mL (ICD C22.0, BCLC-B, treated with TACE). No biopsy was needed or done.",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "CAL hepatocellular carcinoma evidence route 2: CT/MRI read as diagnostic of HCC (LI-RADS LR-5) plus elevated AFP. The records state this only in jargon (LR-5, C22.0, BCLC-B, AASLD noninvasive criteria), which the reviewer has to interpret."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The MRI came from the hospital via Health IT, the AFP from the reference lab by fax and the hepatology notes via ERE, all in answer to DDS requests. The claimant-submitted portal message is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to hepatocellular carcinoma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 4,
+  "rationale": "Rule 10 accepts pathology, or CT/MRI read as diagnostic of HCC together with an elevated AFP. The 03/06/2026 multiphase MRI (Exhibit 4F, obtained by Health IT on DDS request) reads the segment 8 lesion as LR-5, the LI-RADS category for definite HCC. The 02/24/2026 Pacific Coast lab report (Exhibit 3F, faxed on DDS request) shows AFP 1,284.6 ng/mL against a reference of under 8.1. The treating hepatologist's note (Exhibit 2F, agency-obtained) confirms that this pairing meets AASLD noninvasive diagnostic criteria and gives code C22.0. Treatment with two TACE procedures follows. The key findings come from agency-obtained records, not from the claimant's portal printout (5F), which is reference only and shows just an early 'spot on liver'. The unanswered PCP request is not needed. No duration requirement applies to HCC. The 'No match' CAL screen reflects only the claimant's allegation wording and does not control the outcome."
+ }
+}

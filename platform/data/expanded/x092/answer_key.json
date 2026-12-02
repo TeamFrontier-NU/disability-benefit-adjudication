@@ -1,0 +1,34 @@
+{
+ "case_id": "x092",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "pancreas",
+ "eligible": null,
+ "basis": "The pathology report obtained directly from the hospital diagnoses ductal adenocarcinoma of the pancreas on EUS-guided biopsy, and the oncologist's note confirms it. Pancreatic cancer has no waiting period, so condition, source and duration are all satisfied and the claim goes to fast-track review.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Pancreatic ductal adenocarcinoma of the pancreatic head, confirmed by EUS-guided FNA/core biopsy pathology (04/22/2026), locally advanced and on mFOLFIRINOX.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology report diagnoses ductal adenocarcinoma of the pancreas (not neuroendocrine or acinar, per IHC); oncology note confirms biopsy-proven diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology obtained directly from Pinecrest Regional Hospital via Health IT and oncology records via ERE; no claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Pancreatic cancer has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The surgical pathology report from Pinecrest Regional Hospital (Exhibit 1F) shows ductal adenocarcinoma of the pancreas. The pathology comment says chromogranin and synaptophysin are negative, so this is not a neuroendocrine or islet cell tumor. The DDS obtained this record directly through Health IT in answer to its own request, so it can be used to confirm the condition. The Summit Oncology note (Exhibit 2F, ERE, DDS request) supports the diagnosis and states the cancer was found unresectable. Pancreatic cancer has no waiting period, so duration is not required. No requests are outstanding. Condition, source and duration requirements are all satisfied, so the claim goes to fast-track review."
+ }
+}

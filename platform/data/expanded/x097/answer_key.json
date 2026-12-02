@@ -1,0 +1,35 @@
+{
+ "case_id": "x097",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The only statement that she has stage IIIA NSCLC is a letter the claimant brought in, and the claimed oncologist's office has no record of her. The records the agency obtained show the PET-avid mass and nodes were biopsied and proved to be histoplasmosis, negative for malignancy. Without agency-obtained pathology of NSCLC, the claim goes to regular review.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Agency-obtained records establish chronic pulmonary and mediastinal histoplasmosis (culture-proven) with a RUL histoplasmoma; biopsies of lung and mediastinal nodes were negative for malignancy. No NSCLC pathology exists in agency-obtained records.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No pathology of NSCLC. EBUS-TBNA of stations 7 and 4R and RUL biopsy show necrotizing granulomatous inflammation with Histoplasma, negative for malignancy; PET/CT with avid mediastinal nodes is only suggestive and the radiologist itself raised granulomatous disease."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The assertion of adenocarcinoma, stage IIIA N2, unresectable appears only in a claimant-submitted letter. The named oncology office answered 'No records found' and the agency-obtained hospital and pulmonology records contradict it."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; NSCLC has no waiting period under rule card v2."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only evidence of NSCLC is the claimant-submitted oncology letter (1F), which is reference only. Agency-obtained pathology from the EBUS-TBNA and RUL biopsy (2F) found necrotizing granulomatous inflammation with Histoplasma and no malignancy. The pulmonologist (3F) diagnosed culture-proven chronic pulmonary histoplasmosis. Cumberland Oncology replied to the DDS request (4F) that it has no records for this patient. Histoplasmosis is not a listed condition, so the claim goes to regular review despite the CAL flag."
+ }
+}

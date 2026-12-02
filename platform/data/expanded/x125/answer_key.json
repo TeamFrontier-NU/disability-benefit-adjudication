@@ -1,0 +1,35 @@
+{
+ "case_id": "x125",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The letter that says mesothelioma is biopsy-proven came from the claimant; the records the DDS obtained show only an effusion, pleural thickening and atypical cells that are explicitly not diagnostic, and the physician's own note says no tissue has been obtained. Until agency-obtained pleural biopsy pathology (the VATS specimen is pending) diagnoses malignant mesothelioma, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Recurrent right exudative pleural effusion with nodular pleural thickening, atypical (not malignant) mesothelial cells on cytology, FDG-avid pleura on PET; no pleural tissue diagnosis. Mesothelioma suspected only.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show CT pleural thickening and effusion and cytology 'atypical mesothelial cells, not diagnostic of malignancy'; no pleural biopsy pathology with IHC diagnosing malignant mesothelioma exists. The treating thoracic physician states no tissue diagnosis to date."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only statement that mesothelioma is biopsy-proven is in the claimant-submitted letter (3F), which is reference only and is contradicted by the same physician's own records obtained by the DDS (2F). The VATS biopsy pathology request is still pending, so nothing can be used yet."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; mesothelioma has no waiting period once confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card requires biopsy pathology confirming malignant mesothelioma. The agency-obtained records do not show this. The 03/05/2026 pleural fluid cytology (1F) reads 'atypical mesothelial cells, not diagnostic of malignancy.' The agency-obtained office note of 08/12/2026 (2F) states that mesothelioma is suspected but not established and that no pleural tissue specimen has been obtained. The only statement of 'biopsy-proven' mesothelioma is the June 2026 letter the claimant submitted (3F), which is reference only. That letter is also contradicted by the treating source's own later record. The VATS biopsy pathology from 09/02/2026 has been requested but not received. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

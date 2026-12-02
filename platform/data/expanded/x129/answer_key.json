@@ -1,0 +1,35 @@
+{
+ "case_id": "x129",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The first records only suspect cancer, but the DDS-obtained pathology confirms gastric adenocarcinoma. The surgical oncology consultation then documents biopsy-proven liver metastases and states the disease is unresectable, and the oncology note confirms stage IV disease under treatment. Condition and source requirements are met with no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  5,
+  6
+ ],
+ "profile": "Poorly cohesive (signet ring cell) adenocarcinoma of the stomach, biopsy-proven, with biopsy-proven hepatic metastases (stage IV); surgical oncologist documents it is unresectable",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Gastric biopsy pathology 08/03/2026 shows invasive adenocarcinoma of the stomach, and later records document biopsy-proven liver metastases and a surgeon's unresectable determination. The earlier EGD and CT only suspected malignancy."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology, surgical oncology and medical oncology records were all obtained directly by the DDS (Health IT and Electronic Records Express). Nothing decisive depends on claimant-submitted material or on the pending PET/MRI request."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period applies to stomach cancer with distant metastases once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Both parts of the stomach cancer rule are confirmed by agency-obtained records. The OVMC surgical pathology report (Exhibit 2F, Health IT, DDS request) shows invasive poorly differentiated adenocarcinoma of the stomach, signet ring cell type. The surgical oncologist's consultation (Exhibit 3F, Electronic Records Express, DDS request) documents biopsy-proven liver metastases (M1, stage IV) and states the cancer is unresectable. Either finding satisfies the second element. The medical oncology note (Exhibit 4F) agrees. The unanswered Marlow Springs Imaging request is not needed. No duration requirement applies to this condition. The 'No match' CAL screen reflects only the claimant's own wording ('big ulcer') and is not a finding."
+ }
+}

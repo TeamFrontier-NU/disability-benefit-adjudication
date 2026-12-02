@@ -1,0 +1,35 @@
+{
+ "case_id": "x154",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "esoph",
+ "eligible": null,
+ "basis": "Pathology from the EGD biopsy, obtained directly from the hospital, diagnoses invasive esophageal adenocarcinoma, which meets the condition and source checks; the oncology note agrees. The claimant's own printout only suggests a neoplasm, but it does not matter because agency records stand on their own. No waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Esophageal adenocarcinoma (distal, arising in Barrett's esophagus), biopsy-proven on EGD pathology, clinical stage cT3 N1 M0, treated with neoadjuvant chemoradiation",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the EGD biopsy (SP26-08217, 06/12/2026) diagnoses invasive adenocarcinoma of the distal esophagus; the oncology note confirms the diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and EGD report were obtained by DDS directly from the hospital via Health IT (1F) and the oncology note via Electronic Records Express (2F). The claimant's portal printout (3F) is reference only and is not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Esophageal cancer has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The surgical pathology report on EGD biopsies of the distal esophageal mass (Specimen A, SP26-08217, reported 06/12/2026) is diagnostic of invasive esophageal adenocarcinoma. This meets the rule-card requirement for pathology from esophagoscopy showing esophageal carcinoma. It is not Barrett's alone; the high-grade dysplasia applies only to Specimen B. Exhibit 1F came directly from the hospital via Health IT in answer to a DDS request, so it can be used to confirm the condition. The agency-obtained oncology note (2F) agrees with it. The claimant's portal printout (3F) and the unanswered Coastal Family Medicine request are not needed. Esophageal cancer has no waiting period. The CAL flag played no part in this decision."
+ }
+}

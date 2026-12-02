@@ -1,0 +1,109 @@
+{
+ "case_id": "x118",
+ "title": "Pleural mesothelioma, no CAL flag; preliminary pathology 'atypical' but IHC addendum diagnoses malignant mesothelioma",
+ "claim_type": "concurrent",
+ "filing_date": "2026-08-10",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Valle Verde Regional Medical Center",
+  "Bayshore Cancer Center",
+  "Alder Creek Family Medicine",
+  "Pacific Pulmonary Associates"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_valle_verde_regional_medical_center_reco",
+   "title": "Valle Verde Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "VALLE VERDE REGIONAL MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_valle_verde_regional_medical_center_reco.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_valle_verde_regional_medical_center_path",
+   "title": "Valle Verde Regional Medical Center pathology",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "VALLE VERDE REGIONAL MEDICAL CENTER - DEPARTMENT OF PATHOLOGY",
+   "doc_date": "",
+   "file": "docs/D03_valle_verde_regional_medical_center_path.md",
+   "page_numbers": [
+    5,
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_alder_creek_family_medicine_records",
+   "title": "Alder Creek Family Medicine records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Creek Family Medicine",
+   "doc_date": "",
+   "file": "docs/D04_alder_creek_family_medicine_records.md",
+   "page_numbers": [
+    7
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D05_bayshore_cancer_center_records",
+   "title": "Bayshore Cancer Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bayshore Cancer Center",
+   "doc_date": "",
+   "file": "docs/D05_bayshore_cancer_center_records.md",
+   "page_numbers": [
+    8,
+    9
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "08/10/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    10
+   ]
+  }
+ ]
+}

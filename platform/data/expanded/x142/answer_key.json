@@ -1,0 +1,35 @@
+{
+ "case_id": "x142",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "Real, well-documented chronic migraine with several treatment failures, but it is not a fast-track condition, and the neurology note and MRI show no brain tumor, dementia or other listed disease. The QDD flag came from the claimant's wording. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Chronic migraine without aura (G43.709) with partial response to onabotulinumtoxinA; nonfocal neurologic exam, MoCA 29/30, MRI brain with no mass or acute abnormality. Not a fast-track listed condition.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained neurology and radiology records establish chronic migraine only. No brain cancer, dementia or other rule-card condition is shown. Migraine is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were obtained by DDS (ERE, Health IT), but the source question is irrelevant because the condition fails."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No qualifying condition is established, so duration is not assessed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained neurology records (Exhibit 1F, Electronic Records Express) diagnose chronic migraine without aura. Migraine is not one of the 13 fast-track conditions. The memory complaints are attributed to migraine attacks and prior topiramate. MoCA is 29/30 with no evidence of dementia or MCI, so young-onset Alzheimer's (condition 8) is not supported. The MRI (Exhibit 2F) shows no mass or other structural lesion. The QDD selection reflects the claimant's allegations only and is not a finding. The unanswered PCP request would not change the result. The claim goes to regular review."
+ }
+}

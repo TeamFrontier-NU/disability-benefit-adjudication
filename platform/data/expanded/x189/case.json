@@ -1,0 +1,92 @@
+{
+ "case_id": "x189",
+ "title": "Glioblastoma: early ED/MRI records only suggest high-grade glioma; later neuropathology confirms GBM, IDH-wildtype",
+ "claim_type": "concurrent",
+ "filing_date": "2026-02-24",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Umpqua Ridge Medical Center",
+  "Fernhill Cancer Care",
+  "Cedar Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_umpqua_ridge_medical_center_records",
+   "title": "Umpqua Ridge Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Umpqua Ridge Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_umpqua_ridge_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_fernhill_pathology_associates_records",
+   "title": "Fernhill Pathology Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "FERNHILL PATHOLOGY ASSOCIATES",
+   "doc_date": "",
+   "file": "docs/D03_fernhill_pathology_associates_records.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_fernhill_cancer_care_records",
+   "title": "Fernhill Cancer Care records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Fernhill Cancer Care",
+   "doc_date": "",
+   "file": "docs/D04_fernhill_cancer_care_records.md",
+   "page_numbers": [
+    6,
+    7
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/24/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

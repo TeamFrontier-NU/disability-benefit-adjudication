@@ -1,0 +1,35 @@
+{
+ "case_id": "x045",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "Mesothelioma under rule card v2 needs pleural biopsy pathology showing malignant mesothelioma. Here the agency-obtained VATS biopsy shows benign pleural plaques and reactive changes, so the claim goes to regular review despite the CAL flag, the suspicious imaging and the claimant's own worry. Regular review does not deny benefits.",
+ "key_pages": [
+  4,
+  6
+ ],
+ "profile": "Benign asbestos-related pleural plaques with a resolved benign pleural effusion; thoracoscopic pleural biopsies negative for malignancy; no malignant mesothelioma established",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Rule card v2 requires pleural biopsy pathology confirming malignant mesothelioma. The agency-obtained VATS pleural biopsy (03/12/2026) shows fibrous pleural plaques and reactive mesothelial hyperplasia, negative for malignancy, with BAP1 and MTAP retained. CT thickening/effusion and cytology 'atypical mesothelial cells, favor reactive' only suggest the diagnosis."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology and pulmonology records were obtained by DDS directly (Health IT and ERE), so they are usable, and they refute the diagnosis. The 'cannot be ruled out' wording comes from a claimant-submitted screening letter that is reference only."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to mesothelioma, and the condition is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag rests only on the claimant's allegation. Rule card condition 11 requires biopsy pathology confirming malignant mesothelioma. The Cedar Mesa records were obtained by the agency through Health IT. The VATS pleural biopsy (SP26-03318) found fibrous pleural plaques and chronic pleuritis. BAP1 and MTAP were retained, a second pathologist reviewed the case, and the report states it is negative for malignancy. The pleural fluid cytology was not diagnostic. Pleural plaques and an effusion with nondiagnostic cytology are expressly listed under 'does not confirm.' The pulmonologist's 05/21/2026 note also confirms benign disease. The claimant-submitted screening letter is reference only and itself says it is not a diagnosis. The unanswered requests to Mountain States Cancer Center and for the PET/CT do not change this: no agency-obtained record confirms the condition. The condition is not met, so the claim goes to regular review."
+ }
+}

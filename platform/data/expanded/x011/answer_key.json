@@ -1,0 +1,34 @@
+{
+ "case_id": "x011",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The records are real, agency-obtained and consistent: the claimant has moderate osteoarthritis of both knees and hips. That is not a condition on the fast-track list, so the claim goes to regular review, which does not deny benefits. The QDD flag came only from the claimant's wording.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Moderate bilateral knee osteoarthritis and mild to moderate bilateral hip osteoarthritis (non-inflammatory), with unrelated T2DM, HTN and hyperlipidemia. No condition on the rule card's fast-track list.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained orthopedic, imaging and PCP records show degenerative osteoarthritis of the knees and hips only; strength is 5/5 in both legs, there is no spinal cord injury, and osteoarthritis is not one of the 13 listed conditions."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All three records were obtained by the DDS (ERE, Health IT), but the condition fails, so the source check does not decide the case."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No listed condition is established, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F ortho, 2F imaging, 3F PCP) confirm moderate osteoarthritis of the knees and hips, type 2 diabetes and hypertension. Osteoarthritis and diabetes are expressly listed as conditions that are not on the fast-track list. None of the 13 listed conditions is alleged or documented. The QDD selection reflects only the claimant's allegation and is not a finding. Source and duration checks do not apply. The claim goes to regular review."
+ }
+}

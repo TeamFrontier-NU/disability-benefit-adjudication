@@ -1,0 +1,35 @@
+{
+ "case_id": "x239",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The claim looks like acute leukemia: marked leukocytosis, circulating blasts, cytopenias, a CAL flag and a high QDD score. But the agency-obtained records only suspect it. The one marrow biopsy was nondiagnostic and the hematologist says the diagnosis is not established, with a repeat marrow still weeks away. Without bone marrow or blood pathology diagnosing AML or ALL, the claim goes to regular review.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Leukocytosis with circulating blasts, anemia, thrombocytopenia and splenomegaly of undetermined cause; acute leukemia suspected but not diagnosed. The only marrow biopsy was nondiagnostic and the repeat is scheduled for 08/05/2026.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No bone marrow or blood pathology diagnoses AML or ALL. The marrow report is nondiagnostic and the hematologist states the diagnosis has not been established. The ED CBC with 9% blasts and 'concerning for acute leukemia' is only suspicion."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "All three exhibits are agency-obtained (HIT, ERE), but none contains a confirming diagnosis, so the source rule does not change the outcome."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Acute leukemia has no waiting period once confirmed; the condition is not confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card requires bone marrow or blood pathology diagnosing AML or ALL. The agency-obtained bone marrow biopsy (Exhibit 2F, received via Health IT) is nondiagnostic, and cytogenetics/FISH yielded no result. The peripheral smear review found blasts under 10%, described as nonspecific. The 07/09/2026 hematology note (3F) states the diagnosis of acute leukemia has not been established, with chronic myeloid leukemia (chronic phase) or another myeloproliferative neoplasm in the differential. The repeat marrow is scheduled for 08/05/2026 and is not yet in file. The records are properly sourced, but they do not confirm the condition. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x062",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The file shows a worrying picture that fits possible motor neuron disease, but no one has diagnosed ALS and the confirming EMG/NCS has not been performed. The neurologist explicitly states that ALS has not been diagnosed and that the differential still includes cervical disease and neuropathy. Without a neurologist's diagnosis supported by EMG/NCS in agency-obtained records, the claim goes to regular review, which does not deny benefits; it can be revisited once the EMG results arrive.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Progressive bilateral hand weakness with atrophy and fasciculations, etiology undetermined; possible motor neuron disease under work-up, with moderate C5-6 cervical stenosis on MRI. ALS is not diagnosed and EMG/NCS has not been done.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No neurologist has diagnosed ALS. The neuromuscular neurologist lists motor neuron disease only as a 'possible' item in a differential that also includes cervical myelopathy/radiculopathy and neuropathy, states that no diagnosis of ALS has been made, and the EMG/NCS is not yet performed (scheduled 07/08/2026, after the screen date). There are no EMG results in the file."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All three records were obtained by DDS directly from the providers (fax, Health IT, ERE), but they do not establish the condition. The only mentions of ALS as a diagnosis are the claimant's and mother's own statements on the forms."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to ALS; the condition itself is not established."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag comes only from the claimant's allegation of 'Possible ALS'. The agency-obtained neurology consultation (Exhibit 3F, received through Electronic Records Express) lists motor neuron disease only as 'possible; not established'. It also notes no clear upper motor neuron signs and keeps cervical myelopathy and multifocal motor neuropathy in the differential. The rule card states that 'possible' motor neuron disease does not confirm ALS. ALS needs a neurologist's diagnosis supported by EMG/NCS, and the EMG/NCS report the DDS requested is still unanswered. The PCP note and the MRI do not confirm ALS either. Because no agency-obtained record confirms the condition, the source requirement is also unmet. No duration period applies to ALS. The claim goes to regular review."
+ }
+}

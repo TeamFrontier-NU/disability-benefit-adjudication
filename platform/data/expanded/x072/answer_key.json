@@ -1,0 +1,36 @@
+{
+ "case_id": "x072",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "yoad",
+ "eligible": null,
+ "basis": "The only evidence of Alzheimer's disease is a letter the claimant handed in; the neurology practice it comes from reports no records, and the agency-obtained primary care notes show mild, improving cognitive complaints with a normal-for-age MRI, no dementia diagnosis, and no neurology visit yet. Claimant-submitted material is reference only, so the source requirement fails and the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained primary care records show subjective cognitive complaints (MoCA 24/30, then 27/30) attributed to severe sleep apnea, depression and borderline B12; MRI brain without hippocampal atrophy; no diagnosis of dementia or Alzheimer's disease; no neurology visit has occurred.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No agency-obtained record diagnoses Alzheimer's disease; PCP records document mild cognitive complaints, improving, with a normal-for-age MRI and no dementia diagnosis, and no neuropsychological testing."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The Alzheimer's diagnosis, neuropsychological testing and hippocampal atrophy appear only in a claimant-submitted letter; the neurology practice named as its source answered the DDS request with 'No records found', and the PCP records say he has not yet been seen by neurology."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition is not established by agency-obtained records, so duration is not reached (no waiting period applies to Alzheimer's anyway)."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only Alzheimer's diagnosis in the file is the 03/10/2026 neurologist letter (1F). The claimant submitted it, so it is reference only. The agency-obtained primary care records (2F) show that the MoCA improved from 24 to 27 after OSA, depression and B12 were treated. The MRI shows no hippocampal atrophy, which contradicts the letter, and the PCP explicitly states there is no diagnosis of dementia or Alzheimer's disease. The patient has not yet been seen by neurology; the appointment is 05/19/2026. The neurology practice's DDS records response (3F) found no records. Young-onset Alzheimer's is therefore not confirmed by agency-obtained evidence, and the claim goes to regular review."
+ }
+}

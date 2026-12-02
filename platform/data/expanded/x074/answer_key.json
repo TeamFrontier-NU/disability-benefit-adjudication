@@ -1,0 +1,35 @@
+{
+ "case_id": "x074",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The records confirm diabetes with a length-dependent sensory-motor polyneuropathy, with 5/5 strength and a normal gait. That is not a fast-track condition under rule card v2, and the EMG specifically excludes motor neuron disease. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Type 2 diabetes mellitus with distal sensory-predominant diabetic peripheral polyneuropathy, with full strength and normal gait; no listed fast-track condition",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show diabetic polyneuropathy only, with strength 5/5 and normal gait. This is not complete spinal cord injury, ALS or any other condition on the fast-track list, and EMG/NCS excludes motor neuron disease."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Both records came from the providers by DDS request, but no listed condition exists to confirm."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "The condition is not on the list, so no duration rule applies."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F fax, 2F ERE) confirm type 2 diabetes with distal sensory-predominant diabetic polyneuropathy. Strength is 5/5 throughout, and the EMG/NCS states there is no evidence of motor neuron disease. Neither diabetes nor neuropathy is among the thirteen fast-track conditions, so the claim goes to regular review regardless of the QDD flag. The unanswered request to Eastgate Eye Clinic would not change the outcome."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "x176",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The claimant's own word 'thyroid cancer' flagged the claim, but papillary thyroid cancer is not on the fast-track list and the endocrinologist documents no evidence of disease seven years after treatment. The 2019 pathology is real but describes a completed, cured cancer. The current complaints (fatigue, knee pain) are ordinary conditions, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3
+ ],
+ "profile": "Papillary thyroid carcinoma treated in 2019 (total thyroidectomy and radioiodine), now with no evidence of disease on surveillance; post-surgical hypothyroidism well controlled; fatigue and knee pain attributed to other causes (suspected OSA, obesity, low vitamin D, patellofemoral pain).",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Differentiated thyroid cancer is not on the fast-track list, and in any case the cancer is in remission with no evidence of disease. The remaining problems (hypothyroidism on replacement, knee pain, fatigue) are not listed conditions."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The records were obtained by the DDS, but the condition they confirm is not a fast-track condition, so source does not change the answer."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established as a listed condition; no duration test applies."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The claimant alleges thyroid cancer, fatigue and knee pain. Thyroid cancer is not one of the thirteen fast-track conditions. The agency-obtained pathology (3F) shows papillary thyroid carcinoma pT1b N0, completely removed with negative margins in 2019. The agency-obtained endocrinology note (2F) documents no evidence of disease. The knee condition (patellofemoral pain with mild OA) and fatigue (suspected OSA, low vitamin D) are also not listed conditions. The QDD flag reflects only the claimant's allegation and is not a finding. Because no listed condition is confirmed, the source and duration checks do not apply. The claim goes to regular review."
+ }
+}

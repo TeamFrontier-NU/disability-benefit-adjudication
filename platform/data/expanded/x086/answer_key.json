@@ -1,0 +1,34 @@
+{
+ "case_id": "x086",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The ED note only raises suspicion, but the hematopathology report the DDS obtained directly from the hospital diagnoses acute myeloid leukemia from a bone marrow biopsy with flow cytometry (62% blasts). Acute leukemia has no duration requirement, so condition, source and duration are all satisfied and the claim goes to fast-track review.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Acute myeloid leukemia (NPM1-mutated), diagnosed by bone marrow aspirate and core biopsy with flow cytometry showing 62% myeloblasts.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Bone marrow pathology with flow cytometry diagnoses acute myeloid leukemia with blasts of 62%, above the 20% threshold; flow excludes lymphoblastic and chronic leukemia."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "ED note and bone marrow pathology report were obtained directly from the hospital by the DDS through Health IT (exhibits 1F and 2F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Acute leukemia has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The bone marrow pathology report (Exhibit 2F) diagnoses acute myeloid leukemia, with 62% marrow blasts and flow cytometry consistent with AML. The report states the findings are not MDS or CML. The hospital sent this record by Health IT in answer to a DDS request, so it is agency-obtained. Acute leukemia has no waiting period. The unanswered request to the PCP is not needed. The CAL flag is not relied on."
+ }
+}

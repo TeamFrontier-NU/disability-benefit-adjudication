@@ -1,0 +1,35 @@
+{
+ "case_id": "x081",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The claimant used lay words, so the automated screen missed the claim. The agency-obtained pathology confirms gastric adenocarcinoma, and the oncology note documents biopsy-proven liver metastases and an unresectable opinion from surgical oncology. Under rule card v2 no waiting period applies, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Poorly differentiated gastric adenocarcinoma (signet ring) on biopsy pathology, stage IV with biopsy-proven liver metastases, declared unresectable by surgical oncology.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology SP26-04417 shows invasive gastric adenocarcinoma; oncology note documents stage IV disease with biopsy-proven hepatic metastases and surgical oncology's opinion that it is unresectable."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and EGD obtained through Health IT from Saguaro Regional; oncology note obtained through Electronic Records Express from Sonoran Cancer Institute. No claimant-submitted evidence is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Stomach cancer with distant metastases has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Pathology from the SRMC surgical pathology report (Exhibit 1F, obtained by DDS through Health IT) shows invasive poorly differentiated adenocarcinoma of the stomach. The oncology note (Exhibit 2F, obtained by DDS through Electronic Records Express) documents biopsy-proven liver metastases and states the disease is unresectable per surgical oncology. Both findings come from agency-obtained records. Together they meet CAL condition 12, stomach cancer with distant metastases or inoperable disease. No waiting period applies to this condition. The CAL screen showed 'No match' because of the claimant's wording, but the screen is not a finding."
+ }
+}

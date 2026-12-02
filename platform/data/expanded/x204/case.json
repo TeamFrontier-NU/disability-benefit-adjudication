@@ -1,0 +1,76 @@
+{
+ "case_id": "x204",
+ "title": "Right hilar mass, CT 'highly suspicious for malignancy'; EBUS-FNA cytology nondiagnostic, repeat biopsy pending; small cell cancer not confirmed",
+ "claim_type": "ssdi",
+ "filing_date": "2026-09-27",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Pinecrest Regional Medical Center",
+  "Bluegrass Pulmonary Associates",
+  "Laurel Ridge Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_pinecrest_regional_medical_center_record",
+   "title": "Pinecrest Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Pinecrest Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_pinecrest_regional_medical_center_record.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_bluegrass_pulmonary_associates_records",
+   "title": "Bluegrass Pulmonary Associates records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Bluegrass Pulmonary Associates",
+   "doc_date": "",
+   "file": "docs/D03_bluegrass_pulmonary_associates_records.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "09/27/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "x015",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The VATS pleural biopsy pathology, obtained by DDS directly from the hospital, diagnoses epithelioid malignant mesothelioma with a confirming immunohistochemical panel. Mesothelioma has no waiting period, so condition, source and duration are all satisfied and the claim goes to fast-track review.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Malignant pleural mesothelioma, epithelioid type, confirmed by VATS pleural biopsy pathology with immunohistochemistry (calretinin, WT1, CK5/6, D2-40 positive; BAP1 and MTAP loss)",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the right parietal and visceral pleura diagnoses malignant mesothelioma, epithelioid type, with a supporting IHC panel."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology report obtained by DDS from the hospital through Health IT; the oncology note was obtained through Electronic Records Express."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Mesothelioma has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The VATS pleural biopsy surgical pathology report (Exhibit 1F) confirms malignant mesothelioma, supported by immunohistochemistry. The agency obtained it directly from Sabine Ridge Medical Center via Health IT at DDS request. The oncology note (2F, Electronic Records Express) agrees with it. Rule card row 11 requires pathology confirming malignant mesothelioma, and this report meets that. Mesothelioma has no waiting period. The unanswered family medicine request is not needed."
+ }
+}

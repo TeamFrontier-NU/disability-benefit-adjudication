@@ -1,0 +1,35 @@
+{
+ "case_id": "x100",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The only established condition is stage 3b chronic kidney disease, which is not on the fast-track list. The nephrologist says outright that the patient is not on dialysis and does not need renal replacement therapy. The QDD flag came from the claimant's wording, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  3
+ ],
+ "profile": "Chronic kidney disease stage G3b/A3 (eGFR 36-38) from diabetic kidney disease and hypertensive nephrosclerosis, not on dialysis; with T2DM, HTN, gout, mild anemia of CKD",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "CKD stage 3b is not one of the thirteen fast-track conditions on rule card v2; kidney disease is explicitly regular review. The nephrologist states there is no indication for renal replacement therapy."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were obtained by the DDS (ERE and fax), but the condition fails, so source does not change the answer."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No listed condition is established, and the three-month rule applies only to spinal cord injury."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency obtained records directly from nephrology (Exhibit 1F, by Electronic Records Express) and from primary care (Exhibit 2F, by fax). Both document stable CKD stage 3b, not on dialysis, along with hypertension and type 2 diabetes. None of these conditions is among the thirteen fast-track conditions; the rule card names kidney disease and diabetes as regular-review examples. The QDD flag reflects only the claimant's allegation and is not a finding. The unanswered urgent care request would not change the condition analysis. The claim goes to regular review, which does not deny benefits."
+ }
+}

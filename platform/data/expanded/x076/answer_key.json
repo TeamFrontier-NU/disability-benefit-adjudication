@@ -1,0 +1,34 @@
+{
+ "case_id": "x076",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The claimant's lay words and the cytology both fall short, but the DDS-obtained surgical pathology of the pleural biopsy with IHC diagnoses malignant epithelioid mesothelioma, and the oncologist is treating it. Source is met and no waiting period applies, so the claim belongs in fast-track review even though the screen missed it.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Malignant pleural mesothelioma, epithelioid type, right, confirmed by thoracoscopic parietal pleural biopsy with immunohistochemistry (calretinin, WT1, CK5/6, D2-40 positive; BAP1 and MTAP loss), obtained directly by the DDS; oncology treating for biopsy-proven disease.",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Surgical pathology of the right parietal pleura biopsy with IHC diagnoses malignant mesothelioma, epithelioid type, with invasion of chest wall fat and muscle."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology and CT/cytology came from Lone Oak Regional Medical Center by Health IT, and the oncology note by Electronic Records Express, all in response to DDS requests."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Mesothelioma has no waiting period under rule card v2 once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen returned 'No match' because it was run on the claimant's own words. It is not a finding. The 08/15/2026 pleural fluid cytology was nondiagnostic, showing only atypical mesothelial cells. That result alone would not confirm the condition. However, the 09/04/2026 VATS pleural biopsy (surgical pathology SP26-07259) confirms malignant mesothelioma, epithelioid type. It shows invasion into chest wall fat and muscle and a supportive immunoprofile, including BAP1 and MTAP loss. This is the pathology the rule card requires for pleural mesothelioma. The report is in Exhibit 1F, which the agency obtained directly from the hospital through Health IT in answer to a DDS request, so the source requirement is met. The oncology consult (2F, Electronic Records Express) also documents biopsy-proven disease, though it is not needed. No waiting period applies to this condition. The unanswered requests for primary care and urgent care records are not needed for the key finding. The claim qualifies for fast-track review."
+ }
+}

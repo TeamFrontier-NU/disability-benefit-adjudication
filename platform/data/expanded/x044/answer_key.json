@@ -1,0 +1,35 @@
+{
+ "case_id": "x044",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The MRI is read as LR-5, definitely HCC, and the AFP is 1,284 ng/mL, both in records the agency obtained from the hospital and the liver clinic, so the condition is confirmed without biopsy. Hepatocellular carcinoma has no waiting period. The screen missed it only because the claimant wrote 'liver cancer'.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Hepatocellular carcinoma, 4.2 cm segment 8 mass in HCV cirrhosis, diagnosed by multiphase MRI LI-RADS 5 with AFP 1,284 ng/mL, confirmed by the treating hepatologist",
+ "scenario": "Y_screen_missed",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Multiphase MRI 06/18/2026 reads the segment 8 lesion as LR-5 (definitely HCC) and AFP is markedly elevated (1,284 ng/mL); the hepatologist diagnoses HCC on that basis. This is the imaging-plus-AFP route of DI 23022.225; no biopsy is required."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "MRI report was obtained by DDS from the hospital via Health IT (1F) and the AFP and diagnosis from the clinic via ERE (2F). Nothing decisive depends on claimant-submitted material."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for hepatocellular carcinoma once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule card condition 10 accepts CT/MRI read as diagnostic of HCC together with an elevated AFP. The 06/18/2026 multiphase liver MRI (Exhibit 1F, Health IT, DDS request) reads the 4.2 cm segment 8 lesion as LI-RADS LR-5 (definitely HCC). The 07/09/2026 hepatology visit (Exhibit 2F, Electronic Records Express, DDS request) documents AFP 1,284 ng/mL against a reference of under 8.3, and diagnoses HCC on that basis. Both key findings come from records the agency obtained directly. The LR-3 segment 6 lesion does not change this, because the dominant lesion is diagnostic. The unanswered PCP request is not needed. HCC has no waiting period. The negative CAL screen is not a finding and does not prevent fast-track review."
+ }
+}

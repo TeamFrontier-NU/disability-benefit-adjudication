@@ -1,0 +1,35 @@
+{
+ "case_id": "x174",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The hospital's own pathology report, obtained by the DDS, diagnoses small cell carcinoma consistent with a lung primary, and the oncologist's note confirms it. Small cell lung cancer has no duration requirement, so the claim qualifies for fast-track review. The claimant's printout adds nothing decisive but does not undermine the agency-obtained evidence.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Small cell carcinoma of lung origin confirmed by EBUS-FNA pathology (subcarinal node) and bronchial biopsy; limited-stage SCLC on chemoradiation",
+ "scenario": "Y_claimant_plus_agency",
+ "difficulty": "medium",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Pathology report SP26-05218 diagnoses small cell carcinoma (station 7 EBUS-FNA and RLL bronchial biopsy), with TTF-1/synaptophysin/INSM1 positive; the oncologist confirms biopsy-proven limited-stage SCLC."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology and CT reports came directly from Tideflat Regional Medical Center via Health IT and the oncology note via ERE, so the agency-obtained records independently confirm the diagnosis. The claimant's portal printout is reference only and was not needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Small cell lung cancer has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The Tideflat pathology report (Exhibit 2F) was obtained by DDS through Health IT. It documents EBUS-FNA of the station 7 node showing small cell carcinoma consistent with lung primary, and the immunohistochemistry supports it. This is pathology confirming small cell carcinoma of lung origin, as the rule card requires. The oncology note (3F, obtained through Electronic Records Express) corroborates limited-stage SCLC. The claimant's portal printout is reference only and is not relied on. The unanswered Bayview request is not needed. SCLC has no waiting period."
+ }
+}

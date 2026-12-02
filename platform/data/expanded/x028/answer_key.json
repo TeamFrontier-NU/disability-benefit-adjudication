@@ -1,0 +1,34 @@
+{
+ "case_id": "x028",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The early imaging and consult notes only suspect a high-grade glioma, but the agency-obtained neuropathology of the resection specimen diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4. Records came directly from the hospital, and glioblastoma has no duration requirement, so all three checks are met and the claim goes to fast-track review.",
+ "key_pages": [
+  6
+ ],
+ "profile": "Glioblastoma, IDH-wildtype, CNS WHO grade 4, left temporal lobe, confirmed by neuropathology of the 02/18/2026 resection specimen (NP26-0412, reported 02/23/2026), treated with resection, chemoradiation and adjuvant temozolomide",
+ "scenario": "Y_misleading_early",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuropathology report of the surgical specimen diagnoses glioblastoma, IDH-wildtype, CNS WHO grade 4 (doc 04). The oncologist's 05/28/2026 note repeats the diagnosis and cites the pathology number (doc 05)."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology report was obtained directly from Palmetto Bay Regional Medical Center via Health IT (exhibit 3F, rec'd 06/02/2026); the oncology note came by Electronic Records Express (4F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Glioblastoma has no waiting period once agency-obtained records confirm the diagnosis."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule card condition 7 asks for neuropathology of a biopsy or surgical specimen showing glioblastoma. The surgical neuropathology report from the 02/18/2026 craniotomy resection gives a final diagnosis of glioblastoma, IDH-wildtype, CNS WHO grade 4. Molecular findings support it, and cytokeratin staining argues against metastasis. This is exhibit 3F, obtained by DDS directly from the hospital through Health IT, so the source rule is met. The earlier MRI and neurosurgery notes described only a presumed high-grade glioma, and the neuro-oncology note later confirms the diagnosis. The unanswered urgent care request is not needed. Glioblastoma has no waiting period. The CAL flag played no role in this decision."
+ }
+}

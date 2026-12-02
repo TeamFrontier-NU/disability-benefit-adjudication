@@ -1,0 +1,35 @@
+{
+ "case_id": "x165",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "als",
+ "eligible": null,
+ "basis": "The agency's own records show a worsening neuromuscular picture but stop at a referral; the PCP explicitly says no neurology report has arrived. The ALS diagnosis and EMG exist only in copies the claimant uploaded, which are reference only, and the DDS request to the neurologist is unanswered. Until the neurology and EMG records arrive from the source, the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Agency-obtained primary care records show progressive bilateral hand weakness with intrinsic hand atrophy, fasciculations and mild dysphagia, with workup by neurology pending. They do not contain an ALS diagnosis or EMG results.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained PCP notes document weakness, atrophy and fasciculations with a differential diagnosis and a neurology referral, but no neurologist's diagnosis of ALS and no EMG/NCS result. The PCP states no neurology report has been received."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The ALS diagnosis and the EMG findings appear only in portal copies the claimant uploaded (exhibits 2F and 3F). The DDS request to Gulf Plains Neurology is still unanswered, so nothing agency-obtained confirms the diagnosis."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "ALS has no waiting period, but the condition is not established from agency-obtained records, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The neurologist's ALS diagnosis (meets Gold Coast criteria, with UMN and LMN signs) and the supporting EMG/NCS would confirm the condition, but both are patient-portal copies the claimant uploaded (Exhibits 2F, 3F). Those are reference only. The only agency-obtained records are the primary care notes (1F). They describe progressive weakness, atrophy and fasciculations under neurology workup, and they report the ALS diagnosis only in the claimant's own words. The DDS request to Gulf Plains Neurology is still unanswered. The key finding therefore depends on claimant-submitted material and an unanswered request, so the claim goes to regular review. Duration is not required for ALS."
+ }
+}

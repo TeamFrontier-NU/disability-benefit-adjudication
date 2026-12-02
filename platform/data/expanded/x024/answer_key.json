@@ -1,0 +1,34 @@
+{
+ "case_id": "x024",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The agency-obtained psychiatry records establish recurrent major depressive disorder, moderate, which is not on the fast-track list. The QDD flag came from the claimant's wording ('nervous breakdown'), not from any listed diagnosis. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4
+ ],
+ "profile": "Major depressive disorder, recurrent, moderate, with partial response to sertraline and CBT; no psychosis, no suicidality",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Depression is not on the fast-track list. The 'nervous breakdown' wording is the claimant's own and is not a diagnosis; the records show MDD, recurrent, moderate."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Psychiatry records came directly from Desert Sage Behavioral Health through Electronic Records Express, but they do not confirm a listed condition."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established as a fast-track condition, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The QDD selection on the screen sheet rests only on the claimant's allegation and is not a finding. Desert Sage Behavioral Health sent its psychiatry records to DDS through Electronic Records Express in answer to a DDS request, so they are agency-obtained. Those records diagnose recurrent moderate major depressive disorder, with a partial response to treatment. Depression is named on the rule card as a condition that is not on the fast-track list. No listed condition is shown, so the source and duration checks do not apply. The claim goes to regular review."
+ }
+}

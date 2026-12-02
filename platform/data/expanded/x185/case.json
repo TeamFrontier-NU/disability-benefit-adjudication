@@ -1,0 +1,92 @@
+{
+ "case_id": "x185",
+ "title": "Pancreatic head mass; EUS-FNB pathology reads PDAC / ICD-O-3 8500/3 / C25.0 in coded terms only (agency-obtained)",
+ "claim_type": "ssdi",
+ "filing_date": "2026-04-28",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Tri-County Primary Care",
+  "Brandywine Valley Medical Center",
+  "Keystone Cancer Institute",
+  "Valley Imaging Associates"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_brandywine_valley_medical_center_records",
+   "title": "Brandywine Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Brandywine Valley Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_brandywine_valley_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_keystone_cancer_institute_records",
+   "title": "Keystone Cancer Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Keystone Cancer Institute",
+   "doc_date": "",
+   "file": "docs/D03_keystone_cancer_institute_records.md",
+   "page_numbers": [
+    4,
+    5
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D04_tri_county_primary_care_records",
+   "title": "Tri-County Primary Care records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Tri-County Primary Care",
+   "doc_date": "",
+   "file": "docs/D04_tri_county_primary_care_records.md",
+   "page_numbers": [
+    6
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "04/28/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    7
+   ]
+  }
+ ]
+}

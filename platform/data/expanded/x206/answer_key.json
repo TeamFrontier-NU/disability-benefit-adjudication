@@ -1,0 +1,35 @@
+{
+ "case_id": "x206",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "als",
+ "eligible": null,
+ "basis": "The neuromuscular neurologist diagnoses ALS with upper and lower motor neuron signs, and the EMG/NCS shows widespread active and chronic denervation. Both records came directly from the treating center, and ALS has no waiting period. The earlier PCP note was only a referral for suspected motor neuron disease, but the neurology records settle it, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Amyotrophic lateral sclerosis diagnosed by a neuromuscular neurologist, with upper and lower motor neuron signs in several regions and EMG/NCS showing widespread active and chronic denervation; mimics excluded (cervical MRI, labs).",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Neuromuscular neurologist diagnoses ALS (Gold Coast criteria) with documented UMN and LMN findings, supported by EMG/NCS with widespread active and chronic denervation in four regions."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The EMG report and neurology note were obtained directly from Sonoran Neuroscience Center via Electronic Records Express in response to the DDS request."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "ALS has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The condition check is met. A neuromuscular neurologist, Dr. Menon, diagnosed definite ALS (Gold Coast criteria) on 07/09/2026. The exam documents upper and lower motor neuron findings: tongue atrophy and fasciculations, hyperreflexia, Hoffmann signs and an extensor plantar response. The EMG/NCS of 06/04/2026 supports the diagnosis, showing widespread active and chronic denervation in the bulbar, cervical, thoracic and lumbosacral regions with normal sensory studies. Mimics were excluded, including cervical myelopathy on MRI. The source check is met because both records are in Exhibit 2F, obtained by Electronic Records Express in answer to a DDS request. The unanswered pulmonary request is not needed to confirm the condition. ALS has no duration requirement. The CAL flag played no part in this decision."
+ }
+}

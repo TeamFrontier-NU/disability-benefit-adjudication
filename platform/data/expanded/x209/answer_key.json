@@ -1,0 +1,35 @@
+{
+ "case_id": "x209",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "The agency's own records establish a suspicious lung mass with avid mediastinal nodes but no tissue diagnosis. The adenocarcinoma, N2 pathology is present only in a copy the claimant's mother brought in, which cannot confirm the condition by itself. Regular review should obtain the oncology and pathology records directly; this does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Agency-obtained records show a 4.1 cm FDG-avid right upper lobe mass with PET-avid ipsilateral mediastinal nodes, suspected lung cancer, with no tissue diagnosis as of 06/03/2026. The NSCLC pathology (adenocarcinoma, N2) exists only in a claimant-submitted copy.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No agency-obtained record contains pathology of NSCLC or any statement of unresectable, recurrent or nodal NSCLC. PET/CT and the pulmonology note describe a suspected malignancy awaiting tissue sampling."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The adenocarcinoma and N2 findings appear only in the pathology copy submitted by the claimant's mother (3F), which is reference only. The request to Bluegrass Regional Cancer Institute (08/14/2026, follow-up 09/11/2026) is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period for NSCLC, but the condition is not established by agency-obtained evidence."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "NSCLC needs pathology plus inoperable, unresectable, recurrent or nodal spread to or beyond the hilar nodes. The only pathology is Exhibit 3F, a patient copy the claimant's mother submitted at the field office. It shows adenocarcinoma of lung origin metastatic to station 7 and 4R nodes (N2), which would satisfy the condition. Under the source rule, though, it is reference only. The agency-obtained records do not confirm it. The PET/CT (1F) reads the mass as 'highly suspicious' on imaging only. The pulmonary note (2F) states that no tissue diagnosis has been obtained. The DDS request to Bluegrass Regional Cancer Institute (sent 08/14/2026, followed up 09/11/2026) is unanswered. The key finding therefore depends only on claimant-submitted material, and the claim goes to regular review. No waiting period applies to NSCLC. Regular review does not deny benefits; the claim can be re-evaluated once Bluegrass sends the pathology directly."
+ }
+}

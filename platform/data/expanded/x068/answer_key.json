@@ -1,0 +1,35 @@
+{
+ "case_id": "x068",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The records show a suspicious liver lesion in a cirrhotic patient, but the MRI is LI-RADS 4 rather than 5 and no biopsy has been done, so neither confirming route for hepatocellular carcinoma is met. A raised AFP alone does not close the gap. The claim goes to regular review, which does not deny benefits; the biopsy result due after 08/25/2026 could change the picture.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Cirrhosis (treated HCV) with a new 2.2-2.3 cm segment 6 liver lesion: ultrasound US-3, MRI LI-RADS 4 (probable HCC, not LR-5), AFP mildly elevated at 38.6; biopsy scheduled but not yet done. HCC is suspected, not confirmed.",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "HCC requires liver pathology, or CT/MRI read as diagnostic of HCC (LI-RADS 5) together with an elevated AFP. The MRI is LR-4 (probable HCC), so the imaging route fails even though the AFP is raised, and no biopsy has been done."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The imaging and hepatology records were obtained directly by DDS (fax and ERE), but they only suspect HCC, so source cannot rescue the claim."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting period applies to HCC in any case."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "HCC can be confirmed by pathology, or by CT/MRI read as diagnostic of HCC together with an elevated AFP. The agency-obtained MRI (1F, faxed on DDS request) reads the lesion as LR-4, 'not diagnostic of HCC.' The hepatology note (2F, Electronic Records Express) has an elevated AFP of 38.6 but says 'No tissue diagnosis has been obtained', with a biopsy scheduled for 08/25/2026. Elevated AFP without diagnostic imaging does not confirm HCC. The cirrhosis allegation is not a listed condition. The CAL flag reflects the claimant's own allegation only. The condition is not confirmed, so the claim goes to regular review."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "case_id": "x031",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The key finding, small cell carcinoma, appears only in a copy of the pathology report the claimant printed and submitted. The agency's own records show a suspicious mass and pending cytology, so the source check fails and the claim goes to regular review. Once the oncology records or the pathology report arrive from the source, the case can be reconsidered, and regular review does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Agency-obtained records show a 4.1 cm right upper lobe mass with mediastinal adenopathy, highly suspicious for malignancy, and EBUS biopsy with cytology pending; small cell carcinoma is stated only in a claimant-submitted portal copy of the pathology report.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "No agency-obtained record names a cancer type: the CT is only 'highly suspicious for malignancy' and the pulmonologist's note says final cytology and cell block results are pending."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document diagnosing small cell carcinoma is the claimant-submitted, uncertified portal copy (3F). The oncology records that could confirm it have been requested and not received."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No waiting period applies to small cell lung cancer, and the condition is not yet confirmed by agency records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Small-cell lung cancer is confirmed only by pathology. The one pathology report (Exhibit 3F, small cell carcinoma of lung origin) is a patient-portal copy the claimant submitted, so it is reference only. The agency-obtained records do not confirm the condition. The CT (1F) reads the mass as 'highly suspicious for malignancy'. The bronchoscopy note (2F) says final cytology is still pending. The DDS request to Cascade Oncology is unanswered. The key finding therefore rests only on claimant-submitted material, so the claim goes to regular review. Duration is not required for this condition. The CAL flag reflects the claimant's allegation and is not a finding."
+ }
+}

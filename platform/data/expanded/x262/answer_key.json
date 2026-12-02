@@ -1,0 +1,36 @@
+{
+ "case_id": "x262",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The diagnosis the claimant describes may well be true, but under the rule card it must be confirmed by records the agency obtained. Here the agency's own records stop at a BI-RADS 5 mass and an indeterminate bone scan, and the PCP says the pathology and staging reports are not in the chart. Biopsy-proven metastatic breast cancer appears only in the claimant's portal printout, so the claim goes to regular review pending the oncology and surgery records.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records show only a BI-RADS 5 right breast mass with abnormal axillary nodes and a bone scan with two indeterminate foci; the PCP notes that the pathology and staging reports are not in the chart. Biopsy-proven breast cancer with bone metastases is stated only in the claimant-submitted portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "In the agency-obtained records there is no pathology, no imaging read as metastatic disease, and no physician statement of metastatic breast cancer. BI-RADS 5 and an 'indeterminate' bone scan only suggest it."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only statements of invasive ductal carcinoma and osseous metastases come from a patient portal printout submitted by the claimant (exhibit 3F). The requests to Keystone Cancer Partners and Brandywine Breast Surgery are unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Breast cancer has no waiting period, but the condition is not established by agency-obtained records."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Card 13 requires biopsy-confirmed breast cancer plus distant metastases. The agency-obtained records do not provide either. Tri-County imaging shows a BI-RADS 5 mass, which is only suggestive. Its bone scan reads two foci as indeterminate. The family medicine note says the pathology and staging reports are not in its chart. The biopsy pathology and the PET/CT showing osseous metastases appear only in the claimant-submitted portal printout (3F), which is reference only. The DDS requests to Brandywine Breast Surgery and Keystone Cancer Partners are still unanswered. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

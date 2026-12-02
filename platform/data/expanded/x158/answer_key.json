@@ -1,0 +1,36 @@
+{
+ "case_id": "x158",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "The only evidence of metastatic, unresectable gastric cancer is a letter the claimant brought in, and the oncology practice it names has no records for her. The records the DDS did obtain show a benign H. pylori/NSAID ulcer with biopsies negative for malignancy and a CT without liver lesions. Under rule card v2 the claim goes to regular review.",
+ "key_pages": [
+  2,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records show a 2.5 cm antral gastric ulcer with benign histology (chronic active gastritis, H. pylori positive, negative for dysplasia and malignancy) and a CT with no suspicious hepatic lesion; gastric adenocarcinoma with metastases is not established.",
+ "scenario": "N_contradicted",
+ "difficulty": "hard",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Pathology obtained by the DDS from Platte Valley Medical Center is negative for dysplasia and malignancy; CT shows no hepatic metastases or peritoneal disease. The EGD 'cannot exclude neoplasm' wording is only suspicion before histology."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "Stage IV gastric adenocarcinoma with liver metastases and unresectability appear only in the claimant-submitted letter. The named oncology practice answered the DDS request with 'No records found'."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; stomach cancer has no waiting period under rule card v2 once confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The only agency-obtained pathology (PVMC surgical pathology 01/23/2026, received via Health IT) shows chronic active gastritis with ulceration and H. pylori. It is negative for dysplasia and malignancy, consistent with a benign peptic ulcer. The 01/12/2026 CT showed no suspicious hepatic lesion and no adenopathy. The claim of stage IV gastric adenocarcinoma with liver metastases appears only in a claimant-submitted letter (1F), which is reference only. Front Range Oncology answered the DDS request with 'no records found.' The Dr. Hutchins request is still unanswered. Neither gastric cancer pathology nor distant metastasis or unresectability is confirmed by agency-obtained records. Duration is not required for this condition. The CAL flag reflects only the claimant's allegation. The claim goes to regular review."
+ }
+}

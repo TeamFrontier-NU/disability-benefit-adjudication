@@ -1,0 +1,34 @@
+{
+ "case_id": "x110",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The hospital pathology obtained by DDS shows invasive ductal carcinoma of the breast and a liver biopsy of metastatic carcinoma consistent with breast primary, so the condition is biopsy-confirmed with distant metastases. Records came directly from the providers, and breast cancer with distant metastases has no waiting period. The claim goes to fast-track review.",
+ "key_pages": [
+  2
+ ],
+ "profile": "Biopsy-proven invasive ductal carcinoma of the left breast (ER+/PR+/HER2-) with biopsy-proven liver metastasis; stage IV with bone metastases on imaging; surgery not indicated.",
+ "scenario": "Y_clear",
+ "difficulty": "easy",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Breast core biopsy shows invasive ductal carcinoma and liver core biopsy shows metastatic carcinoma consistent with breast primary, so the cancer has distant metastases."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "Pathology came directly from the hospital via Health IT (1F) and the oncology note from the treating clinic via ERE (2F)."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Breast cancer with distant metastases has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Exhibit 1F is the pathology report the agency obtained through Health IT. It confirms invasive ductal carcinoma of the left breast on core biopsy (S25-18842). It also confirms a distant metastasis: the liver core biopsy (S25-19215) shows metastatic carcinoma consistent with a breast primary, supported by the immunoprofile (GATA3+, ER+, HepPar-1 negative). The breast tumor board stated stage IV with surgery not indicated. Exhibit 2F, oncology records obtained through Electronic Records Express, adds bone metastases and states the disease is incurable and not amenable to surgery. This meets CAL condition 13 (biopsy-confirmed breast cancer with distant metastases), using records the agency obtained directly. There is no duration requirement for this condition. The unanswered request to the family medicine practice does not affect the decision."
+ }
+}

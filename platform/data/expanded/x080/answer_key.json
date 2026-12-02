@@ -1,0 +1,35 @@
+{
+ "case_id": "x080",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The early MRI read of 'high-grade glioma' made the claim look like glioblastoma, and the claimant and the CAL flag repeat that wording. The agency-obtained neuropathology shows a WHO grade 1 meningioma, completely resected, and the surgeon explicitly says it is not a glioma or glioblastoma. The condition check fails, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  4,
+  5
+ ],
+ "profile": "Left frontal convexity meningioma, CNS WHO grade 1, completely resected (Simpson grade I) with no residual tumor on post-op MRI; symptomatic seizure controlled on levetiracetam. Not glioblastoma.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained neuropathology shows meningioma, WHO grade 1, with GFAP-negative tumor cells and no evidence of glioma. Rule card v2 requires neuropathology showing glioblastoma (IDH-wildtype, WHO grade 4); a benign meningioma is not on the fast-track list."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology, discharge summary, MRI and neurosurgery clinic notes were all obtained by the DDS (Health IT and Electronic Records Express). The source is acceptable, but it confirms a different condition."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No listed condition is established, so the duration rule is not reached (no waiting period applies to glioblastoma in any case)."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL match rests only on the claimant's allegation of glioblastoma. Rule 7 requires neuropathology showing glioblastoma. The agency-obtained surgical neuropathology report (Exhibit 1F, Health IT) diagnoses a WHO grade 1 meningioma with no histologic or immunophenotypic evidence of glioma. The 10/08/2026 neurosurgery note (2F) states it is not a glioma or glioblastoma. The MRI's 'most consistent with high-grade glioma' was an imaging-only differential, and meningioma is expressly listed as not confirming the condition. Meningioma and seizures are not on the fast-track list. The condition is not met, so the claim goes to regular review. The unanswered oncology and EEG requests would not change this."
+ }
+}

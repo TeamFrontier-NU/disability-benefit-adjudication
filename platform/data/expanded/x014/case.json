@@ -1,0 +1,89 @@
+{
+ "case_id": "x014",
+ "title": "Breast cancer with bone metastases: biopsy and PET/CT findings appear only in a claimant-submitted portal printout; agency records show BI-RADS 5 and an indeterminate bone scan",
+ "claim_type": "ssdi",
+ "filing_date": "2026-02-24",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Ozark Valley Cancer Center",
+  "Brightwater Surgical Associates",
+  "Cedar Hollow Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_gateway_womens_imaging_center_records",
+   "title": "Gateway Womens Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "GATEWAY WOMEN'S IMAGING CENTER",
+   "doc_date": "",
+   "file": "docs/D02_gateway_womens_imaging_center_records.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D03_rockbridge_regional_medical_center_recor",
+   "title": "Rockbridge Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Rockbridge Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_rockbridge_regional_medical_center_recor.md",
+   "page_numbers": [
+    3
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_ozark_valley_cancer_center_portal_printo",
+   "title": "Ozark Valley Cancer Center portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "OzarkCare Patient Portal",
+   "doc_date": "",
+   "file": "docs/D04_ozark_valley_cancer_center_portal_printo.md",
+   "page_numbers": [
+    4
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "02/24/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    5
+   ]
+  }
+ ]
+}

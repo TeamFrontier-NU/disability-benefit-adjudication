@@ -9,7 +9,7 @@ st.caption("Claims waiting for the first screen. The AI has read each folder; op
 
 es = ui.entries()
 sources = {"study": "Study cases (realistic SSA forms)", "simulated": "Earlier simulated cases",
-           "expanded": "Expanded case set", "imported": "Uploaded folders"}
+           "expanded": "Expanded case set (200 synthetic claims)", "imported": "Uploaded folders"}
 c1, c2, c3 = st.columns([2, 2, 1])
 present = [s for s in sources if any(e.source == s for e in es)]
 pick = c1.multiselect("Case source", present, default=[s for s in present if s in {"study", "imported"}] or present,

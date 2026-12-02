@@ -1,0 +1,76 @@
+{
+ "case_id": "x217",
+ "title": "Right parietal brain tumor resected; glioblastoma appears only in a claimant-submitted pathology copy, agency-obtained records say final pathology pending",
+ "claim_type": "ssdi",
+ "filing_date": "2026-07-09",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Cascade Valley Medical Center",
+  "Evergreen Cancer Institute",
+  "Cedar Bluff Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_cascade_valley_medical_center_records",
+   "title": "Cascade Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "CASCADE VALLEY MEDICAL CENTER",
+   "doc_date": "",
+   "file": "docs/D02_cascade_valley_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT / ERE)"
+  },
+  {
+   "doc_id": "D03_pathology_report_copy_claimant",
+   "title": "Pathology report copy claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "CASCADE VALLEY MEDICAL CENTER - DEPARTMENT OF PATHOLOGY",
+   "doc_date": "",
+   "file": "docs/D03_pathology_report_copy_claimant.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "07/09/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    6
+   ]
+  }
+ ]
+}

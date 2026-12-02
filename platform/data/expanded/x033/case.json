@@ -1,0 +1,110 @@
+{
+ "case_id": "x033",
+ "title": "Right frontal oligodendroglioma, IDH-mutant, 1p/19q-codeleted, CNS WHO grade 2 (alleged as glioblastoma); final pathology is not glioblastoma",
+ "claim_type": "concurrent",
+ "filing_date": "2026-03-25",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Huron Valley Medical Center",
+  "Great Lakes Radiation Oncology",
+  "Straits Cancer Institute",
+  "Westbrook Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_huron_valley_medical_center_records",
+   "title": "Huron Valley Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Huron Valley Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_huron_valley_medical_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_great_lakes_radiation_oncology_records",
+   "title": "Great Lakes Radiation Oncology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "GREAT LAKES RADIATION ONCOLOGY",
+   "doc_date": "",
+   "file": "docs/D03_great_lakes_radiation_oncology_records.md",
+   "page_numbers": [
+    7
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D04_straits_cancer_institute_records",
+   "title": "Straits Cancer Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Straits Cancer Institute",
+   "doc_date": "",
+   "file": "docs/D04_straits_cancer_institute_records.md",
+   "page_numbers": [
+    8,
+    9
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D05_huron_valley_portal_printout_claimant",
+   "title": "Huron Valley portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "MyHuronHealth Patient Portal",
+   "doc_date": "",
+   "file": "docs/D05_huron_valley_portal_printout_claimant.md",
+   "page_numbers": [
+    10
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/25/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    11
+   ]
+  }
+ ]
+}

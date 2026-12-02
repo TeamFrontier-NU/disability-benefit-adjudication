@@ -1,0 +1,35 @@
+{
+ "case_id": "x049",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "stomach",
+ "eligible": null,
+ "basis": "Everything in the agency-obtained records points toward possible gastric cancer, but nothing confirms it: the first biopsy was nondiagnostic, the liver spots are indeterminate, and no staging or surgical opinion exists. Rule card v2 requires pathology-confirmed gastric cancer with metastases, unresectability, positive margins or recurrence, so the claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  5
+ ],
+ "profile": "Ulcerated 3 cm gastric antral mass on EGD and CT wall thickening, suspicious for gastric cancer, but biopsy nondiagnostic, no tissue diagnosis, no staging, no metastasis established, no surgeon's resectability opinion",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records only suspect gastric cancer: the EGD and CT are 'suspicious', pathology was nondiagnostic for malignancy with re-biopsy planned, the liver lesions are indeterminate, and no surgeon has declared the disease unresectable. Rule card v2 needs pathology of gastric cancer plus metastases, unresectability, positive margins or recurrence."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The records are agency-obtained (fax, Health IT, ERE) but they do not confirm the condition, so the source rule decides nothing. The only mention of spread to the liver comes from the claimant's own forms, and the liver ultrasound request is unanswered."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; stomach cancer has no waiting period anyway."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 12 requires pathology of gastric cancer plus distant metastases, inoperability, positive margins, or recurrence. The agency-obtained records (CT, EGD, GI follow-up) show only a suspicious antral mass. The biopsy (MS26-02871) found no carcinoma and was nondiagnostic, and the liver lesions are indeterminate and uncharacterized. Raised CEA and CA 19-9 are nonspecific. The Front Range liver ultrasound request is unanswered. The CAL flag reflects only the claimant's allegation. The condition is not confirmed, so the claim goes to regular review."
+ }
+}

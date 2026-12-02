@@ -1,0 +1,35 @@
+{
+ "case_id": "x107",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sclc",
+ "eligible": null,
+ "basis": "The claimant alleges small cell lung cancer, but the hospital pathology on both biopsy and lobectomy shows a typical carcinoid tumor and states that small cell carcinoma is not present. The tumor was completely resected with negative margins and negative nodes, so it also does not meet the lung cancer rule for spread or unresectability. It is a real cancer, so regular review is not a denial; it only means the claim does not qualify for fast-track.",
+ "key_pages": [
+  4,
+  7
+ ],
+ "profile": "Typical carcinoid tumor (well-differentiated neuroendocrine tumor, grade 1) of the right upper lobe, pT2a pN0, completely resected with negative margins. Small cell carcinoma was considered and excluded on pathology; there is no small cell lung cancer.",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained pathology (biopsy 03/31/2026 and lobectomy 04/28/2026) shows typical carcinoid, not small cell carcinoma, and states small cell carcinoma is not present. Carcinoid is not a listed fast-track condition, and even if treated as a lung primary it was completely resected (margins negative, 0/11 nodes, EBUS nodes negative), so it also would not meet the NSCLC rule."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The key pathology and oncology records were obtained directly from the hospital and treating oncologist (HIT, ERE). The source is adequate but it contradicts the allegation; the only 'small cell' wording is from the claimant side."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not established; no waiting-period question arises."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The CAL flag for small-cell lung cancer rests only on the claimant's allegation. The agency-obtained records (Exhibit 1F, via Health IT) contradict it. The biopsy pathology shows a typical carcinoid tumor, and the pathologist explicitly says small cell carcinoma is not supported. The lobectomy pathology confirms typical carcinoid, 2.4 cm, R0 margins, 0/11 nodes, and states 'Small cell carcinoma is not present.' The EBUS node aspirates were negative. The thoracic surgery note (2F) and oncology note (3F) agree it is not small cell lung carcinoma. Carcinoid is not NSCLC and is not on the fast-track list, and in any case it was completely resected with negative margins and no nodal spread. The only support for 'small cell, spread to nodes' is the claimant's handwritten note on a portal printout (4F), which is claimant-submitted and reference only. No listed condition is confirmed, so the claim goes to regular review."
+ }
+}

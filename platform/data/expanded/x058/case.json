@@ -1,0 +1,92 @@
+{
+ "case_id": "x058",
+ "title": "Cirrhosis with a 1.5 cm LI-RADS 3 observation and mildly raised AFP; no diagnostic imaging or pathology for HCC",
+ "claim_type": "ssdi",
+ "filing_date": "2026-03-18",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Alder Creek Gastroenterology & Hepatology",
+  "Dunmore Family Practice"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_alder_creek_imaging_center_records",
+   "title": "Alder Creek Imaging Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "ALDER CREEK IMAGING CENTER",
+   "doc_date": "",
+   "file": "docs/D02_alder_creek_imaging_center_records.md",
+   "page_numbers": [
+    2,
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_alder_creek_hepatology_records",
+   "title": "Alder Creek Hepatology records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Creek Gastroenterology & Hepatology",
+   "doc_date": "",
+   "file": "docs/D03_alder_creek_hepatology_records.md",
+   "page_numbers": [
+    5,
+    6,
+    7
+   ],
+   "source_label": "DDS request (Electronic Records Express)"
+  },
+  {
+   "doc_id": "D04_patient_portal_printout_claimant",
+   "title": "Patient portal printout claimant",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "Alder Creek Health Patient Portal",
+   "doc_date": "",
+   "file": "docs/D04_patient_portal_printout_claimant.md",
+   "page_numbers": [
+    8
+   ],
+   "source_label": "Claimant-submitted"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/18/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    9
+   ]
+  }
+ ]
+}

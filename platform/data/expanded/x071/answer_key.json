@@ -1,0 +1,35 @@
+{
+ "case_id": "x071",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "breast",
+ "eligible": null,
+ "basis": "The early records (BI-RADS 5 mammogram, indeterminate bone scan) only suggest cancer and spread, but the oncology follow-up obtained by the DDS states biopsy-proven breast carcinoma with a liver core biopsy showing metastatic carcinoma consistent with breast primary, stage IV, not a candidate for curative surgery. Condition and source are met and breast cancer with distant metastases has no waiting period, so the claim goes to fast-track review.",
+ "key_pages": [
+  4,
+  7
+ ],
+ "profile": "Biopsy-proven invasive ductal carcinoma of the left breast (ER+/PR+/HER2-negative) with distant metastases: liver metastasis confirmed by core biopsy (metastatic carcinoma consistent with breast primary) and osseous metastases at L3 and right 7th rib on CT/MRI; stage IV, treated with palliative systemic therapy, not a candidate for curative surgery.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Breast carcinoma is biopsy-confirmed (core biopsy 03/03/2026) and distant metastasis to the liver is biopsy-proven (04/14/2026), with L3 and rib lesions on CT/MRI. The oncologist's 08/12/2026 note states stage IV disease and that she is not a candidate for curative-intent surgery."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "All findings come from records the DDS obtained directly from Haw Creek Regional Medical Center (Health IT) and Tri-County Oncology Associates (Electronic Records Express). The claimant-completed forms are not needed to confirm the condition."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Breast cancer with distant metastases has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Oncology records (Exhibit 2F) were obtained by DDS request through Electronic Records Express. They document a core biopsy showing left breast invasive ductal carcinoma. They also document a liver core biopsy showing metastatic carcinoma consistent with a breast primary, which is distant metastasis, plus osseous metastases on CT and MRI. The oncologist also records that the patient is not a candidate for curative-intent surgery. This meets the breast cancer CAL condition on agency-obtained evidence. No duration requirement applies. The unanswered PCP and MRI requests are not needed."
+ }
+}

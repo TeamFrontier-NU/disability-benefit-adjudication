@@ -1,0 +1,36 @@
+{
+ "case_id": "x149",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "meso",
+ "eligible": null,
+ "basis": "The agency's own records only suggest mesothelioma: pleural thickening, an effusion and atypical cells on cytology that the pathologist called insufficient for a diagnosis. The biopsy report that does diagnose it came from the claimant, and the agency's request to the surgeon is still unanswered. Under the source rule, claimant-supplied material is reference only, so the claim goes to regular review until agency-obtained pathology arrives.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records show a large right pleural effusion with nodular pleural thickening, calcified pleural plaques and cytology with atypical mesothelial cells, nondiagnostic for malignancy. Malignant mesothelioma is suspected but not confirmed by any record the agency obtained.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "The agency-obtained records (CT, thoracentesis cytology, pulmonology note) show only suspicion: pleural thickening, effusion, 'atypical mesothelial cells', 'insufficient for a definitive diagnosis of malignancy'. No pleural biopsy pathology is in them."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document diagnosing malignant mesothelioma on biopsy is a photocopied pathology report submitted by the claimant (3F). The DDS request to Mid-State Thoracic Surgery is unanswered, and the pulmonologist states no outside operative or pathology report is in the chart."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Condition not confirmed from agency-obtained records; mesothelioma itself has no waiting period."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Pleural mesothelioma needs pathology confirming malignant mesothelioma. The agency-obtained records (1F CT and cytology, 2F pulmonary note) show only suspicious imaging and nondiagnostic, atypical cytology. Dr. Nassar's note says the tissue diagnosis is not available to his office. The VATS biopsy report showing malignant mesothelioma (3F) is a photocopy the claimant submitted, so it is reference only. The DDS request to Mid-State Thoracic Surgery for the operative note and surgical pathology is still unanswered. Because the key finding is not confirmed by an agency-obtained source, the claim goes to regular review. Duration is not required for this condition."
+ }
+}

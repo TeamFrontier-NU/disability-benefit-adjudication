@@ -1,0 +1,94 @@
+{
+ "case_id": "x046",
+ "title": "Glioblastoma, IDH-wildtype, CNS WHO grade 4: neuropathology confirmed in the hospital discharge summary (results section, page 2) obtained by the DDS; MRI alone says only 'high-grade glioma'",
+ "claim_type": "concurrent",
+ "filing_date": "2026-10-05",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Tri-County Regional Medical Center",
+  "Volunteer Valley Cancer Institute",
+  "Millbrook Family Health Center"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_tri_county_regional_medical_center_recor",
+   "title": "Tri-County Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Tri-County Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D02_tri_county_regional_medical_center_recor.md",
+   "page_numbers": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D03_volunteer_valley_cancer_institute_record",
+   "title": "Volunteer Valley Cancer Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Volunteer Valley Cancer Institute",
+   "doc_date": "",
+   "file": "docs/D03_volunteer_valley_cancer_institute_record.md",
+   "page_numbers": [
+    6,
+    7
+   ],
+   "source_label": "DDS request (ERE)"
+  },
+  {
+   "doc_id": "D04_millbrook_family_health_center_records",
+   "title": "Millbrook Family Health Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Millbrook Family Health Center",
+   "doc_date": "",
+   "file": "docs/D04_millbrook_family_health_center_records.md",
+   "page_numbers": [
+    8,
+    9
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "10/05/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    10
+   ]
+  }
+ ]
+}

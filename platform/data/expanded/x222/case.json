@@ -1,0 +1,107 @@
+{
+ "case_id": "x222",
+ "title": "Complete spinal cord injury asserted only in a claimant-submitted letter; agency-obtained records show an incomplete (AIS C to D) injury with walking",
+ "claim_type": "ssdi",
+ "filing_date": "2026-03-25",
+ "case_set": "expanded-v2",
+ "listed_providers": [
+  "Tamarind Regional Medical Center",
+  "Tamarind Rehabilitation Institute",
+  "Palmetto Spine & Rehabilitation",
+  "Port Calloway Family Medicine"
+ ],
+ "prior_denial_months": null,
+ "documents": [
+  {
+   "doc_id": "D01_fast_track_screen_and_evidence_list",
+   "title": "Fast-track screen and evidence list",
+   "source_type": "application",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "",
+   "file": "docs/D01_fast_track_screen_and_evidence_list.md",
+   "page_numbers": [
+    1
+   ],
+   "source_label": "DDS worksheet"
+  },
+  {
+   "doc_id": "D02_palmetto_spine_rehabilitation_letter",
+   "title": "Palmetto Spine Rehabilitation letter",
+   "source_type": "third_party",
+   "received_via": "claimant",
+   "author": "",
+   "credential": "",
+   "provider": "PALMETTO SPINE & REHABILITATION",
+   "doc_date": "",
+   "file": "docs/D02_palmetto_spine_rehabilitation_letter.md",
+   "page_numbers": [
+    2
+   ],
+   "source_label": "Claimant-submitted (FO scan)"
+  },
+  {
+   "doc_id": "D03_tamarind_regional_medical_center_records",
+   "title": "Tamarind Regional Medical Center records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Tamarind Regional Medical Center",
+   "doc_date": "",
+   "file": "docs/D03_tamarind_regional_medical_center_records.md",
+   "page_numbers": [
+    3,
+    4
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D04_tamarind_rehabilitation_institute_record",
+   "title": "Tamarind Rehabilitation Institute records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "Tamarind Rehabilitation Institute",
+   "doc_date": "",
+   "file": "docs/D04_tamarind_rehabilitation_institute_record.md",
+   "page_numbers": [
+    5
+   ],
+   "source_label": "DDS request (Health IT)"
+  },
+  {
+   "doc_id": "D05_palmetto_spine_rehabilitation_records",
+   "title": "Palmetto Spine Rehabilitation records",
+   "source_type": "ams_record",
+   "received_via": "dds_request",
+   "author": "",
+   "credential": "",
+   "provider": "PALMETTO SPINE & REHABILITATION",
+   "doc_date": "",
+   "file": "docs/D05_palmetto_spine_rehabilitation_records.md",
+   "page_numbers": [
+    6,
+    7
+   ],
+   "source_label": "DDS request (fax)"
+  },
+  {
+   "doc_id": "D99_ssa3368",
+   "title": "SSA-3368 Disability Report extract",
+   "source_type": "claimant_form",
+   "received_via": "field_office",
+   "author": "",
+   "credential": "",
+   "provider": "",
+   "doc_date": "03/25/2026",
+   "file": "docs/D99_ssa3368.md",
+   "page_numbers": [
+    8
+   ]
+  }
+ ]
+}

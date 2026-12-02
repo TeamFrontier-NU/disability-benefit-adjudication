@@ -1,0 +1,35 @@
+{
+ "case_id": "x089",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "nonlisted",
+ "eligible": null,
+ "basis": "The records confirm moderate COPD (FEV1 55 to 58% predicted) with mild emphysema on CT, a real impairment but not a rule card fast-track condition. The 'emphysema' wording and QDD flag are not findings, and the CT shows no mass. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  3,
+  4
+ ],
+ "profile": "Moderate COPD (GOLD 2, FEV1 55% pre-bronchodilator, 58% post) with mild centrilobular emphysema on CT; no listed fast-track condition.",
+ "scenario": "N_nonlisted",
+ "difficulty": "easy",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show COPD, moderate, with no cancer, no resting hypoxemia and no oxygen use. COPD is not on the rule card fast-track list, even though the claimant's word is 'emphysema'."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "The records come from providers via ERE, but the condition does not qualify, so source does not decide the outcome."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "No listed condition is established; no duration rule applies."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (Exhibits 2F and 3F, received from Sabine Pulmonary through Electronic Records Express at DDS request) establish moderate COPD with mild emphysema. COPD is expressly not on the fast-track list. The low-dose CT showed no mass, no suspicious nodule and no adenopathy (Lung-RADS 1), so no lung cancer or other listed condition is suggested. The QDD selection reflects the claimant's allegation only and is not a finding. The claim goes to regular review."
+ }
+}

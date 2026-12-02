@@ -1,0 +1,35 @@
+{
+ "case_id": "x169",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "nsclc",
+ "eligible": null,
+ "basis": "Imaging alone (PET/CT) only suggested lung cancer. The Cedar Creek Regional pathology proves adenocarcinoma, a non-small cell type, in the subcarinal and right paratracheal nodes, so the cancer has spread beyond the hilar nodes. The oncology note adds that the tumor board considered it unresectable. Both records came directly from the providers, and NSCLC has no duration requirement, so the claim goes to fast-track review.",
+ "key_pages": [
+  5,
+  8
+ ],
+ "profile": "Non-small cell lung cancer (adenocarcinoma, RUL primary) with biopsy-proven metastases to ipsilateral mediastinal (station 4R) and subcarinal (station 7) lymph nodes, clinical stage IIIA (cT2a cN2 cM0), judged unresectable by multidisciplinary tumor board",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "EBUS-TBNA cytopathology shows metastatic adenocarcinoma (NSCLC) in stations 7 and 4R, i.e. spread beyond the hilar nodes (N2), and the oncology note records a tumor board conclusion that the disease is unresectable."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The pathology came from Cedar Creek Regional Hospital through Health IT and the staging/unresectability statement from Prairie Oncology through Electronic Records Express, both obtained directly by the DDS. No claimant-submitted material is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Non-small cell lung cancer has no waiting period once agency-obtained records confirm the condition."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "The CAL screen showed no match, but the rule card says the flag is not a finding. Rule card item 3 (NSCLC) needs pathology of NSCLC plus disease that is inoperable, unresectable, recurrent, or spread to or beyond the hilar nodes. Exhibit 2F is EBUS-TBNA cytopathology from Cedar Creek Regional Hospital, received by Health IT in answer to a DDS request, so it is an agency-obtained source. It confirms metastatic adenocarcinoma (non-small cell) of lung origin in the station 7 subcarinal and 4R paratracheal nodes. Immunohistochemistry (TTF-1+, napsin A+, p40-, synaptophysin-) excludes small cell differentiation. These mediastinal nodes lie beyond the hilar nodes. Exhibit 3F, also agency-obtained by Electronic Records Express, independently documents the 07/02/2026 tumor board finding: 'disease considered unresectable.' The 'tumor' allegation alone would not qualify, but the records establish the condition. The other alleged conditions (COPD, diabetes, hypertension) are not on the list and do not change the result. No waiting period applies to NSCLC. The unanswered urgent care and later oncology requests are not needed for the key finding. All three checks are met, so the claim goes to fast-track review."
+ }
+}

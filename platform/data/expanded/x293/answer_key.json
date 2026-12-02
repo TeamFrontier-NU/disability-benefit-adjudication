@@ -1,0 +1,36 @@
+{
+ "case_id": "x293",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "acute_leuk",
+ "eligible": null,
+ "basis": "The ED records the DDS obtained show blasts and suspect acute leukemia but say the diagnosis was not established there. The bone marrow result naming AML exists only in the claimant's own portal printout, and North Star has not yet sent its records. Under rule card v2 that key finding cannot be used, so the claim goes to regular review (which does not deny benefits) until the marrow pathology arrives from the hospital.",
+ "key_pages": [
+  3,
+  4,
+  5
+ ],
+ "profile": "Agency-obtained records show circulating blasts with marked leukocytosis, anemia and thrombocytopenia ('concerning for acute leukemia') and transfer to a tertiary center; the bone marrow diagnosis of AML appears only in a claimant-submitted portal printout.",
+ "scenario": "N_claimant_only",
+ "difficulty": "medium",
+ "failed_check": "source",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained ED records suggest acute leukemia but expressly do not establish the diagnosis; no agency-obtained bone marrow or blood pathology/flow cytometry diagnosing AML or ALL."
+ },
+ "source_check": {
+  "status": "not_met",
+  "reason": "The only document stating the marrow diagnosis (AML with mutated NPM1, blasts 74%) is a patient portal printout submitted by the claimant (reference only). The DDS request to North Star was answered 'records will follow' with nothing enclosed."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "Acute leukemia has no waiting period, but the condition is not confirmed by agency-obtained evidence, so duration is not reached."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The rule card requires bone marrow or blood pathology diagnosing AML/ALL. The only pathology showing AML with mutated NPM1 is Exhibit 2F, a patient-portal printout the claimant submitted, which is reference only. The agency-obtained ED record (1F) shows circulating blasts, but it states the diagnosis was not established there and that formal hematopathology and flow cytometry were unavailable. North Star's records office answered the DDS request with 'records will follow' and enclosed nothing (3F), so the request is still open. The key finding therefore depends on claimant-submitted material and an unanswered request, and the claim goes to regular review. The CAL flag reflects only the claimant's allegation."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "x102",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "gbm",
+ "eligible": null,
+ "basis": "The imaging and the surgeon's working impression suggest a high-grade glioma, but the only tissue sample was nondiagnostic and the surgeon states no tissue diagnosis exists. Rule card v2 needs neuropathology showing glioblastoma, so the claim goes to regular review. The scheduled repeat surgery could change this once its pathology is received.",
+ "key_pages": [
+  5
+ ],
+ "profile": "Right frontal ring-enhancing mass suspicious for high-grade glioma; stereotactic biopsy nondiagnostic for neoplasm; no neuropathology of glioblastoma in agency records",
+ "scenario": "N_suspected",
+ "difficulty": "medium",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Glioblastoma requires neuropathology (IDH-wildtype, WHO grade 4). MRI says only 'most consistent with high-grade glioma'; the 07/16/2026 biopsy was nondiagnostic and the surgeon states no tissue diagnosis has been established. Repeat surgery is only scheduled."
+ },
+ "source_check": {
+  "status": "not_applicable",
+  "reason": "Records were agency-obtained (HIT, ERE), but they do not contain the confirming finding; the neuro-oncology request is unanswered."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "No waiting period for glioblastoma once confirmed, but it is not confirmed."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "Rule 7 requires neuropathology of a biopsy or surgical specimen showing glioblastoma. The agency-obtained records (1F via Health IT, 2F via ERE) show an MRI read as most consistent with high-grade glioma, and imaging alone does not confirm the condition. The 07/14/2026 stereotactic biopsy was reported as NONDIAGNOSTIC for neoplasm. The neurosurgeon states that no tissue diagnosis has been established, and the differential still includes metastasis, abscess and tumefactive demyelination. A repeat craniotomy is scheduled for 10/08/2026. The request to the neuro-oncology group has not been answered. The CAL flag reflects only the claimant's allegation. The condition is not confirmed, so the claim goes to regular review. It can be reconsidered when the post-resection pathology is received."
+ }
+}

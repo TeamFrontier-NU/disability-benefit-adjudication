@@ -1,0 +1,35 @@
+{
+ "case_id": "x157",
+ "fast_track": false,
+ "expected_route": "regular review",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The records confirm a serious cauda equina injury from an L2 burst fracture, but it was incomplete from the start of the neurological exam record and has recovered to AIS D with LEMS 36/50, walking with crutches and an AFO. Rule card v2 requires complete loss of function in both legs, so the condition check fails even though the injury is over 3 months old and the records come from the agency. The claim goes to regular review, which does not deny benefits.",
+ "key_pages": [
+  2,
+  4
+ ],
+ "profile": "Cauda equina syndrome (nerve root injury) from an L2 burst fracture, initially AIS B with no leg movement, now incomplete (AIS C at rehab discharge, AIS D with LEMS 36/50 at the latest exam) with voluntary movement in every lower-extremity muscle group and walking with crutches and an AFO; not a complete spinal cord injury",
+ "scenario": "N_lookalike",
+ "difficulty": "hard",
+ "failed_check": "condition",
+ "condition_check": {
+  "status": "not_met",
+  "reason": "Agency-obtained records show an incomplete cauda equina injury with progressive motor recovery (LEMS 0 to 7 to 21 to 36/50), not AIS A and not complete loss of function in both legs. The early no-movement exam was a nerve root injury that later recovered."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The hospital, rehab and clinic records were obtained by the DDS (Health IT, ERE), but they do not confirm a complete injury. The portal MRI copy is claimant-submitted and does not state a complete injury either."
+ },
+ "duration_check": {
+  "status": "not_applicable",
+  "reason": "More than 3 months have passed since 09/13/2025, but the duration test only applies once complete loss of function in both legs is confirmed; the latest record shows voluntary leg movement."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": false,
+  "confidence": 5,
+  "rationale": "The agency-obtained records (1F, 2F, 3F) do not show complete loss of function in both legs. On admission the injury was AIS B, meaning incomplete. Motor return began on post-op day 4, and the injury was AIS C at both hospital and rehab discharge. The 04/14/2026 physiatry visit documents AIS D with voluntary movement in all lower-extremity muscle groups and household ambulation with crutches. This is an incomplete cauda equina injury, which the rule card lists as not confirming the condition. Because complete loss never lasted 3 months, the duration requirement also fails. The claimant's portal MRI note saying he was 'paralyzed' is reference only. The pending EMG is not needed for this decision. The CAL/QDD flag reflects the allegation only. The claim goes to regular review."
+ }
+}

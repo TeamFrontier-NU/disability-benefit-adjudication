@@ -1,0 +1,35 @@
+{
+ "case_id": "x180",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "hcc",
+ "eligible": null,
+ "basis": "The MRI obtained directly from the hospital reads the 2.6 cm segment 6 observation as LR-5, definitely HCC, and the hepatology records obtained by DDS show an AFP of 418.6 ng/mL and a diagnosis of HCC on noninvasive criteria. That meets the rule card's imaging-plus-AFP route, the records are agency-obtained, and no waiting period applies. The claimant's own words, the lack of a flag and the PCP's vague 'liver lesion' wording should not send this to regular review.",
+ "key_pages": [
+  5,
+  7
+ ],
+ "profile": "Hepatocellular carcinoma in HCV cirrhosis: solitary 2.6 cm segment 6 lesion on multiphase MRI 05/06/2026 read as LI-RADS LR-5 (definitely HCC), with AFP 418.6 ng/mL (markedly elevated), diagnosed by the hepatologist on noninvasive criteria; no biopsy.",
+ "scenario": "Y_buried",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Multiphase MRI read as LI-RADS LR-5 (definitely HCC) together with an elevated AFP of 418.6 ng/mL, which is the imaging-plus-AFP route in rule card v2 for hepatocellular carcinoma."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The MRI report was obtained by DDS from Riverside Regional Medical Center via Health IT, and the AFP and the hepatologist's diagnosis came by fax from Heartland Digestive & Liver in answer to the DDS request. No claimant-submitted evidence is needed."
+ },
+ "duration_check": {
+  "status": "not_required",
+  "reason": "Hepatocellular carcinoma has no waiting period once agency-obtained records confirm it."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Rule card condition 10 accepts CT/MRI read as diagnostic of HCC together with an elevated AFP. Both are in agency-obtained records. The 05/06/2026 multiphase MRI from Riverside (Exhibit 2F, Health IT, DDS request) reads the segment 6 lesion as 'LI-RADS category LR-5 (definitely HCC)'. Heartland hepatology (Exhibit 3F, fax answering a DDS request) documents AFP 418.6 ng/mL against a reference of < 8.3 and diagnoses HCC by noninvasive criteria. The LR-3 segment 2 nodule is separate and does not affect this finding. HCC has no waiting period. The automated screen's 'No match' reflects only the claimant's wording and is not a finding. The unanswered eye care request is not needed for the key finding."
+ }
+}

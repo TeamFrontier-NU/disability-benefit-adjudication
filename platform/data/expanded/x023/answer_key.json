@@ -1,0 +1,35 @@
+{
+ "case_id": "x023",
+ "fast_track": true,
+ "expected_route": "fast track",
+ "category": "sci",
+ "eligible": null,
+ "basis": "The rehab and SCI clinic records are all in staging language, but NLI T8, AIS A and LEMS 0/50 with absent sacral function means a complete injury with no leg motor or sensory function. The same classification is documented on 03/29, 04/07, 05/21 and 08/13/2026 in records the DDS obtained, so the loss has lasted more than 3 continuous months from 03/21/2026. Spasms, standing frame use and wheelchair independence do not change that, so the claim goes to fast-track review.",
+ "key_pages": [
+  3,
+  6
+ ],
+ "profile": "Traumatic T8 spinal cord injury, motor and sensory complete (ISNCSCI AIS A, LEMS 0/50, no sacral sparing), documented by inpatient, rehabilitation and SCI clinic examinations with no change from 03/29/2026 through 08/13/2026",
+ "scenario": "Y_jargon",
+ "difficulty": "hard",
+ "failed_check": null,
+ "condition_check": {
+  "status": "met",
+  "reason": "Agency-obtained exams record NLI T8, AIS A, LEMS 0/50 (R 0/25, L 0/25) with no sacral sparing (S4-5 LT/PP 0, DAP and VAC absent), meaning complete loss of motor and sensory function in both legs, even though the records never use the words 'complete loss of function'."
+ },
+ "source_check": {
+  "status": "met",
+  "reason": "The discharge summary, rehab discharge and SCI clinic note were obtained directly from the hospital and rehab institute via Health IT and Electronic Records Express."
+ },
+ "duration_check": {
+  "status": "met",
+  "reason": "Loss began with the injury on 03/21/2026; the latest agency-obtained exam on 08/13/2026 (about 21 weeks) shows classification unchanged from 03/29/2026, so well over 3 continuous months."
+ },
+ "style": "v3-realistic",
+ "blind_check": {
+  "agrees": true,
+  "blind_fast_track": true,
+  "confidence": 5,
+  "rationale": "Condition: the agency-obtained records document a complete spinal cord injury with total loss of leg function. The ORMC discharge summary (1F) records AIS A with LEMS 0/50 on the 03/29/2026 ISNCSCI exam after spinal shock resolved; the ED exam on 03/21/2026 already showed no lower-extremity motor activity. Gateway inpatient rehab (2F) and the outpatient SCI clinic (3F, 08/13/2026) confirm AIS A, LEMS 0/50, 0/5 in all lower-extremity key muscles and no sacral sparing. Source: all of these came to DDS directly (Health IT and Electronic Records Express, in answer to DDS requests). The spouse statement is reference only and is not relied on. The unanswered EMS and home health requests are not needed. Duration: complete loss began 03/21/2026 (and was formally graded 03/29/2026). The latest agency-obtained record, dated 08/13/2026, shows it unchanged, which is more than 3 continuous months. The automated screen's 'No match' does not prevent qualification."
+ }
+}
