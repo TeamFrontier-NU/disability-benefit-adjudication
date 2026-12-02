@@ -13,38 +13,50 @@ from .audit import arm_for
 
 CSS = """
 <style>
-:root{--ft:#0f766e;--ft-bg:#e6f4f1;--hq:#1d4ed8;--hq-bg:#e8eefc;--warn:#b45309;--warn-bg:#fdf3e3;
-      --bad:#b91c1c;--bad-bg:#fdecec;--muted:#5b6472;--line:#d9dee6;}
-.block-container{padding-top:1.6rem;max-width:1350px}
-.route{border-radius:10px;padding:14px 16px;margin:4px 0 10px 0;border:1px solid var(--line)}
-.route.ft{background:var(--ft-bg);border-color:#9fd3c9}
-.route.hq{background:var(--hq-bg);border-color:#b7c6f3}
-.route .big{font-size:1.25rem;font-weight:700}
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap');
+:root{--navy:#1a4480;--blue:#005ea2;--ink:#1b1b1b;--muted:#565c65;--line:#dfe1e2;--light:#f0f0f0;
+      --ft:#216e1f;--ft-bg:#ecf3ec;--hq:#1a4480;--hq-bg:#e8f0f8;--warn:#7a591a;--warn-bg:#faf3d1;
+      --bad:#b50909;--bad-bg:#f8e1de;--eval:#3d4551;}
+html,body,[class*="st-"]:not([data-testid="stIconMaterial"]),.stMarkdown,button,input,textarea,select{font-family:'Public Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.block-container{padding-top:3.2rem;max-width:1360px}
+h1{font-size:1.75rem!important;font-weight:700!important;color:var(--ink);padding-top:.2rem!important}
+h2{font-size:1.25rem!important}h3{font-size:1.1rem!important}
+h2,h3,h4{font-weight:700!important;color:var(--ink)}
+.stButton button,.stDownloadButton button,.stFormSubmitButton button{border-radius:4px}
+[data-testid="stSidebar"]{border-right:1px solid var(--line)}
+.gov-banner{background:var(--light);color:var(--muted);font-size:.78rem;padding:4px 12px;margin:0 0 0 0;border-bottom:1px solid var(--line)}
+.gov-head{display:flex;justify-content:space-between;align-items:flex-end;background:var(--navy);color:#fff;padding:12px 16px 10px 16px;margin:0 0 14px 0}
+.gov-head.eval{background:var(--eval)}
+.gov-head .agency{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;opacity:.85}
+.gov-head .app{font-size:1.2rem;font-weight:700}
+.gov-head .sect{font-size:.8rem;font-weight:600;border:1px solid rgba(255,255,255,.6);padding:2px 10px;border-radius:2px}
+.lead{color:var(--muted);margin:-6px 0 12px 0;font-size:.95rem}
+.route{border-radius:2px;padding:12px 16px;margin:4px 0 10px 0;border-left:6px solid var(--line);background:var(--light)}
+.route.ft{background:var(--ft-bg);border-left-color:var(--ft)}
+.route.hq{background:var(--hq-bg);border-left-color:var(--hq)}
+.route .big{font-size:1.15rem;font-weight:700}
 .route.ft .big{color:var(--ft)} .route.hq .big{color:var(--hq)}
-.route .small{color:var(--muted);font-size:.9rem;margin-top:4px}
-.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.78rem;margin:0 4px 3px 0;border:1px solid var(--line);background:#fff}
-.chip.ok{border-color:#9fd3c9;background:var(--ft-bg);color:var(--ft)}
-.chip.no{border-color:#f3c0c0;background:var(--bad-bg);color:var(--bad)}
-.chip.warn{border-color:#f0d3a3;background:var(--warn-bg);color:var(--warn)}
-.chip.hq{border-color:#b7c6f3;background:var(--hq-bg);color:var(--hq)}
-.crit{padding:6px 0;border-bottom:1px solid #eef1f5}
+.route .small{color:var(--muted);font-size:.88rem;margin-top:4px}
+.chip{display:inline-block;padding:1px 8px;border-radius:2px;font-size:.76rem;margin:0 4px 3px 0;border:1px solid var(--line);background:#fff}
+.chip.ok{border-color:#a3c9a1;background:var(--ft-bg);color:var(--ft)}
+.chip.no{border-color:#e8b4ad;background:var(--bad-bg);color:var(--bad)}
+.chip.warn{border-color:#e5d08a;background:var(--warn-bg);color:var(--warn)}
+.chip.hq{border-color:#a9c1de;background:var(--hq-bg);color:var(--hq)}
+.crit{padding:6px 0;border-bottom:1px solid var(--line)}
 .crit:last-child{border-bottom:none}
-.quote{font-family:Georgia,serif;font-size:.92rem;background:#fafbfc;border-left:3px solid var(--line);padding:4px 8px;margin:4px 0}
-.quote.ok{border-left-color:var(--ft)} .quote.claimant{border-left-color:var(--warn)} .quote.bad{border-left-color:var(--bad)}
-.doc{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;white-space:pre-wrap;line-height:1.45;
-     background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;max-height:640px;overflow-y:auto}
-.doc .pg{display:block;color:var(--muted);font-size:.75rem;border-top:1px dashed var(--line);margin:10px 0 4px 0;padding-top:4px}
-mark.m-ok{background:#c8ebe3;padding:0 1px} mark.m-cl{background:#fde7b6;padding:0 1px} mark.m-tp{background:#f9cccc;padding:0 1px}
-.kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
-.kpi .v{font-size:1.35rem;font-weight:700} .kpi .l{color:var(--muted);font-size:.82rem}
-.note{border-radius:8px;padding:8px 10px;margin:6px 0;font-size:.9rem}
-.note.block{background:var(--bad-bg);border:1px solid #f3c0c0}
-.note.warn{background:var(--warn-bg);border:1px solid #f0d3a3}
-.note.info{background:#f4f6f9;border:1px solid var(--line)}
-.legend span{margin-right:12px;font-size:.8rem}
-@media (prefers-color-scheme: dark){
- .route.ft,.route.hq,.kpi,.doc,.chip,.quote,.note.info{background:transparent}
-}
+.quote{font-family:'Merriweather',Georgia,serif;font-size:.9rem;background:#fafafa;border-left:3px solid var(--line);padding:4px 8px;margin:4px 0}
+.quote.ok{border-left-color:var(--ft)} .quote.claimant{border-left-color:#c2850c} .quote.bad{border-left-color:var(--bad)}
+.doc{font-family:'Roboto Mono',ui-monospace,Menlo,Consolas,monospace;font-size:.8rem;white-space:pre-wrap;line-height:1.45;
+     background:#fff;border:1px solid var(--line);border-radius:2px;padding:12px 14px;max-height:640px;overflow-y:auto}
+.doc .pg{display:block;color:var(--muted);font-size:.72rem;border-top:1px dashed var(--line);margin:10px 0 4px 0;padding-top:4px}
+mark.m-ok{background:#c7e3c5;padding:0 1px} mark.m-cl{background:#fbe3a6;padding:0 1px} mark.m-tp{background:#f4c4bd;padding:0 1px}
+.kpi{border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:2px;padding:10px 12px;background:#fff}
+.kpi .v{font-size:1.35rem;font-weight:700} .kpi .l{color:var(--muted);font-size:.8rem}
+.note{border-radius:2px;padding:8px 10px;margin:6px 0;font-size:.88rem;border-left:4px solid var(--line)}
+.note.block{background:var(--bad-bg);border-left-color:var(--bad)}
+.note.warn{background:var(--warn-bg);border-left-color:#c2850c}
+.note.info{background:var(--light);border-left-color:var(--muted)}
+.legend span{margin-right:12px;font-size:.78rem}
 </style>
 """
 
@@ -66,9 +78,21 @@ RULE_PLAIN = {
 }
 
 
-def setup(title: str):
+SECTIONS = {"workspace": ("Claims workspace", ""), "evaluation": ("Evaluation module", "eval")}
+
+
+def setup(title: str, section: str = "workspace", lead: str = ""):
+    """Every page: the prototype banner, the agency header with the section label, the page title."""
+    name, cls = SECTIONS[section]
     st.markdown(CSS, unsafe_allow_html=True)
+    st.markdown('<div class="gov-banner">Prototype for demonstration. Not an official government system. '
+                'All claims shown are simulated.</div>'
+                f'<div class="gov-head {cls}"><div><div class="agency">Disability Determination Services &middot; '
+                f'Initial adult claims</div><div class="app">Fast-Track Screening Desk</div></div>'
+                f'<div class="sect">{name}</div></div>', unsafe_allow_html=True)
     st.title(title)
+    if lead:
+        st.markdown(f'<div class="lead">{html.escape(lead)}</div>', unsafe_allow_html=True)
 
 
 def examiner() -> str:

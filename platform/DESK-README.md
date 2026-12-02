@@ -9,19 +9,31 @@ Claim folder ─► Collect ─► AI reads ─► Code verifies ─► SSA rule
 (SSA-16, 3368,  exhibit     checklist,   quote on page,   11.08, 13.14,  fast track or     EN / ES / ZH
  827, records)  stamps      quote+page   who wrote it     CAL x12, SCI   regular review
                                          and how it came                 (never a denial)
-                       ▲ blind arm (10%): AI hidden until the examiner decides ── Oversight: experiment,
+                       ▲ blind arm (10%): AI hidden until the examiner decides ── Evaluation module: experiment,
                          second-examiner audit (20% of fast tracks)              audit, equity, validation
 ```
 
-## Who uses which page
+## Two sections
+
+The concept and illustrations are in the presentation slides; the product only holds what users do.
+
+**Claims workspace** (real use, navy header)
 
 | User | Page | What they do |
 | --- | --- | --- |
-| DDS examiner | **Case queue**, **Review a case** | Open a claim, check the AI's quotes against the highlighted records, sign fast track or regular review |
-| Intake staff / examiner | **Add a claim folder** | Upload PDFs or a zip, or type a document in; check who wrote each record and how it arrived |
-| Claimant | **Claimant notice** | A plain-language letter in English, Spanish or Chinese, issued after the examiner signs |
-| Quality and policy staff | **Oversight and audit** | Built-in blind vs. assisted experiment, second-examiner audit queue, equity splits, AI-only validation, pilot results |
-| Anyone | **How it works** | Method, closest existing products and the differences, safeguards, limits |
+| DDS examiner | **Work queue**, **Case review** | Open a claim, check the AI's quotes against the highlighted records, sign fast track or regular review |
+| Intake staff | **New claim folder** | Upload PDFs or a zip, or type a document in; check who wrote each record and how it arrived |
+| Claimant | **Claimant notices** | Plain-language letter in English, Spanish or Chinese, issued after the examiner signs |
+| Supervisor / quality staff | **Quality review** | Second-examiner audit of fast tracks, fairness check by group, decision log and CSV export |
+
+**Evaluation module** (testing, gray header)
+
+| Page | What it shows |
+| --- | --- |
+| **Blind vs. assisted** | The built-in randomized experiment on live decisions (accuracy and time, 95% CIs) |
+| **AI validation** | The AI alone on every case with a reference answer |
+| **Pilot study** | The pre-launch randomized study: results, robustness, limits |
+| **Study settings** | Blind share, audit share, whether reference cases enter the draw, reset |
 
 ## Run it
 
@@ -59,7 +71,7 @@ and refuses the simulated test set.
 New app from this repository and branch, main file **`platform/Desk.py`**, Python 3.12. Secrets (optional):
 `GOOGLE_API_KEY` and/or `ANTHROPIC_API_KEY`, and `LIVE_PASSCODE`. Set a budget alert first. Open the link about
 10 minutes before presenting; a free app sleeps when unused. On a free host the decision log resets when the app
-restarts: download it from Oversight → Settings and data.
+restarts: download it from Quality review → Decision log.
 
 ## The built-in evaluation
 
