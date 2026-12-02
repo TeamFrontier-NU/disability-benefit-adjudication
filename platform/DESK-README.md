@@ -95,7 +95,7 @@ restarts: download it from Quality review → Decision log.
 | `desk_views/` | The six pages |
 | `desk/efolder.py` | Builds a case from a claim folder; reads exhibit stamps and the exhibit list |
 | `desk/library.py` | Case sources: study folders, simulated library, expanded set, uploads |
-| `data/expanded/` | The 200 expanded synthetic claims (88 fast track, 112 regular review), copied from project files `05-expanded-cases/platform-format`. The desk shows the claimant's name, not the generator's title, and shows the reference answer only after a signed decision. No AI readings are recorded for them yet, so in replay mode they sit in the human queue. |
+| `data/expanded/` | The 200 expanded synthetic claims (88 fast track, 112 regular review), copied from project files `05-expanded-cases/platform-format`. The desk shows the claimant's name, not the generator's title, and shows the reference answer only after a signed decision. Claude (claude-sonnet-5-5, rule card v2) readings for all 200 are recorded in `results/desk_cache/`; in replay mode the routes match the answer key on 198 of 200 (missed fast tracks x185 and x208, no wrong fast tracks). |
 | `desk/engine.py` | Reader modes, the locked pipeline, the desk's extra checks, fail-safe routing |
 | `desk/audit.py` | Random draws and the statistics |
 | `desk/store.py` | SQLite decision and audit log (`data/desk.db`, not committed) |
