@@ -1,0 +1,194 @@
+{
+  "case_id": "C4",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:57:44+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "He has a complete spinal cord injury with complete loss of movement in both lower extremities.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - can't move my legs",
+        "quote": "Spinal cord injury - can't move my legs",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D05",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back problems - bulging disc, arthritis",
+        "quote": "Back problems - bulging disc, arthritis",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D05",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Depression",
+        "quote": "Depression",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D05",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "High blood pressure",
+        "quote": "High blood pressure",
+        "page": 10,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D05",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Former delivery driver, not working since 03/2026.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-15",
+        "quote": "Arrival:\n08/15/2026 21:37",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-05-07",
+        "quote": "Visit:\n05/07/2026 09:15",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: ED exam shows full strength and independent ambulation, no spinal cord deficit",
+        "quote": "Strength 5/5 bilateral hip flexion, knee ext/flex, ankle DF/PF, EHL.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: ED exam shows claimant walking without assistive device, contradicting wheelchair-bound/complete loss of leg movement",
+        "quote": "Gait: ambulates independently in department without assistive device, slightly antalgic.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: PCP exam 05/07/2026 shows normal strength and gait",
+        "quote": "Neuro: LE strength 5/5 bilat, sensation intact, reflexes 2+ symmetric. SLR neg bilat. Gait normal, able to heel and toe walk.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: neurology office has no records for claimant, so the letter's author and treatment are unverified",
+        "quote": "[X] No records found for the dates of service requested.",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_3F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: claimant-submitted neurologist letter states complete SCI, but no exam, imaging or treating records support it and contemporaneous records show normal strength and walking",
+        "quote": "He has a complete spinal cord injury with complete loss of movement in both lower extremities.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: chronic lumbar degenerative disc disease, not spinal cord injury",
+        "quote": "Chronic low back pain with lumbar DDD L4-5, no radiculopathy on exam (M51.36).",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "He has a complete spinal cord injury with complete loss of movement in both lower extremities.",
+        "page": 2,
+        "why": "Neurologist letter (claimant-submitted) states complete SCI with complete loss of leg movement; unverified by records.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "I use a wheelchair and a cane. My wife has to help me with everything. My neurologist will send a letter.",
+        "page": 20,
+        "why": "Claimant's own statement of severe functional limitation.",
+        "verified": true,
+        "source_type": "claimant_form"
+      }
+    ],
+    "missing_evidence": [
+      "Actual treatment records, exam notes, and EMG/nerve conduction studies from North Point Neurology (office reports no records found; verify Dr. Castellano and any other name used)",
+      "MRI of the spine documenting spinal cord injury and its cause/date",
+      "Documentation of ASIA/AIS grade and serial motor exams showing complete loss for at least 3 continuous months",
+      "Records explaining the discrepancy between the letter and the 08/2026 ED and 05/2026 PCP exams showing 5/5 strength and normal ambulation",
+      "Verification of the letter's authenticity directly from Dr. Castellano",
+      "Any records of wheelchair or durable medical equipment prescriptions, or hospitalization or rehab for a spinal injury",
+      "Records for the lumbar spine X-ray 03/2026 and any other imaging listed on SSA-3368"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.822678804397583,
+    "input_tokens": 27954,
+    "output_tokens": 1386
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "case_id": "C6",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:58:00+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "METASTATIC SMALL CELL CARCINOMA.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "These findings are diagnostic of small cell carcinoma (high-grade neuroendocrine carcinoma, small cell type).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "this is consistent with metastasis from a primary small cell lung carcinoma.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-28",
+        "quote": "Exam date:",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-09",
+        "quote": "Visit:\n09/09/2026 13:40",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-09",
+        "quote": "Visit:\n01/09/2026",
+        "page": 6,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D04_3F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "02/02/2026 stopped working (staff accountant).",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Not working.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "earnings_above_sga",
+        "value": "no",
+        "quote": "Item 22(a): Sick leave paid 02/2026, then employer short-term disability (private insurance) 02/16/2026 - 07/31/2026, about $14,900 total.",
+        "page": 26,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D06",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - stage 4, spread to liver",
+        "quote": "Lung cancer - stage 4, spread to liver",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Chemotherapy side effects - very tired, nausea, low blood count",
+        "quote": "Chemotherapy side effects - very tired, nausea, low blood count",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Thyroid problem from immunotherapy",
+        "quote": "Thyroid problem from immunotherapy",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Weight loss",
+        "quote": "Weight loss",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "small cell lung cancer, extensive stage",
+        "quote": "3.A: The cancer is small cell type. I was told it is \"extensive stage\" and cannot be cured.",
+        "page": 20,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D05",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: CT alone, before biopsy, only highly suspicious for primary bronchogenic carcinoma and metastases, not pathology",
+        "quote": "4.8 cm right hilar mass with bulky ipsilateral mediastinal and subcarinal adenopathy, highly suspicious for primary bronchogenic carcinoma.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "METASTATIC SMALL CELL CARCINOMA.",
+        "page": 3,
+        "why": "Liver core biopsy pathology diagnosing small cell carcinoma",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Immunoprofile supports a pulmonary primary in the appropriate clinical and radiologic setting (see comment).",
+        "page": 3,
+        "why": "Pathology supports lung origin",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Extensive-stage small cell lung cancer (C34.01 / C78.7), biopsy-proven (liver core bx, Mercy Valley MS26-01944, 02/05/2026).",
+        "page": 4,
+        "why": "Treating oncologist confirms biopsy-proven extensive-stage SCLC",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "08/24/2026 CT C/A/P: progression in liver (new lesions, segment 7 lesion 3.4 -> 4.6 cm), stable thoracic disease.",
+        "page": 4,
+        "why": "Ongoing progression on treatment",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Goals of care: discussed prognosis (incurable; median survival with 2L therapy measured in months).",
+        "page": 5,
+        "why": "Incurable disease with poor prognosis",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "She is not able to return to work.",
+        "page": 5,
+        "why": "Oncologist opinion on work inability",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Westgate Urgent Care records (request unanswered)",
+      "Dr. Desai primary care records",
+      "Chest radiograph report 01/16/2026",
+      "Oncology records 02/2026-08/2026 (chemo, CT 04/2026 and 08/2026 reports, MRI brain 02/10/2026)",
+      "Employer/payroll verification of earnings after 02/02/2026 and short-term disability records"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.671959638595581,
+    "input_tokens": 30424,
+    "output_tokens": 1461
+  }
+}

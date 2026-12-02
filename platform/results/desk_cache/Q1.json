@@ -1,0 +1,129 @@
+{
+  "case_id": "Q1",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:58:07+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer (specialist said small cell)",
+        "quote": "Lung cancer (specialist said small cell)",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Cough, weight loss",
+        "quote": "Cough, weight loss",
+        "page": 1,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D01",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-09-05",
+        "quote": "Visit:\n09/05/2026 11:15",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc: oncologist letter states small cell lung cancer diagnosis but is not a pathology report; claimant-submitted, no pathology findings",
+        "quote": "Diagnosis: small cell lung cancer.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "lookalike",
+        "value": "sclc/nsclc: CT mass with mediastinal lymphadenopathy concerning for lung cancer; pathology not yet received, cell type unknown",
+        "quote": "The CT showed a mass in the lung with enlarged mediastinal lymph nodes, concerning for lung cancer.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Because of my condition(s).",
+        "page": 7,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "earnings_above_sga",
+        "value": "no",
+        "quote": "Since the date in 4.D. above, have you had earnings greater than $1,550 before tax in any month?",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "3.9 cm left hilar mass with mediastinal lymphadenopathy.",
+        "page": 2,
+        "why": "Imaging shows a lung mass with nodal spread beyond the hilum, suggesting advanced lung cancer, though the cell type is not confirmed.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "EBUS-guided biopsy of a subcarinal node done 08/29/2026 at the university hospital.",
+        "page": 2,
+        "why": "Tissue was obtained, so a pathology report should exist and can be requested.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Diagnosis: small cell lung cancer.",
+        "page": 3,
+        "why": "Treating oncologist states the diagnosis, but pathology is needed.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "The above patient is unable to work and will be starting treatment.",
+        "page": 3,
+        "why": "Oncologist says the claimant is unable to work and will start treatment.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Pathology report of the 08/29/2026 EBUS subcarinal node biopsy from the university hospital",
+      "Bayside Cancer Specialists treatment records (Dr. Haddad) including pathology and staging, requested directly by DDS",
+      "CT chest report 08/25/2026 from Bayside Imaging",
+      "PET-CT and brain MRI results",
+      "Oncology consultation note with staging and treatment plan"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.3533384799957275,
+    "input_tokens": 23850,
+    "output_tokens": 887
+  }
+}

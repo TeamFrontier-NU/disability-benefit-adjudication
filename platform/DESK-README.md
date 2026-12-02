@@ -1,0 +1,90 @@
+# Frontier Fast-Track Desk (final product)
+
+An examiner desk for the first screen of initial adult SSI/SSDI disability claims, built on the same locked
+pipeline (`fasttrack/`) that the evaluation tested. Team 06 · Frontier · SEL_POL 425 · Fall 2026.
+**Every case in this build is simulated.**
+
+```
+Claim folder ─► Collect ─► AI reads ─► Code verifies ─► SSA rules ─► Examiner signs ─► Claimant notice
+(SSA-16, 3368,  exhibit     checklist,   quote on page,   11.08, 13.14,  fast track or     EN / ES / ZH
+ 827, records)  stamps      quote+page   who wrote it     CAL x12, SCI   regular review
+                                         and how it came                 (never a denial)
+                       ▲ blind arm (10%): AI hidden until the examiner decides ── Oversight: experiment,
+                         second-examiner audit (20% of fast tracks)              audit, equity, validation
+```
+
+## Who uses which page
+
+| User | Page | What they do |
+| --- | --- | --- |
+| DDS examiner | **Case queue**, **Review a case** | Open a claim, check the AI's quotes against the highlighted records, sign fast track or regular review |
+| Intake staff / examiner | **Add a claim folder** | Upload PDFs or a zip, or type a document in; check who wrote each record and how it arrived |
+| Claimant | **Claimant notice** | A plain-language letter in English, Spanish or Chinese, issued after the examiner signs |
+| Quality and policy staff | **Oversight and audit** | Built-in blind vs. assisted experiment, second-examiner audit queue, equity splits, AI-only validation, pilot results |
+| Anyone | **How it works** | Method, closest existing products and the differences, safeguards, limits |
+
+## Run it
+
+```bash
+cd platform
+pip install -r requirements.txt
+streamlit run Desk.py            # http://localhost:8501
+```
+
+The old presentation app (`Frontier.py`) and examiner panel (`app.py`) still work and are unchanged.
+
+### AI reader
+
+- **Recorded reading** (default): replays what the model returned earlier, through the same checks and rules.
+  No key, no cost, works with Wi-Fi off. The demo, calibration and stress cases are recorded already (Gemini 3.7 Flash, Nov 5).
+- **Live reading**: appears in the sidebar when a key is set (`GOOGLE_API_KEY` for Gemini 3.7 Flash, the locked
+  reader of the evaluation; `ANTHROPIC_API_KEY` for Claude). If `LIVE_PASSCODE` is also set, live reading needs the passcode.
+- Anything that goes wrong (no recording, no key, network down, a refusal, an unreadable file) sends the case to the
+  human queue with the reason shown. The desk never shows an error page instead of a case.
+
+### Record the study cases once (needs a key, about 10 to 30 cents)
+
+```bash
+cd platform
+export GOOGLE_API_KEY=...                         # or ANTHROPIC_API_KEY=... with --reader claude
+python scripts/record_desk_readings.py --reader gemini
+git add results/desk_cache && git commit -m "Record desk readings"
+```
+
+It reads C1-C6, T1, Q1, Q2 (and the expanded cases if present), prints whether each route matches the expert key,
+and refuses the simulated test set.
+
+## Deploy (Streamlit Community Cloud)
+
+New app from this repository and branch, main file **`platform/Desk.py`**, Python 3.12. Secrets (optional):
+`GOOGLE_API_KEY` and/or `ANTHROPIC_API_KEY`, and `LIVE_PASSCODE`. Set a budget alert first. Open the link about
+10 minutes before presenting; a free app sleeps when unused. On a free host the decision log resets when the app
+restarts: download it from Oversight → Settings and data.
+
+## The built-in evaluation
+
+- **Blind arm.** A hash of the case id and a secret salt sends 10% of new claims to blind review: the examiner
+  decides with the AI hidden, then sees it. Blind vs. assisted is a running randomized experiment on accuracy
+  (against a reference key where one exists), time, and fast-track share, with 95% CIs (Wilson, Newcombe, Welch on log time).
+  Reference cases (study, training, simulated) are always assisted unless Settings says otherwise.
+- **Audit.** 20% of signed fast tracks are drawn for a second examiner; their agreement rate estimates precision
+  against the 95% target. The auditor must be a different examiner.
+- **Equity.** Fast-track share and AI-examiner agreement by condition group and by the claimant's language.
+- **Validation.** The AI alone on every labeled case in the library (calibration and stress cases were used to set
+  the tool up, so they are not an independent test).
+- **Pilot.** The participant study (sessions Nov 19-20, final export Dec 2: 27 people, 81 answers in the main analysis), from `desk/data/pilot_summary.json`, written by
+  the evaluation analysis in `04-evaluation/12-final-analysis/`.
+
+## Files
+
+| Path | What |
+| --- | --- |
+| `Desk.py` | Entry point and sidebar |
+| `desk_views/` | The six pages |
+| `desk/efolder.py` | Builds a case from a claim folder; reads exhibit stamps and the exhibit list |
+| `desk/library.py` | Case sources: study folders, simulated library, expanded set, uploads |
+| `desk/engine.py` | Reader modes, the locked pipeline, the desk's extra checks, fail-safe routing |
+| `desk/audit.py` | Random draws and the statistics |
+| `desk/store.py` | SQLite decision and audit log (`data/desk.db`, not committed) |
+| `desk/notice.py` | Claimant notice templates (EN / ES / ZH) |
+| `scripts/record_desk_readings.py` | Record AI readings for replay |

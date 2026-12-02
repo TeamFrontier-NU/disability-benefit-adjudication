@@ -19,3 +19,5 @@ platform/blind-check/
 # Test set: case files are committed, answer keys and results are not (pre-registered test, run once after OSF).
 platform/data/simulated/test-*/answer_key.json
 platform/results/test_*
+platform/data/desk.db
+platform/data/desk_imports/

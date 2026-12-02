@@ -1,0 +1,91 @@
+{
+  "case_id": "Q2",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:58:11+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sclc.pathology",
+        "value": "yes",
+        "quote": "RIGHT UPPER LOBE, CORE BIOPSY: SMALL CELL CARCINOMA (small cell lung cancer).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-06",
+        "quote": "Collected:\n10/06/2026",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Lung cancer - small cell",
+        "quote": "Lung cancer - small cell",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Shortness of breath",
+        "quote": "Shortness of breath",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "yes",
+        "quote": "FreshWay Market, Oakton IL",
+        "page": 20,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D04",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "RIGHT UPPER LOBE, CORE BIOPSY: SMALL CELL CARCINOMA (small cell lung cancer).",
+        "page": 2,
+        "why": "Biopsy pathology report states small cell carcinoma of the lung, matching the SCLC rule.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Positive for synaptophysin, INSM1 and TTF-1; Ki-67 about 85%.",
+        "page": 2,
+        "why": "Immunohistochemistry supports the small cell lung cancer diagnosis.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Work activity and earnings verification: the SSA-16 lists employment at FreshWay Market ending 10/2026 and earnings so far this year of $20,000; whether the claimant is still working and whether earnings are above SGA is unclear",
+      "Oncology treatment notes, staging and imaging (CT chest/PET) for the lung cancer",
+      "Treating physician records documenting symptoms and function (shortness of breath)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 4.630199909210205,
+    "input_tokens": 23388,
+    "output_tokens": 588
+  }
+}

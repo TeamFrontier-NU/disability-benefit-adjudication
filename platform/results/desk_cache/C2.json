@@ -1,0 +1,177 @@
+{
+  "case_id": "C2",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:57:24+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "alleged_condition",
+        "value": "Spinal injury - herniated / slipped disc in lower back",
+        "quote": "Spinal injury - herniated / slipped disc in lower back",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Sciatica - right leg",
+        "quote": "Sciatica - right leg",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Acid reflux",
+        "quote": "Acid reflux",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-02",
+        "quote": "Visit:\n10/02/2026 10:40",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-14",
+        "quote": "Visit:\n10/14/2026 09:20",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-10-09",
+        "quote": "Exam date:\n10/09/2026",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "lookalike",
+        "value": "sci: herniated disc / nerve root contact on MRI only; no spinal cord injury and no loss of leg function",
+        "quote": "L5-S1 right paracentral disc extrusion contacting and mildly displacing the traversing right S1 nerve root.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: exam shows full leg strength, not complete loss of function in both legs",
+        "quote": "Neuro: Strength 5/5 throughout bilat LE incl. EHL and plantarflexion (10 single-leg heel raises R and L).",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: normal strength and gait at first visit, no leg weakness",
+        "quote": "Neuro: Strength 5/5 bilat LE (hip flexion, knee ext, DF, PF, EHL).",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: no deficit on clinical exam; no radiculopathy",
+        "quote": "Clinical exam without radiculopathy or deficit.",
+        "page": 3,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "contradiction",
+        "value": "sci: conus terminates at L1 with normal signal, no cord injury on MRI",
+        "quote": "Conus: Terminates at L1, normal signal.",
+        "page": 4,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": false,
+        "drop_reason": "record not received from a listed provider (provenance check)"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Works as maintenance supervisor at apartment complex, has been off since 10/01.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "L5-S1 right paracentral disc extrusion contacting and mildly displacing the traversing right S1 nerve root.",
+        "page": 4,
+        "why": "MRI-documented disc extrusion with nerve root contact supports a real back impairment, though not a fast-track condition.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Return to work: light duty, no lifting > 25 lb x 4 weeks, then advance.",
+        "page": 3,
+        "why": "Documents work restrictions from the back condition.",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Work note off 10/01-10/09.",
+        "page": 2,
+        "why": "Shows the claimant stopped work after the injury.",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "QuickCare Urgent Care records (requested 10/28/2026, no response), including X-rays and the MRI order",
+      "Any neurology or spine specialist evaluation",
+      "Physical therapy records (starting November 2026)",
+      "Follow-up Westside Family Clinic notes after 10/14/2026 showing course and function",
+      "Any documentation of spinal cord injury with complete loss of leg function (none in file)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 8.513962030410767,
+    "input_tokens": 26695,
+    "output_tokens": 1107
+  }
+}

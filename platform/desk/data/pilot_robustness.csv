@@ -1,0 +1,7 @@
+sample,acc_diff_pp,acc_lo,acc_hi,acc_p,time_diff_pct,time_p,answers,people
+All answers (main),24.8,4.6,45.0,0.016,-24.9,0.266,81,27
+Drop answers < 10 s,25.2,0.4,50.0,0.047,-29.2,0.104,63,25
+Drop answers < 15 s,9.7,-19.5,38.9,0.514,-8.7,0.614,46,23
+Drop 4 all-fast people,20.7,-2.2,43.5,0.077,-26.8,0.141,69,23
+Add back 3 excluded,21.4,2.7,40.1,0.025,-14.9,0.542,90,30
+Only answers that opened records,-4.3,-49.3,40.6,0.85,-22.1,0.255,34,17

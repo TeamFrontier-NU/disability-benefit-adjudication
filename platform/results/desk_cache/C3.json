@@ -1,0 +1,243 @@
+{
+  "case_id": "C3",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:57:34+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "T10 burst fracture with retropulsion and complete spinal cord injury, neurologic level T10, ASIA Impairment Scale (AIS) A (S14.111A, S22.072A)",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "NLI T10. AIS A - unchanged. No motor function in any lower extremity muscle group bilaterally.",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "ASIA Impairment Scale A, unchanged from admission.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-01-08",
+        "quote": "He had immediate loss of movement and sensation in both lower extremities.",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-06-18",
+        "quote": "Neuro exam unchanged from rehab discharge; no lower extremity motor or sensory recovery.",
+        "page": 10,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-08",
+        "quote": "Admit:\n01/08/2026 18:52",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-01-12",
+        "quote": "DATE OF ADMISSION: 01/12/2026",
+        "page": 5,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-02-20",
+        "quote": "ADMISSION DATE: 01/12/2026 DISCHARGE DATE: 02/20/2026 LENGTH OF STAY: 39 days.",
+        "page": 7,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-06-18",
+        "quote": "Visit:\n06/18/2026 10:30",
+        "page": 9,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D03_2F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Claimant states he was injured in a car accident 01/08/2026 and has not worked since.",
+        "page": 30,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D05",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "earnings_above_sga",
+        "value": "no",
+        "quote": "Claimant states he was injured in a car accident 01/08/2026 and has not worked since.",
+        "page": 30,
+        "verified": true,
+        "source_type": "application",
+        "doc_id": "D05",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - paralyzed from the waist down",
+        "quote": "Spinal cord injury - paralyzed from the waist down",
+        "page": 14,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Broken back (T10)",
+        "quote": "Broken back (T10) - rods and screws put in",
+        "page": 14,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bladder and bowel problems",
+        "quote": "Bladder and bowel problems (have to use catheter)",
+        "page": 14,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Bad muscle spasms in legs",
+        "quote": "Bad muscle spasms in legs",
+        "page": 14,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Depression",
+        "quote": "Depression",
+        "page": 14,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D04",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Repeat ISNCSCI exam on 01/10/2026 after return of bulbocavernosus reflex: motor level T10 bilaterally, sensory level T10 bilaterally, no sacral sparing",
+        "page": 2,
+        "why": "Hospital exam after spinal shock resolved shows complete injury, AIS A, LEMS 0/50",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Traumatic T10 complete paraplegia, AIS A, status post T8-T12 fusion and decompression 01/08/2026.",
+        "page": 6,
+        "why": "Physiatrist diagnosis of complete paraplegia at rehab admission",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Poor for return of lower extremity motor function, given a complete injury unchanged at 6 weeks.",
+        "page": 8,
+        "why": "Complete injury persisted at 6 weeks",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Traumatic T10 complete paraplegia (AIS A), 5+ months post injury (01/08/2026).",
+        "page": 10,
+        "why": "Complete loss documented over 5 months after injury, exceeding 3 continuous months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No motor function in any lower extremity muscle group bilaterally.",
+        "page": 9,
+        "why": "ISNCSCI exam on 06/18/2026 confirms no leg motor function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "Further recovery of LE function not expected.",
+        "page": 10,
+        "why": "Treating physician expects no recovery",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Records from Lakeport Urgent Care (requested 07/22/2026, no response)",
+      "Records from Harbor Home Health (requested 07/22/2026, no response)",
+      "Lakeport Memorial follow-up records after discharge (claimant reports treatment through 03/2026, neurosurgery 6-week post-op visit with Dr. Feld)",
+      "Records of any SCI clinic visit after 06/18/2026 (next appointment 12/2026)",
+      "Full separate imaging reports (CT/MRI T-spine) and operative report",
+      "Inpatient rehab therapy notes between 02/18/2026 and discharge, and home health PT/OT notes 02/2026-04/2026"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 9.850367784500122,
+    "input_tokens": 34465,
+    "output_tokens": 1632
+  }
+}

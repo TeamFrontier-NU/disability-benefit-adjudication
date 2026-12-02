@@ -1,0 +1,140 @@
+{
+  "case_id": "T1",
+  "model": "claude-sonnet-5-5",
+  "ruleset": "v2",
+  "recorded_at": "2026-12-02T08:58:18+00:00",
+  "read": {
+    "items": [
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "Spinal cord injury on 04/10/2026, complete (AIS A), with complete loss of function in both legs.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.complete_loss",
+        "value": "yes",
+        "quote": "UEMS 50/50. LEMS 0/50.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.loss_start_date",
+        "value": "2026-04-10",
+        "quote": "Spinal cord injury on 04/10/2026, complete (AIS A), with complete loss of function in both legs.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "sci.latest_complete_loss_date",
+        "value": "2026-08-19",
+        "quote": "The loss has continued without interruption through today's visit.",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "visit_date",
+        "value": "2026-08-19",
+        "quote": "Visit:\n08/19/2026 14:00",
+        "page": 2,
+        "verified": true,
+        "source_type": "ams_record",
+        "doc_id": "D02_1F",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Spinal cord injury - can't use my legs",
+        "quote": "Spinal cord injury - can't use my legs",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "alleged_condition",
+        "value": "Back fracture (rods)",
+        "quote": "Back fracture (rods)",
+        "page": 6,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": false,
+        "drop_reason": "claimant statement or label: routing hint only"
+      },
+      {
+        "field": "currently_working",
+        "value": "no",
+        "quote": "Warehouse worker",
+        "page": 8,
+        "verified": true,
+        "source_type": "claimant_form",
+        "doc_id": "D03",
+        "counts_for_rules": true,
+        "drop_reason": ""
+      }
+    ],
+    "instruction_flags": [],
+    "evidence_for_approval": [
+      {
+        "quote": "Spinal cord injury on 04/10/2026, complete (AIS A), with complete loss of function in both legs. The loss has continued without interruption through today's visit.",
+        "page": 2,
+        "why": "Treating physiatrist documents complete loss in both legs continuously from 04/10/2026 to 08/19/2026, over 4 months",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "AIS A, unchanged since 04/12/2026.",
+        "page": 2,
+        "why": "Shows the complete injury status has been stable since shortly after injury",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "No return of movement or sensation in either leg.",
+        "page": 2,
+        "why": "Supports no recovery of function",
+        "verified": true,
+        "source_type": "ams_record"
+      },
+      {
+        "quote": "UEMS 50/50. LEMS 0/50.",
+        "page": 2,
+        "why": "Exam shows zero lower-extremity motor score",
+        "verified": true,
+        "source_type": "ams_record"
+      }
+    ],
+    "missing_evidence": [
+      "Acute hospitalization and surgical records from 04/2026 (fall, L1 burst fracture, T11-L3 fusion) including the initial ISNCSCI exam",
+      "Inpatient rehabilitation records 04/2026-05/2026",
+      "Imaging reports of spine (CT/MRI) confirming spinal cord injury",
+      "Any serial ISNCSCI exams between 04/2026 and 08/2026 to confirm continuity",
+      "Work activity and earnings information after 04/2026 (SSA-3368 4.A and 4.E/4.G left unclear)"
+    ],
+    "reader": "Claude (claude-sonnet-5-5), rule card v2",
+    "seconds": 6.355945587158203,
+    "input_tokens": 23560,
+    "output_tokens": 898
+  }
+}
