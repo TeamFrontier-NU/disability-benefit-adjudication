@@ -72,7 +72,7 @@ restarts: download it from Oversight → Settings and data.
 - **Equity.** Fast-track share and AI-examiner agreement by condition group and by the claimant's language.
 - **Validation.** The AI alone on every labeled case in the library (calibration and stress cases were used to set
   the tool up, so they are not an independent test).
-- **Pilot.** The Nov 19 participant study (24 people, 72 answers), from `desk/data/pilot_summary.json`, written by
+- **Pilot.** The participant study (sessions Nov 19-20, final export Dec 2: 27 people, 81 answers in the main analysis), from `desk/data/pilot_summary.json`, written by
   the evaluation analysis in `04-evaluation/12-final-analysis/`.
 
 ## Files

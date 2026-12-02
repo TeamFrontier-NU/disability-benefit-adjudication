@@ -13,7 +13,7 @@ st.caption("For the agency's quality and policy staff: how the tool performs on 
            "product itself, with 95% confidence intervals. Small numbers give wide intervals; they are shown as they are.")
 
 tab_live, tab_val, tab_pilot, tab_set = st.tabs(
-    ["Live monitoring", "Validation on labeled cases", "Pilot study (Nov 19)", "Settings and data"])
+    ["Live monitoring", "Validation on labeled cases", "Pilot study", "Settings and data"])
 
 S = ui.settings()
 D = store.decisions()
@@ -182,15 +182,18 @@ with tab_pilot:
         st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
         rb = Path(library.__file__).with_name("data") / "pilot_robustness.csv"
         if rb.exists():
-            st.markdown("**Robustness.** The accuracy gain holds when team members or answers under 10 seconds are "
-                        "dropped, but not when answers under 15 seconds are dropped or only answers that opened the "
-                        "records are kept: the sample gets small and the interval wide.")
+            st.markdown("**Robustness.** The accuracy gain holds when answers under 10 seconds are dropped and when the "
+                        "excluded team members are added back. It is no longer clear when answers under 15 seconds or "
+                        "the four all-fast participants are dropped, or when only answers that opened the records are "
+                        "kept: the sample gets small and the interval wide.")
             r = pd.read_csv(rb)
             r = r.rename(columns={"sample": "Sample", "acc_diff_pp": "Accuracy effect (pp)", "acc_lo": "CI low",
                                   "acc_hi": "CI high", "acc_p": "p", "time_diff_pct": "Time effect (%)",
                                   "answers": "Answers", "people": "People"}).drop(columns=["time_p"])
             st.dataframe(r, hide_index=True, width="stretch")
-        st.markdown("**Limits.** 24 people, 72 answers: a feasibility pilot, not a precise estimate. Participants were "
+        npeople = n["ai"]["participants"] + n["noai"]["participants"]
+        nans = n["ai"]["responses"] + n["noai"]["responses"]
+        st.markdown(f"**Limits.** {npeople} people, {nans} answers: a feasibility pilot, not a precise estimate. Participants were "
                     "students, not DDS examiners. The six cases are simulated and the AI panel matched the key on all "
                     "six, so this measures the value of a correct AI aid, not over-reliance on a wrong one; the blind "
                     "arm built into the desk is how that is measured on real work.")

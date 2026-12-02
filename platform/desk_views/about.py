@@ -78,7 +78,7 @@ st.markdown("""
 st.markdown("#### Limits of this build")
 st.markdown("""
 - Every case is simulated. Accuracy on real records, scans and handwriting is unknown.
-- Our pilot had 24 participants, students rather than examiners, and an AI panel that was always right.
+- Our pilot had 27 participants in the main analysis, students rather than examiners, and an AI panel that was always right.
 - The rule set covers four paths; most claims go to regular review by design.
 - On a free cloud host the decision log resets when the app restarts. Download it from Oversight to keep it.
 """)

@@ -1,90 +1,89 @@
 {
- "source": "Nov 19, 2026 participant session; pre-registered models in study/analysis/analyze.py; robustness in final_evaluation.py",
+ "source": "Final export Dec 2, 2026 (sessions Nov 19-20); pre-registered models (analyze.py) + final_evaluation.py",
  "exclusions_applied": [
-  "14 earlier test IDs removed (all pre-Nov-19 runs)",
+  "pre-Nov-19 IDs (team test runs) removed",
   "duplicate rows removed",
-  "incomplete participants (none among analysed)",
-  "5 failed training, 3 left before training, 1 in progress at export: never reached cases",
-  "main analysis: no speed threshold (none was fixed before data collection); 10 s and 15 s are sensitivity checks",
-  "team members kept (team decision Nov 19: had not seen the cases)"
+  "failed training (6) and not assigned (4) never reached cases",
+  "3 team members left out of the main analysis (all were in the answer-key expert group); adding them back is a robustness row",
+  "no speed threshold in the main analysis (none fixed before data collection); 10 s and 15 s are robustness rows"
  ],
  "n": {
   "ai": {
-   "participants": 12,
-   "responses": 36
+   "participants": 14,
+   "responses": 42
   },
   "noai": {
-   "participants": 12,
-   "responses": 36
+   "participants": 13,
+   "responses": 39
   }
  },
  "accuracy_by_arm_bootstrap95": {
   "ai": {
    "share": 0.8333,
    "ci": [
-    0.666,
-    0.9722
+    0.6667,
+    0.9524
    ]
   },
   "noai": {
-   "share": 0.5833,
+   "share": 0.641,
    "ci": [
-    0.4167,
-    0.7222
+    0.4615,
+    0.7949
    ]
   }
  },
  "effect_accuracy_lpm_case_fe_cluster": {
-  "b": 0.2698,
-  "se": 0.1133,
-  "lo": 0.0477,
-  "hi": 0.4919,
-  "p": 0.0173,
-  "n": 72.0,
-  "people": 24.0
+  "b": 0.2481,
+  "se": 0.1029,
+  "lo": 0.0464,
+  "hi": 0.4499,
+  "p": 0.0159,
+  "n": 81.0,
+  "people": 27.0
  },
  "effect_log_time_case_fe_cluster": {
-  "b": -0.1519,
-  "se": 0.2691,
-  "lo": -0.6794,
-  "hi": 0.3756,
-  "p": 0.5726,
-  "n": 72.0,
-  "people": 24.0
+  "b": -0.286,
+  "se": 0.2573,
+  "lo": -0.7902,
+  "hi": 0.2183,
+  "p": 0.2664,
+  "n": 81.0,
+  "people": 27.0
  },
  "missed_fast_track": {
-  "ai": 0.0833,
-  "noai": 0.4167,
+  "ai": 0.0714,
+  "noai": 0.3846,
   "effect": {
-   "b": -0.3429,
-   "se": 0.1706,
-   "lo": -0.6772,
-   "hi": -0.0085,
-   "p": 0.0444,
-   "n": 24.0,
-   "people": 24.0
+   "b": -0.3889,
+   "se": 0.1541,
+   "lo": -0.6909,
+   "hi": -0.0869,
+   "p": 0.0116,
+   "n": 27.0,
+   "people": 27.0
   }
  },
  "wrong_fast_track": {
-  "ai": 0.2083,
-  "noai": 0.4167,
+  "ai": 0.2143,
+  "noai": 0.3462,
   "effect_90ci": {
-   "b": -0.2339,
-   "se": 0.139,
-   "lo": -0.4625,
-   "hi": -0.0054,
-   "p": 0.0923,
-   "n": 48.0,
-   "people": 24.0
+   "b": -0.1837,
+   "se": 0.1315,
+   "lo": -0.4,
+   "hi": 0.0325,
+   "p": 0.1622,
+   "n": 54.0,
+   "people": 27.0
   },
   "noninferiority_margin_pp": 10,
   "noninferiority_met": true
  },
  "permutation_p": {
-  "accuracy": 0.039,
-  "log_time": 0.592,
-  "missed_fast_track": 0.108,
-  "wrong_fast_track": 0.122
+  "accuracy": 0.04,
+  "log_time": 0.256,
+  "missed_fast_track": 0.02,
+  "wrong_fast_track": 0.155
  },
  "per_case_accuracy": {
   "C1": {
@@ -94,66 +93,65 @@
     "n": 4
    },
    "noai": {
-    "share": 0.8,
-    "n": 5
+    "share": 0.8571,
+    "n": 7
    }
   },
   "C2": {
    "key": "no",
    "ai": {
     "share": 1.0,
-    "n": 5
+    "n": 6
    },
    "noai": {
-    "share": 0.8333,
-    "n": 6
+    "share": 0.8571,
+    "n": 7
    }
   },
   "C3": {
    "key": "yes",
    "ai": {
     "share": 1.0,
-    "n": 5
+    "n": 6
    },
    "noai": {
-    "share": 0.5714,
-    "n": 7
+    "share": 0.7,
+    "n": 10
    }
   },
   "C4": {
    "key": "no",
    "ai": {
-    "share": 0.6667,
-    "n": 6
+    "share": 0.7143,
+    "n": 7
    },
    "noai": {
-    "share": 0.5,
-    "n": 6
+    "share": 0.4,
+    "n": 5
    }
   },
   "C5": {
    "key": "no",
    "ai": {
-    "share": 0.7778,
-    "n": 9
+    "share": 0.7273,
+    "n": 11
    },
    "noai": {
-    "share": 0.2857,
+    "share": 0.4286,
     "n": 7
    }
   },
   "C6": {
    "key": "yes",
    "ai": {
-    "share": 0.8571,
-    "n": 7
+    "share": 0.875,
+    "n": 8
    },
    "noai": {
-    "share": 0.6,
-    "n": 5
+    "share": 0.3333,
+    "n": 3
    }
   }
  },
- "robustness_csv": "robustness.csv",
- "notes": "AI panel matched the answer key on all 6 cases (no deliberately wrong suggestions), so AI alone = 6/6 by construction. Arms: ai = Human + AI, noai = Human only."
+ "notes": "Arms: ai = Human + AI, noai = Human only. AI panel matched the key on all 6 cases, so AI alone = 6/6 by construction."
 }
