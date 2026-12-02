@@ -84,6 +84,9 @@ def fill_one(form: str, values: dict, out: Path, flatten: bool = True) -> list[s
             if hit is None:
                 raise SystemExit(f"{form}: no box in group {key!r} has value {val!r}")
             todo[hit] = True
+        elif key == "BodyPage12.P12-N8BEKGTest_FLD":
+            # the EKG row of SSA-3368 has no "test done" box (only name and date); the model sometimes asks for one
+            print(f"  WARNING {form}: no field {key!r} on the official form; skipped")
         else:
             raise SystemExit(f"{form}: unknown field key {key!r} (see forms/catalog/{form}.csv)")
 

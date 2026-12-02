@@ -117,7 +117,7 @@ def handle(out: Path, row: dict, reply: str) -> dict:
         return pp.process(reply, row, out)
     except pp.CaseError as e:
         res = {"case_id": row["case_id"], "ok": False, "problems": [str(e)], "notes": []}
-    except Exception as e:  # noqa: BLE001
+    except (Exception, SystemExit) as e:  # noqa: BLE001  (form filler exits on unknown field keys)
         res = {"case_id": row["case_id"], "ok": False, "problems": [f"{type(e).__name__}: {e}"], "notes": [],
                "trace": traceback.format_exc()[-1500:]}
     d = out / "cases" / row["case_id"]
@@ -192,6 +192,9 @@ def collect(out: Path) -> None:
     client, rows = make_client(), {r["case_id"]: r for r in load_rows(out)}
     done_file = out / "batches_collected.txt"
     done = set(done_file.read_text().split()) if done_file.exists() else set()
+    logged = set()  # results already logged by an earlier, interrupted collect: do not count or process twice
+    if (out / "usage.jsonl").exists():
+        logged = {(u["kind"], u["case_id"]) for u in map(json.loads, open(out / "usage.jsonl", encoding="utf-8")) if u.get("batch")}
     for line in open(out / "batches.jsonl", encoding="utf-8"):
         b = json.loads(line)
         if b["id"] in done:
@@ -205,6 +208,8 @@ def collect(out: Path) -> None:
                 print(cid, "BATCH", res.result.type)
                 continue
             msg = res.result.message
+            if (b["kind"], cid) in logged:
+                continue
             log_usage(out, b["kind"], cid, msg.usage, batch=True, model=GEN_MODEL if b["kind"] == "generate" else JUDGE_MODEL)
             try:
                 reply = text_of(msg)
@@ -360,7 +365,8 @@ def main():
     if a.cmd == "pilot":
         run_direct(a.out, pick or pilot_rows(rows, a.n))
     elif a.cmd == "run":
-        todo = pick or [r for r in rows if not (a.out / "raw" / f"{r['case_id']}.txt").exists()]
+        # never resend a case that already has a reply, even when it is named in --ids
+        todo = [r for r in (pick or rows) if not (a.out / "raw" / f"{r['case_id']}.txt").exists()]
         run_batches(a.out, todo, "generate")
     elif a.cmd == "study":
         study_ai_only(a.out)
