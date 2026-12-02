@@ -83,7 +83,8 @@ Fields you may fill (one item per supporting quote; a field can appear several t
 - sci.loss_start_date: date the complete loss of function began (value YYYY-MM-DD)
 - sci.latest_complete_loss_date: date of the latest exam that still shows complete loss (value YYYY-MM-DD)
 - visit_date: date of a visit described in a record (value YYYY-MM-DD)
-- currently_working / earnings_above_sga: from the application forms (value yes or no)
+- currently_working: yes only when a form or record states the person works now (an employer name or a past job is not enough); no when it states work stopped
+- earnings_above_sga: yes only when the file states earnings above the SGA amount in a month since the alleged onset
 - alleged_condition: a condition in the claimant's own words (forms, letters)
 - lookalike: a finding that resembles a listed condition but does not meet its rule (value: condition key and why, e.g. "sclc: imaging only, no pathology")
 - contradiction: a record that contradicts a listed condition's key finding (value: condition key and why)
@@ -204,7 +205,9 @@ def route(case: Case, items: list[Item], read: ReadResult) -> Routing:
     flags = flags_for(case, items, read)
     met = [r for r in results if r.met]
     reasons = []
-    blocking = [f for f in flags if f["type"] in BLOCKING]
+    # SSA's step 1 is earnings above SGA, not having an employer on file: current work blocks only above SGA.
+    above_sga = any(i.verified and i.field == "earnings_above_sga" and i.value.strip().lower() == "yes" for i in items)
+    blocking = [f for f in flags if f["type"] in BLOCKING and (f["type"] != "step1" or above_sga)]
     if not met:
         reasons.append("No condition on rule card v2 is confirmed by a record the DDS obtained.")
     reasons += [f"{f['type']}: {f['detail']}" for f in blocking]
