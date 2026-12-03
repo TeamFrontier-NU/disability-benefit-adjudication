@@ -35,6 +35,6 @@ Newest first.
 - **Safeguards against gaming.** The source rule, provenance check, consistency check and instruction scan each send a suspicious case to a human.
 
 ## Next
-- Decide how to describe the pre-registration: the analysis plan was drafted (`07_prereg/`), but no OSF posting is recorded.
+- Describe the pre-registration as: plan written before data collection, not posted publicly.
 - More fast-track cases would be needed to show 95% precision with confidence (about 75 fast tracks with no errors).
 - Run the test set with the locked Gemini reader if a key becomes available, as a robustness check.
