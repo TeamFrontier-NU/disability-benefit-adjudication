@@ -1,16 +1,16 @@
 import pandas as pd
 import streamlit as st
 
-from desk import audit, store, ui
+from desk import audit, ui
 
 ui.setup("Blind vs. assisted review", section="evaluation",
          lead="Built-in randomized experiment on live work. Unit: one case decision. 95% confidence intervals.")
 
 S = ui.settings()
-D = store.decisions()
+D, _, scope = ui.decision_data("x_scope")
 ci = audit.ci_text
 if not D:
-    st.info("No signed decisions yet.")
+    st.info("No signed decisions yet." + (" Switch \"Records shown\" to include the demo records." if scope == "live" else ""))
     st.stop()
 df = pd.DataFrame(D)
 df["ex_ft"] = df["decision"] == "fast_track"

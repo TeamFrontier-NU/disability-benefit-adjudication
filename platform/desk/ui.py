@@ -8,7 +8,7 @@ import streamlit as st
 
 from fasttrack.models import RULE_SOURCES
 
-from . import engine, library, store
+from . import demo_seed, engine, library, store
 from .audit import arm_for
 
 CSS = """
@@ -57,6 +57,9 @@ mark.m-ok{background:#c7e3c5;padding:0 1px} mark.m-cl{background:#fbe3a6;padding
 .note.warn{background:var(--warn-bg);border-left-color:#c2850c}
 .note.info{background:var(--light);border-left-color:var(--muted)}
 .legend span{margin-right:12px;font-size:.78rem}
+.demo-flag{background:#fff4e5;border:1px solid #e5a000;border-left:6px solid #e5a000;border-radius:2px;padding:8px 12px;margin:4px 0 12px 0;font-size:.9rem}
+.demo-flag b{color:#7a4a00}
+.live-cta{background:#e8f0f8;border:1px solid #a9c1de;border-left:6px solid var(--blue);border-radius:2px;padding:10px 14px;margin:6px 0}
 </style>
 """
 
@@ -85,8 +88,10 @@ def setup(title: str, section: str = "workspace", lead: str = ""):
     """Every page: the prototype banner, the agency header with the section label, the page title."""
     name, cls = SECTIONS[section]
     st.markdown(CSS, unsafe_allow_html=True)
-    st.markdown('<div class="gov-banner">Prototype for demonstration. Not an official government system. '
-                'All claims shown are simulated.</div>'
+    demo_seed.ensure()
+    st.markdown('<div class="gov-banner"><b>Runnable evaluation prototype</b>, not an official government system. '
+                'All claims shown are simulated. Decisions are kept in a local database that resets when the cloud '
+                'app restarts; a production deployment needs a persistent agency database.</div>'
                 f'<div class="gov-head {cls}"><div><div class="agency">Disability Determination Services &middot; '
                 f'Initial adult claims</div><div class="app">Fast-Track Screening Desk</div></div>'
                 f'<div class="sect">{name}</div></div>', unsafe_allow_html=True)
@@ -203,6 +208,76 @@ def note_box(n):
                 + (f"<br>{html.escape(n.detail)}" if n.detail else "") + "</div>", unsafe_allow_html=True)
 
 
+DATA_SCOPES = {"all": "Demo + live records", "live": "Live records only", "demo": "Demo records only"}
+
+
+def decision_data(key: str = "scope"):
+    """Decisions and audits for the evaluation pages, with the demo label and a scope switch. Returns (D, A, scope)."""
+    D_all = store.decisions()
+    n_demo = sum(1 for d in D_all if d.get("demo"))
+    n_live = len(D_all) - n_demo
+    scope = "all"
+    if n_demo:
+        scope = st.radio("Records shown", list(DATA_SCOPES), format_func=DATA_SCOPES.get, horizontal=True, key=key)
+        st.markdown(f'<div class="demo-flag"><b>DEMO DATA.</b> {n_demo} decision records are seeded demonstration '
+                    "data, not study data: the AI proposals and reference answers come from the 200 synthetic claims, "
+                    "but the examiner decisions, times and audits are simulated so this page has something to show. "
+                    f"{n_live} live decision(s) signed on this server. Demo rows are marked <b>Demo</b> and can be "
+                    "removed under Study settings.</div>", unsafe_allow_html=True)
+    keep = (lambda d: True) if scope == "all" else (lambda d: bool(d.get("demo")) == (scope == "demo"))
+    D = [d for d in D_all if keep(d)]
+    ids = {d["id"] for d in D}
+    A = [a for a in store.audits() if a["decision_id"] in ids]
+    return D, A, scope
+
+
 def kpi(col, value, label):
     col.markdown(f'<div class="kpi"><div class="v">{html.escape(str(value))}</div><div class="l">{html.escape(label)}</div></div>',
                  unsafe_allow_html=True)
+
+
+# ----------------------------------------------------------------------------- live reading
+
+def live_unlocked() -> bool:
+    """Live reading is available when a key is set and either no passcode is configured or it was entered."""
+    if not engine.live_modes():
+        return False
+    return not engine.secret("LIVE_PASSCODE") or st.session_state.get("live_unlocked", False)
+
+
+def passcode_widget(key: str) -> None:
+    import hmac
+    passcode = engine.secret("LIVE_PASSCODE")
+    c1, c2 = st.columns([3, 1])
+    code = c1.text_input("Passcode for live reading", type="password", key=f"pc_{key}",
+                         label_visibility="collapsed", placeholder="Passcode for live reading")
+    if c2.button("Unlock", key=f"unlock_{key}") and code:
+        if hmac.compare_digest(code.encode(), passcode.encode()):
+            st.session_state["live_unlocked"] = True
+            st.rerun()
+        else:
+            st.error("Wrong passcode.")
+
+
+def live_mode_for(case_id: str) -> str | None:
+    """The live reader that knows this case's rule card: Claude for rule card v2, Gemini (the locked reader) for v1."""
+    modes = engine.live_modes()
+    if not modes:
+        return None
+    if engine.ruleset_for(built(case_id).case) == "v2":
+        return "claude" if "claude" in modes else None
+    return "gemini" if "gemini" in modes else "claude"
+
+
+def run_mode_for(case_id: str) -> str:
+    """Live for cases the examiner sent to the live reader (one paid read per case), else the sidebar mode."""
+    if case_id in st.session_state.get("live_cases", set()) and live_unlocked():
+        return live_mode_for(case_id) or mode()
+    m = mode()
+    if m != "replay" and engine.ruleset_for(built(case_id).case) == "v2" and m == "gemini":
+        return live_mode_for(case_id) or "replay"
+    return m
+
+
+def request_live(case_id: str) -> None:
+    st.session_state.setdefault("live_cases", set()).add(case_id)

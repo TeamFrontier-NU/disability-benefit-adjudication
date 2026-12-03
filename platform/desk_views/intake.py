@@ -7,9 +7,14 @@ import pandas as pd
 import streamlit as st
 
 from desk import library, ui
-from desk.efolder import FolderFile, build_case
+from desk.efolder import FolderFile, _us, build_case
 
-ui.setup("New claim folder", lead="Upload the files of one claim (PDF, text or .zip), or type a document in.")
+ui.setup("New claim folder", lead="Upload the files of one claim (PDF, text or .zip), or type a document in. "
+         "With live reading on, the AI reads the new folder as soon as you create the case.")
+if not ui.live_unlocked() and ui.engine.live_modes():
+    with st.container(border=True):
+        st.markdown("**Live reading is off.** Enter the passcode so the AI reads this new folder when you create it.")
+        ui.passcode_widget("intake")
 
 SRC = {"application": "Application (field office)", "claimant_form": "Claimant form (SSA-3368, 3373, 827)",
        "ams_record": "Medical record (doctor, hospital, clinic)", "ce_report": "Consultative exam report",
@@ -83,6 +88,12 @@ edited = st.data_editor(
         "Latest date of service": st.column_config.TextColumn(help="YYYY-MM-DD"),
     })
 
+parsed = _us(built.screen.filed) if built.screen and built.screen.filed else None
+parsed_filed = parsed.isoformat() if parsed else ""
+filed_in = st.text_input("Filing date with SSA (YYYY-MM-DD, from the SSA-16 or the application)", value=parsed_filed,
+                         help="The protective filing date of the claim, not today's upload date. The desk records the "
+                              "upload time separately.")
+
 listed_default = ", ".join(case.listed_providers)
 listed = st.text_input("Providers the DDS requested records from (comma-separated)", value=listed_default,
                        help="A record counts only if it came from one of these providers on a DDS request.")
@@ -96,14 +107,20 @@ if st.button("Create the case and send it to the AI", type="primary"):
             st.stop()
         labels[row["doc_id"]] = {"source_type": row["Who wrote it"], "received_via": row["How it arrived"],
                                  "provider": str(row["Provider"] or ""), "doc_date": dd}
+    filed_in = filed_in.strip()
+    if filed_in and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", filed_in):
+        st.error("Write the filing date as YYYY-MM-DD.")
+        st.stop()
     providers = [p.strip() for p in listed.split(",") if p.strip()]
     # provenance needs the provider name on the record to match the request list exactly
     for lab in labels.values():
         if lab["received_via"] == "dds_request" and lab["source_type"] in {"ams_record", "ce_report"} \
                 and lab["provider"] and lab["provider"] not in providers:
             providers.append(lab["provider"])
-    library.save_import(cid, title.strip() or cid, files, labels, providers)
+    library.save_import(cid, title.strip() or cid, files, labels, providers, filing_date=filed_in)
     st.session_state["intake_files"] = []
     ui.refresh_library()
+    if ui.live_unlocked():          # a new folder has no recording: read it live straight away
+        ui.request_live(cid)
     st.session_state["case_id"] = cid
     st.switch_page("desk_views/review.py")

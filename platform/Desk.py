@@ -14,11 +14,9 @@ The concept and illustrations are in the presentation slides, not in the product
 """
 from __future__ import annotations
 
-import hmac
-
 import streamlit as st
 
-from desk import engine
+from desk import engine, ui
 
 st.set_page_config(page_title="Fast-Track Screening Desk", page_icon=":material/account_balance:", layout="wide")
 
@@ -42,31 +40,27 @@ nav = st.navigation(pages)
 with st.sidebar:
     st.text_input("Signed in as", key="examiner", placeholder="Examiner ID, e.g. EX-104",
                   help="Recorded with every decision you sign.")
-    with st.expander("AI reader"):
-        live = engine.live_modes()
-        labels = {"replay": "Recorded reading (offline)", "claude": "Live: Claude", "gemini": "Live: Gemini"}
-        unlocked = st.session_state.get("live_unlocked", False)
-        passcode = engine.secret("LIVE_PASSCODE")
-        if live and passcode and not unlocked:
-            options = ["replay"]
-            code = st.text_input("Passcode for live reading", type="password", key="pc")
-            if st.button("Unlock") and code:
-                if hmac.compare_digest(code.encode(), passcode.encode()):
-                    st.session_state["live_unlocked"] = True
-                    st.rerun()
-                else:
-                    st.error("Wrong passcode.")
-        else:
-            options = ["replay"] + live
-        cur = st.session_state.get("reader_mode", "replay")
-        st.session_state["reader_mode"] = st.radio(
-            "Mode", options, index=options.index(cur) if cur in options else 0, format_func=labels.get,
-            help="Recorded readings replay the model's earlier output through the same checks. "
-                 "Live reading costs about 2 to 6 cents a case.")
-        if not live:
-            st.caption("No API key on this server.")
-        log = st.session_state.get("live_log", [])
-        if log:
-            st.caption(f"Live reads: {len(log)}, about ${sum(x['cost'] for x in log):.2f}")
+    st.markdown("**AI reader**")
+    live = engine.live_modes()
+    labels = {"replay": "Recorded reading (offline, free)", "claude": "Live: Claude", "gemini": "Live: Gemini"}
+    if live and not ui.live_unlocked():
+        st.caption("Live reading reads a new or edited claim folder now (about 2 to 6 cents a case). Enter the "
+                   "passcode to turn it on.")
+        ui.passcode_widget("sidebar")
+        options = ["replay"]
+    else:
+        options = ["replay"] + live
+    cur = st.session_state.get("reader_mode", "replay")
+    st.session_state["reader_mode"] = st.radio(
+        "Mode for every case", options, index=options.index(cur) if cur in options else 0, format_func=labels.get,
+        help="Recorded readings replay the model's earlier output through the same checks. A new claim folder is "
+             "read live when you press \"Read it live\" on Case review, even in recorded mode.")
+    if not live:
+        st.caption("No API key on this server: recorded readings only.")
+    elif ui.live_unlocked():
+        st.caption("Live reading is on. New claim folders are read live when you create them.")
+    log = st.session_state.get("live_log", [])
+    if log:
+        st.caption(f"Live reads this session: {len(log)}, about ${sum(x['cost'] for x in log):.2f}")
 
 nav.run()
