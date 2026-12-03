@@ -218,12 +218,14 @@ def decision_data(key: str = "scope"):
     n_live = len(D_all) - n_demo
     scope = "all"
     if n_demo:
-        scope = st.radio("Records shown", list(DATA_SCOPES), format_func=DATA_SCOPES.get, horizontal=True, key=key)
+        scope = st.radio("Records shown", list(DATA_SCOPES), format_func=DATA_SCOPES.get, horizontal=True, key=key,
+                         index=list(DATA_SCOPES).index("demo") if n_live == 0 else 0)
         st.markdown(f'<div class="demo-flag"><b>DEMO DATA.</b> {n_demo} decision records are seeded demonstration '
                     "data, not study data: the AI proposals and reference answers come from the 200 synthetic claims, "
                     "but the examiner decisions, times and audits are simulated so this page has something to show. "
                     f"{n_live} live decision(s) signed on this server. Demo rows are marked <b>Demo</b> and can be "
-                    "removed under Study settings.</div>", unsafe_allow_html=True)
+                    "removed under Study settings. This page shows the calculation and monitoring; the classroom study "
+                    "results are under Pilot study.</div>", unsafe_allow_html=True)
     keep = (lambda d: True) if scope == "all" else (lambda d: bool(d.get("demo")) == (scope == "demo"))
     D = [d for d in D_all if keep(d)]
     ids = {d["id"] for d in D}
