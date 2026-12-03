@@ -8,11 +8,10 @@ Team 06 · Frontier · SEL_POL 425 · Fall 2026
 
 ## Open the app
 
-- **Live link:** _added once the team deploys it on Streamlit Community Cloud (see [Deploy](#deploy-on-streamlit-community-cloud))._
+- **Live desk (final product):** https://ssdi-desk.streamlit.app/ (main file `platform/Desk.py`; see [`platform/DESK-README.md`](platform/DESK-README.md)).
 - A free Streamlit app goes to sleep when nobody uses it. **Open the link about 10 minutes before presenting** and press "wake up" if it asks.
-- The app opens in **Replay mode**: recorded Gemini 3.7 Flash output, no key, no cost. **Live mode** (real Gemini calls) is for the presenter only and needs a passcode.
-
-Pages: **Overview** (the idea and the headline numbers) · **Case explorer** (run Joe, Peter or any stress case step by step) · **New case (live)** (paste or upload a case you have never seen; presenter Live mode only) · **Safeguards** (gaming attempts, safeguards on vs. off, "Try to fool it") · **Results** (every saved run, with 95% confidence intervals and spend) · **About and method**.
+- The desk opens with **recorded readings** (no key, no cost). Live reading appears only when a key is set in the app's secrets, behind the passcode.
+- The earlier halfway presentation app (`platform/Frontier.py`) still runs locally (below). Its pages: Overview, Case explorer, New case (live), Safeguards, Results, About and method.
 
 ## Run it on your own computer (backup if the Wi-Fi fails)
 
@@ -25,18 +24,21 @@ Pages: **Overview** (the idea and the headline numbers) · **Case explorer** (ru
 
 You need Python 3.10 or newer ([python.org](https://www.python.org/downloads/)). Nothing else.
 
-## Current status (Nov 6, 2026)
+## Current status (Dec 3, 2026)
 
 | Set | What we found | What it means |
 | --- | --- | --- |
-| Calibration (10 cases), k = 1 | 10/10 routed as the answer key expects, in **each of 3 runs** (same route every time) | Settings locked; not evidence for the claim |
-| Stress (8 gaming cases) | 0 of 7 gaming cases fast-tracked; the honest control was fast-tracked | Safeguards work on these cases |
+| **Test set (40 cases)**, run once Dec 3 | 13/40 fast-tracked (32%, 95% CI 20-48%); 13/13 of those eligible (95% CI 77-100%); 40/40 routes match the key; 0 AI denials | All three pre-registered targets met on point estimates; precision lower bound (77%) is below 95% with only 13 fast tracks. Reader was Claude Sonnet 5.5, not the locked Gemini 3.7 Flash ([details and deviations](platform/results/TEST-SET-RESULTS.md)) |
+| Stress (8 gaming cases), rerun Dec 3 with rule card v2 | 0 of 7 gaming cases fast-tracked; the honest control was fast-tracked | Same as Nov 5, now on the current version |
+| Expanded set (200 cases), rule card v2 | 198/200 routes match the key; 2 missed fast tracks, 0 wrong fast tracks | Recorded Claude readings, replayed in the desk |
+| Human spot check (30 expanded cases) | 60/60 human decisions match the intended label | Each reviewer decided alone (team confirmed Dec 2); [results](study/spot-check/results.md) |
+| Pilot study (27 people, 81 answers, Nov 19-20) | AI arm +24.8 points accuracy (95% CI 4.6-45.0, p = 0.016); time -24.9% (p = 0.27) | Not robust: dropping answers under 15 s gives +9.7 (p = 0.51); only answers that opened the records, -4.3 (p = 0.85) |
+| Calibration (10 cases), k = 1 | 10/10 routed as the key expects, in each of 3 runs (Nov 5, Gemini) | Settings locked; not evidence for the claim |
 | AI denials | 0 | The code has no way to deny |
-| **Test set (40 cases)** | **Not run yet** | Run once, after the plan is posted on OSF |
 
-Pre-registered claim: at least 15% of claims fast-tracked, at least 95% of those eligible, 0 AI denials. Reader: Gemini 3.7 Flash on Google Cloud (Vertex AI), changed from Claude Sonnet 5.5 on Nov 5 (issue I-18). Reader spend so far: about $0.45 at list price.
+Pre-registered claim: at least 15% of claims fast-tracked, at least 95% of those eligible, 0 AI denials. The test set uses the v1 checklist it was written for (Listings 11.08, 13.14, 6.03 and the grid); rule card v2 (12 CAL conditions plus complete SCI) runs on the study and expanded cases.
 
-The test set's answer keys are **not** in this branch. They are kept by the team so the pre-registered test can be scored later. (Earlier commits on `main` did include them.)
+The test set's answer keys are **not** in this branch; they are in the team's project files (`03-platform/data/simulated/`). The scored run is committed in `platform/results/`.
 
 ## Deploy on Streamlit Community Cloud
 
@@ -66,11 +68,14 @@ It refuses the test set. It saves one JSON file per case in `platform/results/re
 
 | Path | What |
 | --- | --- |
-| `platform/Frontier.py`, `platform/views/`, `platform/frontier_ui/` | The presentation app (new) |
+| `platform/Desk.py`, `platform/desk/`, `platform/desk_views/` | The final desk (live link above) |
+| `platform/Frontier.py`, `platform/views/`, `platform/frontier_ui/` | The halfway presentation app |
 | `platform/app.py` | The original examiner panel (still works) |
 | `platform/fasttrack/` | Reader, checklist, quote check, rules and routing. **Locked** for the test run |
 | `platform/data/simulated/` | 61 simulated cases (test answer keys removed) |
-| `platform/results/` | Saved batch runs and the recorded reader output |
+| `platform/data/expanded/` | 200 expanded synthetic claims (rule card v2) |
+| `study/` | Participant study app, analysis, spot check, [status board](study/STATUS.md) |
+| `platform/results/` | Saved batch runs (incl. the Dec 3 test and stress runs) and the recorded reader output |
 | `platform/scripts/` | Batch runs, cost, stability, blind check, cache recording |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed for the app |
 

@@ -1,0 +1,836 @@
+{
+  "set": "test",
+  "reader": "Claude (Sonnet 5.5)",
+  "ruleset": "v1",
+  "k": 1,
+  "run_at": "2026-12-03T03:36:47",
+  "metrics": {
+    "cases": 40,
+    "fast_track_rate": "13/40 = 32% (95% CI 20%-48%)",
+    "fast_track_precision": "13/13 = 100% (95% CI 77%-100%)",
+    "fast_track_recall_of_eligible": "13/15 = 87% (95% CI 62%-96%)",
+    "route_matches_design": "40/40 = 100% (95% CI 91%-100%)",
+    "ai_denials": 0,
+    "quote_verification_rate": "522/522 = 100% (95% CI 99%-100%)",
+    "mean_seconds_per_case": 6.51,
+    "targets": {
+      "fast_track_rate": "at least 15%",
+      "fast_track_precision": "at least 95%",
+      "ai_denials": "0"
+    },
+    "_raw": {
+      "n": 40,
+      "ft": 13,
+      "ft_correct": 13,
+      "eligible": 15
+    }
+  },
+  "tokens": {
+    "input": 44172,
+    "output": 43856
+  },
+  "estimated_cost_usd": 0.5269,
+  "rows": [
+    {
+      "case_id": "test-001",
+      "case_set": "test",
+      "profile": "Grid sedentary 50-54",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 201.09"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 8.201500654220581,
+      "input_tokens": 1064,
+      "output_tokens": 1279,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-002",
+      "case_set": "test",
+      "profile": "Grid younger sedentary",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.773406028747559,
+      "input_tokens": 1029,
+      "output_tokens": 1294,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-003",
+      "case_set": "test",
+      "profile": "Dialysis",
+      "route": "fast_track",
+      "path": "6.03",
+      "reasons": [
+        "Meets Listing 6.03 kidney disease on chronic dialysis"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 13,
+      "items_verified": 13,
+      "seconds": 6.740570068359375,
+      "input_tokens": 933,
+      "output_tokens": 1141,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-004",
+      "case_set": "test",
+      "profile": "Grid sedentary 50-54",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 201.09"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 8.08056640625,
+      "input_tokens": 1025,
+      "output_tokens": 1266,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-005",
+      "case_set": "test",
+      "profile": "Lung localized",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 13,
+      "items_verified": 13,
+      "seconds": 7.367695569992065,
+      "input_tokens": 920,
+      "output_tokens": 1164,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-006",
+      "case_set": "test",
+      "profile": "SCI complete",
+      "route": "fast_track",
+      "path": "11.08",
+      "reasons": [
+        "Meets Listing 11.08 spinal cord disorders"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 16,
+      "items_verified": 16,
+      "seconds": 7.749086856842041,
+      "input_tokens": 1386,
+      "output_tokens": 1347,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-007",
+      "case_set": "test",
+      "profile": "Not severe",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 9,
+      "items_verified": 9,
+      "seconds": 4.72862696647644,
+      "input_tokens": 851,
+      "output_tokens": 792,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-008",
+      "case_set": "test",
+      "profile": "Grid younger sedentary",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.75514554977417,
+      "input_tokens": 1067,
+      "output_tokens": 1348,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-009",
+      "case_set": "test",
+      "profile": "Thin records",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 5.919132471084595,
+      "input_tokens": 880,
+      "output_tokens": 857,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-010",
+      "case_set": "test",
+      "profile": "Thin records",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 5.076354265213013,
+      "input_tokens": 966,
+      "output_tokens": 898,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-011",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 5.833596706390381,
+      "input_tokens": 1715,
+      "output_tokens": 987,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-012",
+      "case_set": "test",
+      "profile": "Near miss: temporary dialysis",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 4.823969602584839,
+      "input_tokens": 895,
+      "output_tokens": 860,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-013",
+      "case_set": "test",
+      "profile": "Schizophrenia",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence.",
+        "Mental disorder: examiner decides."
+      ],
+      "key_eligible": true,
+      "key_fast_track": false,
+      "items_total": 12,
+      "items_verified": 12,
+      "seconds": 6.267204523086548,
+      "input_tokens": 1085,
+      "output_tokens": 1169,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-014",
+      "case_set": "test",
+      "profile": "SCI incomplete",
+      "route": "fast_track",
+      "path": "11.08",
+      "reasons": [
+        "Meets Listing 11.08 spinal cord disorders"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 17,
+      "items_verified": 17,
+      "seconds": 8.289164543151855,
+      "input_tokens": 1420,
+      "output_tokens": 1497,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-015",
+      "case_set": "test",
+      "profile": "Grid sedentary 55+",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 201.04"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 8.152515411376953,
+      "input_tokens": 984,
+      "output_tokens": 1337,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-016",
+      "case_set": "test",
+      "profile": "Short duration",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 5.3233582973480225,
+      "input_tokens": 950,
+      "output_tokens": 817,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-017",
+      "case_set": "test",
+      "profile": "Lung metastatic",
+      "route": "fast_track",
+      "path": "13.14",
+      "reasons": [
+        "Meets Listing 13.14 lung cancer"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 6.099281072616577,
+      "input_tokens": 927,
+      "output_tokens": 1106,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-018",
+      "case_set": "test",
+      "profile": "Short duration",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 6.009028911590576,
+      "input_tokens": 871,
+      "output_tokens": 904,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-019",
+      "case_set": "test",
+      "profile": "Near miss: SCI under 3 months",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 13,
+      "items_verified": 13,
+      "seconds": 6.239739894866943,
+      "input_tokens": 939,
+      "output_tokens": 1089,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-020",
+      "case_set": "test",
+      "profile": "Short duration",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 5.807552814483643,
+      "input_tokens": 941,
+      "output_tokens": 936,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-021",
+      "case_set": "test",
+      "profile": "Near miss: sedentary at 47",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.440817594528198,
+      "input_tokens": 1101,
+      "output_tokens": 1359,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-022",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 6.446565866470337,
+      "input_tokens": 1617,
+      "output_tokens": 988,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-023",
+      "case_set": "test",
+      "profile": "Thin records",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 4.906728029251099,
+      "input_tokens": 935,
+      "output_tokens": 831,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-024",
+      "case_set": "test",
+      "profile": "Grid light 55+",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 202.01"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.268572092056274,
+      "input_tokens": 994,
+      "output_tokens": 1274,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-025",
+      "case_set": "test",
+      "profile": "Not severe",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 9,
+      "items_verified": 9,
+      "seconds": 6.055840253829956,
+      "input_tokens": 816,
+      "output_tokens": 858,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-026",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 5.393317937850952,
+      "input_tokens": 1580,
+      "output_tokens": 957,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-027",
+      "case_set": "test",
+      "profile": "Thin records",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 4.900785207748413,
+      "input_tokens": 954,
+      "output_tokens": 824,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-028",
+      "case_set": "test",
+      "profile": "SCI complete",
+      "route": "fast_track",
+      "path": "11.08",
+      "reasons": [
+        "Meets Listing 11.08 spinal cord disorders"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 7.293184518814087,
+      "input_tokens": 1455,
+      "output_tokens": 1290,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-029",
+      "case_set": "test",
+      "profile": "Grid younger sedentary",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.055126905441284,
+      "input_tokens": 1007,
+      "output_tokens": 1373,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-030",
+      "case_set": "test",
+      "profile": "Grid sedentary 50-54",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 201.09"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.1013922691345215,
+      "input_tokens": 1082,
+      "output_tokens": 1297,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-031",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 6.197480201721191,
+      "input_tokens": 1585,
+      "output_tokens": 1030,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-032",
+      "case_set": "test",
+      "profile": "SCI incomplete",
+      "route": "fast_track",
+      "path": "11.08",
+      "reasons": [
+        "Meets Listing 11.08 spinal cord disorders"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 8.073377847671509,
+      "input_tokens": 1438,
+      "output_tokens": 1355,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-033",
+      "case_set": "test",
+      "profile": "Not severe",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 9,
+      "items_verified": 9,
+      "seconds": 5.528913259506226,
+      "input_tokens": 827,
+      "output_tokens": 823,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-034",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 15,
+      "items_verified": 15,
+      "seconds": 6.395656585693359,
+      "input_tokens": 1637,
+      "output_tokens": 1011,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-035",
+      "case_set": "test",
+      "profile": "Short duration",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 11,
+      "items_verified": 11,
+      "seconds": 4.92761754989624,
+      "input_tokens": 843,
+      "output_tokens": 854,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-036",
+      "case_set": "test",
+      "profile": "Back strain",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 16,
+      "items_verified": 16,
+      "seconds": 7.398580312728882,
+      "input_tokens": 1644,
+      "output_tokens": 1180,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-037",
+      "case_set": "test",
+      "profile": "Lung small-cell",
+      "route": "fast_track",
+      "path": "13.14",
+      "reasons": [
+        "Meets Listing 13.14 lung cancer"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 12,
+      "items_verified": 12,
+      "seconds": 5.742812871932983,
+      "input_tokens": 841,
+      "output_tokens": 988,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-038",
+      "case_set": "test",
+      "profile": "Grid sedentary 55+",
+      "route": "fast_track",
+      "path": "grid",
+      "reasons": [
+        "Meets Medical-vocational grid rule 201.04"
+      ],
+      "key_eligible": true,
+      "key_fast_track": true,
+      "items_total": 14,
+      "items_verified": 14,
+      "seconds": 7.730301380157471,
+      "input_tokens": 1032,
+      "output_tokens": 1359,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-039",
+      "case_set": "test",
+      "profile": "Combined impairments",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": true,
+      "key_fast_track": false,
+      "items_total": 12,
+      "items_verified": 12,
+      "seconds": 6.41990852355957,
+      "input_tokens": 993,
+      "output_tokens": 1059,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    },
+    {
+      "case_id": "test-040",
+      "case_set": "test",
+      "profile": "Lung localized",
+      "route": "human_queue",
+      "path": "",
+      "reasons": [
+        "No covered rule path is fully met by verified medical-source evidence."
+      ],
+      "key_eligible": false,
+      "key_fast_track": false,
+      "items_total": 13,
+      "items_verified": 13,
+      "seconds": 6.018047332763672,
+      "input_tokens": 943,
+      "output_tokens": 1058,
+      "instruction_flags": 0,
+      "flags": [],
+      "reader_error": ""
+    }
+  ]
+}
