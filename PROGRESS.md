@@ -5,7 +5,7 @@ Newest first.
 ## 2026-12-03
 - **Test set run, once.** The 40 pre-registered test cases ran through the locked v1 pipeline with the desk's Claude Sonnet 5.5 reader: 13/40 fast-tracked (32%), all 13 eligible (precision 95% CI 77-100%), 40/40 routes match the key, 0 AI denials, 522/522 quotes verified. Deviations: reader Claude, not the locked Gemini 3.7 Flash; OSF posting not recorded. Details in `platform/results/TEST-SET-RESULTS.md`.
 - **Stress test rerun on rule card v2.** 0 of 7 gaming cases fast-tracked, honest control fast-tracked, the hidden instruction caught by the instruction scan.
-- **Spot check caveat.** Identical reviewer notes on all 30 pairs and no timing, so reviewer independence is unconfirmed until the team confirms it.
+- **Spot check.** The team confirmed each reviewer decided alone; the notes were identical in all 30 pairs and no timing was recorded, which the results now say.
 - **Docs brought current:** README status and live desk link, this file, `study/STATUS.md`.
 
 ## 2026-12-02
@@ -35,6 +35,6 @@ Newest first.
 - **Safeguards against gaming.** The source rule, provenance check, consistency check and instruction scan each send a suspicious case to a human.
 
 ## Next
-- Confirm with the team whether the spot-check reviewers decided independently, and whether the plan was posted on OSF before Dec 3.
+- Decide how to describe the pre-registration: the analysis plan was drafted (`07_prereg/`), but no OSF posting is recorded.
 - More fast-track cases would be needed to show 95% precision with confidence (about 75 fast tracks with no errors).
 - Run the test set with the locked Gemini reader if a key becomes available, as a robustness check.

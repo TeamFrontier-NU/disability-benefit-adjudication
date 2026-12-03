@@ -31,7 +31,7 @@ You need Python 3.10 or newer ([python.org](https://www.python.org/downloads/)).
 | **Test set (40 cases)**, run once Dec 3 | 13/40 fast-tracked (32%, 95% CI 20-48%); 13/13 of those eligible (95% CI 77-100%); 40/40 routes match the key; 0 AI denials | All three pre-registered targets met on point estimates; precision lower bound (77%) is below 95% with only 13 fast tracks. Reader was Claude Sonnet 5.5, not the locked Gemini 3.7 Flash ([details and deviations](platform/results/TEST-SET-RESULTS.md)) |
 | Stress (8 gaming cases), rerun Dec 3 with rule card v2 | 0 of 7 gaming cases fast-tracked; the honest control was fast-tracked | Same as Nov 5, now on the current version |
 | Expanded set (200 cases), rule card v2 | 198/200 routes match the key; 2 missed fast tracks, 0 wrong fast tracks | Recorded Claude readings, replayed in the desk |
-| Human spot check (30 expanded cases) | 60/60 human decisions match the intended label | Reviewer independence unconfirmed ([note](study/spot-check/results.md)) |
+| Human spot check (30 expanded cases) | 60/60 human decisions match the intended label | Each reviewer decided alone (team confirmed Dec 2); [results](study/spot-check/results.md) |
 | Pilot study (27 people, 81 answers, Nov 19-20) | AI arm +24.8 points accuracy (95% CI 4.6-45.0, p = 0.016); time -24.9% (p = 0.27) | Not robust: dropping answers under 15 s gives +9.7 (p = 0.51); only answers that opened the records, -4.3 (p = 0.85) |
 | Calibration (10 cases), k = 1 | 10/10 routed as the key expects, in each of 3 runs (Nov 5, Gemini) | Settings locked; not evidence for the claim |
 | AI denials | 0 | The code has no way to deny |
