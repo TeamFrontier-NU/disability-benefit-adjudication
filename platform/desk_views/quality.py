@@ -19,7 +19,7 @@ df["ex_ft"] = df["decision"] == "fast_track"
 df["agree"] = df["ai_ft"] == df["ex_ft"]
 k1, k2, k3, k4 = st.columns(4)
 ui.kpi(k1, len(df), "signed decisions")
-ui.kpi(k2, f"{df['ex_ft'].mean():.0%}", "fast-tracked (QDD/CAL today: about 8%)")
+ui.kpi(k2, f"{df['ex_ft'].mean():.0%}", "fast-tracked in this sample (synthetic case mix, not comparable with SSA's overall rate)")
 ui.kpi(k3, f"{(df['ai_ft'] & df['ex_ft']).sum()}/{df['ai_ft'].sum()}", "AI fast-track proposals confirmed")
 ui.kpi(k4, int((~df["ai_ft"] & df["ex_ft"]).sum()), "fast tracks the AI did not propose")
 
@@ -29,14 +29,19 @@ picked = [r for r in ft.to_dict("records") if audit.picked_for_audit(r["id"], S[
 done = [r for r in picked if r["id"] in A]
 agree = sum(A[r["id"]]["agree"] for r in done)
 st.markdown(f"{len(picked)} of {len(ft)} fast tracks drawn ({S['audit_share']:.0%}), {len(done)} audited. "
-            f"Auditor agrees: **{ci(agree, len(done))}**. Target: 95% or more.")
+            f"Reviewer agreement, second examiner with first: **{ci(agree, len(done))}**. "
+            "Agreement is not accuracy; accuracy against the reference key is reported under AI validation. "
+            "Target for the share of audited fast tracks that are eligible: 95% or more.")
 todo = [r for r in picked if r["id"] not in A]
 if todo:
     with st.container(border=True):
         for r in todo:
-            c1, c2, c3 = st.columns([4, 1, 1])
+            c1, c0, c2, c3 = st.columns([4, 1.4, 1, 1])
             c1.markdown(f"**{r['case_id']}**{' · DEMO record' if r.get('demo') else ''} · signed by {r['examiner']} · fast track  \n"
                         f"<small>Basis: {r['reason'] or '(none written)'}</small>", unsafe_allow_html=True)
+            if c0.button("Open case", key=f"open{r['id']}", help="Read the claim folder and the evidence before you agree or disagree"):
+                st.session_state["case_id"] = r["case_id"]
+                st.switch_page("desk_views/review.py")
             for col, label, ok in [(c2, "Agree", True), (c3, "Disagree", False)]:
                 if col.button(label, key=f"{label}{r['id']}"):
                     if not ui.examiner() or ui.examiner() == r["examiner"]:
