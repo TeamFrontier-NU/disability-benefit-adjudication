@@ -16,8 +16,8 @@ platform/data/decisions.jsonl
 platform/data/imported/*
 !platform/data/imported/.gitkeep
 platform/blind-check/
-# Test set: case files are committed, answer keys and results are not (pre-registered test, run once after OSF).
+# Test set: case files are committed; answer keys stay in the team's project files.
+# The single test run (Dec 3) is committed: platform/results/test_claude_k1_20261203-033647.json
 platform/data/simulated/test-*/answer_key.json
-platform/results/test_*
 platform/data/desk.db
 platform/data/desk_imports/

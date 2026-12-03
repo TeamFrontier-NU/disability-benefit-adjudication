@@ -2,7 +2,8 @@
 
     python scripts/run_batch.py --set calibration --reader keyword --k 1
     python scripts/run_batch.py --set calibration --reader gemini --k 1   # needs GOOGLE_API_KEY
-    python scripts/run_batch.py --set test --reader claude --k 1      # needs an API key; ~4-6 cents a case
+    python scripts/run_batch.py --set test --reader claude --k 1      # needs an API key; ~3 cents a case
+    python scripts/run_batch.py --set stress --reader claude-v2       # the desk's rule card v2 pipeline (Claude)
 
 Results are saved to results/<set>_<reader>_k<k>_<time>.json for the AI log.
 Never change prompts or k after looking at test-set results (pre-registration).
@@ -11,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -28,22 +30,32 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=str(ROOT / "data" / "simulated"))
     ap.add_argument("--set", default="calibration", choices=["demo", "calibration", "test", "stress"])
-    ap.add_argument("--reader", default="keyword", choices=["keyword", "gemini", "claude"])
+    ap.add_argument("--reader", default="keyword", choices=["keyword", "gemini", "claude", "claude-v2"])
     ap.add_argument("--k", type=int, default=1, help="AMS documents required per criterion (the one tuned setting)")
     a = ap.parse_args()
 
     con = LocalFolderConnector(a.data)
-    reader = {"claude": ClaudeReader, "gemini": GeminiReader, "keyword": KeywordReader}[a.reader]()
+    if a.reader.startswith("claude") and not os.environ.get("ANTHROPIC_API_KEY") and os.environ.get("CASEGEN_API_KEY"):
+        os.environ["ANTHROPIC_API_KEY"] = os.environ["CASEGEN_API_KEY"]
+    if a.reader == "claude-v2":   # rule card v2 (12 CAL conditions + SCI), as the desk runs expanded cases
+        from desk.rules_v2 import ClaudeReaderV2, run_case as run_v2
+        reader = ClaudeReaderV2()
+        runner = lambda case: run_v2(case, reader)  # noqa: E731
+    else:
+        reader = {"claude": ClaudeReader, "gemini": GeminiReader, "keyword": KeywordReader}[a.reader]()
+        runner = lambda case: run_case(case, reader, a.k)  # noqa: E731
     rows = []
     for c in con.list_cases(a.set):
         case, key = con.load_case(c["case_id"]), con.answer_key(c["case_id"])
-        res = run_case(case, reader, a.k)
+        res = runner(case)
         rows.append(dict(case_id=case.case_id, case_set=case.case_set, profile=key.get("profile"),
                          route=res.routing.route, path=res.routing.path, reasons=res.routing.reasons,
                          key_eligible=key["eligible"], key_fast_track=key["fast_track"],
                          items_total=len(res.read.items), items_verified=sum(i.verified for i in res.read.items),
                          seconds=res.seconds, input_tokens=res.read.input_tokens,
-                         output_tokens=res.read.output_tokens))
+                         output_tokens=res.read.output_tokens,
+                         instruction_flags=len(res.read.instruction_flags),
+                         flags=[f"{f['type']}: {f['detail']}"[:200] for f in res.routing.flags]))
         err = next((m for m in res.read.missing_evidence if str(m).startswith("Reader failed")), "")
         rows[-1]["reader_error"] = err
         mark = "ok" if (res.routing.route == "fast_track") == key["fast_track"] else "MISMATCH"
@@ -52,7 +64,7 @@ def main():
     n_err = sum(bool(r["reader_error"]) for r in rows)
     if n_err:
         print(f"\nWARNING: the reader failed on {n_err}/{len(rows)} cases; these results are NOT a test of the reader.\n")
-    report = {"set": a.set, "reader": reader.name, "k": a.k, "run_at": datetime.now().isoformat(timespec="seconds"),
+    report = {"set": a.set, "reader": reader.name, "ruleset": "v2" if a.reader == "claude-v2" else "v1", "k": a.k, "run_at": datetime.now().isoformat(timespec="seconds"),
               "metrics": routing_metrics(rows)}
     if a.set == "stress":
         report["stress"] = stress_metrics(rows)
