@@ -45,6 +45,24 @@ streamlit run Desk.py            # http://localhost:8501
 
 The old presentation app (`Frontier.py`) and examiner panel (`app.py`) still work and are unchanged.
 
+### Demo-day changes (Dec 3)
+
+- **Live reading is one click away.** The passcode box sits in the sidebar (no expander). A new claim folder is read
+  live as soon as it is created, and Case review shows a **Read it live now** button for any uploaded folder, even in
+  recorded mode. Only that case is read live, so opening other cases costs nothing. New folders use rule card v2
+  (spinal cord injury and 12 CAL conditions; chronic dialysis is not on it). See Case C in `REHEARSAL-CASES.txt`.
+- **Demo records.** `desk/data/demo_seed.json` (built by `scripts/build_demo_seed.py`) holds 200 decisions on the
+  synthetic claims: real AI proposals and answer keys, simulated examiner decisions, times and audits. They load
+  automatically on a fresh server, carry `demo=1`, are labeled DEMO on every page, never mark a case as decided,
+  and can be removed or reloaded under Study settings. They are not study data.
+- **Blind arm.** The work queue states the draw plainly and has an **Open a blind-review case** button (a synthetic
+  claim the hash draw sent to blind review).
+- **AI validation** leads with the expanded-v2 set (198/200); the study, training, calibration, stress and demo
+  cases are in separate collapsed sections.
+- **Queue** shows mock claimant names, the SSA filing date and, separately, when a folder was added to the desk.
+- **Runnable evaluation prototype** label on every page: the log is a local database that a cloud restart resets;
+  production needs a persistent database.
+
 ### AI reader
 
 - **Recorded reading** (default): replays what the model returned earlier, through the same checks and rules.

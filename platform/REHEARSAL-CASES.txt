@@ -65,3 +65,43 @@ How to enter it:
 Variation to try: in Case B, put the wife's letter in "Add another document" and label it as a medical record
 from a provider that is not on the SSA-3368 list. It should still go to the human queue, now with a
 provenance flag.
+
+
+==============================================================================================================
+NOTE FOR THE DESK (Desk.py), added Dec 3
+==============================================================================================================
+
+The desk reads every NEW claim folder with rule card v2 (spinal cord injury plus 12 Compassionate Allowances
+cancers and neurological conditions). Chronic dialysis (Listing 6.03) is NOT on rule card v2, so Case A goes to
+regular review on the desk even though the records are strong. It was tested live on Dec 3: the AI found and
+verified its quotes (3 of 3), and the rules sent it to regular review because no v2 condition applies.
+For the live "edit and re-read" moment on the desk, use Case C below.
+
+==============================================================================================================
+CASE C (for the desk: edit the dates and re-read)
+==============================================================================================================
+
+File 1, "Application summary" (label: Application, taken by the field office). Filing date 2026-09-15.
+
+Marcus Webb filed for SSDI on September 15, 2026. He was born on March 2, 1988 (age 38). He says he stopped
+working on April 10, 2026, the day of a motorcycle crash, and has not worked since. He has a high school diploma
+and worked 10 years as an electrician. On his disability report he lists Lakeshore Rehabilitation Hospital
+(Dr. Priya Nair) and lists his condition as "spinal cord injury, can't move my legs".
+
+File 2, "Lakeshore Rehab note" (label: Medical record, requested by the DDS, provider Lakeshore Rehabilitation
+Hospital, date 2026-09-02). Providers the DDS requested: Lakeshore Rehabilitation Hospital.
+
+Lakeshore Rehabilitation Hospital - Spinal Cord Injury Clinic follow-up
+Date of service: 09/02/2026
+Priya Nair, MD, Physical Medicine and Rehabilitation
+
+Mr. Webb sustained a T8 burst fracture with complete spinal cord injury in a motorcycle crash on 04/10/2026.
+ISNCSCI exam today: neurological level T8, AIS A (complete). No motor function in any lower extremity muscle
+group bilaterally; lower extremity motor score 0/50. No sensation below T9. He has had complete loss of function
+in both legs since the injury on 04/10/2026, unchanged at every visit through today's exam.
+He uses a manual wheelchair for all mobility. Plan: continue outpatient therapy, bowel and bladder program.
+
+Expected by the rules (not yet run live): about 5 months of complete loss, so FAST TRACK (spinal cord injury).
+The edit to show live: change both "04/10/2026" to "07/28/2026" (and "April 10" to "July 28" in file 1), create a
+new case and read it again. About 5 weeks of complete loss is under the 3-month duration rule, so REGULAR REVIEW,
+with the timeline showing why.

@@ -1,8 +1,10 @@
 """The desk's own records: examiner decisions, second-examiner audits, and settings. One SQLite file.
 
 Local default: platform/data/desk.db (ignored by git). Set DESK_DB to put it somewhere else.
-On a free cloud host the file is reset when the app restarts; a real deployment would point this at the
-agency's database. Nothing here stores a document's text, only ids, choices and times.
+This is a runnable evaluation prototype: on a free cloud host the file is reset when the app restarts.
+A production deployment needs a persistent agency database behind the same functions.
+Rows with demo=1 are seeded demonstration records (see desk/demo_seed.py), never study data.
+Nothing here stores a document's text, only ids, choices and times.
 """
 from __future__ import annotations
 
@@ -22,10 +24,11 @@ create table if not exists decisions(
   case_id text not null, examiner text not null, arm text not null,      -- assisted | blind
   ai_route text not null, decision text not null,                        -- fast_track | regular_review
   reason text default '', seconds real, ai_mode text default '', ref_fast_track integer,  -- 1/0/null
-  condition_group text default '', notice_lang text default 'en', ts text not null);
+  condition_group text default '', notice_lang text default 'en', ts text not null, demo integer default 0);
 create table if not exists audits(
   id integer primary key autoincrement,
-  decision_id integer not null, auditor text not null, agree integer not null, note text default '', ts text not null);
+  decision_id integer not null, auditor text not null, agree integer not null, note text default '', ts text not null,
+  demo integer default 0);
 create table if not exists settings(key text primary key, value text not null);
 """
 
@@ -37,6 +40,9 @@ def _conn():
     c = sqlite3.connect(DB, timeout=10, check_same_thread=False)
     c.row_factory = sqlite3.Row
     c.executescript(SCHEMA)
+    for t in ("decisions", "audits"):   # databases made before the demo column existed
+        if "demo" not in {r["name"] for r in c.execute(f"pragma table_info({t})")}:
+            c.execute(f"alter table {t} add column demo integer default 0")
     return c
 
 
@@ -64,21 +70,24 @@ def add_decision(**kw) -> int:
         return cur.lastrowid
 
 
-def decisions() -> list[dict]:
+def decisions(include_demo: bool = True) -> list[dict]:
+    q = "select * from decisions" + ("" if include_demo else " where coalesce(demo,0)=0") + " order by id"
     with _lock, _conn() as c:
-        return [dict(r) for r in c.execute("select * from decisions order by id")]
+        return [dict(r) for r in c.execute(q)]
 
 
 def last_decision(case_id: str) -> dict | None:
+    """The latest real (non-demo) decision on a case. Demo rows never mark a case as decided."""
     with _lock, _conn() as c:
-        r = c.execute("select * from decisions where case_id=? order by id desc limit 1", (case_id,)).fetchone()
+        r = c.execute("select * from decisions where case_id=? and coalesce(demo,0)=0 order by id desc limit 1",
+                      (case_id,)).fetchone()
     return dict(r) if r else None
 
 
-def add_audit(decision_id: int, auditor: str, agree: bool, note: str = "") -> None:
+def add_audit(decision_id: int, auditor: str, agree: bool, note: str = "", demo: int = 0, ts: str | None = None) -> None:
     with _lock, _conn() as c:
-        c.execute("insert into audits(decision_id,auditor,agree,note,ts) values(?,?,?,?,?)",
-                  (decision_id, auditor, int(agree), note, _now()))
+        c.execute("insert into audits(decision_id,auditor,agree,note,ts,demo) values(?,?,?,?,?,?)",
+                  (decision_id, auditor, int(agree), note, ts or _now(), demo))
 
 
 def audits() -> list[dict]:
@@ -92,14 +101,25 @@ def reset_all() -> None:
         c.execute("delete from audits")
 
 
-def export_csv() -> bytes:
+def clear_demo() -> None:
+    with _lock, _conn() as c:
+        c.execute("delete from audits where coalesce(demo,0)=1")
+        c.execute("delete from decisions where coalesce(demo,0)=1")
+
+
+def count_demo() -> int:
+    with _lock, _conn() as c:
+        return c.execute("select count(*) from decisions where coalesce(demo,0)=1").fetchone()[0]
+
+
+def export_csv(include_demo: bool = True) -> bytes:
     import csv
     import io
-    rows = decisions()
+    rows = decisions(include_demo)
     aud = {a["decision_id"]: a for a in audits()}
     buf = io.StringIO()
     cols = ["id", "case_id", "examiner", "arm", "ai_route", "decision", "reason", "seconds", "ai_mode",
-            "ref_fast_track", "condition_group", "notice_lang", "ts", "audit_agree", "auditor"]
+            "ref_fast_track", "condition_group", "notice_lang", "ts", "demo", "audit_agree", "auditor"]
     w = csv.DictWriter(buf, fieldnames=cols)
     w.writeheader()
     for r in rows:

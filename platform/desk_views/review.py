@@ -30,21 +30,45 @@ if cid not in opened:
 # ------------------------------------------------------------------ header
 h1, h2, h3, h4 = st.columns(4)
 h1.markdown(f"**Claimant**  \n{html.escape(case.title)}")
-h2.markdown(f"**Claim**  \n{case.claim_type}, filed {case.filing_date}")
+h2.markdown(f"**Claim**  \n{case.claim_type}, filed "
+            + (case.filing_date if library.filing_known(b) else "(date not on the forms)"))
 h3.markdown(f"**Alleged onset**  \n{screen.alleged_onset if screen and screen.alleged_onset else 'see forms'}")
 h4.markdown("**Review type**  \n" + ("Independent review (AI shown after you sign)" if arm == "blind"
                                      else "Assisted review"))
 if screen and screen.allegations:
     st.markdown("**Alleged conditions (claimant's words, SSA-3368 3.A):** " + "; ".join(screen.allegations))
 
-mode = ui.mode()
-with st.spinner("The AI is reading the claim folder..." if mode != "replay" else "Loading the reading..."):
+mode = ui.run_mode_for(cid)
+with st.spinner("The AI is reading the claim folder now (live, 20 to 60 seconds)..." if mode != "replay"
+                else "Loading the reading..."):
     r = ui.get_run(cid, mode)
 if mode != "replay":
-    st.caption(f"Live reading: {r.run.read.reader}, {r.run.seconds:.0f} s, about ${r.cost_usd:.3f}.")
-elif not r.reader_ok:
-    st.warning("No AI reading for this case yet. Review it from the documents. "
-               "To read it now, set the AI reader to live in the sidebar.")
+    if r.reader_ok:
+        st.success(f"**Read live just now** by {r.run.read.reader or mode}: {r.run.seconds:.0f} s, about ${r.cost_usd:.3f}. "
+                   "Every quote below was checked word for word against the page it cites, and the route comes from "
+                   "the rule code, not from the AI.")
+    else:
+        st.warning("The live reading did not complete, so this case goes to an examiner unaided. "
+                   + "; ".join(r.reasons[:1]))
+else:
+    lm = ui.live_mode_for(cid)
+    fresh = e is not None and e.source == "imported"
+    if not r.reader_ok or fresh:
+        with st.container(border=True):
+            st.markdown("**Read this claim folder live.** " + (
+                "No AI reading exists for this folder yet. " if not r.reader_ok else
+                "Shown: the recorded reading. ") +
+                "The live reader reads the records now, every quote is checked against the cited page, and the "
+                "rules route the case (about 2 to 6 cents).")
+            if lm and ui.live_unlocked():
+                if st.button("Read it live now", type="primary", key=f"live_{cid}"):
+                    ui.request_live(cid)
+                    st.rerun()
+            elif lm:
+                ui.passcode_widget("review")
+            else:
+                st.caption("No live reader for this case on this server (needs an API key; cases on rule card v2 need "
+                           "the Claude key). Review it from the documents.")
 
 hide_ai = arm == "blind" and last is None
 items = r.run.read.items
@@ -213,7 +237,7 @@ if last:
     if c1.button("Write the claimant notice", type="primary"):
         st.switch_page("desk_views/notice.py")
     if c2.button("Next case"):
-        decided = {x["case_id"] for x in store.decisions()}
+        decided = {x["case_id"] for x in store.decisions(include_demo=False)}
         nxt = next((x.case_id for x in es if x.case_id not in decided and x.source == e.source), None)
         if nxt:
             st.session_state["case_id"] = nxt

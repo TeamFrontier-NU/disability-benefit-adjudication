@@ -44,6 +44,7 @@ class Entry:
     source: str            # study, simulated, expanded, imported
     group: str             # finer label for filters (e.g. "Study case", "Training", "calibration")
     reference: dict | None  # answer key: {"fast_track": bool, ...} or None
+    imported_at: str = ""   # when an uploaded folder was added to the desk (UTC ISO); "" for the built-in sets
 
 
 def _study_dirs() -> dict[str, Path]:
@@ -76,8 +77,8 @@ def entries() -> list[Entry]:
         for c in conn.list_cases():
             if c["case_set"] == "test":
                 continue   # the pre-registered test set is never browsed or re-run here
-            out.append(Entry(c["case_id"], c["title"] or c["case_id"], "simulated", c["case_set"],
-                             conn.answer_key(c["case_id"])))
+            out.append(Entry(c["case_id"], _doc_name(SIMULATED, c["case_id"]) or c["title"] or c["case_id"], "simulated",
+                             c["case_set"], conn.answer_key(c["case_id"])))
     root = expanded_root()
     if root:
         conn = LocalFolderConnector(root)
@@ -90,7 +91,8 @@ def entries() -> list[Entry]:
             m = d / "meta.json"
             if m.exists():
                 meta = json.loads(m.read_text(encoding="utf-8"))
-                out.append(Entry(d.name, meta.get("title", d.name), "imported", "Uploaded", None))
+                out.append(Entry(d.name, meta.get("title", d.name), "imported", "Uploaded", None,
+                                 meta.get("imported_at", "")))
     return out
 
 
@@ -107,20 +109,37 @@ def _imported_built(cid: str) -> BuiltCase:
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
     files = [FolderFile(n, (d / "files" / n).read_bytes()) for n in meta["files"]]
     b = build_case(cid, files, meta.get("title", ""), case_set="imported")
-    # Labels the examiner set on the intake page win over the automatic ones.
+    # Labels the examiner set on the intake page win over the automatic ones (and settle the "no stamp" warning).
     for doc in b.case.documents:
         lab = meta.get("labels", {}).get(doc.doc_id)
         if lab:
+            b.warnings = [w for w in b.warnings if not (doc.file and w.startswith(doc.file) and "no receipt stamp" in w)]
             doc.source_type = lab.get("source_type", doc.source_type)
             doc.received_via = lab.get("received_via", doc.received_via)
             doc.provider = lab.get("provider", doc.provider)
             doc.doc_date = lab.get("doc_date", doc.doc_date)
     if meta.get("listed_providers") is not None:
         b.case.listed_providers = meta["listed_providers"]
+    if meta.get("filing_date"):
+        b.case.filing_date = meta["filing_date"]
     return b
 
 
 _NAME = re.compile(r"^Name:\s*(.+?)\s*$", re.M)
+_NUM_NAME = re.compile(r"^\s*\d+\.\s*Name:\s*(.+?)\s*(?:\(illustrative\))?\s*$", re.M)
+
+
+@lru_cache(maxsize=512)
+def _doc_name(root: Path, cid: str) -> str:
+    """Mock claimant name printed in a simulated case's application extract ('' if none)."""
+    try:
+        for f in sorted((root / cid / "docs").glob("*")):
+            m = _NUM_NAME.search(f.read_text(encoding="utf-8"))
+            if m:
+                return m.group(1).strip()
+    except Exception:
+        pass
+    return ""
 
 
 @lru_cache(maxsize=512)
@@ -156,20 +175,38 @@ def load(entry_or_id) -> BuiltCase:
     for root in [SIMULATED, expanded_root()]:
         if root and (root / cid / "case.json").exists():
             case = LocalFolderConnector(root).load_case(cid)
-            if root != SIMULATED:
-                case.title = _expanded_name(root, cid)
+            case.title = _expanded_name(root, cid) if root != SIMULATED else (_doc_name(root, cid) or case.title)
             return BuiltCase(case, None, [], {d.doc_id: ("record" if d.source_type in {"ams_record", "ce_report"}
                                                          else "form") for d in case.documents}, {})
     raise KeyError(f"Unknown case {cid}")
 
 
-def save_import(cid: str, title: str, files: list[FolderFile], labels: dict, listed_providers: list[str] | None) -> None:
+def save_import(cid: str, title: str, files: list[FolderFile], labels: dict, listed_providers: list[str] | None,
+                filing_date: str = "") -> None:
+    from datetime import datetime, timezone
     d = IMPORTS / cid
     (d / "files").mkdir(parents=True, exist_ok=True)
     for f in files:
         (d / "files" / f.name).write_bytes(f.data)
-    meta = dict(title=title, files=[f.name for f in files], labels=labels, listed_providers=listed_providers)
+    meta = dict(title=title, files=[f.name for f in files], labels=labels, listed_providers=listed_providers,
+                filing_date=filing_date, imported_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     (d / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+
+
+def filing_known(b: BuiltCase) -> bool:
+    """True when the filing date comes from the claim itself (screen / SSA-16, case file, or typed at intake),
+    False when the desk had to fall back to the day the folder was built."""
+    m = IMPORTS / b.case.case_id / "meta.json"
+    if m.exists():
+        try:
+            if json.loads(m.read_text(encoding="utf-8")).get("filing_date"):
+                return True
+        except Exception:
+            pass
+    if b.screen is None:
+        return b.case.case_set != "imported"   # simulated and expanded cases carry a filing date in case.json
+    from .efolder import _us
+    return bool(_us(b.screen.filed or ""))
 
 
 def condition_group(case: Case, ref: dict | None, items=None) -> str:

@@ -6,12 +6,12 @@ from desk import audit, store, ui
 ui.setup("Quality review", lead="Signed decisions, second-examiner audits of fast tracks, and fairness checks.")
 
 S = ui.settings()
-D = store.decisions()
-A = {a["decision_id"]: a for a in store.audits()}
+D, A_list, scope = ui.decision_data("q_scope")
+A = {a["decision_id"]: a for a in A_list}
 ci = audit.ci_text
 
 if not D:
-    st.info("No signed decisions yet.")
+    st.info("No signed decisions yet." + (" Switch \"Records shown\" to include the demo records." if scope == "live" else ""))
     st.stop()
 df = pd.DataFrame(D)
 df["ai_ft"] = df["ai_route"] == "fast_track"
@@ -35,14 +35,14 @@ if todo:
     with st.container(border=True):
         for r in todo:
             c1, c2, c3 = st.columns([4, 1, 1])
-            c1.markdown(f"**{r['case_id']}** · signed by {r['examiner']} · fast track  \n"
+            c1.markdown(f"**{r['case_id']}**{' · DEMO record' if r.get('demo') else ''} · signed by {r['examiner']} · fast track  \n"
                         f"<small>Basis: {r['reason'] or '(none written)'}</small>", unsafe_allow_html=True)
             for col, label, ok in [(c2, "Agree", True), (c3, "Disagree", False)]:
                 if col.button(label, key=f"{label}{r['id']}"):
                     if not ui.examiner() or ui.examiner() == r["examiner"]:
                         st.error("A second examiner must audit. Sign in with a different ID.")
                     else:
-                        store.add_audit(r["id"], ui.examiner(), ok)
+                        store.add_audit(r["id"], ui.examiner(), ok, demo=int(bool(r.get("demo"))))
                         st.rerun()
 else:
     st.caption("Audit queue is empty.")
@@ -58,7 +58,9 @@ st.dataframe(pd.DataFrame(eq), hide_index=True, width="stretch")
 st.caption("Mental disorders are never fast-tracked by design. A gap between languages for the same conditions is a flag.")
 
 st.subheader("Decision log")
-log = df[["ts", "case_id", "examiner", "decision", "ai_route", "arm", "seconds", "reason"]].rename(columns={
+df["demo"] = df["demo"].fillna(0).astype(int).map({1: "Demo", 0: "Live"})
+log = df[["demo", "ts", "case_id", "examiner", "decision", "ai_route", "arm", "seconds", "reason"]].rename(columns={
+    "demo": "Record",
     "ts": "Signed (UTC)", "case_id": "Case", "examiner": "Examiner", "decision": "Decision", "ai_route": "AI proposal",
     "arm": "Review type", "seconds": "Seconds", "reason": "Basis"})
 WORD = {"fast_track": "Fast track", "regular_review": "Regular review", "human_queue": "Regular review",
@@ -67,4 +69,7 @@ for c in ["Decision", "AI proposal", "Review type"]:
     log[c] = log[c].map(lambda x: WORD.get(x, x))
 log["Signed (UTC)"] = log["Signed (UTC)"].str[:16].str.replace("T", " ")
 st.dataframe(log.sort_values("Signed (UTC)", ascending=False), hide_index=True, width="stretch")
-st.download_button("Download decision log (CSV)", store.export_csv(), file_name="desk_decisions.csv", mime="text/csv")
+st.download_button("Download decision log (CSV, includes a demo column)", store.export_csv(), file_name="desk_decisions.csv",
+                   mime="text/csv")
+st.caption("This prototype keeps the log in a local database that resets when the cloud app restarts. "
+           "Production needs a persistent agency database; download the log to keep it.")
